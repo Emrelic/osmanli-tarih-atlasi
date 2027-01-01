@@ -232,11 +232,11 @@ window.KRONOLOJI_CIN = [
   kaynak:"cin--ulke" },
 
 
-{ kimlik:"m-009662","toprak":false,  taraflar:["ming-hanedani"], t:"1449-09-01", b:"Tumu Krizi — Oyratlar Ming imparatorunu esir aldı", tur:"savas",
+{ kimlik:"m-009662","ic_not":"DOGU-ASYA3-0101: 8. ayın 15'i = 1 Eylül 1449 Jülyen.","ic_not_ikiz":"DOGU-ASYA3-0101: silinen ikiz m-024545 1449-09-01 «Tumu'da Oyratlar Ming imparatorunu esir aldı» (data/devletler.js)","toprak":false,  taraflar:["kuzey-yuan","ming-hanedani"], t:"1449-09-01", b:"Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı", tur:"savas",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"",
-  d:"Esen Han önderliğindeki Oyrat Moğolları, Tumu'da Ming ordusunu bozguna uğratıp bizzat Zhengtong İmparatoru'nu esir aldı. Felaket, Ming savunma sisteminin ve saray eünuh gücünün ciddi biçimde sorgulanmasına yol açtı.",
-  kaynak:"cin--ulke", yer_kon:[40.354,115.487] },
+  d:"Oyrat önderi Esen Tayşi 1449'da 20 bin atlıyla Çin'e girdi, Ming ordusunu yendi ve imparator Yingzong'u esir aldı. Pekin'e yürüdü ama kenti alamadı. Ertesi yıl barış yapıldı ve imparator ülkesine döndü.",
+  kaynak:"History of Civilizations of Central Asia, Vol. V (ed. C. Adle, I. Habib, K. M. Baipakov; UNESCO, Paris 2003; 01.01.2027 okundu): «In 1449 Esen Taishi entered China with 20,000 cavalry … the emperor was taken prisoner» · 世界大百科事典, «土木の変» (kotobank.jp; okundu): 1449, 8. ayın 15'i", yer_kon:[40.354,115.487] },
 
 { kimlik:"m-009783","toprak":false,  taraflar:["ming-hanedani"], t:"1457-02-11", b:"Tianshun restorasyonu — Zhengtong tahta geri döndü", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],

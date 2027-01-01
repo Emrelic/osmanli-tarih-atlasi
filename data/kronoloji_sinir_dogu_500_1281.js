@@ -8832,7 +8832,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 5,
   "dunya": 5,
   "kapsam": "dis",
-  "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin)",
+  "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Kobdo, Ölgiy, Uvs havzası",
   "yer_id": "Pekin (Hanbalık)",
   "etiket": ["son","siyaset","toprak-degisimi","konu-siyasi","konu-hanedan","dogu-kuyruk-1281-2000"],
   "d": "Altı yaşındaki imparator Puyi adına çıkarılan ferman, iki yüz altmış sekiz yıllık Qing hanedanına ve Çin'deki imparatorluk düzenine son verdi. Yönetim, Yuan Shikai önderliğindeki cumhuriyete devredildi. Qing'in elindeki bütün topraklar (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kuzeyde Leshou, Kanton'un güneyinde Nantou; kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu topraklar arasındaydı. Batı Moğolistan'da Kobdo, Ölgiy ve Uvs havzası, Ağustos 1912'de Moğolların eline geçene kadar Cumhuriyet'e bağlı sayıldı. İli'nin güneyindeki Tekes vadisi ve Yulduz havzası ile Tibet platosunun doğusundaki Madoi (Maduo) ve Maqên (Maqin) de cumhuriyete geçen topraklar arasındaydı.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",

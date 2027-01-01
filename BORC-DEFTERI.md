@@ -6006,16 +6006,16 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-BATI2-0101-23 (okunmadı): Metin denetiminde «tabandan kalan» sayılan cümleler: kaynak kaydı var, bu turda yeniden açılmadı (DUZELTME-BATI2-0101.tsv son sütun).
 ### DUZELT-DOGU-ASYA2-0101 (1.01.2027)
 
-- [ ] B-DOGUASYA2-0101-01 (denenmedi): 1900 Sekiz Devlet işgali (Pekin, Tiencin), 1900 Mançurya Rus işgali, 1904 Lhasa, 1894-95 ve 1904-05 Liaodong işgalleri `isg` almadı. Asakawa (1904) s. 154-155 okundu: Qiqihar, Cilin ve Ninguta Ağustos sonu, Liaoyang Eylül sonu, Mukden Ekim başı, Fengcheng ve Andong Aralık 1900; gün ve bitiş yok.
+- [ ] B-DOGUASYA2-0101-01 (denenmedi): 1900 Sekiz Devlet işgali (Pekin, Tiencin), 1900 Mançurya Rus işgali, 1904 Lhasa, 1894-95 ve 1904-05 Liaodong işgalleri `isg` almadı. Asakawa (1904) s. 154-155 okundu: Qiqihar, Cilin ve Ninguta Ağustos sonu, Liaoyang Eylül sonu, Mukden Ekim başı, Fengcheng ve Andong Aralık 1900; gün ve bitiş yok. (DOGU-ASYA3-0101: 1904 Lhasa yapıldı; ötekiler açık.)
 - [ ] B-DOGUASYA2-0101-02 (Emre kararı): kira bölgeleri (Qingdao, Lüşun, Weihaiwei, Zhanjiang) tam egemenlik rengiyle boyanıyor; kira için ayrı gösterim yok. Varsayılan: değişmedi.
 - [x] B-DOGUASYA2-0101-03 (KAPANDI 1.01.2027: iade sözleşmesi 18 Ağustos 1945, Digithèque MJP ktw.htm okundu; uç 1945-08-18): Guangzhouwan iadesinin günü: Daijisen 1945, Nihon Kokugo Daijiten 1946 (kotobank 広州湾, okundu). 1945-09-02 en erken sınır olarak yazıldı; 1898 sözleşmesinin son imza günü de okunmadı.
-- [ ] B-DOGUASYA2-0101-04 (denenmedi): Kobdo, Ölgiy ve Uvs 1912-08-20 kırılmasının maddesi ve okunmuş günü yok (tabanda da yoktu). 1912-02-12–08-20 Cumhuriyet dilimi yere özgü tanık taşımaz.
+- [x] B-DOGUASYA2-0101-04 (denenmedi): Kobdo, Ölgiy ve Uvs 1912-08-20 kırılmasının maddesi ve okunmuş günü yok (tabanda da yoktu). 1912-02-12–08-20 Cumhuriyet dilimi yere özgü tanık taşımaz. **KAPANDI 1.01.2027 (DOGU-ASYA3-0101):** m-991853 yazıldı; gün teyitsiz, kalan B-DOGUASYA3-0101-18.
 - [ ] B-DOGUASYA2-0101-05 (denenmedi): 1911 devriminde eyaletlerin bağımsızlık ilan günleri; yalnız Wuhan ve Hengyang ayrı gün taşıyor.
-- [ ] B-DOGUASYA2-0101-06 (bulunamadı): Galdan'ın Halha işgali 1688-1690 `isg` olarak yazılmadı: Qing shi gao j.7 işgali anlatır, bitiş günü vermez.
+- [ ] B-DOGUASYA2-0101-06 (bulunamadı): Galdan'ın Halha işgali 1688-1690 `isg` olarak yazılmadı: Qing shi gao j.7 işgali anlatır, bitiş günü vermez. (DOGU-ASYA3-0101: HCCA V okundu, bitiş yine yok; B-DOGUASYA3-0101-17.)
 - [ ] B-DOGUASYA2-0101-07 (denenmedi): Güney Sarayı'nın elindeki yerler ve günleri; MOTOR-LISTE-DOGU-ASYA2-0101.
 - [ ] B-DOGUASYA2-0101-08 (açılamadı): Kaesong'un 1362 başındaki geri alınış günü: Goryeosa j.40 (zh.wikisource 429 verdi). Kızıl Sarıklı künyesi yok.
 - [ ] B-DOGUASYA2-0101-09 (açılamadı): 1434 öncesi Tumen havzasının sahibi ve altı garnizonun günleri; Kore Ulusal Tarih Kurumu sitesi (history.go.kr) otomatik erişimi engelledi.
-- [ ] B-DOGUASYA2-0101-10 (denenmedi): Joseon'un Ming/Qing tâbiliği ve Ryukyu (1609'dan Satsuma + Ming/Qing) `tabi:` dönemleri yazılmadı; çifte tâbilik biçimi belirsiz. Joseon'un 1905-1910 Japon himayesi yazıldı.
+- [ ] B-DOGUASYA2-0101-10 (denenmedi): Joseon'un Ming/Qing tâbiliği ve Ryukyu (1609'dan Satsuma + Ming/Qing) `tabi:` dönemleri yazılmadı; çifte tâbilik biçimi belirsiz. Joseon'un 1905-1910 Japon himayesi yazıldı. (DOGU-ASYA3-0101: Ryukyu bölümü yapıldı, 1609-1879 bağlılık dönemleri künyede; Joseon açık.)
 - [ ] B-DOGUASYA2-0101-11 (denenmedi): Aizu-Wakamatsu, Niigata ve kuzeydoğu beyliklerinin 1868 teslim günleri (9. ay, kotobank 奥羽越列藩同盟 okundu; Aizu 9/22); hâlâ 1868-01-03'te Japonya İmparatorluğu. Matsumae ve Hakodate de aynı.
 - [ ] B-DOGUASYA2-0101-12 (Emre/motor kararı): yerleşimlerde `ad_donem` yok: «Gifu» adı 1567'de verildi (kotobank 岐阜, okundu: «1567年織田信長が入城して岐阜と改め»), öncesi Inokuchi; «Hiraizumi (Ōshū Fujiwara başkenti)» adı da bütün dönemlerde görünüyor.
 - [ ] B-DOGUASYA2-0101-13 (bulunamadı): Guilin'in ve Nanning'in 1679 baharında Qing'e döndüğü gün (yazılan 1679-03-12 en erken sınır, Qing shi gao j.254), Yongchang'ın 1659'da alındığı gün (yazılan 1659-03-07 en erken sınır), Nanning'in 1674'te isyana katıldığı gün (eyalet günü). Chuxiong, Mengzi ve Mianning'in 1659 günü hâlâ Kunming'den devralma (denenmedi).
@@ -6050,3 +6050,25 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
 - [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.
+
+### DUZELT-DOGU-ASYA3-0101 (1.01.2027)
+
+- [ ] B-DOGUASYA3-0101-01 (motor): Hokuzan, Çuzan ve Nanzan 1322-1429 tek kimlikle (sanzan) boyanıyor; MOTOR-LISTE-DOGU-ASYA3-0101.
+- [ ] B-DOGUASYA3-0101-02 (bulunamadı): Sibirya seferi: Çita, Blagoveşçensk ve Habarovsk'un Japon işgal günleri, Nikolayevsk'in Haziran 1920'deki ikinci işgalinin bitişi (Norton 1923 okundu).
+- [ ] B-DOGUASYA3-0101-03 (bulunamadı): Dili (Doğu Timor) işgal başlangıcı: Williams istilayı 20 Şubat 1942 verir, atlasın başlangıcı 24 Şubat; şehrin alınış günü okunmadı.
+- [ ] B-DOGUASYA3-0101-04 (bulunamadı): m-029691 Rangun'un alınışı: Williams yalnız 6-7 Mart 1942 tahliyesini verir, akademik gün yok.
+- [ ] B-DOGUASYA3-0101-05 (bulunamadı): Wake Adası: ABD'nin alış günü ve 1945'te Japon garnizonunun teslim günü; nokta 1941-12-08'den başlıyor.
+- [ ] B-DOGUASYA3-0101-06 (bulunamadı): Rota'nın Alman ve Japon dönemini adıyla anan cümle; zincir Saipan'dan (ABİ MERKEZ, beyanlı).
+- [ ] B-DOGUASYA3-0101-07 (bulunamadı): Hualien ve Taitung'un fiilî Japon denetimi Haziran 1896 (Takekoshi); gün yok, harita 1895 devrini izliyor. m-028467–m-028471 Formosa künye maddeleri hâlâ Vikipedi kaynaklı (denenmedi).
+- [ ] B-DOGUASYA3-0101-08 (motor kararı): «San Salvador Kalesi», «Zeelandia Kalesi», «Nakijin Gusuku» adları kaleler bittikten sonra da etiket olarak görünüyor; dönemli ad alanı yok.
+- [ ] B-DOGUASYA3-0101-09 (bulunamadı): Kikai adası noktası: indirilen GeoNames cities500 kümesinde koordinat yok; 1609 ayrılması m-944105'te anılıyor.
+- [ ] B-DOGUASYA3-0101-10 (bulunamadı): Satsuma ordusunun 1609'da Okinawa'dan ayrıldığı gün; işgal taraması bu yüzden yazılmadı.
+- [ ] B-DOGUASYA3-0101-11 (bulunamadı): Tholing, Burang, Amdo, Nyingchi'nin 1642-1912 sahipliği ve Nyima, Xainza, Nagqu, Saga, Ngamring'i adıyla 1642'de anan kaynak; son beşi beyanlı yaklaşıklık. Gar ve Rutog'un 1683 öncesi (Guge, Ladakh) boş.
+- [ ] B-DOGUASYA3-0101-12 (teyitsiz aday): silinen m-030413: 29 Nisan 1959 sürgün idaresi kuruluşu yalnız Vikipedi aynasındaydı, ICJ 1959 raporunda bulunamadı.
+- [ ] B-DOGUASYA3-0101-13 (Emre bilgisi): 1720-1912 arasında Lhasa, Şigatse, Gyantse, Yarlung ve Sakya artık Qing değil Tibet renginde, Qing himayesi bağlılık olarak. Kayıttaki «KARAR-UYG-1015 (Emre #13: Sakya Lhasa modeline)» notunun tam metni bulunamadı; Sakya Lhasa'yı izlemeyi sürdürüyor. Geri istenirse tek dilim değişir.
+- [ ] B-DOGUASYA3-0101-14 (bulunamadı): Tawang'ın 1951 öncesi sahipliği; nokta eklenmedi.
+- [ ] B-DOGUASYA3-0101-15 (bulunamadı): İç Moğolistan (Ordos, Tümed, Çahar, Şilingol) 1368-1636: Sainshand, Erenhot, Xilinhot, Bayanhot noktalarının zinciri; HCCA V kabileleri anar, yerleri günle vermez.
+- [ ] B-DOGUASYA3-0101-16 (motor): 15. yüzyıl Oyrat gücünün künyesi ve yurdu.
+- [ ] B-DOGUASYA3-0101-17 (bulunamadı): Galdan'ın Halha işgali (1688): HCCA V başlangıcı ve 1690, 1696 muharebelerini verir; Karakurum ve Urga'nın ne zaman boşaltıldığını vermez.
+- [ ] B-DOGUASYA3-0101-18 (bulunamadı): Kobdo'nun alındığı gün: okunan kaynak yalnız Ağustos 1912 der, 20 Ağustos teyitsiz. Uvs noktasının «Kapsama 348» teknik adı maddede anılmadığı için 2s satırı açık kalır; denetle.py teknik adları ayırmalı.
+- [ ] B-DOGUASYA3-0101-19 (bulunamadı): Çamdo'nun 1909 sonunda alındığı gün (harita 1910-02-12 kullanıyor), Derge beyliğinin 1727-1908 bağlılık biçimi, 1950-10-19 dışında Doğu Tibet yerlerinin işgal günleri.

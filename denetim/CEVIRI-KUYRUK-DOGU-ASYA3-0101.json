@@ -1,0 +1,409 @@
+{
+ "not": "DUZELT-DOGU-ASYA3-0101: metni değişen, yeni ve silinen maddeler; tibet-ganden-phodrang künyesinin ozet alanı da değişti; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-028316",
+   "dosya": "data/devletler.js",
+   "t": "1889-02-11"
+  },
+  {
+   "kimlik": "m-029688",
+   "dosya": "data/devletler.js",
+   "t": "1942-02-15"
+  },
+  {
+   "kimlik": "m-029690",
+   "dosya": "data/devletler.js",
+   "t": "1942-02-23"
+  },
+  {
+   "kimlik": "m-029915",
+   "dosya": "data/devletler.js",
+   "t": "1946-11-03"
+  },
+  {
+   "kimlik": "m-023952",
+   "dosya": "data/devletler.js",
+   "t": "1350-01-01"
+  },
+  {
+   "kimlik": "m-024081",
+   "dosya": "data/devletler.js",
+   "t": "1372-01-01"
+  },
+  {
+   "kimlik": "m-024116",
+   "dosya": "data/devletler.js",
+   "t": "1380-01-01"
+  },
+  {
+   "kimlik": "m-024142",
+   "dosya": "data/devletler.js",
+   "t": "1383-01-01"
+  },
+  {
+   "kimlik": "m-024339",
+   "dosya": "data/devletler.js",
+   "t": "1406-01-01"
+  },
+  {
+   "kimlik": "m-024397",
+   "dosya": "data/devletler.js",
+   "t": "1416-01-01"
+  },
+  {
+   "kimlik": "m-024532",
+   "dosya": "data/devletler.js",
+   "t": "1450-01-01"
+  },
+  {
+   "kimlik": "m-024728",
+   "dosya": "data/devletler.js",
+   "t": "1477-01-01"
+  },
+  {
+   "kimlik": "m-024861",
+   "dosya": "data/devletler.js",
+   "t": "1500-01-01"
+  },
+  {
+   "kimlik": "m-025497",
+   "dosya": "data/devletler.js",
+   "t": "1609-05-07"
+  },
+  {
+   "kimlik": "m-027627",
+   "dosya": "data/devletler.js",
+   "t": "1854-07-11"
+  },
+  {
+   "kimlik": "m-028006",
+   "dosya": "data/devletler.js",
+   "t": "1872-10-16"
+  },
+  {
+   "kimlik": "m-028060",
+   "dosya": "data/devletler.js",
+   "t": "1875-07-01",
+   "eski_t": "1875-07-10"
+  },
+  {
+   "kimlik": "m-028813",
+   "dosya": "data/devletler.js",
+   "t": "1913-01-17",
+   "eski_t": "1913-01-01"
+  },
+  {
+   "kimlik": "m-030280",
+   "dosya": "data/devletler.js",
+   "t": "1956-04-22",
+   "eski_t": "1956-01-01"
+  },
+  {
+   "kimlik": "m-030412",
+   "dosya": "data/devletler.js",
+   "t": "1959-06-20",
+   "eski_t": "1959-04-18"
+  },
+  {
+   "kimlik": "m-024488",
+   "dosya": "data/devletler.js",
+   "t": "1481-01-01",
+   "eski_t": "1435-01-01"
+  },
+  {
+   "kimlik": "m-025291",
+   "dosya": "data/devletler.js",
+   "t": "1565-01-01"
+  },
+  {
+   "kimlik": "m-024054",
+   "dosya": "data/devletler.js",
+   "t": "1368-09-14"
+  },
+  {
+   "kimlik": "m-024794",
+   "dosya": "data/devletler.js",
+   "t": "1487-01-01"
+  },
+  {
+   "kimlik": "m-030407",
+   "dosya": "data/devletler.js",
+   "t": "1959-03-10"
+  },
+  {
+   "kimlik": "m-009662",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1449-09-01"
+  },
+  {
+   "kimlik": "m-012078",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1609-05-04"
+  },
+  {
+   "kimlik": "m-018244",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1942-03-09",
+   "eski_t": "1942-03-08"
+  },
+  {
+   "kimlik": "m-039267",
+   "dosya": "data/kronoloji_hollanda_b.js",
+   "t": "1942-01-11"
+  },
+  {
+   "kimlik": "m-991840",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1918-08-16",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991841",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1920-02-29",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991842",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1920-04-05",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991844",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1941-12-23",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-944105",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1609-05-04",
+   "eski_t": "1609-01-01"
+  },
+  {
+   "kimlik": "m-008505",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1354-01-01"
+  },
+  {
+   "kimlik": "m-017514",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1920-07-03",
+   "eski_t": "1920-07-01"
+  },
+  {
+   "kimlik": "m-991845",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1683-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991846",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1727-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991847",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1751-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991848",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1793-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-028687",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1904-08-03"
+  },
+  {
+   "kimlik": "m-991849",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1904-09-07",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991850",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1910-02-12",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-016872",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1912-12-01",
+   "eski_t": "1912-11-01"
+  },
+  {
+   "kimlik": "m-991851",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1950-10-19",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991852",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1918-04-30",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991853",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1912-08-20",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-016497",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-05-23"
+  },
+  {
+   "kimlik": "m-016498",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-06-07"
+  },
+  {
+   "kimlik": "m-016501",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-10-21"
+  },
+  {
+   "kimlik": "m-991843",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-06-03",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-008093",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1322-01-01"
+  },
+  {
+   "kimlik": "m-018596",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1951-05-23"
+  },
+  {
+   "kimlik": "m-012416",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1642-01-01"
+  },
+  {
+   "kimlik": "m-009451",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1429-01-01"
+  },
+  {
+   "kimlik": "m-016182",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1879-03-27"
+  },
+  {
+   "kimlik": "m-013309",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1720-09-24"
+  },
+  {
+   "kimlik": "m-008506",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1354-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-013307",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1720-09-24",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-018597",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1951-05-23",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-023982",
+   "dosya": "data/devletler.js",
+   "t": "1354-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-024453",
+   "dosya": "data/devletler.js",
+   "t": "1429-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-024458",
+   "dosya": "data/devletler.js",
+   "t": "1429-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-024545",
+   "dosya": "data/devletler.js",
+   "t": "1449-09-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025617",
+   "dosya": "data/devletler.js",
+   "t": "1635-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025657",
+   "dosya": "data/devletler.js",
+   "t": "1642-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025663",
+   "dosya": "data/devletler.js",
+   "t": "1642-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-026074",
+   "dosya": "data/devletler.js",
+   "t": "1720-09-24",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028726",
+   "dosya": "data/devletler.js",
+   "t": "1905-09-05",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028829",
+   "dosya": "data/devletler.js",
+   "t": "1912-11-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-029687",
+   "dosya": "data/devletler.js",
+   "t": "1942-01-02",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-029692",
+   "dosya": "data/devletler.js",
+   "t": "1942-03-09",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-030413",
+   "dosya": "data/devletler.js",
+   "t": "1959-04-29",
+   "silindi": true
+  }
+ ]
+}
