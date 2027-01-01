@@ -4656,3 +4656,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-457 (01.01.2027, HAVVA, harita gezisi): m-028987 (Irak cephesi, 1918): Kerkük ilerleyişi yalnız ay olarak yazılı (1 Mayıs), işgal kaydı ve m-017311 ise 7 Mayıs diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-458 (01.01.2027, HAVVA, harita gezisi): m-029379 (Muşa'şa', 1924): Haz'al'ın iktidarının 1924'te mi 1925'te mi bittiği şüpheli; madde ayrıca 1924'te "Rızâ Şah" diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-459 (01.01.2027, HAVVA, harita gezisi): Ebu Musa ve Tunb adaları: 1912 sonrasında yerleşim noktası yok. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-460 (01.01.2027, HAVVA, harita gezisi): m-028826 (Girit, 1912): Ekim 1912'deki fiilî Yunan idaresi haritada gösterilmeli mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-461 (01.01.2027, HAVVA, harita gezisi): m-028820 (On İki Ada, 1912): 4 Mayıs tarihli madde bütün adaları kapsıyor, veride bazı adalar 12 ve 20 Mayıs'ta el değiştiriyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-462 (01.01.2027, HAVVA, harita gezisi): m-029363 (On İki Ada): Lozan'dan sonra da künye adı "Oniki Ada İşgali"; yanlış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-463 (01.01.2027, HAVVA, harita gezisi): m-029957 (On İki Ada, 1947): birlesik16 devir gününü 10 Şubat 1947'ye aldı; 15 Eylül 1947 tarihli "hâkimiyet sona erdi" maddesi orada veriden 217 gün sonraya düşüyor. Madde ile veri birlikte ele alınmalı. Düzeltilmedi.
