@@ -30,12 +30,6 @@ window.KRONOLOJI_COK_HABSBURG = [
 
 // ───────────────────────── 1282-1526 · AVUSTURYA'NIN KAZANILMASI
 
-{ kimlik:"m-007683","toprak":true,  t:"1282-12-27", b:"Augsburg'da Rudolf oğullarını Avusturya ve Steiermark dükü yaptı — Habsburg'un Avusturya'daki başlangıcı", tur:"kurulus",
-  onem:5, dunya:3, kapsam:"ic", etiket:["kurulus","hanedan","konu-hanedan","konu-siyasi"],
-  yer_id:"Augsburg", devlet:"habsburg", gun:"27 Aralık 1282",
-  d:"Kral I. Rudolf, Augsburg'daki saray toplantısında oğulları Albrecht ile Rudolf'u Avusturya ve Steiermark dükalıklarıyla, Krain ve Windische Mark ile birlikte ortaklaşa (zu gesamter Hand) len olarak verdi. Habsburgların Avusturya dükleri olarak yaklaşık 650 yıl sürecek hâkimiyeti bu tevcihle başlar; hanedanın adı bundan sonra Avusturya ile özdeşleşti.",
-  ic_not_d:"`habsburg` künyesinin f: alanı 1282-01-01 (yıl başı). Kaynak günü 27 Aralık; künyeye öneri: denetim/KRONO-ORTA-AVRUPA-0929-KUNYE.md.",
-  kaynak:"Österreichisches Staatsarchiv, HHStA AUR 1792 (sayfa okundu): \"König Rudolf I. belehnt seine Söhne Albrecht und Rudolf zu gesamter Hand mit den Herzogtümern Österreich und Steiermark sowie mit Krain und der Windischen Mark\", 27.12.1282" },
 
 
 { kimlik:"m-010584","toprak":false,  t:"1515-07-17", b:"Viyana Prensler Toplantısı — Habsburg-Jagiello çifte nişanı ve karşılıklı veraset", tur:"diplomasi",

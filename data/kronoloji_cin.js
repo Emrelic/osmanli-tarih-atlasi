@@ -76,12 +76,6 @@
 
 window.KRONOLOJI_CIN = [
 
-{ kimlik:"m-007664","toprak":false,  taraflar:["yuan-hanedani"], t:"1281-08-15", b:"İkinci Japonya seferi tayfunla dağıldı (\"kamikaze\")", tur:"savas",
-  ic_not:"Takvim/hakem: Yuan shi j.208 «Riben zhuan» (zh.wikisource.org/wiki/元史/卷208; açıldı, okundu), 至元十八年: «六月入海…七月至平壺島…八月一日，風破舟» — gün adı (ganzhi) YOK, yalnız Çin ayının 1. günü (八月朔). Shoushi takvimi 8. ay 朔 ≈ Jülyen 1281-08-15/16 (ortalama yeni ay hesabı 08-16,5 UT; ±1 gün belirsizlik); ikincil kaynaklar (worldhistory.org 14 Ağustos; Japon takvimi 弘安四年閏七月一日 ≈ 15 Ağustos) 14-16 Ağustos aralığında. SEÇİLEN: 1281-08-15 (Jülyen) — kesinlik ±1 gün, ganzhi'siz. ESKİ DEĞER 1281-06-23 YANLIŞTI: 23 Haziran Hakata Körfezi saldırısıdır (ikincil kaynak), tayfun değil. Japonca akademik kaynak (Conlan 2001; Kōan no eki araştırmaları) OKUNMADI; çelişkiyi tek günde çözecek ikinci bağımsız birincil kaynak yok.",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
-  d:"Kubilay Han'ın Japonya'yı ikinci kez fethetme girişimi, donanmayı dağıtan bir tayfunla sonuçsuz kaldı. Yenilgi, Yuan'ın deniz aşırı genişlemesinin sınırını gösterdi ve Japon kaynaklarında \"tanrısal rüzgâr\" (kamikaze) efsanesinin kökeni oldu.",
-  kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[33.6,130.42] },
 
 { kimlik:"m-007736","toprak":true,  taraflar:["yuan-hanedani"], t:"1287-01-01", b:"Pagan Krallığı'na (Birmanya) Yuan seferi", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],

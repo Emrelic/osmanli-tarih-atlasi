@@ -124,11 +124,7 @@ window.KRONOLOJI_ANADOLU = [
 
 // ───────────────────────── KARAMANOĞULLARI (1256-1487) — kaynak: karamanogullari (TDV, tam gövde okundu)
 
-{ taraflar: ["karaman"], kimlik:"m-007239","toprak":true,  t:"1256-01-01", b:"Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı", tur:"kurulus",
-  onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","askeri","konu-askeri","konu-siyasi"],
-  yer_id:"Ermenek",
-  d:"Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Kardeşi Nûre Sûfî ile birlikte hareket etti; TDV bu doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlıyor.",
-  kaynak:"karamanogullari" },
+{ taraflar:["karaman"], kimlik:"m-007239", toprak:true, t:"1256-01-01", b:"Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", etiket:["kurulus", "askeri", "konu-askeri", "konu-siyasi"], yer_id:"Ermenek", d:"Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Babası Nûre Sûfî ile birlikte hareket etti; beyliğin doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlanır.", kaynak:"karamanogullari", odak_yer:["Karaman", "Ermenek"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Kardeşi Nûre Sûfî ile birlikte hareket etti; TDV bu doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlıyor.» ‖ «Karaman Bey, Ermenek-Mut yöresinde faaliyete başladı (babası Nûre Sûfî ile)» (m-023290, devletler.js, 1256-01-01) notu: Düzeltme 9 Aralık 2026: 'kardeşi'→'babası'; dayanak: islamansiklopedisi.org.tr/karamanogullari (babası da Nûre Sûfî diye anılan Nûreddin Bey); LAB denetimi: DOĞRU" },
 
 
 { kimlik:"m-007578","toprak":false,  taraflar:["karaman"], t:"1276-01-01", b:"Şemseddin Mehmed Bey, Ermenek subaşılığına getirildi", tur:"hukumdar",
@@ -701,11 +697,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu Selçuklu döneminde Çankırı'da Atabey Ferruh Hastahanesi 1235 yılında inşa edildi.",
   kaynak:"bimaristan" },
 
-{ kimlik:"m-006946","toprak":false,  taraflar:["selcuklu"], t:"1237-05-31", b:"I. Alâeddin Keykubad'ın ölümü", tur:"son",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Keykubad", "ölüm", "zehirlenme", "konu-siyasi", "konu-kisiler"],
-  yer_id:"Kayseri",
-  d:"Anadolu Selçuklu Devleti'nin altın çağını yaşatan I. Alâeddin Keykubad, 4 Şevval 634 / 31 Mayıs 1237'de bir ziyafette zehirlenerek öldü ve Konya'ya defnedildi. Ölümüyle devletin yükseliş devri sona erdi, yerine geçen oğlu II. Gıyâseddin Keyhusrev ile çöküş devri başladı.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006991","toprak":false,  odak_yer:["Hısn-ı Mansûr (Adıyaman)","Malatya","Kırşehir"], taraflar:["selcuklu"], t:"1240-01-01", b:"Babaîler İsyanı", tur:"isyan",
   onem:5, dunya:2, kapsam:"ic", etiket:["Babaîler", "Baba İlyas", "Baba İshak", "Türkmenler", "konu-isyan"],
@@ -763,11 +754,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Moğol kumandanı Baycu'nun Anadolu'dan ayrılmasından sonra II. İzzeddin Keykâvus, 14 Rebîülâhir 655 / 1 Mayıs 1257'de Konya'da tekrar tahta oturtuldu.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-007300","toprak":true,  taraflar:["selcuklu"], t:"1259-01-01", b:"Ülkenin Mengü Han kararıyla ikiye bölünmesi", tur:"bolunme",
-  onem:4, dunya:2, kapsam:"dis", etiket:["Moğollar", "Mengü Han", "bölünme", "konu-siyasi"],
-  yer_id:"Konya",
-  d:"Büyük Moğol Kağanı Mengü Han'ın yarlığıyla Anadolu Selçuklu ülkesi II. İzzeddin Keykâvus ile IV. Kılıcarslan arasında ikiye bölündü (657/1259); Kızılırmak'ın doğusu Kılıcarslan'a bırakıldı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-007385","toprak":false,  taraflar:["selcuklu"], t:"1262-01-01", b:"II. Keykâvus'un Bizans'a sığınması ve Dobruca'ya Türkmen yerleşimi", tur:"vassal",
   onem:3, dunya:3, kapsam:"dis", etiket:["Bizans", "Dobruca", "Sarı Saltuk", "göç", "konu-siyasi", "konu-demografi"],
@@ -909,11 +895,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Musul Atabegi Seyfeddin Gazi, Mardin Artukluları üzerine yıkıcı bir sefer düzenledi ve şehri tahrip etti. Bu saldırı, Artukluların 12. yüzyıl ortasında Musul Atabegliği ile girdiği gerilimli komşuluk ilişkisinin bir örneğidir.",
   kaynak:"mardin" },
 
-{ kimlik:"m-005690","toprak":true,  taraflar:["artuklu"], t:"1150-01-01", b:"Kara Arslan Harput ve Gerger'i Artuklu topraklarına kattı", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"ic", etiket:["toprak-kazanc", "Harput", "Gerger", "konu-askeri"],
-  yer_id:"Harput (Elazığ)",
-  d:"Fahreddin Kara Arslan, saltanatı sırasında Harput ve Gerger kalelerini ele geçirerek Hasankeyf koluna bağladı. Böylece Hasankeyf ve Harput kolları bir süre için aynı hükümdarın idaresinde birleşti.",
-  kaynak:"artuklular" },
 
 { kimlik:"m-005707","toprak":false,  taraflar:["artuklu"], t:"1152-01-01", b:"Necmeddin Alpı Mardin tahtına çıktı", tur:"hukumdar",
   onem:1, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Alpı", "konu-hanedan"],
@@ -1025,11 +1006,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Moğollar 1252'den itibaren Diyarbekir-Mardin bölgesine girmeye başladı; İlhanlı hükümdarı Hülâgû, 1257'de kumandanı Yaşmut'u Meyyâfârikīn'in (Silvan) fethiyle görevlendirdi. Mardin Artukluları bu tarihten sonra fiilen Moğol/İlhanlı tâbiliğine girdi.",
   kaynak:"artuklular", yer_kon:[38.1394,41.0125] },
 
-{ kimlik:"m-007334","toprak":false,  taraflar:["artuklu"], t:"1260-01-01", b:"Necmeddin Gazi öldü, Kara Arslan Mardin tahtına çıktı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Kara Arslan", "konu-kisiler", "konu-hanedan"],
-  yer_id:"Mardin",
-  d:"I. Necmeddin Gazi'nin ölümü üzerine Mardin Artuklu tahtına Kara Arslan geçti. Saltanatı boyunca beylik, İlhanlı tâbiliği altında sınırlı bir özerklikle varlığını sürdürdü.",
-  kaynak:"artuklular" },
 
 { kimlik:"m-007792","toprak":false,  taraflar:["artuklu"], t:"1293-01-01", b:"Kara Arslan öldü, Şemseddin Dâvud ve ardından II. Necmeddin Gazi tahta çıktı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Davud", "konu-kisiler", "konu-hanedan"],

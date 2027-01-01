@@ -270,10 +270,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"II. Felipe'nin Madrid yakınında yaptırdığı manastır-saray-türbe kompleksi, hem kraliyet gücünün hem Karşı-Reform dindarlığının simgesi olarak tasarlandı. Mimar Juan Bautista de Toledo'nun ölümünden sonra projeyi Juan de Herrera tamamladı.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
-{ kimlik:"m-011441","toprak":false,  t:"1565-05-19", gun:"19 Mayıs 1565 donanma Malta önünde (TDV); karaya çıkış 21 Mayıs — Batı literatürü 18 Mayıs der, TDV esas", b:"Malta Kuşatması başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Malta",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Osmanlı donanması, Malta Şövalyeleri'nin adasını kuşattı; İspanya kralı II. Felipe'nin egemenliği altındaki Sicilya Krallığı, kuşatma boyunca şövalyelere destek ve erzak sağladı.", ic_not_d:"TDV `malta-kusatmasi` maddesi ölçülmüş ve zayıf/erişilemez çıktığından bu madde standart akademik kaynağa dayanıyor.",
-  kaynak:"TDV `malta` (İdris Bostan): donanma 18 Şevval (19 Mayıs) Malta önüne geldi, 20 Şevval (21 Mayıs) karaya çıktı" },
 
 { kimlik:"m-011446","toprak":false,  t:"1565-09-08", gun:"8 Eylül 1565 kuşatma kalktı (TDV); Don García'nın yardım kuvveti 6 Eylül'de karaya çıkmıştı", b:"İspanyol \"Büyük Yardım\" filosu kuşatmayı kırdı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Malta",
   etiket:["askeri","kusatma","konu-askeri"],

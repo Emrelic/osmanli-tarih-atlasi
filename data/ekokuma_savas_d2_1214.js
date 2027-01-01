@@ -1466,8 +1466,8 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "baslik": "Birinci Marne 1914: Paris taksilerle mi kurtuldu?",
  "olay": [
   "1914-09-05|Birinci Marne",
-  "1914-09-05|Marne Savaşı",
-  "1914-09-06|Birinci Marne"
+  "1914-09-05|Birinci Marne Muharebesi — Almanların Paris yürüyüşü durduruldu",
+  "1914-09-05|Birinci Marne Muharebesi — Almanların Paris yürüyüşü durduruldu"
  ],
  "kisa": "5-9 Eylül 1914'te Fransız-İngiliz karşı saldırısı Alman ordularının arasındaki boşluğu kullanıp Paris'e yürüyüşü durdurdu; Schlieffen Planı çöktü.",
  "metin": "■ NE ZAMAN / NEREDE — 5-9 Eylül 1914, Marne vadisi, Paris'in doğusu; ordular arası meydan muharebesi.\n\n■ TARAFLAR — Fransa ve İngiliz Seferi Kuvveti ↔ Almanya.\n\n■ KOMUTANLAR — Joffre (başkomutan), Foch (9. Ordu), Franchet d'Espèrey (5. Ordu), Galliéni (Paris), John French ↔ Moltke, Kluck (1. Ordu), Bülow (2. Ordu).\n\n■ KUVVET VE KAYIP — EBSCO: Alman 1. ve 2. orduları Batı'daki 78 piyade tümeninin 32'sini içerir; toplam kuvvet ve kayıp rakamı kaynakta yok.\n\n■ SEBEP — Moltke değiştirilmiş Schlieffen Planı'nda sol kanadı güçlendirmişti; 20-24 Ağustos Fransız sınır taarruzu başarısızdı, Joffre 25 Ağustos'ta geri çekilmeyi emretti; Kluck birliklerini Bülow'dan uzaklaştırıp aralarında boşluk açtı.\n\n■ SEYİR — Joffre taarruzu 4 Eylül'de emretti, ama muharebe 5 Eylül'de Paris garnizonu Kluck'ın sağ kanadına çarpınca bir gün erken başladı; boşluk ~20 mile çıktı; 6 Eylül'de Fransız 5. Ordusu ve İngilizler boşluğa girdi; Foch Alman karşı saldırılarını iki gün püskürttü; 9 Eylül'de Almanlar Aisne ötesine ~60 mil çekildi.\n\n■ SONUÇ — Paris kurtuldu, hızlı zafer planı çöktü, hendek savaşı ~3 yıl sürdü; Moltke 14 Eylül'de görevden alındı.\n\n■ HARİTADA — Batı Cephesi Marne'dan Aisne'e oturdu.",

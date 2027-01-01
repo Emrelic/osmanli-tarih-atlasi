@@ -505,12 +505,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"II. Felipe'nin İngiltere'yi istila etmek üzere gönderdiği 130 gemilik büyük donanma, İngiliz filosunun taktikleri ve ardından gelen fırtınalarla ağır kayıplar vererek dağıldı; Gravelines açıklarındaki çarpışma dönüm noktası oldu. Zafer, İngiltere'nin bağımsızlığını pekiştirdi ve deniz gücü olarak yükselişinin sembolü hâline geldi.",
   kaynak:"The Oxford Companion to British History (OUP), «Armada, Spanish» https://www.oxfordreference.com/display/10.1093/acref/9780199677832.001.0001/acref-9780199677832-e-208 — «fireship attack on the night of 7 August, and on the following day» ; el-kitabi", yer_kon:[51.009,2.098] },
 
-{ kimlik:"m-011971","toprak":false,  t:"1601-01-10", b:"Doğu Hindistan Şirketi'ne kraliyet fermanı verildi", tur:"kurulus",
-  onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 3→5 — İngiliz Doğu Hindistan Şirketi — sömürge çağının kurucu kuruluşu", kapsam:"dis", etiket:["ekonomi","kurulus","ingiltere","konu-siyasi","konu-ekonomi"],
-  yer_id:"Londra",
-  ic_not_ham_gun:"GREGORYEN 10 Ocak 1601 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 31 Aralık 1600 Jülyen/eski üslup · eski not: 31 Aralık 1600 JÜLYEN (İngiliz eski takvimi; Gregoryen 10 Ocak 1601)", gun:"10 Ocak 1601 (Jülyen takvimiyle 31 Aralık 1600)",
-  d:"Elizabeth, Asya ile ticareti tekelinde toplayan Doğu Hindistan Şirketi'ne on beş yıllık bir ferman verdi. Şirket, sonraki iki buçuk yüzyılda salt bir ticaret kuruluşundan Hindistan'ın fiilî hükümdarına dönüşecek bir yapının temelini attı.",
-  kaynak:"A Dictionary of Economics (OUP), «East India Company» https://www.oxfordreference.com/display/10.1093/acref/9780198759430.001.0001/acref-9780198759430-e-4309 — «granted a Royal Charter on 31 December 1600» ; el-kitabi" },
 
 // ═════════════ I) ERKEN STUART DÖNEMİ VE İÇ SAVAŞ (1603-1660) ═════════════
 
@@ -1623,12 +1617,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"İngiliz İç Savaşı'nda Kral'a karşı savaşan İngiliz Parlamentosu, askerî destek karşılığında İskoç Kovenantçılarla Presbiteryenliği her iki krallıkta da yerleştirmeyi öngören bir ittifak imzaladı. İttifak, İskoç ordusunun İngiltere'deki iç savaşa doğrudan katılmasını sağladı.",
   kaynak:"The Oxford Companion to British History (OUP) via encyclopedia.com, «Solemn League and Covenant» https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/solemn-league-and-covenant — «sworn by members of the House of Commons on 25 September» ; el-kitabi", yer_id:"Edinburg" },
 
-{ kimlik:"m-012536","toprak":false,  t:"1650-09-13", b:"Dunbar Savaşı — Cromwell İskoçya'yı yendi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","savas","iskocya","konu-askeri"],
-  yer_id:"",
-  ic_not_ham_gun:"GREGORYEN 13 Eylül 1650 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 3 Eylül 1650 Jülyen/eski üslup · eski not: 3 Eylül 1650 JÜLYEN (İngiliz eski takvimi; Gregoryen 13 Eylül 1650)", gun:"13 Eylül 1650 (Jülyen takvimiyle 3 Eylül 1650)",
-  d:"II. Charles'ı kral tanıyan İskoçlara karşı sefer düzenleyen Cromwell, sayıca üstün İskoç ordusunu Dunbar'da beklenmedik bir taktikle bozguna uğrattı. Zafer, Cromwell'in İskoçya'yı fiilen fethedip İngiliz Commonwealth'ine bağlamasının önünü açtı.",
-  kaynak:"The Oxford Companion to British History (OUP) via encyclopedia.com, «Dunbar, battle of» https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-dunbar — «On 2 September Cromwell's army … was bottled up at Dunbar» ; el-kitabi", yer_kon:[55.997,-2.515] },
 
 { kimlik:"m-012936","toprak":false,  t:"1689-08-06", b:"Killiecrankie Savaşı — ilk Jakobit ayaklanması", tur:"savas",
   onem:3, dunya:1, kapsam:"ic", etiket:["askeri","savas","isyan","iskocya","konu-askeri","konu-isyan"],

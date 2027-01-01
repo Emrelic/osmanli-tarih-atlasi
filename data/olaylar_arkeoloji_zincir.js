@@ -1095,18 +1095,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Kudüs"
   ]
  },
- { kimlik:"m-000385", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye aram-sam — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0939-01-01",
-  "k": "diger",
-  "b": "Şam: Aram-Sam (Dimask) Krallığı dönemi başlar",
-  "gun": "MÖ 940",
-  "yer": "Şam",
-  "d": "Şam: Aram-Sam (Dimask) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.",
-  "kaynak": "Atlasın devlet kaydı («aram-sam»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "yer_id": "Şam"
- },
+ { kimlik:"m-000385", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye aram-sam — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0939-01-01", k:"diger", b:"Aram-Şam (Dimask) Krallığı kuruldu: Rezon Dımaşk'ta egemen oldu", gun:"MÖ 940", yer:"Şam", d:"Rezon Dımaşk'ta (Şam) Aram-Şam (Dimask) Krallığı'nı kurdu; şehirde bu krallığın dönemi başladı.", kaynak:"Atlasın devlet kaydı («aram-sam»); maddeye özel kaynak yazılmadı · Pitard 1987, Ancient Damascus", kaynak_turu:"yazili", kesinlik:"yil", yer_id:"Şam", taraflar:["osmanli", "aram-sam"], odak_yer:["Şam"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Şam: Aram-Sam (Dimask) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.» ‖ önceki başlık: «Şam: Aram-Sam (Dimask) Krallığı dönemi başlar» ‖ «Rezon Dımaşk'ta Aram-Şam egemenliğini kurdu.» (m-019210, devletler.js, -0939-01-01) notu: (MÖ 10. yy; yüzyıl düzeyi kesinlik)" },
  { "etiket": ["arkeoloji"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye __BOSLUK__ — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Nippur: sahipsiz aralık dönemi sona erer»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır» | DOGUASYA4-0101 düzeltme: önceki metin «Nippur: sahipsiz aralık sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000363","toprak":true,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1149-01-01",
   "k": "diger",

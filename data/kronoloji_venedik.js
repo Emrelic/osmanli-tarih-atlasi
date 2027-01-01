@@ -414,10 +414,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Morosini'nin Eğriboz'u geri alma girişimi savunma karşısında kırıldı ve ordu salgınla eridi. Venedik'in Ege'deki en değerli kaybını telafi etme umudu burada bitti.",
   kaynak:"atlasın savaş kaydı (1688-10-20)" },
 
-{ kimlik:"m-012978", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":true,  t:"1692-01-01", b:"Granbosa Kalesi'nin kaybı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Girit'in kuzeybatısındaki Granbosa Kalesi Osmanlılar tarafından alındı ve adada kalan üç Venedik mevziinden biri düştü.",
-  kaynak:"TDV `girit` (gövdesi okundu): \"Granbosa Kalesi ise 1692 yılında ele geçirilmişti\" · gün doğrulanmadı", ic_not_kaynak:"depo `savaslar.js` (1692-01-01)", yer_kon:[35.6119,23.5814] },
 
 { kimlik:"m-012998","toprak":true,  t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kazanc","konu-askeri"],

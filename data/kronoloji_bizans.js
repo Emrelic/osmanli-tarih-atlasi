@@ -534,11 +534,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Papanın elçisi kardinal Isidoros birliği Ayasofya'da resmen ilan etti. Halkın büyük bölümü ayine katılmayı reddetti ve şehir, kuşatmaya bölünmüş bir hâlde girdi.",
   kaynak:"bizans" },
 
-{ kimlik:"m-009720","toprak":false,  t:"1453-04-06", b:"İstanbul kuşatması başladı", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"İstanbul",
-  d:"Osmanlı ordusu surların önünde mevzilendi ve o güne kadar görülmemiş büyüklükte toplarla ateşe başladı. Şehri savunanların sayısı yedi bin dolayındaydı; on dört kilometrelik surlar için bu, her yüz metreye elli kişi demekti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «26 Rebîülevvel - 20 Cemâziyelevvel 857 (6 Nisan - 29 Mayıs 1453)» ; el-kitabi" },
 
 
 { kimlik:"m-009723","toprak":false,  t:"1453-05-23", b:"Beklenen Batı filosu yok — son umut kesildi", tur:"savas",

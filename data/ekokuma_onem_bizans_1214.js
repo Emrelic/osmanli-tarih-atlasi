@@ -8,7 +8,7 @@ window.EKOKUMA_ONEM_BIZANS_1214 = [
 
 { id:"onem-biz-a-330-hristiyan-sehir-mi", tur:"tartisma", yayin_adayi:false,
   baslik:"Yeni Roma gerçekten “Hıristiyan şehir” miydi? 330 töreninin iki anlatısı",
-  olay:["0330-05-11|Konstantinopolis'in resmî açılışı"],
+  olay:["0330-05-11|Konstantinopolis törenle açıldı; imparatorluğun merkezi fiilen doğuya kaydı"],
   kisa:"330 töreni tek bir dinî çerçevede anlatılmaz: bir gelenek şehrin Mesih'e, öteki şehrin Tykhe'sine adandığını yazar. Konstantinos'un ömründe şehirde büyük kilise de yapılmadı.",
   metin:"11 Mayıs 330, 324'te başlamış bir sürecin son adımıdır. Heurist veri tabanındaki bir kayda göre Dagron iki eşzamanlı gelenek ayırır: Eusebios ve Sozomenos şehrin Mesih'e (şehitlerin Tanrısı'na) adandığını, Paskalya Kroniği gibi sonraki Bizans kronikleri ise şehrin Tykhe'sine adandığını yazar; Meryem'e adanma sonradan eklenmiştir. Berger'e göre Konstantinos burada kendi imparatorluk kültünü kurdu: 11 Mayıs alayı ölümünden sonra da Yenilmez Güneş heykeliyle sürdü; ömründe şehirde büyük kilise yapılmadı, ilk Büyük Kilise (sonraki Ayasofya) 361'de kiliseye çevrildi, Havariyun 370'te yapıldı. Wilkinson'a göre tapınak servetleri 330 öncesinde şehir için soyulmuştu, kurban yasağı ise büyük olasılıkla 331'dedir. Yani “Hıristiyan başkent” imgesi, 330'dan çok sonraki bir yeniden okumadır.",
   kesinlik:"tartismali",

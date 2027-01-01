@@ -307,7 +307,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T3_1223 = [
 // ---- Sedan ----
 { id:"sa-sedan-1870-seyir", tur:"savas-hikayesi",
   baslik:"Sedan: sisten beyaz bayrağa tek gün",
-  olay:["1870-09-02|Sedan Muharebesi — III. Napolyon'un esir alınması"],
+  olay:["1870-09-02|Sedan: III. Napolyon ordusuyla teslim oldu"],
   kisa:"Alman orduları Fransızları Sedan çevresinde sardı; MacMahon sabah yaralandı, komuta iki kez değişti.",
   metin:"1 Eylül 1870 sabahı sis altında Bavyeralılar Bazeilles'e saldırdı. MacMahon erken bir mermiyle yaralandı; saat yedi sularında komutayı Ducrot aldı ve batıya çekilmeyi tasarladı. Dokuz sularında General Wimpffen gizli görev belgesini gösterip bu emri geri aldı ve doğuya hareket buyurdu. III. Ordu Donchéry'den Meuse'ü geçip Floing'e ilerledi. Margueritte süvari hücumunda düştü, yerine Galliffet geçti. Wimpffen'in Balan ve Bazeilles'e karşı saldırısı kısa sürdü. Saat dörde doğru imparator teslim olmak için görevli yolladı; çarpışma altıya dek sürdü ve Wimpffen kayıtsız şartsız teslimi imzaladı.",
   kesinlik:"kesin",
@@ -317,7 +317,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T3_1223 = [
 
 { id:"sa-sedan-1870-rakam", tur:"savas-hikayesi",
   baslik:"Sedan'da 82.000 esir, 558 top",
-  olay:["1870-09-02|Sedan Muharebesi — III. Napolyon'un esir alınması"],
+  olay:["1870-09-02|Sedan: III. Napolyon ordusuyla teslim oldu"],
   kisa:"Maude'a göre Alman kaybı yuvarlak 9.000, Fransız ölü ve yaralısı yaklaşık 17.000'dir.",
   metin:"Britannica'nın 1911 baskısındaki maddeye göre teslimle 82.000 asker, 558 top ve çok büyük miktarda malzeme Almanların eline geçti. Alman tarafının bu sonuç için ödediği bedel yuvarlak 9.000 kişidir; Fransız ölü ve yaralısı yaklaşık 17.000 verilir. İki ordunun toplam mevcudu okunan maddede yazılmaz. Sayılar tek bir ansiklopedi maddesine dayanır ve başka kaynakla karşılaştırılmadı.",
   kesinlik:"kismen",

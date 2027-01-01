@@ -814,11 +814,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Ady Endre başta olmak üzere bir kuşak genç şair ve yazarı bir araya getiren dergi, Macar edebiyatını taşra romantizminden koparıp Avrupa modernizmiyle buluşturdu; dergi 1941'e dek yayımlanarak 20. yüzyıl Macar edebiyatının en etkili platformu oldu.",
   kaynak:"akademik: Kontler (2002), s. 261-262" },
 
-{ kimlik:"m-016951","toprak":false,  t:"1914-07-28", devlet:"macaristan-habsburg", b:"Avusturya-Macaristan'ın Sırbistan'a savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis",
-  etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  
-  d:"Macar Başbakanı Tisza István, hükümet toplantılarında savaşa en son razı olan isim olsa da nihayetinde savaş kararını destekledi; Macaristan, ortak ordu içindeki geniş askere alma katkısıyla Birinci Dünya Savaşı'na tam olarak girdi.",
-  kaynak:"akademik: Kontler (2002), s. 265-266", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:5 (BİREBİR aynı)", yer_kon:[47.7113,13.6221], yer_id:"Viyana" },
 
 { kimlik:"m-017364","toprak":false,  t:"1918-10-31", devlet:"macaristan-habsburg", b:"Aster Devrimi (Őszirózsás forradalom) — Károlyi Mihály'nın iktidara gelmesi", tur:"isyan", onem:5, dunya:3, kapsam:"ic",
   etiket:["isyan","siyaset","hukumdar","konu-siyasi","konu-isyan","konu-hanedan"],

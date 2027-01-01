@@ -56,12 +56,6 @@ window.KRONOLOJI_ISPANYA_A = [
   ic_not:"Gün TDV'den (15 Şevval 400 = 1 Haziran 1010). Atlasta 1009-01-17 (Mehdî darbesi), 1009-11-08 (Müstaîn) ve 1010-07-23 (Mehdî ölümü) var; bunlar arasındaki bu geri dönüş eksikti. Tek kaynak." },
 
 // === B) TAİFE-MURÂBIT DEVRİ VE İLK RECONQUISTA (1086-1248) ==============================
-{ taraflar: ["aragon", "murabitlar"], kimlik:"m-038397","toprak":true,  t:"1118-12-19", b:"Sarakusta (Zaragoza) Aragon Kralı I. Alfonso komutasındaki ordunun eline geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak","reconquista","aragon","endulus"],
-  yer_id:"Zaragoza",
-  d:"Aragon Kralı I. Alfonso kumandasındaki Hıristiyan müttefik ordusu yedi ay süren kuşatmanın ardından Sarakusta'yı Murâbıtlardan aldı. Şehir 404 yıl İslâm egemenliğinde kalmış ve Endülüs'ün ilim-edebiyat merkezlerinden biri olmuştu.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'SARAKUSTA' (islamansiklopedisi.org.tr/sarakusta): «Aragon Kralı I. Alfonso kumandasındaki müttefik ordunun yedi ay süren bir kuşatmanın ardından şehri almasıyla dört asırdan beri devam eden İslâm hâkimiyeti sona erdi (4 Ramazan 512 / 19 Aralık 1118)»",
-  ic_not:"Gün TDV'den (4 Ramazan 512 = 19 Aralık 1118). Atlas Zaragoza s: zinciri 1110-1118 murabitlar → 1118-12-19 aragon ile TDV'ye uyar; kronoloji maddesi eksikti (Değişmez 2). Tek kaynak okundu; başka bir akademik kaynak yoktu." },
 { taraflar: ["portekiz", "murabitlar"], kimlik:"m-038406","toprak":false,  t:"1139-07-25", b:"Ourique Savaşı: Afonso Henriques Müslüman emirleri yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","reconquista","portekiz"],
   d:"Portekiz Kontu Afonso Henriques, Beja'nın sekiz fersah güneyinde Ourique'te (Orik) Emir Ömer'in komutasındaki ve dört vâlinin katıldığı Müslüman ordusunu yendi. Stephens'a göre bu zafer, modern araştırmalar olguları inceleyene kadar Portekiz bağımsızlığının temeli sayılırdı.",

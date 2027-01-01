@@ -11,12 +11,7 @@
 
 window.KRONOLOJI_SINIR_ALMANYA_1919_1949 = [
 
-{ kimlik:"m-039243","toprak":true,  t:"1935-03-01", devlet:"almanya", devletler:["almanya","saar-havzasi-mandasi"], sinir_id:"",
-  b:"Saar Havzası Milletler Cemiyeti yönetiminden Alman Reich'ına döndü", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Saarbrücken",
-  etiket:["konu-siyasi","almanya","saar-havzasi-mandasi"],
-  d:"Versay Antlaşması'nın öngördüğü halk oylaması 13 Ocak 1935'te Milletler Cemiyeti gözetiminde yapıldı ve oyların büyük çoğunluğu Almanya'ya dönüşten yana çıktı. Saar, 1 Mart 1935'te Alman Reich'ına bağlandı; Josef Bürckel yönetiminde Gau Saarland kuruldu.",
-  kaynak:"DHM LeMO, «Saarabstimmung 1935» https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/saarabstimmung-1935 (OKUNDU): \"Wie im Versailler Vertrag vorgesehen, fand am 13. Januar 1935 unter Aufsicht des Völkerbunds eine Volksabstimmung statt.\" · \"Am 1. März 1935 erfolgte der Anschluss des neu geschaffenen Gau Saarland unter Gauleiter Josef Bürckel (1895-1944).\"",
-  ic_not:"Gün tek açılan sayfadan (LeMO) okundu; ikinci bağımsız kaynak okunmadı. Oy oranı maddeye alınmadı: LeMO %90,5 verir, bpb özeti %90,7 (bpb sayfası bu oturumda açılmadı)." },
+{ kimlik:"m-039243", toprak:true, t:"1935-03-01", devlet:"almanya", devletler:["almanya", "saar-havzasi-mandasi"], sinir_id:"", b:"Saar Havzası Milletler Cemiyeti yönetiminden Alman Reich'ına döndü", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Saarbrücken", etiket:["konu-siyasi", "almanya", "saar-havzasi-mandasi"], d:"Versay Antlaşması'nın öngördüğü halk oylaması 13 Ocak 1935'te Milletler Cemiyeti gözetiminde yapıldı ve oyların büyük çoğunluğu Almanya'ya dönüşten yana çıktı. Saar, 1 Mart 1935'te Alman Reich'ına bağlandı; Josef Bürckel yönetiminde Gau Saarland kuruldu.", kaynak:"DHM LeMO, «Saarabstimmung 1935» https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/saarabstimmung-1935 (OKUNDU): \"Wie im Versailler Vertrag vorgesehen, fand am 13. Januar 1935 unter Aufsicht des Völkerbunds eine Volksabstimmung statt.\" · \"Am 1. März 1935 erfolgte der Anschluss des neu geschaffenen Gau Saarland unter Gauleiter Josef Bürckel (1895-1944).\" · FRUS · Rheinische Geschichte (LVR)", ic_not:"Gün tek açılan sayfadan (LeMO) okundu; ikinci bağımsız kaynak okunmadı. Oy oranı maddeye alınmadı: LeMO %90,5 verir, bpb özeti %90,7 (bpb sayfası bu oturumda açılmadı).", odak_yer:["Saarbrücken"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. «Saar Almanya'ya iade edildi» (m-029495, devletler.js, 1935-03-01)" },
 
 
 

@@ -101,10 +101,6 @@ window.KRONOLOJI_HABSBURG = [
 // ══════════════════════════════════════════════════════════════════
 
 
-{ kimlik:"m-010871","toprak":false,  t:"1529-09-27", b:"I. Viyana Kuşatması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Viyana",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Kanûnî Sultan Süleyman Viyana önlerine geldi ve şehri kuşattı; kuşatma kaldırıldı, ama Osmanlı ordusunun Habsburg başkentinin surlarına dayanması Avrupa'da derin bir sarsıntı yarattı. Avusturya anlatısında 1529 ve 1683, Türk savaşlarının iki dönüm noktasıdır.",
-  kaynak:"Die Welt der Habsburger: \"the two sieges of Vienna in 1529 and 1683 as their key turning points\" · TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (1529-09-27)" },
 
 { kimlik:"m-010905","toprak":false,  t:"1532-08-05", b:"Güns (Kőszeg) kuşatması ve Alaman seferinin dönüşü", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -302,10 +298,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"VI. Karl'ın veba adağı olarak yaptırdığı Karlskirche'nin inşasına Johann Bernhard Fischer von Erlach'ın planlarıyla başlandı. Roma sütunlarını Bizans kubbesiyle ve barok cepheyle birleştiren yapı, imparatorluğun evrensellik iddiasının taştan ifadesi sayılır.",
   kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"The construction of the Karlskirche in Vienna began in 1714 according to plans by Johann Bernhard Fischer von Erlach\" · gün doğrulanmadı" },
 
-{ kimlik:"m-013255", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `varadin` slug CANLI","toprak":false,  t:"1716-08-05", b:"Varadin (Petrovaradin) zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Varadin (Petrovaradin)",
-  etiket:["askeri","konu-askeri"],
-  d:"Prens Eugen komutasındaki Avusturya kuvvetleri Osmanlı ordusunu Varadin'de ağır yenilgiye uğrattı. Zafer, ertesi yıl Belgrad'ın alınmasının yolunu açtı.",
-  kaynak:"TDV `avusturya`: \"Prens Eugène idaresindeki Avusturya kuvvetleri…Osmanlı ordusunu Varadin'de ağır bir yenilgiye uğratmış (1716)\" · TDV `varadin` madde CANLI", ic_not_kaynak:"depo savaslar.js (1716-08-05)" },
 
 { kimlik:"m-013270", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `belgrad` slug CANLI","toprak":true,  t:"1717-08-18", b:"Belgrad'ın alınması", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
   etiket:["askeri","toprak-kazanc","konu-askeri"],

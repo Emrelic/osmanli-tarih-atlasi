@@ -313,11 +313,6 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim, giray (TDV)", yer_kon:[49.0808,32.6494] },
 
 // === F) VİYANA'DAN PRUT'A (1683-1711) ========================================
-{ kimlik:"m-012831","toprak":false,  t:"1683-09-12", b:"Murad Giray komutasındaki Kırım kuvvetleri II. Viyana Kuşatması'na katıldı", tur:"savas", onem:3, dunya:5, kapsam:"dis",
-  etiket:["askeri","konu-askeri"],
-  
-  d:"Kırım kuvvetleri, Osmanlı ordusunun bir parçası olarak II. Viyana Kuşatması'na katıldı. Kuşatmanın Kahlenberg'de bozgunla sonuçlanması sırasında Murad Giray'ın kuvvetlerinin çatışmada yeterince aktif rol almadığı yönündeki suçlamalar, hanın kısa süre sonra görevden alınmasına zemin hazırladı.",
-  kaynak:"kirim (TDV, genel anlatım)", ic_not_kaynak:"tarih ve dunya puanı data/kronoloji_habsburg.js:271 ile birebir eşleştirildi", yer_id:"Viyana" },
 { kimlik:"m-012887","toprak":false,  t:"1687-01-01", b:"Rus Kumandan Golitsyn'in ilk Kırım seferi, bozkırın yakılması taktiğiyle püskürtüldü", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
   yer_id:"Or Kapı (Ferahkirman)",

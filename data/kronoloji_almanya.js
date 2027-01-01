@@ -515,10 +515,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"İspanya tahtı meselesi ve Bismarck'ın kışkırtıcı biçimde düzenlediği Ems Telgrafı krizinin ardından Fransa, Prusya'ya savaş ilan etti. Bismarck'ın beklediği gibi Güney Alman devletleri de Prusya'nın yanında savaşa girdi — bu ortak seferberlik, birleşmenin son adımını hazırladı.",
   kaynak:"Blackbourn — Fransa'nın 19 Temmuz 1870 savaş ilanı", yer_id:"Paris" },
 
-{ kimlik:"m-015958","toprak":false,  t:"1870-09-02", odak_yer: ["Reims"], devlet:"prusya", b:"Sedan Muharebesi — III. Napolyon'un esir alınması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","brandenburg-prusya","konu-askeri"],
-  d:"Prusya ve müttefik Alman ordularının Sedan'da kuşattığı Fransız ordusu teslim oldu; İmparator III. Napolyon bizzat esir düştü. Yenilgi, Fransa'da İkinci İmparatorluğu devirdi ve Alman ordularının Paris'e ilerleyişinin önünü açtı.",
-  kaynak:"Blackbourn — Sedan Muharebesi'nin 2 Eylül 1870 teslimiyeti", yer_kon:[49.7016,4.9438] },
 
 
 { kimlik:"m-015981","toprak":false,  odak_yer:["Berlin"], t:"1871-04-16", devlet:"almanya", b:"Alman İmparatorluğu Anayasası'nın kabulü", tur:"anayasa", onem:4, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
@@ -636,10 +632,6 @@ window.KRONOLOJI_ALMANYA = [
 // ══════════════════════════════════════════════════════════════════
 
 
-{ kimlik:"m-016966","toprak":true,  odak_yer:["Liège","Brüksel","Aachen"], t:"1914-08-04", devlet:"almanya", b:"Almanya'nın Belçika'yı işgali ve İngiltere'nin savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["askeri","siyaset","alman-imparatorlugu","konu-askeri","konu-siyasi"],
-  d:"Fransa'yı hızla saf dışı bırakmayı öngören Schlieffen Planı gereği Alman orduları tarafsız Belçika'yı işgal etti; Belçika'nın bağımsızlığını garanti eden İngiltere aynı gün Almanya'ya savaş ilan etti. Bu, Avrupa'nın büyük güçlerinin tamamını saran genel bir savaşın başlangıcıydı.",
-  kaynak:"Clark, The Sleepwalkers — Schlieffen Planı'nın uygulanması ve 4 Ağustos 1914 İngiliz savaş ilanı", kapsam_genis:true },
 
 { kimlik:"m-016987","toprak":false,  t:"1914-08-30", devlet:"almanya", b:"Tannenberg Muharebesi'nin sonuçlanması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","alman-imparatorlugu","konu-askeri"],

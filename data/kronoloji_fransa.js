@@ -784,10 +784,6 @@ window.KRONOLOJI_FRANSA = [
   d:"III. Napolyon, İspanya tahtı adaylığı krizini (Ems Telgrafı) bahane ederek Prusya'ya savaş ilan etti; Bismarck'ın kışkırttığı bu savaş, Fransa'nın hazırlıksızlığı yüzünden hızla felakete dönüşecekti. Savaş, hem III. İmparatorluğu hem de Avrupa'nın güç dengesini kökten değiştirecek sonuçlar doğurdu.",
   kaynak:"Larousse, Encyclopédie, «guerre franco-allemande» https://www.larousse.fr/encyclopedie/divers/guerre_franco-allemande/120175 — «Guerre franco-allemande (19 juillet 1870-28 janvier 1871)»", yer_id:"Paris" },
 
-{ kimlik:"m-015957", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille de Sedan» https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737 — «Le lendemain, 2 septembre, est signée au château de Bellevue la capitulation» ; standart ders kitabı bilgisi — dunya:5, II. İmparatorluk'un çöküşünü doğrudan tetikleyen yenilgi","toprak":false,  t:"1870-09-02", b:"Sedan Savaşı — III. Napolyon'un esir düşmesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","kayip","konu-askeri"],
-  d:"Prusya kuvvetleri Fransız ordusunu Sedan'da kuşatıp bizzat İmparator III. Napolyon'u esir aldı; bozgun, iki asra yakın süredir Avrupa'nın en büyük askerî gücü sayılan Fransa'nın itibarını derinden sarstı. Esaret haberi Paris'e ulaşınca iki gün içinde İmparatorluk çökecekti.",
-  kaynak:"Larousse, Encyclopédie, «bataille de Sedan» https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737 — «Le lendemain, 2 septembre, est signée au château de Bellevue la capitulation» İmparatorluk'un çöküşünü doğrudan tetikleyen yenilgi", yer_kon:[49.7,4.95] },
 
 { kimlik:"m-015959","toprak":true,  t:"1870-09-04", b:"III. Cumhuriyet'in ilanı", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["kurulus","anayasa","siyaset","konu-siyasi","konu-islahat","konu-hukuk"],
@@ -821,10 +817,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Eğitim Bakanı Jules Ferry'nin öncülüğündeki yasalar, ilköğretimi devlet tekeline alıp dinî öğretimden ayırarak parasız ve zorunlu hâle getirdi. Reform, III. Cumhuriyet'in cumhuriyetçi-laik kimliğini kuran en kalıcı toplumsal mühendislik girişimidir.",
   kaynak:"Sénat, 'Les lois scolaires de Jules Ferry': Loi du 28 mars 1882 sur l'enseignement primaire obligatoire; parasızlık Loi du 16 juin 1881", yer_id:"Paris" },
 
-{ kimlik:"m-016222","toprak":true,  t:"1881-05-12", b:"Bardo Antlaşması — Tunus'un Fransız himayesine girmesi", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
-  etiket:["antlasma","toprak-kazanc","isgal","konu-askeri","konu-diplomasi"],
-  d:"Fransa, sınır çatışmasını bahane ederek Tunus'u işgal edip Bey'i bir himaye antlaşması imzalamaya zorladı. Tunus'un fiilî Osmanlı-tâbi statüsünün sona ermesi, Kuzey Afrika'da Osmanlı nüfuzunun geri çekilişinin bir başka halkasıydı.", ic_not_d:"`data/devletler.js`teki fransa-cumhuriyet kaydı bu olayı zaten işliyordu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «tunus» (islamansiklopedisi.org.tr/tunus): 12 Mayıs 1881'de Tunus beyi ile Bardo Antlaşması imzalandı" },
 
 { kimlik:"m-016331", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Louis Pasteur» https://www.larousse.fr/encyclopedie/personnage/Louis_Pasteur/137210 — «Le 6 juillet 1885, Joseph Meister, un enfant de neuf ans mordu» ; standart ders kitabı bilgisi — dunya:4, modern tıbba küresel katkısı nedeniyle","toprak":false,  t:"1885-07-06", b:"Pasteur'ün ilk kuduz aşısı uygulaması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Paris",
   etiket:["bilim","konu-bilim"],
@@ -882,15 +874,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Sosyalist lider ve savaş karşıtı Jean Jaurès, savaşı önlemeye çalıştığı son günlerinde milliyetçi bir fanatik tarafından bir kafede vurularak öldürüldü. Suikast, savaş öncesi son barış umudunun da söndüğü an olarak Fransız siyasî belleğinde derin iz bıraktı.",
   kaynak:"Larousse, Encyclopédie, «Jean Jaurès» https://www.larousse.fr/encyclopedie/personnage/Jean_Jaur%C3%A8s/125645 — «il est abattu d'un coup de revolver par Raoul Villain ... (31 juillet 1914)»" },
 
-{ kimlik:"m-016961", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Deutschlandmuseum Berlin, «1914-08-03 Germany declares war on France» https://www.deutschlandmuseum.de/en/history/calendar/1914-08-03-germany-declares-war-on-france — «Germany declared war on France on 3 August 1914» ; standart ders kitabı bilgisi — dunya:5, dünya sistemini kalıcı biçimde değiştiren savaşın Batı Cephesi'ni açması nedeniyle","toprak":false,  t:"1914-08-03", b:"Almanya'nın Fransa'ya savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Paris",
-  etiket:["askeri","savas","konu-askeri"],
-  d:"Almanya, Schlieffen Planı gereği Belçika üzerinden Fransa'yı hızla saf dışı bırakmayı hedefleyerek savaş ilan etti; Fransa dört yıl sürecek, kendi topraklarının önemli bir bölümünü cepheye çeviren I. Dünya Savaşı'na sürüklendi. Genel seferberlik, milyonlarca Fransız erkeğini cepheye çağıracaktı.",
-  kaynak:"Deutschlandmuseum Berlin, «1914-08-03 Germany declares war on France» https://www.deutschlandmuseum.de/en/history/calendar/1914-08-03-germany-declares-war-on-france — «Germany declared war on France on 3 August 1914»" },
 
-{ kimlik:"m-016989", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Bataille de la Marne» https://www.larousse.fr/encyclopedie/divers/Bataille_de_la_Marne/131996 — «Le 5, l'armée de Maunoury ... attaque victorieusement le flanc de von Kluck» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1914-09-05", b:"Marne Savaşı — Paris'in kurtarılması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Paris",
-  etiket:["askeri","savas","konu-askeri"],
-  d:"Fransız ve İngiliz kuvvetleri, Paris taksilerinin bile asker taşımaya seferber edildiği bir karşı taarruzla Alman ilerleyişini başkentin kapılarında durdurdu. Zafer, Almanya'nın hızlı zafer planını (Schlieffen Planı) çökertip savaşı dört yıl sürecek bir siper savaşına dönüştürdü.",
-  kaynak:"Larousse, Encyclopédie, «Bataille de la Marne» https://www.larousse.fr/encyclopedie/divers/Bataille_de_la_Marne/131996 — «Le 5, l'armée de Maunoury ... attaque victorieusement le flanc de von Kluck»" },
 
 
 { kimlik:"m-017127", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] dunya:5, Ortadoğu sınırlarının kalıcı belirleyicisi olması nedeniyle","toprak":true,  t:"1916-05-16", b:"Sykes-Picot Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", 
