@@ -1181,10 +1181,10 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"1900 yılında İngilizlerle yapılan antlaşmayla Buganda toprakları resmen sömürgeleştirildi. Antlaşma toprağı şeflere özel mülk olarak dağıttı (mailo) ve krallığın geleneksel toprak düzenini kalıcı olarak değiştirdi.",
   kaynak:"TDV `uganda`: \"1900 yılında İngilizler'le yapılan antlaşmayla Buganda toprakları resmen sömürgeleştirildi\"" },
 
-{ kimlik:"m-016642","toprak":false,  taraflar:["buganda"], t:"1903-01-01", b:"Muvanga'nın Seyşeller'de sürgünde ölmesi ve II. Daudi Chwa'nın tahta çıkışı", tur:"hukumdar", onem:4, dunya:1, kapsam:"dis", yer_id:"Mengo (Buganda)",
+{ kimlik:"m-016642","ic_not":"Ölüm yılı iki kaynakta 1903. Yer ayrışıyor: TDV Seyşeller, GHA VII Kismayu (Ç-AFRIKA3-0101-4). II. Daudi Chwa’nın tahta çıkışı için 1897 okunan akademik metinde görülmedi (B-AFRIKA3-0101-09) · AFRIKA3-0101","toprak":false,  taraflar:["buganda"], t:"1903-01-01", b:"Muvanga'nın Seyşeller'de sürgünde ölmesi ve II. Daudi Chwa'nın tahta çıkışı", tur:"hukumdar", onem:4, dunya:1, kapsam:"dis", yer_id:"Mengo (Buganda)",
   etiket:["hanedan","konu-hanedan","konu-demografi"],
   d:"Muvanga'nın 1903'te Seyşeller (Seychelles) adasında sürgündeyken ölmesi üzerine oğullarının en büyüğü II. Daudi Chwa tahta çıktı. Onun krallığı 1939'daki ölümüne kadar tamamen İngiliz sömürge idaresi altında geçti.",
-  kaynak:"TDV `uganda`: \"Muvanga'nın 1903'te Seyşeller (Seychelles) adasında sürgünde iken ölmesi üzerine oğullarının en büyüğü II. ...\" · \"Daudi Chwa'nın krallığı 1939'da ölümüne kadar İngiliz sömürge idaresi altında geçti\"" },
+  kaynak:"H. A. Mwanzi, böl. 7, UNESCO, General History of Africa VII (ed. A. Adu Boahen, 1985), PDF s. 184 (sahistory.org.za/archive nüshası, okundu 01.01.2027) (ölüm yılı 1903; yeri Kismayu) · TDV `uganda`: \"Muvanga'nın 1903'te Seyşeller (Seychelles) adasında sürgünde iken ölmesi üzerine oğullarının en büyüğü II. ...\" · \"Daudi Chwa'nın krallığı 1939'da ölümüne kadar İngiliz sömürge idaresi altında geçti\"" },
 
 { kimlik:"m-016644","toprak":false,  taraflar:["buganda"], t:"1903-01-02", b:"Uganda'da pamuk tarımının başlaması", tur:"ekonomi", onem:4, dunya:2, kapsam:"ic", yer_id:"Mengo (Buganda)",
   etiket:["ticaret","ekonomi","konu-ekonomi","konu-sanayi"],
