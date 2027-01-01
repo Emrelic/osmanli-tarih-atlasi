@@ -3400,3 +3400,6 @@ TDV «Senûsiyye»: 1 Aralık 1916 - 3 Mart 1917 kurtarıldı · UNESCO General 
 
 ## Ç-AFRIKA3-0101-6 — Cenne 1766-1790 Bambara mıydı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
 TDV «Cenne»: N’golo Dyara zamanında bir ara · UNESCO General History of Africa V (PDF s. 335): garnizon XVIII. yüzyıl boyunca rahatsız edilmedi. KARAR: TDV dönemi kaldı. DURUM: AÇIK.
+
+## Ç-ASYA-GAMA-1498 — Vasco da Gama Kalikut'a ne gün vardı (1 Ocak 2027)
+Treccani EI «Gama, Vasco da»: 18 Mayıs 1498 · Hrvatska enciklopedija: 20 Mayıs 1498 (m-024842 kaynak notundan; bu oturumda yeniden okunmadı). DURUM: AÇIK (atlas Mayıs 1498, ay düzeyi).

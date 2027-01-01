@@ -4224,7 +4224,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Nanking", yer_id:"Nanking (Nanjing)",
   yer_kon:[32.06, 118.8],
   d:"General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı. Japonya-Mançukuo-Çin ortak bildirisiyle de resmî ilişkiler kuruldu.",
-  kaynak:"FRUS Japan 1931–1941 c. II d. 73 'Treaty and Agreements Between Japan and the Wang Ching-wei Regime in Japanese-occupied China, Signed at Nanking, November 30, 1940' https://history.state.gov/historicaldocuments/frus1931-41v02/d73 (özet)" },
+  kaynak:"Boyle, China and Japan at War 1937-1945 (1972) · FRUS Japan 1931–1941 c. II d. 73 'Treaty and Agreements Between Japan and the Wang Ching-wei Regime in Japanese-occupied China, Signed at Nanking, November 30, 1940' https://history.state.gov/historicaldocuments/frus1931-41v02/d73 (özet)" },
 
 { kimlik:"m-018144","toprak":true,  t:"1941-01-01",
   b:"Bulgaristan Batı Trakya ve Yugoslav Makedonyası'nı işgal etti",

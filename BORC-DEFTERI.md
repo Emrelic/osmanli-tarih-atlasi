@@ -5841,3 +5841,6 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-DUZELT-ASYA-METIN-0101-1 (1.01.2027): birleşen ikizlerde gün farkı açık, kalanın günü korundu; silinenin günü kalanın ic_not'unda (denetim/BIRLESTIRME-ASYA-0101.tsv). Bakılacak: LAB çift no 38, 48 (Vasco da Gama 1/20 Mayıs 1498), 57, 63, 65, 66, 74, 82, 85 — kaynak aranmadı (denenmedi)
 - [ ] B-DUZELT-ASYA-METIN-0101-2 (1.01.2027): m-025471 ↔ m-012001 (Edo, LAB çift 26) aynı olay görünüyor, birleştirilmedi (okuma kararı kimlikle uyuşmadı)
 - [ ] B-DUZELT-ASYA-METIN-0101-3 (1.01.2027): ASYA ikizlerinden 27 Çin (Yuan/Ming/Qing) çifti işlenmedi — Mac düzeltiyor; liste LAB IKIZ-HUKUM-LAB-3112.tsv (bolge ASYA)
+- [ ] B-DUZELT-ASYA-METIN-0101-4 (1.01.2027): m-018557 — kaynak «Accession of Kalat» Vikipedi maddesi (tehqeeqat.org da akademik değil); akademik kaynak aranacak (denenmedi)
+- [ ] B-DUZELT-ASYA-METIN-0101-5 (1.01.2027): birleşen ikizlerde gün farkı — LAB çift 15 (m-010102, 5 Nisan 1481), 79 (m-015410, 14/15 Eylül 1846), 12, 28, 30, 71, 73, 81 — kaynakla doğrulanmadı
+- [ ] B-DUZELT-ASYA-METIN-0101-6 (1.01.2027): m-011564 (15 Ağustos 1573) ve m-012078 (4 Mayıs 1609) — ay-güneş takvim çevrimi kaynakta (NAOJ) gösterilmedi, yıl düzeyinde bırakıldı (denenmedi)
