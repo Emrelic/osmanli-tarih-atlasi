@@ -4887,3 +4887,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-688 (01.01.2027, HAVVA, harita gezisi): m-943343 (Umman, 1744): Ahmed b. Saîd'in imam seçilişi 1749 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-689 (01.01.2027, HAVVA, harita gezisi): m-016540 ile m-016537 (Girit, 1897): ilhak ilanını biri Prens Georgios'a, öteki Vassos'a bağlıyor; hangisi doğru. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-690 (01.01.2027, HAVVA, harita gezisi): m-016569 ve m-016570 (Girit, 1898): Prens Yorgi'nin gelişi 21 Aralık olabilir, veride 22 Aralık. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-691 (01.01.2027, HAVVA, harita gezisi): m-009218 (Fas, 1409): Merînîlerin Hafsîlere tâbi olduğu haritada görünmüyor; tâbilik ne kadar sürdü. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-692 (01.01.2027, HAVVA, harita gezisi): m-010782 (Sûs ve Tarûdant, 1524-1536): Merînî boyası yanlış olabilir, bölge Sa'dîlerde olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-693 (01.01.2027, HAVVA, harita gezisi): m-009791 (Kasrüssagīr, 1458): yerleşim noktası yok; konum ve sahip dönemleri kaynakla eklenmeli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-694 (01.01.2027, HAVVA, harita gezisi): m-027134 (Acaponeta, Tepehuanes, Arteaga, 1821): ilk anılış günü kuruluş sayıldığı için harita boş; yerler 1821'de var mıydı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-695 (01.01.2027, HAVVA, harita gezisi): m-038997 (Chiapas 1821-1824, Guatemala 1822-1823): Meksika'ya katılış günleri ve sahibi. Dış kaynak denenmedi.
