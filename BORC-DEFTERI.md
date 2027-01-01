@@ -4633,3 +4633,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-434 (01.01.2027, HAVVA, harita gezisi): m-028772 (Girit): indirilen direğin Yunan bayrağına ait olduğu başlıkta yazmıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-435 (01.01.2027, HAVVA, harita gezisi): m-027560 (Samos): "prenslik dönemi sona erer" ve "1913'e kadar" ifadeleri künyedeki 1912-11-11 bitişiyle çelişiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-436 (01.01.2027, HAVVA, harita gezisi): Güney Besarabya etiketi: haritada ad yerine iç açıklama cümlesi görünüyor ("Boğdan Voyvodalığı (Cenûbî Besarabya — Paris Antlaşması'yla…)"); yer: yer_yama_vassal_kid_0906.js satır 133, 397, 398. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-437 (01.01.2027, HAVVA, harita gezisi): m-028960 (Swat): Madyan ve Kalam'ın 1915'ten beri Swat'a ait sayılması şüpheli; kaynak alanı yalnız tahta çıkışı anlatıyor (m-028897 ile aynı konu). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-438 (01.01.2027, HAVVA, harita gezisi): m-030092 (Güney Asya, 1949): "Part C devleti oldu" ifadesi 1949 için erken görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-439 (01.01.2027, HAVVA, harita gezisi): m-039576 (Maldivler, 1968): referandum Mart'ta, madde günü 1 Ocak. Bu turda dış kaynak denenmedi; iç not, akademik teyit bulunamadığını yazıyor.
+- [ ] B-GEZI-HAVVA-3112-440 (01.01.2027, HAVVA, harita gezisi): m-039575 (Maldivler): Hithadhoo ve Kulhudhuffushi 1968 öncesinde sahipsiz görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-441 (01.01.2027, HAVVA, harita gezisi): Dir ve Chitral: 1912 sonrasında ne yerleşim noktası ne devlet kaydı var. Dış kaynak denenmedi.
