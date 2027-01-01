@@ -2,10 +2,10 @@
 // data/kronoloji_sinir_cin_1115b.js — SINIR KRONOLOJİSİ · Çin ikinci dalga (UMIT, 15 Kasım 2026)
 // Weihaiwei İngiliz kira bölgesi: yerleşimin s: kırılmalarını (1898-07-01, 1930-10-01) adlandıran maddeler.
 window.KRONOLOJI_SINIR_CIN_1115B = [
- { "kimlik":"m-016559","toprak":true, 
+ { "kimlik":"m-016559","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-016558 1898-07-01 «Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı» (data/kronoloji_cin.js); silinenin «1930'a dek» ifadesi taşınmadı: kendi notunda kira bitişi okunmadı diye yazılı · DOGU-ASYA-0101 (2. tur): silinen ikiz m-028555 1898-07-01 «Weihaiwei Kira Sözleşmesi imzalandı: Liugong Adası, körfez adaları ve kıyıda on millik şerit Britanya'ya kiralandı.» (data/devletler.js)","toprak":true, 
   "t": "1898-07-01",
   "devlet": "weihaiwei-ingiliz",
-  "taraflar": ["qing-hanedani", "weihaiwei-ingiliz"],
+  "taraflar": ["qing-hanedani","weihaiwei-ingiliz","ingiltere"],
   "b": "Weihaiwei Kira Sözleşmesi imzalandı: Weihaiwei kıyı şeridi ve Liugong Adası Britanya'ya kiralandı",
   "tur": "antlasma",
   "onem": 3,

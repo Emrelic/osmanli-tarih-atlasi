@@ -8766,13 +8766,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_takvim": "Yuan shi 中統元年三月辛卯 = Jülyen 1260-05-05 (gan-zhi çevrimi)"
  },
  { "kimlik":"m-008646","toprak":true, 
-  "t": "1368-09-14",
+  "t": "1368-11-11",
   "devlet": "ming-hanedani",
-  "taraflar": [
-   "ming-hanedani",
-   "yuan-hanedani"
-  ],
-  "b": "Ming Hanedanı egemenliğine geçti — Leshou",
+  "taraflar": ["ming-hanedani","kuzey-yuan"],
+  "b": "Ming, Hejian'a muhafız atadı; Leshou Ming'e geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -8784,12 +8781,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Yuan Hanedanı (Moğol Çin) iken Ming Hanedanı oldu.",
-  "kaynak": "Takvim: Ming shi j.2, Hongwu 1, 8. ay 庚午 → Jülyen 1368-09-14 | Ming shi j.2 «Taizu 2» (zh.wikisource.org/wiki/明史/卷2; açıldı, okundu): «八月己巳，以應天為南京，開封為北京。庚午，徐達入元都»; Ming shi j.125 «Chang Yuchun» (zh.wikisource.org/wiki/明史/卷125; açıldı, okundu): «遂入元都。別下保定、河間、真定。»; Ming shi j.40: «河間府元河間路，直隸中書省。洪武元年 十月爲府»; «獻 … 洪武初，省州治樂壽縣入焉。八年四月降爲縣。» | BEYANLI YAKLAŞIKLIK: Hejian’ın düşüşünün günü yok (Dadu’dan sonra, Hongwu 1/10’da fu kuruluşuna dek); Dadu’nun alınış günü işaret.",
+  "d": "Dadu'dan güneye dönen Ming ordusu Baoding'den sonra Hejian'ı da aldı. Xu Da, Liu Ju'yu şehrin muhafızlığına gönderdi. Hejian'a bağlı Leshou böylece Ming idaresine girdi.",
+  "kaynak": "Ming Taizu Shilu j.35 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷035; 01.01.2027 okundu): «大將軍徐達遣廣武衛鎮撫劉聚守河間，尋兼領府事»; Ming shi j.125 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷125; 01.01.2027 okundu): «遂入元都。別下保定、河間、真定»",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Hejian’ın geçiş günü bulunamadı: Dadu 1368-09-14 (Jülyen) günü işaret; fu kuruluşu Hongwu 1/10 (Ekim–Kasım 1368).",
-  "ic_not_takvim": "Ming shi 洪武元年八月庚午 (徐達入元都) = Jülyen 1368-09-14 (gan-zhi çevrimi)"
+  "ic_not": "DOGU-ASYA-0101: gün, Hejian'a Ming muhafızı atanan gündür (en geç sınır); eski kayıt Dadu'nun alınış gününü (1368-09-14) işaret olarak kullanıyordu. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.",
+  "ic_not_takvim": "洪武元年 10. ay 戊辰 → Jülyen 1368-11-11 (ganzhi/JDN hesabı)"
  },
  { "kimlik":"m-012452","toprak":true, 
   "t": "1644-04-25",
@@ -8859,11 +8856,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
+  "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da aynı gün Cumhuriyet'e geçti.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
   "kaynak": "Qing hanedanı fermanı, «清帝遜位詔書» (zh.wikisource.org/wiki/清帝退位詔書; açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali (Geçici Hükûmet / Kuzey Çin yönetimleri) ve 1945–49 iç savaş (Hebei’nin fiilî denetimi) hanedan/cumhuriyet düzeyinde izlenmedi; Çin Cumhuriyeti adı yazıldı. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1912, ch. 11 China, giriş notu (https://history.state.gov/historicaldocuments/frus1912/ch11) ; Qing tahttan çekilme fermanı 清帝遜位詔書 (maddenin mevcut kaynağı)",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Ferman gün olarak Gregoryen 1912-02-12; Leshou için ayrı devir günü yok (ülke çapında)."
+  "ic_not": "Ferman gün olarak Gregoryen 1912-02-12; Leshou için ayrı devir günü yok (ülke çapında). DOGU-ASYA-0101: yeni nokta ya da düzeltilen dönem ucu için yer adları eklendi. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."
  },
  { "kimlik":"m-018583","toprak":true, 
   "t": "1949-10-01",

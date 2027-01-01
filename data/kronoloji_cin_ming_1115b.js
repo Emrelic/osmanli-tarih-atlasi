@@ -12,19 +12,7 @@
 
 window.KRONOLOJI_CIN_MING_1115B = [
 
-{ kimlik:"m-008655","toprak":true,  taraflar:["ming-hanedani"], t:"1369-01-09", b:"Xu Da Taiyuan'ı aldı; Kuokuo Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"Taiyuan",
-  d:"Hongwu 1'in 12. ayında Xu Da Taiyuan'ı aldı. Ming shi bu olayı «Taiyuan alındı, Kuokuo Temür Gansu'ya kaçtı, Shanxi pasifize edildi» diye kaydeder; Yuan'ın Dadu'dan çekilmesinin ardından kuzey Çin'deki son büyük Yuan komutanı güneybatı-kuzeybatı yönüne itilmiş oldu.",
-  kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武元年十二月丁卯: «徐達克太原，擴廓帖木兒走甘肅，山西平» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 洪武元年 12. ay 丁卯 → Jülyen 1369-01-09 (ay başlangıcı 1369-01-09, ay 29 gün; ganzhi→JDN; Meeus yeni ay + kış gündönümü kuralı). Atlastaki Taiyuan s: dönemi (Yuan→Ming ucu) bu madde tarafından DEĞİŞTİRİLMEDİ; ayrı doğrulama gerekir. İkinci akademik kaynak OKUNMADI (tek kaynak)." },
 
-{ kimlik:"m-008657","toprak":true,  taraflar:["ming-hanedani"], t:"1369-04-12", b:"Xu Da Fengyuan'a (Xi'an) ulaştı, Yuan komutanı Zhang Sidao kaçtı", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"Xi'an (Chang'an)",
-  d:"Hongwu 2'nin 3. ayında Xu Da Fengyuan'a (Yuan'ın Shaanxi merkezi; Ming adı Xi'an) vardı ve Zhang Sidao şehri terk etti. Aynı yıl 4. ayda Xu Da Xi'an'da Yuan prensini bozdu (1369-05-27).",
-  kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武二年三月庚子: «徐達至奉元，張思道遁»; 四月乙酉: «徐達襲破元豫王於西安» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 洪武二年 3. ay 庚子 → Jülyen 1369-04-12; 4. ay 乙酉 → 1369-05-27. ÖNEMLİ: atlasta Xi'an'ın Yuan→Ming ucu 1368-04-01'dir (kaynaksız yuvarlak gün); Ming shi metnine göre Xu Da Shaanxi'ye ancak 1369 baharında girdi. Düzeltme yerlesimler.js'e (veya Xi'an'ın bulunduğu dosyaya) düşer — bkz. denetim/BOLGE-CINb-A-yerlesimsiz-1115.md. İkinci akademik kaynak OKUNMADI." },
 
 { kimlik:"m-008660","toprak":true,  taraflar:["ming-hanedani"], t:"1369-07-20", b:"Chang Yuchun Kaiping'i (Shangdu) aldı, Yuan imparatoru kuzeye kaçtı", tur:"fetih",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"", yer_kon:[42.3586,116.1790],
@@ -33,12 +21,6 @@ window.KRONOLOJI_CIN_MING_1115B = [
   kesinlik:"gun",
   ic_not:"Takvim: 洪武二年 6. ay 己卯 → Jülyen 1369-07-20 (ay başlangıcı 1369-07-04, 30 gün). İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-008661","toprak":true,  taraflar:["ming-hanedani"], t:"1369-09-22", b:"Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"", yer_kon:[35.7096,107.6428],
-  d:"Hongwu 2'nin 8. ayında Xu Da Qingyang'ı aldı ve Zhang Liangchen'i öldürttü; Ming shi «Shaanxi pasifize edildi» der.",
-  kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武二年八月癸未: «徐達克慶陽，斬張良臣，陝西平» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu); koordinat: Qingyang (standart coğrafî değer)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 洪武二年 8. ay 癸未 → Jülyen 1369-09-22 (ay başlangıcı 1369-09-02, 29 gün). İkinci akademik kaynak OKUNMADI." },
 
 { kimlik:"m-008674","toprak":false,  taraflar:["ming-hanedani","kuzey-yuan"], t:"1370-05-23", b:"Yuan imparatoru Toghon Temür Yingchang'da öldü, oğlu Ayushiridara geçti", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-kisiler","konu-hanedan"], yer_id:"",
@@ -47,19 +29,7 @@ window.KRONOLOJI_CIN_MING_1115B = [
   kesinlik:"gun",
   ic_not:"Takvim: 洪武三年 4. ay 丙戌 → Jülyen 1370-05-23 (ay başlangıcı 1370-04-26, 30 gün). Atlastaki kuzey-yuan künyesinin f ucu bu maddeyle karşılaştırılmadı. İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-008683","toprak":true,  taraflar:["ming-hanedani"], t:"1371-08-08", b:"Tang He Chongqing'e vardı, Xia hükümdarı Ming Sheng teslim oldu", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"Çongqing (Chongqing)",
-  d:"Hongwu 4'ün 6. ayında Tang He Chongqing'e ulaştı ve Sichuan'da hüküm süren Xia'nın hükümdarı Ming Sheng teslim oldu; birkaç gün sonra Fu Youde Chengdu'yu aldı.",
-  kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武四年六月戊申: «湯和至重慶，明昇降» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 洪武四年 6. ay 戊申 → Jülyen 1371-08-08 (ay başlangıcı 1371-07-13, 29 gün). İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-008684","toprak":true,  taraflar:["ming-hanedani"], t:"1371-08-21", b:"Fu Youde Chengdu'yu aldı, Sichuan Ming denetimine girdi", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"Çengdu (Chengdu)",
-  d:"Hongwu 4'ün 7. ayında Fu Youde Chengdu'yu aldı; Ming shi «Sichuan pasifize edildi» der.",
-  kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武四年秋七月辛酉: «傅友德下成都，四川平» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 洪武四年 7. ay 辛酉 → Jülyen 1371-08-21 (ay başlangıcı 1371-08-11, 30 gün). İkinci akademik kaynak OKUNMADI." },
 
 { kimlik:"m-008791","toprak":false,  taraflar:["ming-hanedani"], t:"1381-09-18", b:"Fu Youde Yunnan seferinin komutanı atandı; Lan Yu ve Mu Ying yardımcı komutan", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"Kunming",
@@ -68,12 +38,6 @@ window.KRONOLOJI_CIN_MING_1115B = [
   kesinlik:"gun",
   ic_not:"Takvim: metinde 朔 (ay başı) açıkça yazılı: 壬午朔 → Jülyen 1381-09-18. Hesapla bulunan ay başı 1381-09-19 idi (bir günlük fark; Ming Datong takvimi ile modern hesabın sınır günü) — metindeki 朔 esas alındı, ganzhi bağımsız olarak 18 Eylül'e düşer. İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-008799","toprak":true,  taraflar:["ming-hanedani"], t:"1382-01-02", b:"Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı", tur:"savas",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", yer_kon:[25.4900,103.7963],
-  d:"Hongwu 14'ün 12. ayında Fu Youde Baishi Nehri'nde Yuan kuvvetlerini büyük bir bozguna uğrattı ve Qujing'i aldı; Yunnan'ın kalbine giden yol açıldı. Ming shi'nin Liang Prensi biyografisi aynı seferin 12. ayda Puding'e vardığını ayrıca anar.",
-  kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武十四年十二月戊辰: «傅友德大敗元兵於白石江，遂下曲靖» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu); Ming shi j.124 «Basalawarmi»: «洪武十四年十二月下普定»; koordinat: Qujing (standart coğrafî değer)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 洪武十四年 12. ay 戊辰 → Jülyen 1382-01-02 (ay başlangıcı 1381-12-16, 30 gün). İkinci akademik kaynak OKUNMADI." },
 
 { kimlik:"m-008801","toprak":true,  taraflar:["ming-hanedani","kuzey-yuan"], t:"1382-01-16", b:"Qujing, Zhongqing (Kunming), Chengjiang ve Wuding Ming'e teslim oldu; Ming shi «Yunnan pasifize edildi» der", tur:"fetih",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"Kunming",
@@ -166,19 +130,7 @@ window.KRONOLOJI_CIN_MING_1115B = [
   kesinlik:"gun",
   ic_not:"Takvim: 萬曆二十六年 11. ay 戊戌 → Gregoryen 1598-12-14 (ay başlangıcı 1598-11-28, 30 gün). Aynı yılın 12. ayı girişi gün adı taşımaz; yazılmadı. İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-012166","toprak":true,  taraflar:["ming-hanedani"], t:"1618-05-09", b:"Nurhaci Fushun'u aldı", tur:"fetih",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"", yer_kon:[41.8813,123.9573],
-  d:"Wanli 46'nın 4. ayında Mançu kuvvetleri Fushun şehrini aldı; Ming shi yalnız «Büyük Qing askerleri Fushun'u aldı, subay Wang Mingyin öldü» der (Ming shi Qing döneminde derlendiği için Nurhaci'nin kuvvetlerine «Büyük Qing» der).",
-  kaynak:"Ming shi (明史) j.21 Shenzong 2 — 萬曆四十六年夏四月甲辰: «大清兵克撫順城，千總王命印死之» (zh.wikisource.org/wiki/明史/卷21; WebFetch aracıyla okundu); koordinat: Fushun (standart coğrafî değer)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 萬曆四十六年 4. ay 甲辰 → Gregoryen 1618-05-09 (ay başlangıcı 1618-04-25, ay içi gün 15). Hesaplanan gün Ming 4. ayının 15. gününe düşer. İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-012183","toprak":true,  taraflar:["ming-hanedani"], t:"1619-07-26", b:"Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"", yer_kon:[42.5390,124.0360],
-  d:"Wanli 47'nin 6. ayında Mançu kuvvetleri Kaiyuan'ı aldı ve Ming komutanı Ma Lin öldü. Sarhu savaşından (1619-04-14) yaklaşık üç buçuk ay sonradır.",
-  kaynak:"Ming shi (明史) j.21 Shenzong 2 — 萬曆四十七年六月丁卯: «大清兵克開原，馬林敗沒» (zh.wikisource.org/wiki/明史/卷21; WebFetch aracıyla okundu); koordinat: Kaiyuan (Liaoning; standart coğrafî değer)",
-  kesinlik:"gun",
-  ic_not:"Takvim: 萬曆四十七年 6. ay 丁卯 → Gregoryen 1619-07-26 (ay başlangıcı 1619-07-11, 30 gün). Aynı sayfada Tieling anılmaz; yazılmadı. İkinci akademik kaynak OKUNMADI." },
 
 { kimlik:"m-012191","toprak":false,  taraflar:["ming-hanedani"], t:"1620-08-18", b:"Wanli İmparatoru öldü", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"], yer_id:"Pekin (Hanbalık)",

@@ -377,11 +377,6 @@ window.KRONOLOJI_JAPONYA = [
   yer_id:"",
   d:"Kore üzerindeki nüfuz mücadelesi açık savaşa dönüştü; modernleşmiş Meiji ordusu ve donanması, sayıca üstün ama teçhizat ve eğitim bakımından geri kalmış Qing kuvvetlerine art arda ağır yenilgiler verdi— Japonya'nın Doğu Asya'da ilk büyük dış zaferiydi.", ic_not_d:"(bkz. `data/kronoloji_cin.js`) · LAB-3112 d’den taşındı: [Meiji dönemi]",
   kaynak:"japonya (TDV)", ic_not_kaynak:"dunya puanı kronoloji_cin.js'ten alındı", yer_kon:[37.05,126.42] },
-{ kimlik:"m-016496","toprak":true,  taraflar:["meiji-japonya","qing-hanedani"], t:"1895-04-17", b:"Şimonoseki Antlaşması imzalandı — Tayvan Japonya'ya geçti", tur:"antlasma", onem:5, dunya:5, kapsam:"dis",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Li Hongzhang'ın imzaladığı antlaşmayla Qing, Kore'nin bağımsızlığını tanıdı, Tayvan ve Liaodong yarımadasını Japonya'ya bıraktı ve ağır tazminat ödedi; bir Asya devletinin başka bir Asya büyük gücünü resmî antlaşmayla diz çöktürmesi dünya kamuoyunda şaşkınlık yarattı — 'Üçlü Müdahale'yle (Rusya-Almanya-Fransa) Liaodong'un geri alınması ise Japon-Rus husumetinin tohumunu attı.", ic_not_d:"Şimonoseki, proje yerleşim kümesinde kayıtlı değil. · LAB-3112 d’den taşındı: [Meiji dönemi]",
-  kaynak:"japonya (TDV)", ic_not_kaynak:"dunya puanı kronoloji_cin.js'ten alındı", yer_kon:[33.96,130.94] },
 { kimlik:"m-016636","toprak":false,  taraflar:["meiji-japonya"], t:"1902-01-30", b:"İngiliz-Japon İttifakı imzalandı", tur:"ittifak", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","ittifak","konu-diplomasi"],
   
