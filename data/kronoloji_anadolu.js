@@ -626,11 +626,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Antalya ve Alâiye limanlarının fethinin ardından deniz ticaretine hâkim olan Venedikliler ve Kıbrıs Frankları ile ticarî anlaşmalar yapılarak Selçuklu dış ticaretinin güvenliği ve gelişmesi sağlandı.",
   kaynak:"selcuklular", kapsam_genis:true },
 
-{ kimlik:"m-006728","toprak":true,  taraflar:["selcuklu"], t:"1224-01-01", b:"Suğdak seferi", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"dis", etiket:["Kırım", "Suğdak", "ticaret", "konu-askeri", "konu-ekonomi"],
-  yer_id:"",
-  d:"Hüsâmeddin Çoban komutasındaki Selçuklu donanması Karadeniz'in kuzeyindeki Suğdak şehrini fethetti (1224); Çoban burada bir cami yaptırıp görevliler tayin etti. Sefer Selçukluların ticarete verdiği önemi göstermektedir.",
-  kaynak:"selcuklular", yer_kon:[44.8482,34.9728] },
 
 { kimlik:"m-006731","toprak":false,  taraflar:["selcuklu"], t:"1224-06-01", b:"I. Keykubad'ın Konya'da hastane ve ulucamiler yaptırması", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["Konya", "hastane", "ulucami", "imar", "konu-bilim", "konu-imar"],
@@ -830,11 +825,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Döğer boyundan bir beyin oğlu olan Artuk Bey 1063'te Büyük Selçuklu Sultanı Alparslan'ın hizmetine girdi. Malazgirt zaferinin ardından Anadolu'ya geçti, sonra Suriye Selçuklu meliki Tutuş'un hizmetinde Kudüs bölgesine yerleşti. Oğulları Sökmen ve İlgazi'nin kuracağı Hasankeyf ve Mardin kolları onun adını taşıyacaktı.",
   kaynak:"artuklular" },
 
-{ taraflar: ["artuklu"], kimlik:"m-005157","toprak":true,  t:"1102-01-01", b:"Sökmen Bey Hasankeyf'i ele geçirip Artuklu kolunu kurdu", tur:"kurulus",
-  onem:5, dunya:3, kapsam:"ic", etiket:["kurulus", "Hasankeyf", "Sökmen", "konu-siyasi"],
-  yer_id:"",
-  d:"Musul Emîri Kürboğa'nın ölümünden sonra Hasankeyf naibi Türkmen Mûsâ, Artuk Bey'in oğlu Sökmen'den yardım istedi. Sökmen rakibi Çökürmüş'ü yenip Hasankeyf'i ele geçirdi ve burada Artuklular'ın Hasankeyf (Hısnıkeyfâ) kolunu kurdu. Bu kol 1232'ye kadar bölgede hüküm sürecekti.",
-  kaynak:"artuklular", yer_kon:[37.7128,41.4067] },
 
 { kimlik:"m-005207","toprak":true,  taraflar:["artuklu"], t:"1106-01-01", b:"Necmeddin İlgazi Mardin'i ele geçirip Mardin kolunu kurdu", tur:"kurulus",
   onem:5, dunya:3, kapsam:"ic", etiket:["kurulus", "Mardin", "İlgazi", "konu-siyasi"],
@@ -1377,11 +1367,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"II. Umur'un ölümünün ardından Fâtih İbrâhim Bey'in oğlu Cüneyd Bey, Alaşehir, Salihli ve Nif gibi yerleri de ele geçirerek beylik topraklarının tek hâkimi konumuna geldi. Cüneyd Bey'in yönetimi, Osmanlı şehzadeleriyle kurduğu değişken ittifaklarla belirlenecekti.",
   kaynak:"cuneyd-bey" },
 
-{ kimlik:"m-009281","toprak":true,  taraflar:["aydin"], t:"1414-03-23", kesinlik:"yil", ic_not_t:"1 Ocak → 23 Mart: hicrî 817 ile 1414’ün kesişiminin ilk günü, m-009302 ve haritayla aynı (yıl düzeyi) · DUZELT-MACAR-3112", b:"Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Çelebi Mehmed", "İzmir", "sürgün", "Niğbolu", "konu-askeri", "konu-demografi"],
-  yer_id:"İzmir",
-  d:"Osmanlı tahtını yeniden birleştiren I. Mehmed (Çelebi Mehmed), Cüneyd Bey üzerindeki baskısını artırarak İzmir'i ele geçirdi. Cüneyd Bey, Niğbolu sancakbeyliğine atanarak Anadolu'dan uzaklaştırıldı (817/1414-15).",
-  kaynak:"cuneyd-bey" },
 
 { kimlik:"m-009336","toprak":false,  odak_yer:["İzmir","Selanik","İstanbul"], taraflar:["aydin"], t:"1419-01-01", b:"Cüneyd Bey'in Düzmece Mustafa isyanına katılması", tur:"isyan",
   onem:3, dunya:2, kapsam:"ic", etiket:["Düzmece Mustafa", "isyan", "Selanik", "konu-isyan"],

@@ -74,13 +74,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Trabzon Rum İmparatorluğu, şehirdeki Ceneviz kolonisinin ayrıcalıklarından rahatsız olarak tüccarları kovdu. Cenova, Karadeniz'in güney kıyısındaki en değerli ara istasyonunu geçici olarak yitirdi. Koloni sonradan yeniden kuruldu ama Trabzon hiçbir zaman Kefe kadar güvenli bir üs olmadı.",
   kaynak:"TDV 'karadeniz'" },
 
-{ kimlik:"m-007967","toprak":true,  taraflar:["cenova"], t:"1308-01-01",
-  b:"Kefe'nin geçici olarak terk edilmesi — Altın Orda ile ilk büyük kriz",
-  tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
-  etiket:["ticaret","koloni","kriz","konu-askeri","konu-siyasi","konu-ekonomi"],
-  yer_id:"Kefe",
-  d:"Altın Orda hanı Tokta ile Cenevizliler arasındaki köle ticareti anlaşmazlığı savaşa dönüştü ve Cenevizliler Kefe'yi boşaltmak zorunda kaldı. Şehir birkaç yıl sonra geri alındı. Vaka, Ceneviz koloni sisteminin temel zaafını gösterdi: kolonilerin hepsi kara sahibi bir devletin izniyle yaşıyordu.",
-  kaynak:"TDV 'karadeniz'; Balard, La Romanie génoise" },
+{ kimlik:"m-007967", toprak:true, taraflar:["cenova", "kefe-gazaria"], t:"1308-01-01", b:"Kefe'nin geçici olarak terk edilmesi — Altın Orda ile ilk büyük kriz", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", etiket:["ticaret", "koloni", "kriz", "konu-askeri", "konu-siyasi", "konu-ekonomi"], yer_id:"Kefe", d:"Altın Orda hanı Tokta ile Cenevizliler arasındaki köle ticareti anlaşmazlığı savaşa dönüştü ve Cenevizliler Kefe'yi boşaltmak zorunda kaldı. Şehir birkaç yıl sonra geri alındı. Vaka, Ceneviz koloni sisteminin temel zaafını gösterdi: kolonilerin hepsi kara sahibi bir devletin izniyle yaşıyordu. Tokta şehri bir yıl kuşatmıştı; Cenevizliler ayrılırken Kefe'yi yaktı, İtalyan tüccarlar bir süre Cuci ulusu topraklarından çıkarıldı (1307-1308).", kaynak:"TDV 'karadeniz'; Balard, La Romanie génoise · https://oulurepo.oulu.fi/handle/10024/29840 (The loss and reacquisition of Caffa, Oulu Üniversitesi tezi özeti)", odak_yer:["Kefe"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Altın Orda hanı Toktay, Ceneviz tüccarlarına öfkelenip Kefe'yi bir yıl kuşatır; Cenevizliler şehri yakıp terk eder ve İtalyan tüccarlar geçici olarak Cuci ulusu topraklarından çıkarılır (1307-1308).» (m-023691, devletler.js, 1308-01-01)" },
 
 { kimlik:"m-007995","toprak":true,  taraflar:["cenova"], t:"1311-01-01",
   b:"Cenova'nın İmparator VII. Henry'ye teslim olması — bağımsızlığın ilk askıya alınışı",

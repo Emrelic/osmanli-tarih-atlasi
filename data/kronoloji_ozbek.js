@@ -25,13 +25,6 @@ window.KRONOLOJI_OZBEK = [
 // m-010362 (Semerkant 1501) data/olaylar_2s_0919.js'e taşındı (EMRELIC 11.12.2026: s: kırılması oldu).
 
 
-{ kimlik:"m-010506", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV, madde: seybaniler + kronoloji_iran.js ile çapraz doğrulandı","toprak":false,  taraflar:["buhara"], t:"1510-12-02",
-  b:"Şeybânî Han'ın Merv'de yenilip öldürülmesi",
-  tur:"savas", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","hukumdar","buhara","konu-askeri","konu-kisiler","konu-hanedan"],
-  yer_id:"Merv (Mari)",
-  d:"Safevî Şahı İsmail, Şeybânî Han'ı Merv yakınında ağır bir yenilgiye uğratıp öldürdü; Horasan bir gecede Safevî'ye geçti. Bu, henüz on yıllık Şeybânî devleti için beklenmedik bir darbeydi ve ardından on yılı bulan bir hükümdar istikrarsızlığı dönemi getirdi.", ic_not_d:"`dunya` değeri kronoloji_iran.js'teki aynı olayla BİREBİR aynıdır. · LAB-3112 d’den taşındı: [Şeybânî/Buhara]",
-  kaynak:"TDV, madde: seybaniler" },
 
 { kimlik:"m-010795","toprak":true,  taraflar:["buhara"], t:"1525-01-01",
   b:"Ubeydullah Han Merv'i fethetti",

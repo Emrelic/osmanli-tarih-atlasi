@@ -1027,12 +1027,6 @@ window.KRONOLOJI_INGILTERE = [
 
 // ═════════════ O) KIRIM SAVAŞI VE ORTA-VİKTORYA DÖNEMİ (1853-1867) ═════════════
 
-{ kimlik:"m-015552","toprak":false,  t:"1853-10-04", b:"Kırım Savaşı başladı — Britanya Osmanlı'yı diplomatik olarak destekledi", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
-  yer_id:"İstanbul",
-  gun:"4 Ekim 1853 — Osmanlı'nın Rusya'ya savaş ilânı; Britanya'nın savaşa girişi 28 Mart 1854 (İngiltere kronolojisi)",
-  d:"Rusya'nın Osmanlı topraklarındaki Ortodoks Hıristiyanlar üzerinde koruyuculuk iddiasıyla başlattığı kriz, Britanya ve Fransa'nın 28 Mart 1854'te Osmanlı yanında savaşa girmesiyle büyük bir Avrupa savaşına dönüştü. Britanya için savaş, Rusya'nın Akdeniz ve Hindistan yolu üzerindeki genişlemesini durdurma stratejisinin parçasıydı.",
-  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
 
 
 { kimlik:"m-015578","toprak":false,  t:"1854-10-25", b:"Balaklava Savaşı — Hafif Tugay'ın Hücumu", tur:"savas",

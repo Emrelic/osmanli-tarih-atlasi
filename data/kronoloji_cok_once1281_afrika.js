@@ -263,13 +263,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
 
 // ─── BATI SUDAN: Tekrûr · Gāne · Mali ───────────────────────────────
 
-{ kimlik:"m-004950","toprak":false,  t:"1086-10-23", b:"Tekrûr birlikleri Murâbıt ordusuyla birlikte Zellâka Savaşı'na katıldı", tur:"savas", onem:2, dunya:1, kapsam:"ic",
-  etiket:["savas","konu-askeri","konu-diplomasi"], yer:"Zellâka (Endülüs)", taraflar:["tekrur-kralligi"],
-  yer_kon:[38.87,-6.93],
-  d:"Murâbıtlar'ın ilk müttefiki olan Tekrûr Krallığı'nın birlikleri, Yûsuf b. Tâşfîn'in Kastilya kralına karşı Endülüs'te kazandığı Zellâka Savaşı'nda yer aldı. Bu, Batı Afrika'nın ilk müslüman devletinin Akdeniz dünyasındaki olaylara katıldığını gösterir.",
-  kaynak:"TDV: tekrur (TEKRÛR) — 'Tekrûr birlikleri Endülüs’te Kastilya kralıyla yapılan Zellâka Savaşı’na da katıldı (479/1086)'",
-  gun:"gün komşudan: murabitlar (TDV murabitlar '12 Receb 479 / 23 Ekim 1086') · TDV tekrur yalnız yıl verir",
-  ic_not_t:"Savaşın kendisi ONCE1281-AVRUPA dosyasında (murabitlar tarafıyla); bu madde yalnız TEKRÛR'un katılımıdır, taraf olarak yalnız tekrur-kralligi verildi — mükerrer olmasın." },
 
 
 { kimlik:"m-007223","toprak":false,  t:"1255-01-01", b:"Suncata Keita öldü; Mali tahtına oğlu Mense Vâli geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",

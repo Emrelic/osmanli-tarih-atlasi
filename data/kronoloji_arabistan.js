@@ -218,11 +218,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Hamîdüddin hanedanının kurucusu İmam Yahyâ, Osmanlı idaresine karşı geniş çaplı bir ayaklanma başlattı — bu, imametin son ve en kalıcı önderi olacak, 1948'e kadar Yemen'i yönetecek bir liderin ilk hamlesiydi.", ic_not_d:"LAB-3112 d’den taşındı: (site ufkunun ötesinde)",
   kaynak:"TDV `yemen`: '1902’de İmam Yahyâ Hamîdüddin’in başlattığı ayaklanma sırasında Yemen Valisi Fâik Paşa San‘a’da kuşatıldı.'", yer_id:"Sana" },
 
-{ kimlik:"m-016677","toprak":true,  taraflar:["yemen-zeydi"], t:"1905-04-01", b:"İmam Yahyâ San'a'yı kuşatıp ele geçirdi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["savas","toprak-kazanc","konu-askeri"],
-  yer_id:"Sana",
-  d:"Ahmed Feyzi Paşa'nın San'a'ya girmesinden yalnızca birkaç ay önce, İmam Yahyâ kuvvetleri şehri kısa süreliğine ele geçirdi.", ic_not_d:"Tarih yerlesimler.js'teki San'a kaydında (1905-04-01 → 1905-09-01 arası 'yemen') GÜN GÜNÜNE bir mikro-pencere olarak görünüyor — haritanın en ince taneli doğrulamalarından biri.",
-  kaynak:"TDV `yemen` (dolaylı, 1905 olayları)", ic_not_kaynak:"data/yerlesimler.js Sana kaydındaki 1905-04-01/1905-09-01 penceresiyle birebir doğrulandı." },
 
 { kimlik:"m-016687","toprak":true,  taraflar:["yemen-zeydi"], t:"1905-09-01", b:"Ahmed Feyzi Paşa San'a'yı geri aldı", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],

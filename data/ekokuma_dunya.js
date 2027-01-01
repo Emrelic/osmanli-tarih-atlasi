@@ -347,7 +347,7 @@ window.EKOKUMA_DUNYA = [
   tartisma:"Bazı çevrimiçi/ikincil kaynaklar Osmanlı'nın Atina'yı ancak 'yirmi yıl sonra' (yaklaşık 1707) geri aldığını yazar; okunan TDV `atina` maddesi bu ayrıntıyı vermedi, sayfanın kendi kronoloji kaydı (1688-04-01, 'Atina'nın geri alınışı — Venedik'in çekilişi') ise Nisan 1688'i veriyor ve bu, Venedik'in Mora'daki genel askerî/sıhhi zorluklarıyla (salgın, ikmal) tutarlı standart Mora Savaşı anlatısına daha yakın. Bu kart 1688 tarihini esas aldı; 'yirmi yıl sonra' iddiası TDV'den doğrulanamadı, kaynağı belirsiz.",
   kesinlik:"kesin",
   ic_not:"18.12 TEYİT2-3 [kismi]: Uyan: patlama 26 Eylul 1687 (gece 26/27, dolunay); Atina 29 Eylul 1687'de teslim, Turkler omuzda tasiyabildiklerini alarak ciktilar (silah ve cephane haric); Venedik 4 Nisan 1688'de bosaltmayi bitirdi, Morosini 8 Nisan'da ayrildi (kart 'Nisan 1688' ile uyumlu); Mart 1688'de Atinalilar gemilerle Salamis, Mora ve Iyon adalarina goturuldu (kartin 6000 sakin sayisi bu kaynakta yok). UYMAYAN/FARK: kusatma baslangici kaynakta 19 Eylul, kart 21 Eylul diyor (TDV); topcuyu Konigsmarck yerine 'Luneburg'lu bir teğmen' diyenler var; garnizon 'yalnizca 400 kisi' iddiasi ve 300 olu; kartin 560 asker/3000 Turk sayisi dogrulanmadi. 'Yirmi yil sonra geri alma' iddiasi bu kaynakta yok; 18. yy'da harabe icinde cami yapildi. [k2: Kornilia Chatziaslani, 'Morosini in Athens', Archaeology of the City of Athens, Hellenic Research Foundation (archaeologia.eie.gr/archaeologia/en/chapter_more_8.html)]",
-  olay:["1687-09-26|Atina","1688-04-01|Atina"],
+  olay:["1687-09-29|Atina'nın Venedik'e teslimi (Parthenon üç gün önce patlamıştı)","1688-04-01|Atina"],
   kaynak:"TDV: atina (kuşatma, patlama, sonrası — gövde okundu)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 

@@ -18,7 +18,7 @@ window.EKOKUMA_MAC2_DEVLET_D_1215 = [
 
 { id:"tartisma-atina-akropolis-teslimi-haziran-1458-gun-kaynakta-yok", tur:"tartisma",
   baslik:"Atina Akropolis'i hangi gün teslim oldu? 4 Haziran şehir içindir; Akropolis'in günü bilinmiyor",
-  olay:["1456-06-04|Turahanoğlu Ömer Bey'in Atina'yı alması","1458-06-04|Akropolis'in teslimi — Atina Dukalığı'nın sonu"],
+  olay:["1456-06-04|Atina'nın fethi","1458-06-04|Akropolis'in teslimi — Atina Dukalığı'nın sonu"],
   kisa:"Miller, 4 Haziran 1456'yı Ömer'in alt şehri alışı olarak verir; Akropolis iki yıl daha direnmiş, Gregorovius teslimi 'Haziran 1458' diye ay hassasiyetinde yazar. Gün hiçbir okunan kaynakta yok.",
   metin:"Miller, Fâtih'in emriyle Turahanoğlu Ömer'in Atina üzerine yürüdüğünü; surları dar olan alt şehrin direnmediğini, 29 Mayıs'ta (İstanbul'un fethinin üçüncü yıldönümü) bir kuyruklu yıldız göründüğünü, kıtlık çıktığını ve şehrin 4 Haziran 1456'da Türklerin eline geçtiğini anlatır; Atina Millî Kütüphanesi'ndeki bir el yazması notu 'Cuma, 4 Mayıs 1456' der ama 1456'da Cuma 4 Haziran'dır, bu da Phrantzes, Chronicon Breve ve Historia Patriarchica'nın Haziran 1456 tarihiyle uyuşur. Akropolis ise 'uzun süre direndi': Franco Acciaiuoli Venedik'e, Napoli'deki Alfonso'ya yardım için başvurmuş, sonuç alamamış, Ömer'in verdiği Teb ve Boiotia teklifi sultan tarafından onaylanınca Akropolis'ten karısı ve üç oğluyla ayrılmıştır. Fâtih Mora'yı cezalandırdıktan sonra 1458 sonbaharının başında Atina'ya gelmiştir. Gregorovius da aynı şartları anlatır ve Akropolis'in düşüşünü 'Haziran 1458'e, 6 Ağustos'ta ölen Papa III. Calixtus'un hayatta olduğu döneme' koyar.",
   kesinlik:"tartismali",

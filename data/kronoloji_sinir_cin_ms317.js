@@ -271,33 +271,6 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛未 → Jülyen 0561-02-24 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0561-02-26; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001847", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 4 Mart 581 (Jülyen; ganzhi 甲子). Chang'an (Xi'an): Kuzey Zhou Hanedanı → Sui Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0581-03-04",
-  "devlet": "sui",
-  "taraflar": [
-   "kuzey-zhou",
-   "sui"
-  ],
-  "b": "Hanedan/rejim değişimi — Chang'an (Xi'an): Kuzey Zhou Hanedanı → Sui Hanedanı",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 2,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Chang'an (Xi'an): Kuzey Zhou Hanedanı → Sui Hanedanı.",
-  "kaynak": "Zhou shu 3 · Sui shu 1 (隋書/卷01) ; Sui shu 1 · Jiu Tang shu 1 (舊唐書/卷1) — https://zh.wikisource.org/wiki/隋書/卷01 (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"4 Mart 581 (Jülyen; ganzhi 甲子)", "gun": "4 Mart 581 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0581-03-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0581-03-06; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-001867", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 2 Şubat 589 (Jülyen; ganzhi 丙子). Nanjing (Jiankang), Changsha, Fuzhou: Chen Hanedanı → Sui Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0589-02-02",
   "devlet": "sui",

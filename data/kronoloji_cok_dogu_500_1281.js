@@ -4680,27 +4680,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Mongkolborei Battambang ilindedir; Bhavapura (Bhavavarman'ın başkenti) Kompong Thom'un 30 km KB'sında Ampil Rolum yöresi (Coedès)."
  },
- { "kimlik":"m-001900","toprak":true,  "odak_yer":["Luoyang"], 
-  "t": "0605-01-01",
-  "b": "Sui generali Liu Fang Linyi başkentini aldı; Kral Fan Zhi denize kaçtı (605)",
-  "tur": "isgal",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "sui",
-   "linyi-champa"
-  ],
-  "d": "Sui imparatoru Yang Di 605'te Liu Fang'ı Linyi'ye gönderdi; Linyi'nin fil süvarisi çukur tuzağıyla bozuldu, ordu başkente 8 günde ulaştı, kral Fan Zhi (Sambhuvarman) şehri bırakıp denize kaçtı; Çinliler 18 altın tapınak heykeli alıp çekildi. Sambhuvarman çekilmenin ardından ülkesine döndü.",
-  "kaynak": "Sima Guang, Zizhi tongjian, juan 180 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180, okundu): 「八日至其國都。夏，四月，梵志棄城走入海。方入城，獲其廟主十八，皆鑄金爲之；刻石紀功而還。」 · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-2: «the emperor ordered Liu Fang ... to launch a campaign against Champa. ... After they withdrew, Sambhuvarman again assumed control of his country»",
-  "gun": "Daye 1 yılı (605) 夏四月; gün yok → YYYY-01-01 + yıl",
-  "kesinlik": "yil",
-  "ic_not": "Ay biliniyor, gün yok. Geçici işgaldir (çekilme); sahiplik değişimi sayılmadı."
- },
+ { "kimlik": "m-001900", "toprak": true, "odak_yer": ["Luoyang"], "t": "0605-01-01", "b": "Sui generali Liu Fang Linyi başkentini aldı; Kral Fan Zhi denize kaçtı (605)", "tur": "isgal", "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "taraflar": ["sui", "linyi-champa"], "d": "Sui imparatoru Yang Di 605'te Liu Fang'ı Linyi'ye gönderdi; Linyi'nin fil süvarisi çukur tuzağıyla bozuldu, ordu başkent Simhapura'ya 8 günde ulaştı, kral Fan Zhi (Sambhuvarman) şehri bırakıp denize kaçtı; Çinliler 18 altın tapınak heykeli alıp çekildi. Sambhuvarman çekilmenin ardından ülkesine döndü. Liu Fang başkenti yağmalamış ve ülkeyi kısa süre elinde tutmuştu.", "kaynak": "Sima Guang, Zizhi tongjian, juan 180 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180, okundu): 「八日至其國都。夏，四月，梵志棄城走入海。方入城，獲其廟主十八，皆鑄金爲之；刻石紀功而還。」 · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-2: «the emperor ordered Liu Fang ... to launch a campaign against Champa. ... After they withdrew, Sambhuvarman again assumed control of his country» · Kiernan, Việt Nam: A History from Earliest Times to the Present (2019), s. 113; Coedès (1975)", "gun": "605 (Daye'nin 1. yılı, 4. ay; gün bilinmiyor)", "kesinlik": "yil", "ic_not": "Ay biliniyor, gün yok. Geçici işgaldir (çekilme); sahiplik değişimi sayılmadı.", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Sui imparatoru Yang Di 605'te Liu Fang'ı Linyi'ye gönderdi; Linyi'nin fil süvarisi çukur tuzağıyla bozuldu, ordu başkente 8 günde ulaştı, kral Fan Zhi (Sambhuvarman) şehri bırakıp denize kaçtı; Çinliler 18 altın tapınak heykeli alıp çekildi. Sambhuvarman çekilmenin ardından ülkesine döndü.» ‖ «Sui generali Liu Fang Linyi'yi işgal edip başkent Simhapura'yı yağmaladı ve ülkeyi kısa süre elde tuttu.» (m-020458, devletler.js, 0605-01-01)" },
  { "kimlik":"m-001907","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0607-01-01",
   "b": "Chitu (Kızıl Toprak) ile ilk Çin teması (607)",
@@ -6952,27 +6932,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1292 (yıl)",
   "kesinlik": "yil",
   "ic_not": "Yazıtın kendisi pencere sonrası (1292); fetih yılları kaynakta ayrıca verilmez. Suphan Buri/Suphannaphum yerleşim zinciri için bu madde gün/yıl bağlamaz."
- },
- { "kimlik":"m-005054","toprak":true,  "odak_yer":["Phayao"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1096-01-01",
-  "tur": "kurulus",
-  "b": "Phayao Tay devleti en geç 1096'da ortaya çıktı",
-  "taraflar": [
-   "phayao"
-  ],
-  "yer": "Phayao",
-  "d": "Hall: Raheng'in kuzeyinde, Mepin ile Mewang nehirlerinin birleştiği yerde küçük bağımsız T'ai devleti P'ayao 1096'dan önce kurulmuştu (\"as early as 1096\").",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «the small independent T’ai state of P’ayao came into existence as early as 1096»",
-  "gun": "1096 (yıl; en geç)",
-  "kesinlik": "yil",
-  "ic_not": "'As early as': alt sınır/ilk tanık, kuruluş yılı kesin değil. Hall konumu Raheng kuzeyi ve nehir birleşimi diye verir; Coedès Phayao'yu Ing nehri yukarısında anar — konum tarifi tutarsız."
  },
  { "kimlik":"m-007008","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
@@ -11587,28 +11546,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "732",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002569","toprak":true,  "odak_yer":["Karakurum"], 
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "t": "0742-01-01",
-  "b": "Karluk, Basmıl ve Uygur boyları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmıl kağanlığı kuruldu",
-  "tur": "savas",
-  "taraflar": [
-   "basmil",
-   "dogu-gokturk-2",
-   "karluk"
-  ],
-  "yer": "Ötüken",
-  "d": "Göktürk egemenliğindeki Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmılların idaresinde yeni bir kağanlık kuruldu, Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar: «742-743’te Göktürkler’in hâkimiyeti altında bulunan Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı mağlûp ederek öldürdüler. Göktürk Devleti ortadan kalkınca Basmıllar’ın idaresinde yeni bir kağanlık kuruldu. Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu teşkil ettiler»",
-  "gun": "742-743",
-  "kesinlik": "yil",
-  "ic_not": "TDV «742-743»: ilk yıl alındı. MS1 basmil künyesi f=0742 (aynı kaynak)."
- },
+ { "kimlik": "m-002569", "toprak": true, "odak_yer": ["Karakurum"], "onem": 4, "dunya": 2, "kapsam": "dis", "etiket": ["konu-siyasi"], "t": "0742-01-01", "b": "Karluk, Basmıl ve Uygur boyları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmıl kağanlığı kuruldu", "tur": "savas", "taraflar": ["basmil", "dogu-gokturk-2", "karluk"], "yer": "Ötüken", "d": "Göktürk egemenliğindeki Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmılların idaresinde yeni bir kağanlık kuruldu, Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu oldu.", "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar: «742-743’te Göktürkler’in hâkimiyeti altında bulunan Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı mağlûp ederek öldürdüler. Göktürk Devleti ortadan kalkınca Basmıllar’ın idaresinde yeni bir kağanlık kuruldu. Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu teşkil ettiler» · TDV İslâm Ansiklopedisi, Gülçin Çandarlıoğlu, \"Uygurlar\" md., 2012, https://islamansiklopedisi.org.tr/uygurlar (\"742-743'te... Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış'ı mağlûp ederek öldürdüler... Basmıllar'ın idaresinde yeni bir kağanlık kuruldu... 745 yılında Uygur yabgusu Basmıl kağanını yenilgiye uğratıp\")", "gun": "742-743", "kesinlik": "yil", "ic_not": "TDV «742-743»: ilk yıl alındı. MS1 basmil künyesi f=0742 (aynı kaynak).", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Basmıl Kağanlığı kuruldu / ilk kaynaklı tanık» (m-020748, devletler.js, 0742-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik":"m-002598","toprak":false,  "odak_yer":["Tibet"], 
   "onem": 3,
   "dunya": 1,
@@ -14463,27 +14401,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_ham_gun":"686 (M&G; gün okunmadı)", "gun": "686 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "OCR'da 'El Perú' devamı okunamayacak biçimde bozuk; cümlenin 'recorded by both El Perú and Dos Pilas' kısmı birebir okunmadı (yukarıdaki alıntı kesildi). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 686, ±1): M&G 2008 + Martin 2024 (Ch'een II ölümü 685 ya da 686; Yich'aak K'ahk' resmi tahta çıkışı M&G 686). Yıl hassasiyeti, belirsizlik 685/686 ic_not'ta beyan edilmeli. [k2: Martin 2024: \"Yuknoom Ch'een II's 50-year reign came to an end ... in either 685 or 686\"; ardıl Yich'aak K'ahk' (Chiiknahb'da tahta çıkış)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: \"ölüm 685 ya da 686 (Martin 2024)\" | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0686-01-01), tarih değişmedi; kaynak gün ve Uzun Sayım vermez, çevrilecek gün yok."
- },
- { "kimlik":"m-001257","toprak":false,  "odak_yer":["Tikal"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0292-01-01",
-  "b": "Tikal Stela 29: ilk çağdaş tarihli anıt (8.12.14.8.15)",
-  "tur": "siyaset",
-  "yer": "Tikal",
-  "taraflar": [
-   "tikal-mutul"
-  ],
-  "d": "Tikal'in ilk çağdaş tarihi Stela 29'da 292'de görünür; anıt bir Tikal ajaw'ının ilk görüntüsünü verir ve sonraki 600 yıl boyunca temel hatlarıyla değişmeyecek bir kral kıyafetini gösterir.",
-  "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Tikal»: \"the first contemporary date, on Stela 29, does not appear until 292\" … \"This monument provides our first sight of a Tikal ajaw\"",
-  "gun": "292 (8.12.14.8.15; M&G)",
-  "kesinlik": "yil",
-  "ic_not": "8.12.14.8.15 → GMT 584283 ile 6 Temmuz 292 (Jülyen, elle hesapla); başka kaynaklar korelasyona göre 8/9 Temmuz verir (Cambridge 9 Temmuz Gregoryen); M&G günü vermez → yıl hassasiyeti. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: Martin & Grube 2008 + Cambridge Core makalesi (yıl 292, Stela 29, 8.12.14.8.15). Maya konvansiyonu: GMT 584283 (Jülyen) esas alındı; hesap: Uzun Sayım→JDN→Jülyen; kaynakların günleri 584285 (Thompson) ve/veya Gregoryen olabilir, 584283↔584285 arası 2 gün fark vardır. Hesap: 8.12.14.8.15 = 6 Temmuz 292 (GMT 584283; bu yıllarda Jülyen=Gregoryen), 8 Temmuz (584285); Cambridge 9 Temmuz yazar (korelasyon/okuma farkı, 3 gün). Yıl hassasiyeti doğrudur, 01-01 uygun; gün yazılmamalı. Korelasyon kaynağın açık belirtimi olmadığı için Cambridge sayfası künyesi tamamlanmalıdır. [k2: Cambridge Core makale (Tikal Stela 29, 8.12.14.8.15, \"earliest securely identified Long Count in the central Maya Lowlands\", 9 Temmuz 292): https://www.cambridge.org/core/product/CE9899861546A50ACE1819A6796D8694 (başlık/yazar künyesi sayfadan okunamadı); ayrıca Satterthwaite 1960, Penn Museum Expedition (penn.museum/sites/expedition/maya-long-count-numbers/) aynı tarihi 292 verir] | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0292-01-01), tarih değişmedi; Uzun Sayım 8.12.14.8.15 584283 Jülyen 6 Temmuz 292 (584285 ile 8 Temmuz) — yıl iki konvansiyonda da 292."
  },
  { "kimlik":"m-001462", "odak_yer":["Palenque"], 
   "onem": 3,

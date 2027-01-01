@@ -168,7 +168,7 @@ window.EKOKUMA_DEVVENEDIK01 = [
   "ic_not_teyit": "Kornilia Chatziaslani'nin 'Morosini in Athens' yazısı (Yunanistan Ulusal Araştırma Vakfı dijital yayını, İngilizce sürüm) bu turda patlama öncesinden sonuna kadar okundu (sefer, kuşatma, patlama, teslim, boşaltma bölümleri). Yazarın tanıklardan, Laborde'dan, Locatelli'den ve Morosini'nin raporlarından adıyla ya da doğrudan alıntıyla aktardığı anlatılar karta alınmadı.",
   "baslik": "Parthenon'u kim havaya uçurdu? \"Türkler\", \"kaza\" ve belgelerin söylediği",
   "olay": [
-    "1687-09-26|Parthenon",
+    "1687-09-29|Atina'nın Venedik'e teslimi (Parthenon üç gün önce patlamıştı)",
     "1688-04-08|Atina'nın geri alınışı"
   ],
   "kisa": "Antik çağdan kalan yapı bir gece parçalandı. Kaleyi Venedik topçusu dövüyordu, patlayan ise yapının içinde depolanmış baruttu. Tartışmalı olan, isabetin rastlantı mı yoksa hedefli mi olduğu.",

@@ -30,11 +30,7 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   ic_not:"Yalnız yıl teyitli (YYYY-01-01). Tarih Bede/ASC geleneğidir; arkeolojik ve modern akademik tartışmada tam yıl kesin sayılmaz." },
 
 
-{ taraflar: ["wessex"], kimlik:"m-038193","toprak":true,  t:"0519-01-01", b:"Cerdic ve Cynric Batı Sakson (Wessex) yönetimini üstlendi", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
-  etiket:["siyaset","konu-siyasi"], yer_id:"Winchester",
-  d:"Chronicle, 495'te beş gemiyle gelen Cerdic ve oğlu Cynric'in 519'da Batı Saksonların yönetimini üstlendiğini kaydeder. Wessex hanedanının atası sayılan bu ikili, sonraki yüzyıllarda Alfred'e ve İngiltere krallığına uzanan soyun başıdır.",
-  kaynak:"Anglo-Saxon Chronicle 495 ve 519 (Ingram, https://avalon.law.yale.edu/medieval/ang05.asp ve ang06.asp): \"This year Cerdic and Cynric undertook the government of the West-Saxons\"",
-  ic_not:"Yalnız yıl teyitli; geleneksel kronoloji (Cerdic'in tarihselliği ve tarihleri akademik tartışmalıdır). Yer (Winchester) sonraki Wessex merkezini temsil eder, 519'da tanıklı değildir." },
+{ taraflar:["wessex"], kimlik:"m-038193", toprak:true, t:"0519-01-01", b:"Cerdic ve Cynric Batı Sakson (Wessex) yönetimini üstlendi", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", etiket:["siyaset", "konu-siyasi"], yer_id:"Winchester", d:"Chronicle, 495'te beş gemiyle gelen Cerdic ve oğlu Cynric'in 519'da Batı Saksonların yönetimini üstlendiğini kaydeder. Wessex hanedanının atası sayılan bu ikili, sonraki yüzyıllarda Alfred'e ve İngiltere krallığına uzanan soyun başıdır.", kaynak:"Anglo-Saxon Chronicle 495 ve 519 (Ingram, https://avalon.law.yale.edu/medieval/ang05.asp ve ang06.asp): \"This year Cerdic and Cynric undertook the government of the West-Saxons\"", ic_not:"Yalnız yıl teyitli; geleneksel kronoloji (Cerdic'in tarihselliği ve tarihleri akademik tartışmalıdır). Yer (Winchester) sonraki Wessex merkezini temsil eder, 519'da tanıklı değildir.", odak_yer:["Winchester"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Cerdic Wessex'in kralı olur (Anglo-Sakson Kroniği geleneği)» (m-020283, devletler.js, 0519-01-01) kaynak sayılmayan atıf: Britannica 'Wessex' (britannica.com/print/article/639988)" },
 
 { "taraflar": ["northumbria"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: northumbria (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038196","toprak":true,  t:"0547-01-01", b:"Ida Northumbria'nın Bernicia hanedanını başlattı", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi"], yer_id:"",

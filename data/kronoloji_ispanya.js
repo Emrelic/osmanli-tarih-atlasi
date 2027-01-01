@@ -84,10 +84,6 @@ window.KRONOLOJI_ISPANYA = [
 // I. RECONQUISTA'NIN SON SAFHASI VE KASTİLYA-ARAGON BİRLİĞİ (1340-1516)
 // ───────────────────────────────────────────────────────────────────
 
-{ kimlik:"m-008313","toprak":false,  t:"1340-10-30", b:"Río Salado Savaşı — Merînî-Nasrî ittifakının kesin yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Kastilya, Aragon ve Portekiz müttefik kuvvetleri, Gırnata Emirliği ile onu destekleyen Fas Merînî ordusunu Río Salado'da ağır yenilgiye uğrattı. Yenilgi, Kuzey Afrika hanedanlarının İber yarımadasına asker çıkarmasının fiilen son örneğiydi.",
-  kaynak:"TDV `nasriler` maddesi · standart akademik kaynak (Kamen)", ic_not_kaynak:"(aynı olay `data/devletler.js` içindeki `granada` künyesinde de kayıtlı)", yer_kon:[36.05,-5.65] },
 
 { kimlik:"m-008839","toprak":true,  t:"1385-08-14", b:"Aljubarrota Savaşı — Portekiz bağımsızlığı Kastilya karşısında pekişti", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],

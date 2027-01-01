@@ -88,7 +88,7 @@ window.EKOKUMA_GENEL_G9_1214 = [
 { id:"tartisma-ninova-612-sel-mi-yikti-diodoros-ve-nahum",
   tur:"tartisma",
   baslik:"Ninova'yı Dicle mi yıktı? «Sel» anlatısının Babil Kroniği'nde yeri yok",
-  olay:["-0611-01-01|Ninova düştü: Asur'un başkenti Med–Babil ordularınca yıkıldı"],
+  olay:["-0611-01-01|Ninova düştü: Yeni Asur'un sonu"],
   kisa:"Ninova'nın surlarının bir seller yüzünden yıkıldığı anlatısı Diodoros'a ve Nahum'a dayandırılır; oysa Babil Kroniği üç aylık bir kuşatmadan ve yağmadan söz eder, sel hakkında tek söz etmez. Pinker bu fikrin terk edilmesi gerektiğini savunur.",
   metin:"Babil Kroniği (ABC 3) Ninova'nın Simanu (Haziran) ile Abu (Ağustos) arasında üç ay kuşatıldığını, sonra yağmalanıp harabeye çevrildiğini ve Asur kralı Sin-şar-işkun'un o sırada öldüğünü yazar; sel yoktur. Sel anlatısı Diodoros'tan (Ktesias yoluyla, beş yüzyıl sonra) ve Nahum'daki «taşkın» imgelerinden çıkar; Diodoros kuşatmayı «üç yıl» da yapar, taşan ırmağın adını da Fırat diye verir. Pinker şunları sayar: Dicle'nin taşkını Nisan-Mayıs'tadır, şehir Ağustos'ta düştü; Hosr deresi taşsa bile iki sıralı sur sistemini yıkamazdı; kazılarda sel kanıtı yoktur, Nahum'da yangın imgeleri de taşkın kadar çoktur. Düşüşü Pinker kapıların savunmaya hazır olmaması ve surların uzunluğuyla açıklayan Stronach'ı aktarır.",
   kesinlik:"tartismali",

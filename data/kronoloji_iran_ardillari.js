@@ -847,11 +847,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   kaynak:"serbedariler" },
 
 
-{ kimlik:"m-008334","toprak":false,  taraflar:["serbedariler"], t:"1342-02-01", b:"Gürgân nehri savaşı — Toğa Timur bozguna uğradı", gun:"23 Şâban 742 / 1 Şubat 1342", ic_not_gun:"23 Şâban 742 / 1 Şubat 1342 — GERÇEK GÜN (TDV `serbedariler`)", tur:"savas",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","toprak","konu-askeri"],
-  yer_id:"Esterâbâd (Gürgân)",
-  d:"Gürgân (Cürcân) nehri kenarında meydana gelen savaşta Toğa Timur bozguna uğradı; kaçmaya teşebbüs eden veziri Alâeddin Muhammed yakalanarak öldürüldü (23 Şâban 742 / 1 Şubat 1342). Serbedârîler ardından Câcerm, Dâmgan, Simnân ile Toğa Timur'un başşehri Gürgân'ı ele geçirdiler.", ic_not_d:"🔴 İlhanlı tahtına aday gösterilen bir Cengiz soylusu, bir darağacı hareketi karşısında başşehrini kaybetmiştir.",
-  kaynak:"serbedariler" },
 
 { kimlik:"m-008336", toprak:false, taraflar:["serbedariler", "kert"], t:"1342-07-18", b:"Hasan-ı Cûrî Kertlere karşı savaşta öldürüldü", tur:"olum", onem:5, dunya:1, kapsam:"dis", etiket:["olum", "din", "askeri", "konu-askeri", "konu-kisiler", "konu-din"], yer_id:"Herat", d:"Kertler ve Serbedârîler arasında yapılan savaşta Şeyh Hasan-ı Cûrî öldürüldü (13 Safer 743 / 18 Temmuz 1342); Mes'ûd'un onu giderek artan itibarından endişe ettiği için öldürttüğü de söylenir. Başlangıçta Serbedârîler lehine gelişen savaşı Kert Emîri Muizzüddin Hüseyin kazandı. Hareketin dinî kanadı ile askerî kanadı arasındaki gerilim, sonraki kırk yıl boyunca her taht değişiminde yeniden patlayacaktır.", kaynak:"serbedariler · TDV İslâm Ansiklopedisi, «SERBEDÂRÎLER» https://islamansiklopedisi.org.tr/serbedariler — «savaşta Hasan-ı Cûrî öldürüldü (13 Safer 743 / 18 Temmuz 1342)» ; https://kureansiklopedi.com/tr/detay/serbedariler-2 (Serbedârîler maddesi)", odak_yer:["Herat"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Kertlerle yapılan savaşta Serbedârî müttefiki Şeyh Hasan-ı Cûrî öldürüldü (18 Temmuz 1342).» (m-023887, devletler.js, 1342-07-18) ‖ «Müttefik Şeyh Hasan-ı Cûrî, Kertlerle yapılan savaşta öldürüldü (18 Temmuz 1342).» (m-023886, devletler.js, 1342-07-18)" },
 

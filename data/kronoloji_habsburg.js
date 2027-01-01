@@ -119,10 +119,6 @@ window.KRONOLOJI_HABSBURG = [
   ic_not_d:"Çekirdekte olaylar_ek5.js 1547-06-19 günüyle aynı olayı tutuyor (ahidname günü; hakemli karar 13 Kasım 2026, Petritsch 1985/2015 + Aktaş Kütükçü 2022); TDV süleyman-i yalnız ayı veriyor. Ay bilindiği hâlde yıl başı yazıldı, çünkü CLAUDE.md §8: ay hassasiyetli tarih ayın 1'ine genişler ve senkronu bozar.",
   kaynak:"TDV `suleyman-i` (sayfa okundu): \"Haziran 1547'de beş yıllık bir antlaşma yapıldı\" — gün yok, yıl damgası korundu" },
 
-{ kimlik:"m-011228", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1552-09-04)","toprak":false,  t:"1552-09-04", b:"Eğri kuşatmasının püskürtülmesi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Eğri",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Eğri kalesi Osmanlı kuşatmasına dayandı ve savunma, Macar-Habsburg tarafında bir kahramanlık anlatısına dönüştü. Kale 1596'ya kadar Habsburg elinde kaldı.",
-  kaynak:"atlasın savaş kaydı (1552-09-04)" },
 
 { kimlik:"m-011286", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1555-09-25", b:"Augsburg Din Barışı — Ferdinand'ın uzlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"ic", 
   etiket:["din","diplomasi","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],

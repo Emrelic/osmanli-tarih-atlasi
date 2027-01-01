@@ -20,12 +20,6 @@ window.KRONOLOJI_IRAN_A1 = [
   kaynak:"ABC 3 (Fall of Nineveh Chronicle), 12. yıl, Âbu ayı — Livius.org çevirisi: \"In the month Âbu the Medes ... captured Tarbisu ... They went along the Tigris and encamped against Aššur. They did battle against the city and destroyed it.\" (https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/ — açılıp okundu)",
   ic_not:"Yalnız yıl teyitli; gün teyitsiz. Kronikte yalnız ay (Âbu ≈ Temmuz–Ağustos) var, gün yok; Nabopolassar'ın 12. yılı = MÖ 614/613, Livius makalesi 614 diyor ⇒ -0613-01-01. Mevcut -0613 ittifak maddesine ek olay (ittifak ≠ düşüş)." },
 
-{ taraflar: ["medya", "yeni-babil", "yeni-asur"], kimlik:"m-038139","toprak":true,  t:"-0611-01-01", b:"Ninova düştü: Asur'un başkenti Med–Babil ordularınca yıkıldı", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["savas","konu-askeri","medya","asur","son"],
-  yer_id:"Ninova",
-  d:"Med ve Babil orduları üç aylık kuşatmanın ardından (Simanu'da kuşatma başladı, Âbu'da şehir alındı) Ninova'yı yağmalayıp harabeye çevirdi. Asur kralı Sin-şar-işkun bu sırada öldü; Asur imparatorluğu fiilen çöktü ve Medya, Mezopotamya'nın kuzeyi ile İran platosu arasındaki büyük güce dönüştü.",
-  kaynak:"ABC 3 (Fall of Nineveh Chronicle), 14. yıl — Livius.org: \"In the month Simanu, the Nth day, they encamped against Nineveh\" ... Âbu: \"They carried off the vast booty of the city and the temple and turned the city into a ruin heap ... At that time Sin-šar-iškun, king of Assyria, died.\" Livius makalesi düşüşü \"July 612\" verir. (aynı URL, açılıp okundu)",
-  ic_not:"Yalnız yıl teyitli; gün teyitsiz. Kronikte günler kırık (\"the Nth day\"); ay Âbu ≈ Temmuz–Ağustos 612 ⇒ -0611-01-01. Sin-şar-işkun'un intiharı kronikte YOK (Livius: \"said to have committed suicide\"); metne yazılmadı." },
 
 { taraflar: ["medya"], kimlik:"m-038140","toprak":false,  t:"-0611-09-14", b:"Kyaksares ve Med ordusu Ninova'dan sonra memleketine döndü", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri","medya"],

@@ -176,11 +176,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"bizans" },
 
 // ═══════════ III. İKİNCİ İÇ SAVAŞ, VEBA, HESYKHASM (1330-1354) ═══════════
-{ kimlik:"m-008257","toprak":true,  t:"1337-01-01", b:"İzmit (Nikomedia) düştü — Bitinya bütünüyle kaybedildi", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"İzmit",
-  d:"Marmara'nın doğu kıyısındaki son büyük Bizans şehri de Osmanlı'ya geçti. İmparatorluğun Anadolu'daki varlığı birkaç kıyı kalesine indi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «İzmit» https://islamansiklopedisi.org.tr/izmit — «daha sonra 1337'de burası Osmanlılar'ın eline geçti ve idaresi Süleyman Paşa'ya bırakıldı» ; el-kitabi" },
 
 { kimlik:"m-008324","toprak":false,  t:"1341-06-15", b:"III. Andronikos öldü — ikinci iç savaş başladı", tur:"isyan",
   onem:5, dunya:2, kapsam:"ic", etiket:["isyan","siyaset","konu-siyasi","konu-kisiler","konu-isyan"],
@@ -298,11 +293,6 @@ window.KRONOLOJI_BIZANS = [
   d:"İmparator Batı'dan yardım almak için şahsen Roma'ya gidip mezhep değiştirdi ama halkını ve kilisesini bağlamadı. Ne yardım geldi ne de birlik gerçekleşti; dönüş yolunda Venedik'te borcundan dolayı alıkonuldu.",
   kaynak:"A. A. Vasiliev, History of the Byzantine Empire 324–1453, University of Wisconsin Press 1952, «The conversion to Catholicism of Emperor John V» https://www.ellopos.net/elpenor/vasilief/conversion-john-v.asp?pg=2 — «In October 1369, in Rome, he solemnly read aloud his confession of faith» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1369-10-21; güvenilir kaynağın tarihi: 1369-10; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-008686","toprak":true,  t:"1371-09-26", b:"Çirmen (Meriç) Savaşı — Sırp direnişi imha edildi", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"Çirmen",
-  d:"Meriç kıyısında baskına uğrayan Sırp ordusu yok edildi ve Makedonya'daki beylikler birer birer Osmanlı'ya tâbi oldu. Bizans için sonuç doğrudandı: Balkanlar'da kendisini koruyabilecek son müttefik kuvvet ortadan kalktı ve iki yıl sonra imparator da tâbiyeti kabul edecekti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «Türkler'in Sırplar'a karşı kazandığı yeni ve muazzam bir zafer (26 Eylül 1371)» ; el-kitabi" },
 
 { kimlik:"m-008698","toprak":true,  t:"1373-01-01", b:"Bizans Osmanlı'ya tâbi oldu — haraç ve asker yükümlülüğü", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -340,11 +330,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Uzun kuşatmanın ardından Selanik Osmanlı idaresine girdi. Bizans'ın elinde başkent, Mora ve birkaç ada dışında neredeyse hiçbir şey kalmamıştı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Murad I» https://islamansiklopedisi.org.tr/murad-i — «1387 Nisanında düşmüştü» [yalnız yıl teyitli; gün teyitsiz] ; el-kitabi" },
 
-{ kimlik:"m-008899","toprak":false,  odak_yer:["Karabiga"], t:"1389-06-15", b:"I. Kosova — Balkan direnişi kırıldı", tur:"savas",
-  onem:4, dunya:4, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"",
-  d:"Sırp ordusunun yenilgisiyle Balkanlar'daki son ciddi direniş bloğu dağıldı ve Bizans'ın kara yoluyla Batı'ya ulaşma ihtimali kapandı. Muharebe hem Osmanlı hem Sırp hem de Bizans anlatısında bir dönemin kapanışı olarak okunur.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bayezid I» https://islamansiklopedisi.org.tr/bayezid-i — «15 Haziran 1389'da Türkler'in Rumeli'deki geleceğini tayin eden Kosova Savaşı» ; el-kitabi" },
 
 { kimlik:"m-008907","toprak":true,  t:"1390-01-01", b:"VII. İoannis'in beş aylık gaspı", tur:"isyan",
   onem:2, dunya:1, kapsam:"ic", etiket:["isyan","konu-isyan"],
@@ -528,11 +513,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"TDV İslâm Ansiklopedisi 'İstanbul' maddesi (kuşatma anlatısı) — okunan: 23 Mayıs 1453 (II. Mehmed şehre elçi gönderdi; kuşatma yedi haftadır sürüyor, yardım umudu zayıflıyor) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 
-{ kimlik:"m-009823","toprak":true,  odak_yer:["Mora","Monemvasia"], t:"1460-05-30", b:"Mora Despotluğu ilhak edildi — son Bizans toprağı", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"",
-  d:"Başkentin düşüşünden yedi yıl sonra Palaiologos hanedanının elindeki son toprak da Osmanlı'ya katıldı.", ic_not_d:"⚠️ Bu madde dosyanın 1281-1453 kapsamının DIŞINDADIR; anlatı kapanmadan bitmesin diye epilog olarak kondu. Trabzon Rum İmparatorluğu (1461) AYRI bir künyedir ve bu dosyaya alınmadı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «Fâtih Sultan Mehmed, 864 (1460) Mora seferinde … bütün yarımadayı ele geçirdi» [yalnız yıl teyitli; gün teyitsiz] ; el-kitabi" },
 
 // ⚠️ KAPSAM DIŞI EPİLOG — 1281-1453'ün dışında, ama Bizans'ın devlet
 //    olarak değil KURUM olarak nasıl sürdüğünü göstermeden dosya kapanmaz.

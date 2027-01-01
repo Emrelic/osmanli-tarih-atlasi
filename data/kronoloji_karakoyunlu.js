@@ -425,11 +425,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"Safer 873 (Eylül 1468) ayında Uzun Hasan, Hasan Ali'yi Merend'de bir kez daha mağlûp etti. Azerbaycan'ın merkezindeki bu yenilgiyle Karakoyunlu'nun Tebriz'e dönme ihtimali de ortadan kalktı.",
   kaynak:"uzun-hasan" },
 
-{ kimlik:"m-009930","toprak":true,  t:"1469-04-01", b:"Hasan Ali öldürüldü — Karakoyunlu hanedanı sona erdi", ic_not_ham_gun:"Şevval 873 / Nisan 1469 — ay hassasiyeti · ay TDV'de var, gün yok (`karakoyunlular`, `uzun-hasan`, `cihan-sah`, `akkoyunlular`)", gun:"Şevval 873 / Nisan 1469 (günü bilinmiyor)", tur:"kayip",
-  onem:5, dunya:2, kapsam:"dis", etiket:["olum","donum-noktasi","akkoyunlu","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"Hemedan",
-  d:"Şevval 873 (Nisan 1469) ayında Uzun Hasan'ın oğlu Uğurlu Mehmed, Hemedan yakınlarında Hasan Ali'yi yenip öldürdü. Bayram Hoca'nın 1351'de kurduğu devlet, yüz on sekiz yıl sonra son hükümdarının ölümüyle tarih sahnesinden çekildi ve bütün toprakları Akkoyunlu'ya geçti.",
-  kaynak:"karakoyunlular · uzun-hasan" },
 
 { kimlik:"m-009926","toprak":false,  odak_yer:["Tebriz"], t:"1469-01-01", b:"Yûsuf Mirza öldürüldü, son direniş kırıldı", gun:"H. 873 / 1469", ic_not_gun:"H. 873 / 1469 — yıl hassasiyeti · eski t 1469-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular`) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"kayip",
   onem:4, dunya:1, kapsam:"dis", etiket:["olum","askeri","akkoyunlu","konu-askeri","konu-kisiler"],

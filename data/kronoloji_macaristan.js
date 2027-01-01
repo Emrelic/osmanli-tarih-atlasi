@@ -409,11 +409,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Habsburg yönetiminin Kraliyet Macaristanı'nda Protestan soyluların mülk ve din haklarına yönelik baskıları, eski bir Habsburg kumandanı olan Bocskai'yi silahlı isyana yöneltti; hajdú (serbest asker) kuvvetleriyle hızla Kraliyet Macaristanı'nın büyük kısmını ele geçirdi ve Erdel prensi seçildi.",
   kaynak:"akademik: Kontler (2002), s. 154-155 — TDV `avusturya` maddesinde de Bocskai ayaklanması Osmanlı-Habsburg savaşının bir parçası olarak anılır", yer_kon:[47.417,21.983] },
 
-{ kimlik:"m-012047","toprak":false,  t:"1606-06-23", devlet:"macaristan-habsburg", b:"Viyana Barışı — Bocskai'nin din ve anayasal haklarının tanınması", tur:"antlasma", onem:5, dunya:2, kapsam:"ic",
-  etiket:["antlasma","din","kanun","konu-diplomasi","konu-din","konu-hukuk"],
-  yer_id:"Viyana",
-  d:"Rudolf'un imzaladığı barışla Kraliyet Macaristanı'ndaki Protestan soyluların din özgürlüğü, anayasal ayrıcalıkları ve Erdel'in bağımsızlığı resmen tanındı; bu, Habsburg merkezîleşmesine karşı Macar anayasacılığının kazandığı ilk büyük zaferdi.",
-  kaynak:"akademik: Kontler (2002), s. 155" },
 
 
 { kimlik:"m-012130","toprak":false,  t:"1613-10-23", devlet:"erdel", b:"Bethlen Gábor'un Erdel prensi seçilmesi", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",

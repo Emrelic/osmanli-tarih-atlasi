@@ -237,10 +237,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fugger bankerlerinin finanse ettiği rüşvet kampanyasıyla İspanya Kralı Charles, imparator seçildi ve I. François'nın imparatorluk hırsı sona erdi. Yenilgi, iki hükümdar arasında ölene kadar sürecek kişisel ve jeopolitik rekabetin başlangıcı oldu — Osmanlı ile ittifakın da temel motivasyonu buydu.",
   kaynak:"Larousse, Encyclopédie, «Charles Quint» https://www.larousse.fr/encyclopedie/personnage/Charles_V/112815 — «Élu le 28 juin 1519, il coiffe la couronne impériale le 23 octobre 1520»" },
 
-{ kimlik:"m-010796", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille de Pavie» https://www.larousse.fr/encyclopedie/divers/bataille_de_Pavie/137310 — «bataille de Pavie (24 février 1525)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1525-02-24", b:"Pavia Savaşı — I. François'nın esir düşmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","hanedan","konu-askeri","konu-hanedan"],
-  d:"İspanyol-imparatorluk kuvvetleri Fransız ordusunu Pavia'da ağır yenilgiye uğrattı ve bizzat I. François'yı esir aldı; kral 'her şeyimi kaybettim, onurum ve canım dışında' diye yazdı. Esaret, on ay sonra Madrid Antlaşması'nı ve dolayısıyla Fransa'nın Osmanlı'ya elçi göndererek ittifak aramasını doğrudan tetikledi.",
-  kaynak:"Larousse, Encyclopédie, «bataille de Pavie» https://www.larousse.fr/encyclopedie/divers/bataille_de_Pavie/137310 — «bataille de Pavie (24 février 1525)»", yer_kon:[45.185,9.158] },
 
 { kimlik:"m-010801","toprak":false,  t:"1525-12-06", b:"Kanûnî Sultan Süleyman'ın Fransız elçisi Frangipani'yi kabulü", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["diplomasi","ittifak","konu-diplomasi"],
@@ -365,10 +361,6 @@ window.KRONOLOJI_FRANSA = [
   kaynak:"standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)" },
 
 
-{ kimlik:"m-012615","odak_yer":["Perpignan","Arras"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Jules Mazarin» https://www.larousse.fr/encyclopedie/personnage/Jules_Mazarin/132464 — «aboutirent à la signature le 7 novembre du traité des Pyrénées» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1659-11-07", b:"Pireneler Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","evlilik","konu-askeri","konu-diplomasi","konu-hanedan"],
-  d:"Fransa-İspanya savaşını bitiren antlaşmayla Fransa Roussillon ve Artois'nın bir kısmını kazandı; anlaşmanın parçası olarak XIV. Louis, İspanyol İnfantası Maria Theresa ile evlendi. Bu evlilik, kırk yıl sonra İspanya Veraset Savaşı'nın hukukî zeminini de hazırlayacaktı.",
-  kaynak:"Larousse, Encyclopédie, «Jules Mazarin» https://www.larousse.fr/encyclopedie/personnage/Jules_Mazarin/132464 — «aboutirent à la signature le 7 novembre du traité des Pyrénées»", yer_kon:[43.347,-1.79] },
 
 { kimlik:"m-012635", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Grande Encyclopédie (archive), «Mazarin (Jules)» https://www.larousse.fr/archives/grande-encyclopedie/page/8747 — «Mazarin mourut le 9 mars 1661 à Vincennes» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1661-03-09", b:"Mazarin'in ölümü ve XIV. Louis'nin şahsi saltanatının başlaması", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","idari","konu-idari","konu-kisiler","konu-hanedan"],
@@ -655,10 +647,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon ile Çar I. Aleksandr, İspanya'daki savaşın gölgesinde ittifaklarını tazelemek için Erfurt'ta bir araya geldi; görüşmeler görkemli ama sonuçları sınırlı kaldı. TDV maddesi bu buluşmayı Osmanlı-Fransa-Rusya üçgeni bağlamında ayrıca kaydeder.",
   kaynak:"TDV `fransa` maddesi (canlı) — Ekim 1808'de Erfurt'ta Napolyon-Çar Aleksandr görüşmesi" },
 
-{ kimlik:"m-014588","odak_yer":["Roma"],"toprak":true,  t:"1809-05-17", b:"Papalık topraklarının Fransa'ya ilhakı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", 
-  etiket:["isgal","din","konu-askeri","konu-din"],
-  d:"Napolyon, Kıta Ablukası'na direnen Papa VII. Pius'un topraklarını imparatorluğa ilhak etti; Papa'yı aforoz etmesi üzerine Fransız kuvvetleri onu tutuklayıp 1814'e kadar hapsetti.", ic_not_d:"Olay, `data/devletler.js`teki Papalık Devleti kaydında zaten işlenmiştir; bu maddede Fransa cephesinden özetlenir.",
-  kaynak:"Enciclopedia dei Papi (Treccani) «Pio VII», https://www.treccani.it/enciclopedia/pio-vii_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Mayıs 1809 (Viyana'da imzalanan ilhak kararı)", yer_id:"Viyana" },
 
 { kimlik:"m-014671", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «campagne de Russie» https://www.larousse.fr/encyclopedie/divers/campagne_de_Russie/141835 — «Le 24 juin, la Grande Armée ... franchit le Niémen» ; standart ders kitabı bilgisi — dunya:5, imparatorluğun askerî gücünün kalıcı biçimde kırılması nedeniyle","toprak":false,  t:"1812-06-24", b:"Napolyon'un Rusya Seferi'nin başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Moskova",
   etiket:["askeri","savas","kayip","konu-askeri"],
