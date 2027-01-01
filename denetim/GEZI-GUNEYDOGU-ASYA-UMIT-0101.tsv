@@ -1,0 +1,9 @@
+obek	kimlik	anahtar	derece	bulgu
+G-1	langkasuka	1365-01-01#1	kamera	Kamera Doğu Cava'ya bakıyor (112.84,-7.69); madde Lengkasuka'yı (Patani çevresi, Malay yarımadası) anlatıyor (odak kamerası bu günde kurulamamış).
+G-1	sunda-pajajaran	1522-08-21#1	kamera	Olay yeri Sunda Kelapa (Jakarta) görüş dışında; kamera Orta Cava'da (109.85,-6.89).
+G-1	lavo	1289-01-01#1	kesin	Madde bağımsız Lavo'nun Yuan'a elçiliğini anlatıyor, haritada Lopburi Sukhothai boyalı ve Lavo yok; data: Lopburi 1281-1351 d:sukhothai (yerlesimler_gdasya), Lavo künyesi 1388'e dek yaşıyor. Künye-veri çelişkisi.
+G-1	lavo	1350-01-01#1	kesin	Madde 1350'de Ayutthaya'nın kuruluşunu anlatıyor, haritada o gün Ayutthaya yok; data: Ayutthaya ve Lopburi 1351-03-04'ten. Madde günü ile veri çelişiyor.
+G-1	lavo	1388-01-01#1	kuşku	Suphan Buri ve Phetchaburi Sukhothai boyalı; data'da 1351'den Ayutthaya (düzeltme 30.12, commit 41e9cb4bba): büyük olasılıkla koşu 1228'e yetişmemiş, sonraki koşuda sınanmalı.
+G-1	tambralinga	1400-01-01#1	kuşku	Nakhon Si Thammarat, Surat Thani, Chumphon, Songkhla Sukhothai boyalı; data'da 1351'den Ayutthaya (koşu 1228'e yetişmemiş görünüyor).
+G-1	sunda-pajajaran	1526-01-01#1	kesin	Madde Banten Girang'ın alındığını anlatıyor, haritada Banten 1526-01-01'de hâlâ Sunda-Pajajaran; data: Banten 1527-06-22'de geçiyor (madde günü veri kırılmasından ~1,5 yıl önce).
+G-1	sunda-pajajaran	1527-06-22#1	kuşku	Madde yalnız Sunda Kelapa'nın alınışını anlatıyor, haritada Bogor dahil bütün Batı Cava Banten oluyor; data'da Pakuan Pajajaran ve Ciaruteun 1579'a dek sunda-pajajaran (koşu 1228'e yetişmemiş olabilir). Cirebon da data'da __BOSLUK__ iken Banten boyalı.
