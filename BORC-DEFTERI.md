@@ -5813,3 +5813,26 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-GASYA-0101-31 (1526 doğu Afganları): Cavnpur, Kannauc, Benâres, Kanpûr, Feyzâbâd, Gorakhpûr, Ilâhâbâd, Leknev (1526-04-21 – 1526-11), Etâve (1527-05'e dek), Gvalyar (1526-11'e dek), Çunâr (1529-03-21'e dek) beyanlı boşluk. Sahipleri bellidir (Bâbürnâme s. 523: Nûhânî ve Farmûlî beyleri, başlarında Sultan Muhammed); künye ve boya yok. Motor dosyası değişikliği ister: denetim/MOTOR-LISTE-GUNEY-ASYA-0101.md. Nûhânîlerin Bihar'daki dönemi DENENMEDİ.
 - [ ] B-GASYA-0101-32 (Lahor ve Pencap 1399-1414): CHI III s. 200 Pencap ile Yukarı Sind'i Timur'un valisi Hızır Han'ın yönettiğini yazar; yalnız Mültan timurlu yapıldı. Lahor, Siyâlkot ve öteki Pencap kentleri delhi-sultanligi kaldı: Hokarların payı ve kent kent tanık DENENMEDİ.
 - [ ] B-GASYA-0101-KATTAK (1.01.2027, birlesik16): Kattak, Puri ve Bâlâsor işgalinin başı (1803-10-14, ay düzeyi) maddesiz; en yakın madde m-026770 Deogaon Antlaşması, 17 Aralık 1803. Cambridge History of India V s. 373-374 okundu: Kattak 1803 seferinde alındı, gün vermez. Puri ve Bâlâsor için ayrı tanık BULUNAMADI. Gün veren kaynak (Thorn 1818, Orissa bölge gazetecileri) DENENMEDİ.
+
+## AFRIKA3-0101 (1 Ocak 2027, dal duzelt-afrika3-0101)
+
+- [ ] B-AFRIKA3-0101-01 (denenmedi): Cenne 1766-1790 Bambara dönemi: GHA V şehirde Arma yönetiminin XVIII. yüzyıl boyunca sürdüğünü yazar, TDV kısa bir Bambara dönemi verir. İkinci bağımsız kaynak okunmadı.
+- [ ] B-AFRIKA3-0101-02 (bulunamadı): Kokstad/Doğu Griqualand: 1863 kuruluş yılı ve 1874’te başladığı söylenen fiilî İngiliz yönetimi okunan kaynakta yok (ilhak 11 Ekim 1879: Hertslet).
+- [ ] B-AFRIKA3-0101-03 (bulunamadı): Transvaal’ın geri verildiği gün: atlas noktaları 8 Ağustos 1881, konvansiyon 3 Ağustos 1881. 8 Ağustos’un kaynağı görülmedi.
+- [ ] B-AFRIKA3-0101-04 (bulunamadı): Venda’nın 1898’de Transvaal’a geçişi (m-028545): okunan akademik kaynakta yıl yok. «Luis Trichardt» noktası 1700’de bu adla görünüyor; kasabanın kuruluş yılı okunmadı.
+- [ ] B-AFRIKA3-0101-05 (bulunamadı): Ouesso ve İmpfondo’nun Fransa’ya geçiş günü: 3 Ekim 1880 belgesi bu yerleri anmaz, başlangıç yaklaşıktır. 1281-1880 sahibi bilinmiyor. Mbe’nin Makoko’nun başkenti olduğu GHA’nın okunan sayfalarında adıyla geçmiyor.
+- [ ] B-AFRIKA3-0101-06 (bulunamadı): Hosaena/Hadya XVI-XIX. yüzyıl: bağımsızlık dönemi için tarihli kaynak okunmadı. Arba Minç ve Cinka’nın 1893 günü üst sınırdır.
+- [ ] B-AFRIKA3-0101-07 (bulunamadı): Mpezeni Ngonilerinin yenildiği 1898 yılı (m-028522) okunan GHA VII’de yok.
+- [ ] B-AFRIKA3-0101-08 (bulunamadı): Bobo-Diulasso’nun Fransız işgal günü: GHA VII yalnız Mayıs 1897’de Samori’nin orada Caudrelier koluyla karşılaştığını yazar. Eski 1896-09-01 kaynaksızdı.
+- [ ] B-AFRIKA3-0101-09 (bulunamadı): Buganda/Uganda: I. Mutesa’nın ölüm günü (m-016289 yer tutucu, m-028227 Ekim 1884), II. Daudi Chwa’nın tahta çıkışı (1897), Buganda Antlaşması’nın günü (10 Mart 1900) ve Toro Antlaşması’nın günü (26 Haziran 1900) okunan akademik metinde yok.
+- [ ] B-AFRIKA3-0101-10 (bulunamadı): Nama: Hendrik Witbooi’nin ölüm günü ve Nama topraklarının Alman idaresine fiilen geçiş günü. Gibeon ve Hornkranz noktaları yok (denenmedi).
+- [ ] B-AFRIKA3-0101-11 (bulunamadı): Alman Doğu Afrikası kıyısı (Pangani, Tanga, Bagamoyo, Darüsselam, Kilve, Lindi, Mikindani, Mafia): 4 Kasım 1890 devir günü kaynaksız. Zengibar himayesi (m-028353) aynı durumda.
+- [ ] B-AFRIKA3-0101-12 (bulunamadı): Bié’nin 1890’da Portekizlilerce işgali: Kuito haritada 1902’ye dek Ovimbundu.
+- [ ] B-AFRIKA3-0101-13 (denenmedi): Zuurveld (Xhosa, 1779-1811): yeni nokta ve koordinat gerek.
+- [ ] B-AFRIKA3-0101-14 (karar): Matamba 1744 sonrası: madde nominal vasallık der, harita doğrudan Portekiz gösterir. Varsayılan: değiştirilmedi (B-AFRIKA2-0101-15 ile aynı).
+- [ ] B-AFRIKA3-0101-15 (bulunamadı): Fante Konfederasyonu (1868-1873) topraksız (B-AFRIKA2-0101-17 ile aynı).
+- [ ] B-AFRIKA3-0101-16 (bulunamadı): Karonga (1880-1895) ve Mbande (1887-1895) Umman-Zengibar boyalı; Mlozi’nin Zengibar’a bağlılığını gösteren kaynak yok. GHA VI Karonga’yı Arap denetimindeki istisna sayar.
+- [ ] B-AFRIKA3-0101-17 (karar): Himaye işareti isteyenler: Buganda, Lozi, Bamum, Basutoland (iki ikiz künye: basutoland ve ingiliz-basutoland), Akra’nın Avrupa kaleleri, 1866’da Oranj’a bırakılan Basuto toprağı. Varsayılan: değiştirilmedi.
+- [ ] B-AFRIKA3-0101-18 (denenmedi): Harita-madde farkı, kaynak aranmadı: Şinkît öncesi, Moritanya himayesi, Gurma 1896/1897, Bundu 1858, Makdişu 1500, Fipa-Ngoni 1840, Derviş 1899-1913, Dahlak 1557, Betsileo 1810, Mutapa’nın kuzeyi, Yeke, Ennedi-Ounianga, Vaday-Darfur ve Bagirmi bağlılığı, Râbih 1893, Luba, Güney Adamava 1898.
+- [ ] B-AFRIKA3-0101-19 (denenmedi): Eksik noktalar: Alkalava, Kombo (Gambiya güneyi, 1889 öncesi), Albreda Fransız ticarethanesi (1857’ye dek).
+- [ ] B-AFRIKA3-0101-20 (bulunamadı): Metin satırları, okunan kaynakta cevap yok: m-025045, m-016385, m-028715, m-028814, m-031898, m-024955, m-010897, m-011471, m-016008, m-030348, m-028880, m-023767, m-016367, m-028861, m-018774, m-028279/m-028280 (Harar günü, ayrıca ikiz), m-031079, m-028449.

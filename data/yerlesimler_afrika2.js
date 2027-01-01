@@ -1933,8 +1933,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Maun (Tavana)", tur:"sehir", lat:-19.9900, lon:23.4200, g:0, k:0,
   kur:"1700-01-01",
-  s:[{f:"1700-01-01",t:"1885-03-31",d:"tsvana"},
-     {f:"1885-03-31",t:"1966-09-30",d:"ingiltere"},{f:"1966-09-30",t:"2000-12-31",d:"botsvana",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye botsvana f ucunun kaynağı — Botswana Independence Act 1966 (c.23), legislation.gov.uk/ukpga/1966/23/section/1 — «On 30th September 1966 (in this Act referred to as \"the appointed day\") the territory» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{"f":"1700-01-01","t":"1890-06-30","d":"tsvana"},{"f":"1890-06-30","t":"1966-09-30","d":"ingiltere","kaynak":"E. Hertslet, The Map of Africa by Treaty, c. I (1896), s. 335-336 (archive.org, okundu 01.01.2027): 1885 himayesi 22. güney paralelinin güneyiyle sınırlıydı, kuzeyi 30 Haziran 1890 kraliyet kararnamesiyle alındı"},{"f":"1966-09-30","t":"2000-12-31","d":"botsvana","kaynak":"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye botsvana f ucunun kaynağı — Botswana Independence Act 1966 (c.23), legislation.gov.uk/ukpga/1966/23/section/1 — «On 30th September 1966 (in this Act referred to as \"the appointed day\") the territory» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
 { ad:"Outjo", tur:"sehir", lat:-20.1100, lon:16.1500, g:0, k:0,
@@ -1958,8 +1957,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Toteng", tur:"sehir", lat:-20.3500, lon:22.9700, g:0, k:0,
   kur:"1700-01-01",
-  s:[{f:"1700-01-01",t:"1885-03-31",d:"tsvana"},
-     {f:"1885-03-31",t:"1966-09-30",d:"ingiltere"},{f:"1966-09-30",t:"2000-12-31",d:"botsvana",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye botsvana f ucunun kaynağı — Botswana Independence Act 1966 (c.23), legislation.gov.uk/ukpga/1966/23/section/1 — «On 30th September 1966 (in this Act referred to as \"the appointed day\") the territory» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{"f":"1700-01-01","t":"1890-06-30","d":"tsvana"},{"f":"1890-06-30","t":"1966-09-30","d":"ingiltere","kaynak":"E. Hertslet, The Map of Africa by Treaty, c. I (1896), s. 335-336 (archive.org, okundu 01.01.2027): 1885 himayesi 22. güney paralelinin güneyiyle sınırlıydı, kuzeyi 30 Haziran 1890 kraliyet kararnamesiyle alındı"},{"f":"1966-09-30","t":"2000-12-31","d":"botsvana","kaynak":"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye botsvana f ucunun kaynağı — Botswana Independence Act 1966 (c.23), legislation.gov.uk/ukpga/1966/23/section/1 — «On 30th September 1966 (in this Act referred to as \"the appointed day\") the territory» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
 { ad:"Mahabo (Menabe)", tur:"sehir", lat:-20.3800, lon:44.6700, g:0, k:0,
@@ -1997,8 +1995,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Ganzi (Ghanzi)", tur:"sehir", lat:-21.7000, lon:21.6500, g:0, k:0,
   kur:"1700-01-01",
-  s:[{f:"1700-01-01",t:"1885-03-31",d:"tsvana"},
-     {f:"1885-03-31",t:"1966-09-30",d:"ingiltere"},{f:"1966-09-30",t:"2000-12-31",d:"botsvana",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye botsvana f ucunun kaynağı — Botswana Independence Act 1966 (c.23), legislation.gov.uk/ukpga/1966/23/section/1 — «On 30th September 1966 (in this Act referred to as \"the appointed day\") the territory» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{"f":"1700-01-01","t":"1890-06-30","d":"tsvana"},{"f":"1890-06-30","t":"1966-09-30","d":"ingiltere","kaynak":"E. Hertslet, The Map of Africa by Treaty, c. I (1896), s. 335-336 (archive.org, okundu 01.01.2027): 1885 himayesi 22. güney paralelinin güneyiyle sınırlıydı, kuzeyi 30 Haziran 1890 kraliyet kararnamesiyle alındı"},{"f":"1966-09-30","t":"2000-12-31","d":"botsvana","kaynak":"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye botsvana f ucunun kaynağı — Botswana Independence Act 1966 (c.23), legislation.gov.uk/ukpga/1966/23/section/1 — «On 30th September 1966 (in this Act referred to as \"the appointed day\") the territory» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
 { ad:"Okahandja", tur:"sehir", lat:-21.9800, lon:16.9100, g:0, k:0,

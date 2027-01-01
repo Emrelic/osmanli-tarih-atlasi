@@ -511,9 +511,9 @@ window.OLAYLAR_2S_0919 = [
   d:"Songhay tahtına çıkan Askiya Muhammed, H. 899 yılının sonunda kardeşi Kurmina-Fâri Amar Komzâgho aracılığıyla Nijer iç deltasının batısındaki Zâgha (Dia) şehrini ele geçirdi.",
   kaynak:"es-Sa'dî, Tarikh es-Soudan, trc. O. Houdas (Paris 1900) s.118-119 — AYNEN: \"A la fin de l'année 899 (1494), Askia-Mohammed s'empara de Zâgha par l'intermédiaire de son frère le Kourmina-Fâri Amar-Komzâgho\" · hassasiyet: YIL" },
 
-{ kimlik:"m-010574","toprak":true,  bolge:1, t:"1515-01-01", kesinlik:"yil", b:"Agadez Songhay'a bağlandı", tur:"vassal", onem:2, dunya:1, kapsam:"dis", yer_id:"Agadez",
+{ kimlik:"m-010574","ic_not":"eski metin bağlılığı 1591’e dek sürdürüyordu; GHA V PDF s. 522 (okundu 01.01.2027) Songay seferlerinin sonucunu belirsiz sayar (Ç-AFRIKA3-0101-2) · AFRIKA3-0101","toprak":true,  bolge:1, t:"1515-01-01", kesinlik:"yil", b:"Agadez Songhay'a bağlandı", tur:"vassal", onem:2, dunya:1, kapsam:"dis", yer_id:"Agadez",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"], taraflar:["songhay-imparatorlugu","agadez-sultanligi"],
-  d:"Âir bölgesinin merkezi Agadez, Songhay Sultanı Askiya Muhammed tarafından Gao'ya bağlandı; şehir Songhay'ın 1591'de Tondibi'de yıkılışına kadar bu tâbiliği taşıdı.",
+  d:"Aïr bölgesinin merkezi Agadez, Songhay Sultanı Askiya Muhammed tarafından Gao’ya bağlandı. 1532 dolayında Bornu da şehre sefer yapıp boyun eğdirdi.",
   kaynak:"TDV `nijer` (A. Kavas) — AYNEN: \"1515 yılında Songay Sultanı Askiya Muhammed tarafından Gao’ya bağlanan şehir\" · hassasiyet: YIL · B. M. Barkindo, UNESCO, General History of Africa V (ed. B. A. Ogot, 1992), PDF s. 522 (Askiya Muhammed’in 1501 ve 1515 seferleri; okundu 01.01.2027)" },
 
 { kimlik:"m-013706","toprak":true,  bolge:1, t:"1759-01-01", kesinlik:"yil", b:"Agadez Tuaregleri Bilma tuzluğunu Kanem-Bornu'dan aldı", tur:"fetih", onem:2, dunya:1, kapsam:"dis", yer_id:"Bilma",
