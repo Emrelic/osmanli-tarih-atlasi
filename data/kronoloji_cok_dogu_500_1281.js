@@ -435,26 +435,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 583-04-15."
  },
- { "kimlik":"m-001960","toprak":false,  "odak_yer":["Yangzhou"], 
-  "t": "0618-04-11",
-  "b": "Yangdi Jiangdu'da Yuwen Huaji tarafından öldürüldü",
-  "tur": "hukumdar",
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Jiangdu (Yangzhou)",
-  "taraflar": [
-   "sui"
-  ],
-  "d": "Sui'nin güney başkenti Jiangdu'da muhafız komutanı Yuwen Huaji ayaklanıp \"Taishang Huang\" Yangdi'yi öldürdü ve Qin Prensi Yang Hao'yu kukla imparator yaptı. Sui'nin fiilî sonu budur.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (義寧二年): «三月丙辰，右屯衛將軍宇文化及弒隋太上皇於江都宮，立秦王浩為帝，自稱大丞相» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Sui shu juan 4: «二年三月，右屯衞將軍宇文化及，司馬德戡、元禮，監門直閣裴虔通 … » — https://zh.wikisource.org/wiki/隋書/卷04",
-  "gun": "義寧二年三月丙辰",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 618-04-11 (Jülyen)."
- },
  { "kimlik":"m-001869","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0589-03-21",
   "b": "Chen Hou Zhu Chang'an'a götürüldü; Chen devleti tarihe karıştı",
@@ -1011,25 +991,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Weiqiao akını 626 (Taizong'un tahta çıkışı); metin tarih vermez, yıl çıkarımı."
  },
  { "kimlik": "m-002044", "toprak": true, "odak_yer": ["Xiazhou"], "t": "0628-05-28", "b": "Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti, Xiazhou kuruldu", "tur": "son", "onem": 3, "dunya": 2, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Shuofang (Xiazhou)", "taraflar": ["sui-liang-liang-shidu", "tang"], "d": "Tang Taizong'un yeni emriyle Chai Shao ve Xue Wanjun Shuofang'ı kuşattı; Liang Shidu'nun amcaoğlu Luoren onu öldürüp şehri teslim etti. Shidu'nun on iki yıllık \"Liang\"ı bitti ve bölge Xiazhou oldu.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 2 «Taizong shang» (貞觀二年): «夏四月己卯 … 丙申，契丹內屬。初詔天下州縣並置義倉。夏州賊帥梁師都為其從父弟洛仁所殺，以城降» — https://zh.wikisource.org/wiki/舊唐書/卷2 | Jiu Tang shu juan 56: «其從父弟洛仁斬師都，詣紹降 … 師都自起至滅，凡十二歲。以其地為夏州» — https://zh.wikisource.org/wiki/舊唐書/卷56 · Jiu Tang shu juan 2 ve 56 — okundu", "gun": "貞觀二年四月 (丙申'den sonra)", "kesinlik": "ay", "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙申 → 628-05-28; olay satırı 丙申'den sonra ve 5. aydan önce; 628-05-28 alt sınır olarak kullanıldı (hassasiyet ay).", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti» (m-020517, devletler.js, 0628-05-28)" },
- { "kimlik":"m-001959","toprak":true,  "odak_yer":["Jingzhou (Jiangling)"], 
-  "t": "0618-01-01",
-  "b": "Xiao Xian başkentini Jiangling'e taşıyıp imparatorluk ilan etti",
-  "tur": "hukumdar",
-  "onem": 3,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Jiangling",
-  "taraflar": [
-   "sui-liang-xiao-xian"
-  ],
-  "d": "Xiao Xian, Yiqing 2. yılında (618) kendini imparator ilan edip Liang geleneğine uyan memur düzeni kurdu ve başkenti Jiangling'e taşıyıp ata mabetlerini onarttı. Yangtze ortası ve güneyi onun denetimine geçti.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 56 «Xiao Xian»: «義寧二年，僭稱皇帝，署置百官，一准梁故事 … 武德元年，遷都江陵，修復園廟» — https://zh.wikisource.org/wiki/舊唐書/卷56",
-  "gun": "義寧二年/武德元年 = 618 (ay/gün yok)",
-  "kesinlik": "yil"
- },
  { "kimlik":"m-001964","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0618-06-18",
   "b": "Li Yuan Taiji Salonu'nda imparator ilan edildi: Tang kuruldu",
@@ -1970,28 +1931,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianxian 1 1. ay 己巳 = 926-02-26 (Gregoryen 926-03-03). Astronomik tabloda 1. ay \"artık ay\" görünür; Liao shi’nin 丁亥朔 çapası kullanıldı."
  },
- { "kimlik":"m-003532","toprak":true,  "odak_yer":["Datong"], 
-  "t": "0926-04-04",
-  "b": "Liao Balhae’yi Dongdan adıyla vasal krallığa çevirdi",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Sanggyeong (Longquanfu)",
-  "taraflar": [
-   "dongdan",
-   "balhae",
-   "liao-hanedani"
-  ],
-  "d": "Abaoji Balhae devletinin adını Dongdan (Doğu Dan) yaptı, Hulhan kentine Tianfu adını verdi ve veliaht Yelü Bei’yi \"İnsan Kral\" (Renhuang Wang) olarak başına geçirdi.",
-  "kaynak": "Liao shi, juan 2 (okundu): «丙午，改渤海國為東丹，忽汗城為天福。冊皇太子倍為人皇王以主之。»",
-  "gun": "926 (Tianxian 1), 1./2. ay, ganzhi 丙午 (Jülyen 926-04-04)",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 丙午 = 926-04-04 (Gregoryen 926-04-09); DEVLET_LISTESI de 4 Nisan 926 verir (bağımsız çevrim). Balhae’nin 辛未 teslimi ile 丙午 arası 35 gün Liao askerî işgalidir (BEYANLI: liao-hanedani)."
- },
  { "kimlik":"m-003534","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0926-05-15",
   "b": "Wang Yan ve ailesi Luoyang yolunda Qinchuan’da öldürüldü",
@@ -2095,26 +2034,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Metin Tianxian 3 bölümünde (ay yok); DEVLET_LISTESI dongdan künyesi t=0929-01-01 (928 sonu). 928-01-01 (yil) yazıldı ama yerleşim zincirinde bitiş 929-01-01 (kesişim beyanı)."
  },
- { "kimlik":"m-003595","toprak":true,  "odak_yer":["Fuzhou"], 
-  "t": "0933-01-01",
-  "b": "Wang Lin (Wang Yanjun) imparator ilan etti: Büyük Min (Longqi dönemi)",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Fuzhou",
-  "taraflar": [
-   "min-krallik"
-  ],
-  "d": "Wang Shenzhi’nin oğlu Wang Lin (Yanjun), Baohuang adlı büyücü Chen Shouyuan’ın \"altmış yıl hüküm süreceksin\" kehanetiyle imparator ilan etti; devlet adı Min, dönem adı Longqi; Fuzhou \"Changle Fu\" (Uzun Neşe Başkenti) yapıldı.",
-  "kaynak": "Xin Wudai shi, juan 68 (okundu): «鏻乃即皇帝位，受冊於寶皇，以黃龍見真封宅，改元為龍啟，國號閩。追謚審知為昭武孝皇帝，廟號太祖，立五廟，置百官，以福州為長樂府。»",
-  "gun": "Longqi 1 (933)",
-  "kesinlik": "yil",
-  "ic_not": "Yıl 933: Longqi 1 dönem tablosundan (kaynak sayfa yıl vermiyor; ZZTJ 278 okunmadı). Ay/gün yok."
- },
+ { "kimlik": "m-003595", "toprak": true, "odak_yer": ["Fuzhou"], "t": "0933-01-01", "b": "Wang Lin (Wang Yanjun) imparator ilan etti: Büyük Min (Longqi dönemi)", "tur": "kurulus", "onem": 3, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Fuzhou", "taraflar": ["min-krallik"], "d": "Wang Shenzhi’nin oğlu Wang Lin (Yanjun), Baohuang adlı büyücü Chen Shouyuan’ın \"altmış yıl hüküm süreceksin\" kehanetiyle imparator ilan etti; devlet adı Min, dönem adı Longqi; Fuzhou \"Changle Fu\" (Uzun Neşe Başkenti) yapıldı. Wang Yanhan'ın kardeşiydi; bundan sonra Min hükümdarları komutan ve bakanların denetimine girdi.", "kaynak": "Xin Wudai shi, juan 68 (okundu): «鏻乃即皇帝位，受冊於寶皇，以黃龍見真封宅，改元為龍啟，國號閩。追謚審知為昭武孝皇帝，廟號太祖，立五廟，置百官，以福州為長樂府。» · http://www.chinaknowledge.de/History/Tang/rulers-min.html · Schafer, The Empire of Min (1954)", "gun": "Longqi 1 (933)", "kesinlik": "yil", "ic_not": "Yıl 933: Longqi 1 dönem tablosundan (kaynak sayfa yıl vermiyor; ZZTJ 278 okunmadı). Ay/gün yok.", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Wang Yanjun (Yanhan'ın kardeşi) kendini Min imparatoru ilan etti; bundan sonra hükümdarlar komutan ve bakanların denetimine girdi.» (m-021341, devletler.js, 0933-01-01) kaynak sayılmayan atıf: https://en.wikipedia.org/wiki/Min_(Ten_Kingdoms) (infobox: 933)" },
  { "kimlik":"m-003603","toprak":false,  "odak_yer":["Xiazhou"], 
   "t": "0934-04-16",
   "b": "Li Renfu öldü; Tang oğlu Li Yichao’yu başka yere atamaya kalktı, Yichao Xiazhou’yu savunup görevi korudu",
@@ -2795,27 +2715,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ay hizası Song shi 26'daki ay başlarından kuruldu (建炎四年 正月甲辰朔=1130-02-10; 六月辛未朔, 八月辛未朔 ⇒ 七月朔 辛丑 = 1130-08-06; 丁卯 = 7. ayın 27. günü). MS1 künyesi yalnız f=1130-01-01 verir.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 1130-09-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1130-09-08; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005471","toprak":false,  "odak_yer":["Kaifeng"], 
-  "t": "1130-10-12",
-  "b": "Liu Yu Daming'de Qi tahtına oturdu",
-  "tur": "hukumdar",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Daming",
-  "taraflar": [
-   "da-qi-liu-yu"
-  ],
-  "d": "Jin'in atama fermanından sonra Liu Yu kendi törenle tahta oturdu, Jin'in «Tianhui 8» yıl adını kullanacağını ilan etti; Zhang Xiaochun'u başvezir, Wang Qiong'u Kaifeng valisi yaptı.",
-  "kaynak": "Tuotuo vd., Song shi, juan 475 «Pan chen 1: Liu Yu» (zh.wikisource.org/wiki/宋史/卷475, okundu): 「四年七月丁卯，金人遣大同尹高慶裔、知制誥韓昉册豫爲皇帝，國號大齊，都大名府。」; 「九月戊申，豫即偽位，赦境內，奉金正朔，稱天會八年。……王瓊爲汴京留守」; 「四月丙寅，豫遷都汴。」; 「十一月丙午，廢豫爲蜀王。」",
-  "gun": "Jianyan 4. yıl 9. ay 戊申 günü",
-  "kesinlik": "gun",
-  "ic_not": "九月朔=辛丑 (1130-10-05) varsayımı 8. ayın 辛未朔 + 30 gün; 戊申 = 9. ayın 8. günü = 1130-10-12.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 戊申 → Jülyen 1130-10-12 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1130-10-19; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-005552","toprak":true,  "odak_yer":["Pekin"], 
   "t": "1138-01-02",
   "b": "Jin, Qi devletini kaldırdı; Liu Yu «Shu Prensi» oldu",
@@ -2918,27 +2817,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Mevcut 0527-01-01 «Iwai isyanı» maddesi (yıl hassasiyeti) isyanın başlangıcıdır; bu madde sonuç gününü ekler. Nihon Shoki Yamato sarayının sonradan derlenmiş (720) resmî kroniğidir; Iwai olayının Nihon Shoki dışında çağdaş yazılı kaynağı yoktur.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲子) ile ay başı (ortalama yeniay hesabı: 528-11-27, ±1) kesiştirilerek Jülyen 528-12-07 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
- },
- { "kimlik":"m-001699","toprak":false,  "odak_yer":["Hakata"], 
-  "t": "0536-06-05",
-  "b": "Senka: Chikushi'de Nanotsu (Hakata) limanına devlet ambarı yapılması emri",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Nanotsu (Hakata)",
-  "taraflar": [
-   "yamato"
-  ],
-  "d": "İmparator Senka, Chikushi'nin dış dünyaya açılan kapı olduğunu belirtip çeşitli eyaletlerin ambar tahılını taşıtarak «Nanotsu'nun ağzında» devlet ambarı (miyake) yaptırmayı buyurdu. Hakata Körfezi'ndeki bu liman Yamato'nun Kyūshū ve Kore kapısı oldu.",
-  "kaynak": "Nihon Shoki j.18, Senka 1 (536) (zh.wikisource.org/wiki/日本書紀/卷第十八, okundu): 「夏五月辛丑朔。詔曰。…夫筑紫國者遐迩之所朝届。去來之所關門。…修造官家那津之口。」 …「是年也太歳丙辰。」",
-  "gun": "Senka 1/5/1 (辛丑朔)",
-  "kesinlik": "gun",
-  "ic_not": "Nanotsu = Hakata limanı özdeşleştirmesi tarihçilikte yaygındır ama bu oturumda ayrı akademik kaynakla açılmadı (atıf). Senka yılı «太歳丙辰» ibaresiyle 536 olarak kaynağın kendisinden doğrulandı.",
-  "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛丑 (ay başı)) ile ay başı (ortalama yeniay hesabı: 536-06-05, ±1) kesiştirilerek Jülyen 536-06-05 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
  { "kimlik":"m-001899","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0604-05-06",
@@ -3339,28 +3217,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. 'Paegang' kimliği tartışmalıdır (Taedong/Yesong); kaynak 浿江以南 der, nehir adı verilmez. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷08 (zh.wikisource) + Korea Akademisi encykorea Gim Chung-sin (Kim Hye-wan), 735 (okundu; Samguk sagi geleneğine bağlı)."
  },
- { "kimlik":"m-001526","toprak":true,  "odak_yer":["Jolbon"], 
-  "t": "0475-01-01",
-  "b": "Goguryeo Kralı Jangsu Baekje başkenti Hanseong'u aldı; Kral Gaeru öldürüldü",
-  "tur": "savas",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "yer": "Seul (Hanyang)",
-  "taraflar": [
-   "goguryeo",
-   "baekje"
-  ],
-  "d": "Jangsu 63. yılda 30.000 kişilik ordusuyla Baekje'nin başkenti Hanseong'u (Seul çevresi) alıp kral Gaeru'yu (Buyeo Gyeong) öldürdü ve 8.000 esir aldı; Baekje başkenti güneye Ungjin'e taşıdı.",
-  "kaynak": "Kim Busik, Samguk sagi 卷18 (zh.wikisource.org/wiki/三國史記/卷18, okundu): «九月，王帥兵三萬，侵百濟，陷王所都漢城，殺其王扶餘慶，虜男女八千而歸。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «南京留守官楊州本高句麗北漢山郡，百濟近肖古王，取之。二十五年，自南漢山，徙都之。至蓋鹵王二十年，高句麗慈悲王，來圍漢城，蓋鹵出走，爲麗兵所害。»",
-  "gun": "Jangsu 63 (475) 9. ay",
-  "kesinlik": "yil",
-  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷18 (zh.wikisource) + Korea Akademisi encykorea Ungjin cheondo (Yang Gi-seok), 475 Eylül, 30.000 asker, 8.000 esir (okundu; Samguk sagi geleneğine bağlı)."
- },
+ { "kimlik": "m-001526", "toprak": true, "odak_yer": ["Jolbon"], "t": "0475-01-01", "b": "Goguryeo Kralı Jangsu Baekje başkenti Hanseong'u aldı; Kral Gaeru öldürüldü", "tur": "savas", "onem": 4, "dunya": 1, "kapsam": "dis", "etiket": ["konu-askeri", "dogu-500-1281"], "yer": "Seul (Hanyang)", "taraflar": ["goguryeo", "baekje"], "d": "Jangsu 63. yılda 30.000 kişilik ordusuyla Baekje'nin başkenti Hanseong'u (Seul çevresi) alıp kral Gaeru'yu (Buyeo Gyeong) öldürdü ve 8.000 esir aldı; Baekje başkenti güneye Ungjin'e (Gongju) taşıdı.", "kaynak": "Kim Busik, Samguk sagi 卷18 (zh.wikisource.org/wiki/三國史記/卷18, okundu): «九月，王帥兵三萬，侵百濟，陷王所都漢城，殺其王扶餘慶，虜男女八千而歸。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «南京留守官楊州本高句麗北漢山郡，百濟近肖古王，取之。二十五年，自南漢山，徙都之。至蓋鹵王二十年，高句麗慈悲王，來圍漢城，蓋鹵出走，爲麗兵所害。» · Encyclopedia of Korean Culture (한국민족문화대백과사전, AKS), «백제» https://encykorea.aks.ac.kr/Article/E0022355 — «한성도읍기(漢城都邑期: 기원전 18∼기원후 475), 웅진도읍기(熊津都邑期: 475∼538)» · https://www.newworldencyclopedia.org/entry/Baekje_Kingdom", "gun": "Jangsu 63 (475) 9. ay", "kesinlik": "yil", "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷18 (zh.wikisource) + Korea Akademisi encykorea Ungjin cheondo (Yang Gi-seok), 475 Eylül, 30.000 asker, 8.000 esir (okundu; Samguk sagi geleneğine bağlı).", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Jangsu 63. yılda 30.000 kişilik ordusuyla Baekje'nin başkenti Hanseong'u (Seul çevresi) alıp kral Gaeru'yu (Buyeo Gyeong) öldürdü ve 8.000 esir aldı; Baekje başkenti güneye Ungjin'e taşıdı.» ‖ «Goguryeo Kralı Jangsu başkenti aldı; saray güneye, Ungjin'e (Gongju) taşındı.» (m-020214, devletler.js, 0475-01-01) kaynak sayılmayan atıf: https://www.worldhistory.org/Baekje/" },
  { "kimlik":"m-001863","toprak":false,  "odak_yer":["Jolbon"], 
   "t": "0586-01-01",
   "b": "Goguryeo başkenti Jangan-seong'a taşıdı",
@@ -4152,29 +4009,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 辛卯 -> Jülyen 1185-12-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-12"
  },
- { "kimlik":"m-006129","toprak":false,  "odak_yer":["Kamakura"], 
-  "t": "1185-12-22",
-  "b": "Saray, Kamakura'nın ülke çapında shugo ve jitō atama talebini kabul etti",
-  "tur": "siyaset",
-  "onem": 5,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Kyoto",
-  "taraflar": [
-   "kamakura",
-   "heian-japonya"
-  ],
-  "d": "İmparatorluk sarayı (Kyoto), Tokimasa'nın istediği shugo-jitō ve asker pirinci düzenini onayladı; Kamakura bakufusu böylece bütün ülkede askerî-mali yetki kazandı (KOJA_REF.json: kurumsal başlangıç).",
-  "kaynak": "Azuma Kagami j.5 — zh.wikisource.org/wiki/吾妻鏡/卷005 (okundu): «文治元年(1185)十一月大廿九日戊申。北條殿所被申之諸國守護地頭兵粮米事。早任申請可有御沙汰之由被仰下之間。師中納言被傳勅於北條殿云々。»",
-  "gun": "Bunji 1. yıl 11. ay 29. gün (戊申)",
-  "kesinlik": "gun",
-  "ic_not": "Saray (Heian) egemenliği Kyoto'da sürer; Kamakura-Heian çift iktidar yapısı beyan edilmiştir. Bu madde sinir_dogu_koja2 dosyasındaki 4 yerleşim kırılmasının (Kamakura, Kyoto, Nara, Hakata) ortak dayanağıdır.",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 戊申 -> Jülyen 1185-12-22 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-29"
- },
  { "kimlik":"m-001598","toprak":false,  "odak_yer":["Ceccu"], 
   "t": "0498-01-01",
   "b": "Baekje Kralı Dongseong Tamna'ya sefer çıkardı; Tamna özür dileyip haracı sürdürdü",
@@ -4680,27 +4514,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Mongkolborei Battambang ilindedir; Bhavapura (Bhavavarman'ın başkenti) Kompong Thom'un 30 km KB'sında Ampil Rolum yöresi (Coedès)."
  },
- { "kimlik":"m-001900","toprak":true,  "odak_yer":["Luoyang"], 
-  "t": "0605-01-01",
-  "b": "Sui generali Liu Fang Linyi başkentini aldı; Kral Fan Zhi denize kaçtı (605)",
-  "tur": "isgal",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "sui",
-   "linyi-champa"
-  ],
-  "d": "Sui imparatoru Yang Di 605'te Liu Fang'ı Linyi'ye gönderdi; Linyi'nin fil süvarisi çukur tuzağıyla bozuldu, ordu başkente 8 günde ulaştı, kral Fan Zhi (Sambhuvarman) şehri bırakıp denize kaçtı; Çinliler 18 altın tapınak heykeli alıp çekildi. Sambhuvarman çekilmenin ardından ülkesine döndü.",
-  "kaynak": "Sima Guang, Zizhi tongjian, juan 180 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180, okundu): 「八日至其國都。夏，四月，梵志棄城走入海。方入城，獲其廟主十八，皆鑄金爲之；刻石紀功而還。」 · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-2: «the emperor ordered Liu Fang ... to launch a campaign against Champa. ... After they withdrew, Sambhuvarman again assumed control of his country»",
-  "gun": "Daye 1 yılı (605) 夏四月; gün yok → YYYY-01-01 + yıl",
-  "kesinlik": "yil",
-  "ic_not": "Ay biliniyor, gün yok. Geçici işgaldir (çekilme); sahiplik değişimi sayılmadı."
- },
+ { "kimlik": "m-001900", "toprak": true, "odak_yer": ["Luoyang"], "t": "0605-01-01", "b": "Sui generali Liu Fang Linyi başkentini aldı; Kral Fan Zhi denize kaçtı (605)", "tur": "isgal", "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "taraflar": ["sui", "linyi-champa"], "d": "Sui imparatoru Yang Di 605'te Liu Fang'ı Linyi'ye gönderdi; Linyi'nin fil süvarisi çukur tuzağıyla bozuldu, ordu başkent Simhapura'ya 8 günde ulaştı, kral Fan Zhi (Sambhuvarman) şehri bırakıp denize kaçtı; Çinliler 18 altın tapınak heykeli alıp çekildi. Sambhuvarman çekilmenin ardından ülkesine döndü. Liu Fang başkenti yağmalamış ve ülkeyi kısa süre elinde tutmuştu.", "kaynak": "Sima Guang, Zizhi tongjian, juan 180 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180, okundu): 「八日至其國都。夏，四月，梵志棄城走入海。方入城，獲其廟主十八，皆鑄金爲之；刻石紀功而還。」 · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-2: «the emperor ordered Liu Fang ... to launch a campaign against Champa. ... After they withdrew, Sambhuvarman again assumed control of his country» · Kiernan, Việt Nam: A History from Earliest Times to the Present (2019), s. 113; Coedès (1975)", "gun": "605 (Daye'nin 1. yılı, 4. ay; gün bilinmiyor)", "kesinlik": "yil", "ic_not": "Ay biliniyor, gün yok. Geçici işgaldir (çekilme); sahiplik değişimi sayılmadı.", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Sui imparatoru Yang Di 605'te Liu Fang'ı Linyi'ye gönderdi; Linyi'nin fil süvarisi çukur tuzağıyla bozuldu, ordu başkente 8 günde ulaştı, kral Fan Zhi (Sambhuvarman) şehri bırakıp denize kaçtı; Çinliler 18 altın tapınak heykeli alıp çekildi. Sambhuvarman çekilmenin ardından ülkesine döndü.» ‖ «Sui generali Liu Fang Linyi'yi işgal edip başkent Simhapura'yı yağmaladı ve ülkeyi kısa süre elde tuttu.» (m-020458, devletler.js, 0605-01-01)" },
  { "kimlik":"m-001907","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0607-01-01",
   "b": "Chitu (Kızıl Toprak) ile ilk Çin teması (607)",
@@ -4763,26 +4577,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "629 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002101","toprak":false,  "odak_yer":["Xi'an"], 
-  "t": "0635-01-01",
-  "b": "Pan Pan'ın Çin'e son kayıtlı elçiliği (635)",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "pan-pan",
-   "tang"
-  ],
-  "d": "Pan Pan (Siyam Körfezi, Bandon Körfezi yöresi) 424-453 aralığında Çin'e ilk elçiliği gönderdi, elçilikler 635'e kadar sürdü; saray Brahmanlarla doluydu, on Budist manastırı ve bir Taoist manastırı vardı.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IV-3: «P'an-p'an's first embassy to China goes back to the period 424-53, and others followed up to 635.» · «In this country there are ten monasteries for monks and nuns who study the sacred books of Buddhism»",
-  "gun": "635 (yıl); gün yok",
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002101", "toprak": false, "odak_yer": ["Xi'an"], "t": "0635-01-01", "b": "Pan Pan'ın Çin'e son kayıtlı elçiliği (635)", "tur": "siyaset", "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "taraflar": ["pan-pan", "tang"], "d": "Pan Pan (Siyam Körfezi, Bandon Körfezi yöresi) 424-453 aralığında Çin'e ilk elçiliği gönderdi, elçilikler 635'e kadar sürdü; saray Brahmanlarla doluydu, on Budist manastırı ve bir Taoist manastırı vardı.", "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IV-3: «P'an-p'an's first embassy to China goes back to the period 424-53, and others followed up to 635.» · «In this country there are ten monasteries for monks and nuns who study the sacred books of Buddhism» · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IV-3: «and others followed up to 635»", "gun": "635 (yıl); gün yok", "kesinlik": "yil", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Pan Pan'ın Çin'e son kayıtlı elçiliği (635)» (m-020554, devletler.js, 0635-01-01)" },
  { "kimlik":"m-002130","toprak":false,  "odak_yer":["Takeo"], 
   "t": "0639-01-01",
   "b": "Bhavavarman II'nin Takeo yazıtı (639)",
@@ -4862,27 +4657,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "664-65 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002286","toprak":false,  "odak_yer":["Ciaruteun yazıtı (Bogor çevresi)"], 
-  "t": "0669-01-01",
-  "b": "Taruma'nın Çin'e son elçiliği (666-669); Srivijaya 686'da Cava'ya sefer çıkardı",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "tarumanagara",
-   "srivijaya"
-  ],
-  "d": "Taruma 666-69 elçiliğinden sonra kaynaklarda bir daha anılmaz; Srivijaya'nın 686 Bangka yazıtı 'boyun eğmeyen Cava'ya sefer' düzenlendiğini söyler ve bu ülke Sunda Boğazı'nın karşısındaki Taruma olabilir.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VI-1: «The land referred to may have been the ancient kingdom of Taruma, on the other side of the Sunda Strait, which we do not hear spoken of again after its embassy to China in 666-69.»",
-  "gun": "666-69 aralığı; son uç alındı",
-  "kesinlik": "yil",
-  "ic_not": "Aralığın SON yılı (669) alındı: son tanığa 'künye t' ile aynı değer; ilk yılı 666'dır."
- },
+ { "kimlik": "m-002286", "toprak": false, "odak_yer": ["Ciaruteun yazıtı (Bogor çevresi)"], "t": "0669-01-01", "b": "Taruma'nın Çin'e son elçiliği (666-669); Srivijaya 686'da Cava'ya sefer çıkardı", "tur": "siyaset", "onem": 3, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "taraflar": ["tarumanagara", "srivijaya"], "d": "Taruma 666-69 elçiliğinden sonra kaynaklarda bir daha anılmaz; Srivijaya'nın 686 Bangka yazıtı 'boyun eğmeyen Cava'ya sefer' düzenlendiğini söyler ve bu ülke Sunda Boğazı'nın karşısındaki Taruma olabilir. Kaynaklarda To-lo-mo diye geçen Tarumanagara, Tang'a gönderilen bu son elçilikten sonra kaynaklardan kaybolur; Batı Cava'nın siyasi merkezi sonraki yüzyıllarda Sunda ve Srivijaya etkisine girdi.", "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VI-1: «The land referred to may have been the ancient kingdom of Taruma, on the other side of the Sunda Strait, which we do not hear spoken of again after its embassy to China in 666-69.» · Coedès, The Indianized States of Southeast Asia (1968) · Cambridge History of Southeast Asia I (1992). Sayfa verilmedi. · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VI-1: «Taruma, ... which we do not hear spoken of again after its embassy to China in 666-69»", "gun": "669 (elçilik 666-669 arasına tarihlenir)", "kesinlik": "yil", "ic_not": "Aralığın SON yılı (669) alındı: son tanığa 'künye t' ile aynı değer; ilk yılı 666'dır.", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «To-lo-mo'nun Tang'a son elçiliği - Tarumanagara kaynaklardan kayboldu» (m-002287, kronoloji_cok_derin_asya_afrika_1024.js, 0669-01-01 · 669 (yıl)) metni: «669'daki elçilikten sonra Çin kaynaklarında To-lo-mo anılmaz; Batı Cava'nın siyasi merkezi sonraki yüzyıllarda Sunda ve Srivijaya etkisine girer.» notu: Hafızadan; 'sona erdi' sonucu kaynak sessizliğinden çıkarımdır. ‖ «Taruma'nın Çin'e son elçiliği (666-669)» (m-020635, devletler.js, 0669-01-01)" },
  { "kimlik":"m-002297","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0671-01-01",
   "b": "I-ching Malayu'da iki ay kaldı (671); Malayu sonradan Shih-li-fo-shih olacak",
@@ -6953,27 +6728,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yazıtın kendisi pencere sonrası (1292); fetih yılları kaynakta ayrıca verilmez. Suphan Buri/Suphannaphum yerleşim zinciri için bu madde gün/yıl bağlamaz."
  },
- { "kimlik":"m-005054","toprak":true,  "odak_yer":["Phayao"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1096-01-01",
-  "tur": "kurulus",
-  "b": "Phayao Tay devleti en geç 1096'da ortaya çıktı",
-  "taraflar": [
-   "phayao"
-  ],
-  "yer": "Phayao",
-  "d": "Hall: Raheng'in kuzeyinde, Mepin ile Mewang nehirlerinin birleştiği yerde küçük bağımsız T'ai devleti P'ayao 1096'dan önce kurulmuştu (\"as early as 1096\").",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «the small independent T’ai state of P’ayao came into existence as early as 1096»",
-  "gun": "1096 (yıl; en geç)",
-  "kesinlik": "yil",
-  "ic_not": "'As early as': alt sınır/ilk tanık, kuruluş yılı kesin değil. Hall konumu Raheng kuzeyi ve nehir birleşimi diye verir; Coedès Phayao'yu Ing nehri yukarısında anar — konum tarifi tutarsız."
- },
  { "kimlik":"m-007008","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
@@ -8373,26 +8127,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 943 (yazıt tarihi, Majumdar IV)",
   "kesinlik": "yil",
   "ic_not": "Ahar (24.5899, 73.7066) ile Udeypûr (24.585, 73.712) arası ≈0,7 km: mükerrer taraması gereği yama konusu (Udeypûr 'kur:1559' ile çelişir) — RAPOR. · GASYA-0101 (d'den taşındı): Atlas'ta Ahar, Udeypûr (kur 1559) ile 0,7 km içinde olduğundan ayrı yerleşim açılmadı."
- },
- { "kimlik":"m-003731","toprak":false,  "odak_yer":["Chamba"], 
-  "t": "0950-01-01",
-  "b": "Sajjanavarman Chanpaka'yı (Chamba) kurup başkenti taşıdı; Sahilla-varman dönemi 10. yüzyıl ortasında bitti",
-  "tur": "baskent",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Chamba",
-  "taraflar": [
-   "chamba"
-  ],
-  "d": "Vogel'e göre Sajjanavarman Chanpaka (Chamba) kentini kurup başkenti oraya taşıdı; bu, Mushana-varman'dan sonraki altı kral içinde yer alır, tarihi kaynakta verilmez. Yazıtlardan bilinen Sahilla-varman Turushkalar'ı ve Kira, Durgara, Saumatika konfederasyonunu yendi, Kulu savaşı on iki yıl sürdü; saltanatı 10. yüzyıl ortasında bitti ve oğlu Yugakara-varman ile torunu Vidagdha-varman yazıtlarını başkent Chanpaka'dan verdi.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India (The Hill States of Chamba)»: \"According to Dr. Vogel, Sajjana- varman founded the city of Chanpaka (Chamba) and transferred his capital there.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India (The Hill States of Chamba)»: \"His reign came tp a close in the middle of the tenth century\"",
-  "gun": "10. yüzyıl ortası (Majumdar IV; kuruluş yılı verilmez)",
-  "kesinlik": "onyil",
-  "ic_not": "Chanpaka'nın kuruluş yılı kaynakta yok: Chamba yerleşimi s: zinciri Sahilla-varman sonrası onyil işareti 950'den başlatıldı (BEYANLI YAKLAŞIKLIK)."
  },
  { "kimlik":"m-003740","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0951-01-01",
@@ -11587,28 +11321,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "732",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002569","toprak":true,  "odak_yer":["Karakurum"], 
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "t": "0742-01-01",
-  "b": "Karluk, Basmıl ve Uygur boyları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmıl kağanlığı kuruldu",
-  "tur": "savas",
-  "taraflar": [
-   "basmil",
-   "dogu-gokturk-2",
-   "karluk"
-  ],
-  "yer": "Ötüken",
-  "d": "Göktürk egemenliğindeki Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmılların idaresinde yeni bir kağanlık kuruldu, Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar: «742-743’te Göktürkler’in hâkimiyeti altında bulunan Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı mağlûp ederek öldürdüler. Göktürk Devleti ortadan kalkınca Basmıllar’ın idaresinde yeni bir kağanlık kuruldu. Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu teşkil ettiler»",
-  "gun": "742-743",
-  "kesinlik": "yil",
-  "ic_not": "TDV «742-743»: ilk yıl alındı. MS1 basmil künyesi f=0742 (aynı kaynak)."
- },
+ { "kimlik": "m-002569", "toprak": true, "odak_yer": ["Karakurum"], "onem": 4, "dunya": 2, "kapsam": "dis", "etiket": ["konu-siyasi"], "t": "0742-01-01", "b": "Karluk, Basmıl ve Uygur boyları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmıl kağanlığı kuruldu", "tur": "savas", "taraflar": ["basmil", "dogu-gokturk-2", "karluk"], "yer": "Ötüken", "d": "Göktürk egemenliğindeki Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı yenip öldürdü; Basmılların idaresinde yeni bir kağanlık kuruldu, Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu oldu.", "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar: «742-743’te Göktürkler’in hâkimiyeti altında bulunan Karluk, Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış’ı mağlûp ederek öldürdüler. Göktürk Devleti ortadan kalkınca Basmıllar’ın idaresinde yeni bir kağanlık kuruldu. Uygurlar sol (doğu), Karluklar sağ (batı) yabguluğu teşkil ettiler» · TDV İslâm Ansiklopedisi, Gülçin Çandarlıoğlu, \"Uygurlar\" md., 2012, https://islamansiklopedisi.org.tr/uygurlar (\"742-743'te... Basmıl ve Uygur oymakları Göktürk Kağanı Ozmış'ı mağlûp ederek öldürdüler... Basmıllar'ın idaresinde yeni bir kağanlık kuruldu... 745 yılında Uygur yabgusu Basmıl kağanını yenilgiye uğratıp\")", "gun": "742-743", "kesinlik": "yil", "ic_not": "TDV «742-743»: ilk yıl alındı. MS1 basmil künyesi f=0742 (aynı kaynak).", "ic_not_ikiz": "İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Basmıl Kağanlığı kuruldu / ilk kaynaklı tanık» (m-020748, devletler.js, 0742-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik":"m-002598","toprak":false,  "odak_yer":["Tibet"], 
   "onem": 3,
   "dunya": 1,
@@ -14464,27 +14177,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "OCR'da 'El Perú' devamı okunamayacak biçimde bozuk; cümlenin 'recorded by both El Perú and Dos Pilas' kısmı birebir okunmadı (yukarıdaki alıntı kesildi). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 686, ±1): M&G 2008 + Martin 2024 (Ch'een II ölümü 685 ya da 686; Yich'aak K'ahk' resmi tahta çıkışı M&G 686). Yıl hassasiyeti, belirsizlik 685/686 ic_not'ta beyan edilmeli. [k2: Martin 2024: \"Yuknoom Ch'een II's 50-year reign came to an end ... in either 685 or 686\"; ardıl Yich'aak K'ahk' (Chiiknahb'da tahta çıkış)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: \"ölüm 685 ya da 686 (Martin 2024)\" | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0686-01-01), tarih değişmedi; kaynak gün ve Uzun Sayım vermez, çevrilecek gün yok."
  },
- { "kimlik":"m-001257","toprak":false,  "odak_yer":["Tikal"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0292-01-01",
-  "b": "Tikal Stela 29: ilk çağdaş tarihli anıt (8.12.14.8.15)",
-  "tur": "siyaset",
-  "yer": "Tikal",
-  "taraflar": [
-   "tikal-mutul"
-  ],
-  "d": "Tikal'in ilk çağdaş tarihi Stela 29'da 292'de görünür; anıt bir Tikal ajaw'ının ilk görüntüsünü verir ve sonraki 600 yıl boyunca temel hatlarıyla değişmeyecek bir kral kıyafetini gösterir.",
-  "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Tikal»: \"the first contemporary date, on Stela 29, does not appear until 292\" … \"This monument provides our first sight of a Tikal ajaw\"",
-  "gun": "292 (8.12.14.8.15; M&G)",
-  "kesinlik": "yil",
-  "ic_not": "8.12.14.8.15 → GMT 584283 ile 6 Temmuz 292 (Jülyen, elle hesapla); başka kaynaklar korelasyona göre 8/9 Temmuz verir (Cambridge 9 Temmuz Gregoryen); M&G günü vermez → yıl hassasiyeti. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: Martin & Grube 2008 + Cambridge Core makalesi (yıl 292, Stela 29, 8.12.14.8.15). Maya konvansiyonu: GMT 584283 (Jülyen) esas alındı; hesap: Uzun Sayım→JDN→Jülyen; kaynakların günleri 584285 (Thompson) ve/veya Gregoryen olabilir, 584283↔584285 arası 2 gün fark vardır. Hesap: 8.12.14.8.15 = 6 Temmuz 292 (GMT 584283; bu yıllarda Jülyen=Gregoryen), 8 Temmuz (584285); Cambridge 9 Temmuz yazar (korelasyon/okuma farkı, 3 gün). Yıl hassasiyeti doğrudur, 01-01 uygun; gün yazılmamalı. Korelasyon kaynağın açık belirtimi olmadığı için Cambridge sayfası künyesi tamamlanmalıdır. [k2: Cambridge Core makale (Tikal Stela 29, 8.12.14.8.15, \"earliest securely identified Long Count in the central Maya Lowlands\", 9 Temmuz 292): https://www.cambridge.org/core/product/CE9899861546A50ACE1819A6796D8694 (başlık/yazar künyesi sayfadan okunamadı); ayrıca Satterthwaite 1960, Penn Museum Expedition (penn.museum/sites/expedition/maya-long-count-numbers/) aynı tarihi 292 verir] | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0292-01-01), tarih değişmedi; Uzun Sayım 8.12.14.8.15 584283 Jülyen 6 Temmuz 292 (584285 ile 8 Temmuz) — yıl iki konvansiyonda da 292."
- },
  { "kimlik":"m-001462", "odak_yer":["Palenque"], 
   "onem": 3,
   "dunya": 1,
@@ -14833,28 +14525,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Dos Pilas",
   "ic_not": "Aguateca'nin tam terk yili makalede 'around 810' dalga olarak verilir; Dos Pilas'in 761 yenilgisi ms1 kunyesinde son maddesi olarak HAZIR (yeniden yazilmadi). | [01.01.2027: kaynak alanından taşınan çalışma notu] Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461; WebFetch ile okundu)"
  },
- { "kimlik":"m-001924","toprak":false,  "odak_yer":["Cobá"],
-  "t": "0613-05-07",
-  "b": "Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)",
-  "tur": "hukumdar",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "coba"
-  ],
-  "ic_not_ham_d":"Cobá Stela 6, 9.9.0.0.0, 3 Ajaw 2 Sotz' Initial Series tarihiyle açılır; ikinci tarih 9.9.10.0.0 (2 Ajaw 13 Pohp, 21 Mart 623) ile birlikte Gronemeyer'in dizisinde Ruler A'ya bağlanır. Cobá Krallığı'nın künyesi bu yazıt tarihinden başlatılır.", "d": "Cobá Stela 6, 9.9.0.0.0, 3 Ajaw 2 Sotz' Initial Series tarihiyle açılır; ikinci tarih 9.9.10.0.0 (2 Ajaw 13 Pohp, 16 Mart 623) ile birlikte Gronemeyer'in dizisinde Ruler A'ya bağlanır. Cobá Krallığı'nın başlangıcı olarak bu yazıt tarihi alınmıştır.",
-  "kaynak": "Gronemeyer, S., 'A Preliminary Ruling Sequence of Coba, Quintana Roo', Wayeb Notes No. 14, 2004, https://www.wayeb.org/notes/wayeb_notes0014.pdf (pdftotext ile okundu, 14.11.2026) | «Stela 6 (Figure 1) opens in blocks A1-B7 with an Initial Series date 9.9.0.0.0, 3 Ajaw 2 Sotz' (May 12, 613).»",
-  "gun": "9.9.0.0.0, 3 Ajaw 2 Sotz' (May 12, 613)",
-  "kesinlik": "gun",
-  "yer": "Cobá",
-  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date); hükümdar adı okunmadı. Cobá'nın 613 öncesi siyasi durumu bu işte okunmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Gronemeyer'in 'May 12, 613' günü 584285 + Gregoryen takvimdir (9.9.0.0.0: GMT 584283 ile 7 Mayıs 613 Jülyen / 10 Mayıs Gregoryen; 584285 ile 9 Mayıs Jülyen / 12 Mayıs Gregoryen). Atlas 0613-05-12 Gregoryen 584285 gününü Jülyen kuralı yerine yazmış. Wayeb Notes hakemli dergi değildir (Wayeb derneği yayını). [k2: ikinci bağımsız kaynak okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyan: '12 Mayıs 613 Gregoryen, 584285; GMT 584283 Jülyen 7 Mayıs'; gün değişikliği kararı KASA/Emre'de (aynı durum m-002227, m-002330, m-002699, m-002774) | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0613-05-12 → yeni t 0613-05-07; Uzun Sayım 9.9.0.0.0 — Gronemeyer'in 'May 12, 613'ü 584285 GREGORYEN karşılığıdır (hesapla birebir; 584285 Jülyen 9 Mayıs); 584283 Jülyen 7 Mayıs 613. Takvim turu hesapla 3 Ajaw 3 Sotz' (kaynak '2 Sotz'' — Haab katsayısı 1 eksik yazım; Uzun Sayım dönem sonu, gün belirsizliği yaratmaz). d'deki ikinci tarih 9.9.10.0.0: kaynak '21 Mart 623' (584285 Gregoryen) → 584283 Jülyen 16 Mart 623 (d düzeltildi). Bağlı devletler.js coba künyesi f 0613-05-12 ve Cobá yerleşimi zinciri değişmedi (fark 5 gün, ±30 içinde; borç).",
-  "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
- },
  { "kimlik":"m-002227","toprak":false,  "odak_yer":["Cobá"],
   "t": "0653-01-26",
   "b": "Cobá Stela 1: Ruler B (9.11.0.5.9)",
@@ -14920,31 +14590,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Cobá",
   "ic_not": "GRONEMEYER'IN KENDI OKUMASI (Thompson'un 3 secenegi arasindan); okuma tartismali olabilir; olay niteligi belirsiz. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.16.7.2.8: kaynak '20 Mayıs 758' (584285 Gregoryen); GMT 584283 Jülyen 14 Mayıs 758. Gronemeyer'in kendi okuması (Thompson'ın 3 seçeneğinden); tartışmalı. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0758-05-20 → yeni t 0758-05-14; Uzun Sayım 9.16.7.2.8 9 Lamat 6 Xul (takvim turu hesapla tutarlı) — Gronemeyer'in 'May 20, 758'i 584285 Gregoryen karşılığıdır (hesapla birebir); 584283 Jülyen 14 Mayıs 758. Aynı güne düşen öteki madde (hicrî 141 alt sınırı, ayrı olay) mükerrer değildir.",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
- },
- { "kimlik":"m-002774","toprak":false, 
-  "odak_yer": [
-   "Cobá"
-  ],
-  "t": "0780-11-26",
-  "b": "Cobá Stela 20: Initial Series 9.17.10.0.0 (Ruler C; k'atun sonu)",
-  "tur": "hukumdar",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "coba"
-  ],
-  "ic_not_ham_d":"Cobá Stela 20, en iyi korunmuş Cobá anıtı, 9.17.10.0.0, 12 Ajaw 8 Pax Initial Series tarihiyle açılır; metin aşınmıştır, k'atun sonu kutlamalarını anlattığı sanılır; Ruler C'nin adı yazıtta okunur. Atlasın Cobá Krallığı künyesi bu yazıt tarihinde sona erer (künye ucu; krallığın yıkımı bu kaynakta anlatılmaz).", "d": "Cobá Stela 20, en iyi korunmuş Cobá anıtı, 9.17.10.0.0, 12 Ajaw 8 Pax Initial Series tarihiyle açılır; metin aşınmıştır, k'atun sonu kutlamalarını anlattığı sanılır; Ruler C'nin adı yazıtta okunur. Cobá Krallığı'nın sonu olarak bu yazıt tarihi alınmıştır (krallığın yıkımı bu kaynakta anlatılmaz).",
-  "kaynak": "Gronemeyer, S., 'A Preliminary Ruling Sequence of Coba, Quintana Roo', Wayeb Notes No. 14, 2004, https://www.wayeb.org/notes/wayeb_notes0014.pdf (pdftotext ile okundu, 14.11.2026) | «The Initial Series date in blocks A2-D1 can clearly be identified as 9.17.10.0.0, 12 Ajaw 8 Pax (December 2, 780).»",
-  "gun": "9.17.10.0.0, 12 Ajaw 8 Pax (December 2, 780)",
-  "kesinlik": "gun",
-  "yer": "Cobá",
-  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date: k'atun sonu); Kaynak 780'in Cobá krallığının sonu olduğunu söylemez; atlas künye ucu bu yazıt tarihine bağlanmıştır. Cobá'nın 780 sonrası siyasi durumu okunmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.17.10.0.0: kaynak '2 Aralık 780' (584285 Gregoryen); GMT 584283 Jülyen 26 Kasım 780. K'atun sonu; olay niteliği yazıt tarihidir. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0780-12-02 → yeni t 0780-11-26; Uzun Sayım 9.17.10.0.0 12 Ajaw 8 Pax (takvim turu hesapla tutarlı) — Gronemeyer'in 'December 2, 780'i 584285 Gregoryen karşılığıdır (hesapla birebir); 584283 Jülyen 26 Kasım 780. Bağlı devletler.js coba künyesi t 0780-12-02 ve Cobá yerleşimi zinciri değişmedi (fark 6 gün, ±30 içinde; borç).",
-  "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('December 2, 780') verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
  },
  { "kimlik":"m-003733","toprak":true,  "odak_yer":["Tula (Tollan)"], 
   "t": "0950-01-01",

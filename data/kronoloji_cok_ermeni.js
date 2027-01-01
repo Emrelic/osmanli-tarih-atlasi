@@ -106,13 +106,6 @@ window.KRONOLOJI_COK_ERMENI = [
   ic_not_d:"Bağımsızlığın günü TDV'de yok (sevr: 'Mayıs 1918'de Erivan'da kurulan Ermenistan Cumhuriyeti' [TDV: sevr-antlasmasi]); künyede de kaynak 'bulunamadı'. Osmanlı tanıması Batum Antlaşması'dır (data/kronoloji_cok_1dunya_B.js 1918-06-04) — tekrar yazılmadı.",
   kaynak:"TDV sevr-antlasmasi ('Mayıs 1918'de Erivan'da kurulan Ermenistan Cumhuriyeti') + TDV revan ('1918 Haziranında başşehri Revan olan Ermenistan'ı tanıdı')" },
 
-{ kimlik:"m-017447","toprak":true,  sonra:["m-017446"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «12 Nisan 1919'da Kars'ı işgal eden İngilizler»", t:"1919-04-12", devlet:"ermenistan-demokratik-cumhuriyeti", devletler:["ermenistan-demokratik-cumhuriyeti","ingiltere"],
-  b:"İngilizler Kars'ın denetimini Ermenistan'a bıraktı", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
-  etiket:["siyaset","toprak-kazanc","konu-siyasi"],
-  yer_id:"Kars", gun:"Nisan 1919 (TDV kazim-karabekir) — devir günü kaynakta YOK; gün komşudan: Kars'ın İngiliz işgali · TDV kars (12 Nisan 1919). Değer EN ERKEN sınırdır",
-  d:"12 Nisan 1919'da Kars'ı işgal eden İngilizler, Mondros'tan sonra kurulan yerli Cenûb-ı Garbî Kafkas hükümetini dağıttı ve şehrin denetimini Ermenistan'a bıraktı. Kars, Kâzım Karabekir Paşa'nın 30 Ekim 1920'de şehre girişine kadar Ermenistan idaresinde kaldı.",
-  ic_not_d:"İngiliz işgali data/olaylar_p0049.js 1919-04-12 maddesinde; bu madde yalnız Ermeni idaresine devri anlatır. Harita Kars'ı 1918-05-25→1920-04-23 Osmanlı, ardından tbmm-turkiye boyuyor; 1919-1920 Ermeni idaresi YOK — öneri dosyasında.",
-  kaynak:"TDV kars ('12 Nisan 1919'da Kars İngiliz işgaline uğradı … İngilizler Kars'ın denetimini Ermeniler'e bıraktılar … Kâzım Karabekir Paşa 30 Ekim 1920'de Kars'a girdi') + TDV kazim-karabekir ('İngilizler tarafından Ermenistan'a ve Gürcistan'a verilen (Nisan 1919) elviye-i selâse')" },
 
 { kimlik:"m-017528","toprak":true,  t:"1920-01-19", devlet:"ermenistan-demokratik-cumhuriyeti", devletler:["ermenistan-demokratik-cumhuriyeti","ingiltere","fransa-cumhuriyet","italya"],
   b:"İngiltere, Fransa ve İtalya Ermenistan Cumhuriyeti'ni resmen tanıdı", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",

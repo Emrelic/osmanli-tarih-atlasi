@@ -20,12 +20,6 @@ window.KRONOLOJI_IRAN_A1 = [
   kaynak:"ABC 3 (Fall of Nineveh Chronicle), 12. yıl, Âbu ayı — Livius.org çevirisi: \"In the month Âbu the Medes ... captured Tarbisu ... They went along the Tigris and encamped against Aššur. They did battle against the city and destroyed it.\" (https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/ — açılıp okundu)",
   ic_not:"Yalnız yıl teyitli; gün teyitsiz. Kronikte yalnız ay (Âbu ≈ Temmuz–Ağustos) var, gün yok; Nabopolassar'ın 12. yılı = MÖ 614/613, Livius makalesi 614 diyor ⇒ -0613-01-01. Mevcut -0613 ittifak maddesine ek olay (ittifak ≠ düşüş)." },
 
-{ taraflar: ["medya", "yeni-babil", "yeni-asur"], kimlik:"m-038139","toprak":true,  t:"-0611-01-01", b:"Ninova düştü: Asur'un başkenti Med–Babil ordularınca yıkıldı", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["savas","konu-askeri","medya","asur","son"],
-  yer_id:"Ninova",
-  d:"Med ve Babil orduları üç aylık kuşatmanın ardından (Simanu'da kuşatma başladı, Âbu'da şehir alındı) Ninova'yı yağmalayıp harabeye çevirdi. Asur kralı Sin-şar-işkun bu sırada öldü; Asur imparatorluğu fiilen çöktü ve Medya, Mezopotamya'nın kuzeyi ile İran platosu arasındaki büyük güce dönüştü.",
-  kaynak:"ABC 3 (Fall of Nineveh Chronicle), 14. yıl — Livius.org: \"In the month Simanu, the Nth day, they encamped against Nineveh\" ... Âbu: \"They carried off the vast booty of the city and the temple and turned the city into a ruin heap ... At that time Sin-šar-iškun, king of Assyria, died.\" Livius makalesi düşüşü \"July 612\" verir. (aynı URL, açılıp okundu)",
-  ic_not:"Yalnız yıl teyitli; gün teyitsiz. Kronikte günler kırık (\"the Nth day\"); ay Âbu ≈ Temmuz–Ağustos 612 ⇒ -0611-01-01. Sin-şar-işkun'un intiharı kronikte YOK (Livius: \"said to have committed suicide\"); metne yazılmadı." },
 
 { taraflar: ["medya"], kimlik:"m-038140","toprak":false,  t:"-0611-09-14", b:"Kyaksares ve Med ordusu Ninova'dan sonra memleketine döndü", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri","medya"],
@@ -100,12 +94,6 @@ window.KRONOLOJI_IRAN_A1 = [
   kaynak:"Livius.org, \"Gaugamela (331 BCE)\": \"On 20 September, immediately after sunset, Darius' soldiers watched the moon turn blood red and then go dark.\" (https://www.livius.org/articles/battle/gaugamela-331-bce/ — okundu).",
   ic_not:"MÖ 331 = astronomik -0330. Yeni gün-hassasiyetli madde; savaş günü (1 Ekim) mevcut -0330-10-01 maddesindedir. Livius'ta Astronomik Günlük savaşın sonucunu \"The troops abandoned their king\" diye verir, Arrianos ise Dareios'un \"ilk kaçan\" olduğunu söyler — çelişki beyan: bu maddeye yazılmadı." },
 
-{ taraflar: ["ahamenis", "iskender-imparatorlugu"], kimlik:"m-038152","toprak":false,  t:"-0329-01-01", b:"III. Dareios Khoara'da öldürüldü; Bessos kral ilan edildi", tur:"hukumdar", onem:5, dunya:4, kapsam:"dis",
-  etiket:["hukumdar","son","konu-kisiler","ahamenis"],
-  yer_id:"Dâmgan",
-  d:"Ekbatana'dan çekilen Dareios, kaçış sırasında Bessos'un darbesiyle Khoara'da öldü; Bessos kendini kral ilan etti. Bu ölümle Ahameniş hanedanının son hükümdarı da sona erdi ve imparatorluğun hukuki varlığı kalmadı.",
-  kaynak:"Livius.org, \"Darius III Codomannus\" zaman çizelgesi: \"330, June: Darius leaves Ecbatana\"; \"330, July: death of Darius III at Choara; Bessus king\" (https://www.livius.org/articles/person/darius-iii-codomannus/ — okundu).",
-  ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (-0329-07-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t -0329-01-01 yapıldı (ay: 07 teyitli, gün yok). Ay hassasiyeti (Temmuz 330); gün teyitsiz. Künye ic_not'unda (ahamenis) Livius başka bir yerde \"c.17 July\" verdiği not edilmiş; bu sayfada gün yoktur, 17 Temmuz'a ÇEKİLMEDİ. -0329-07-01 ay başı yer tutucudur (MÖ 330 = -0329). Künye ucu -0329-01-01 ile 6 aylık fark bilinen borçtur (künye notuna bkz.). KAMERA ODAĞI (KASA 09.12): atlasta 'Khoara' noktası yok; odak en yakın kayıtlı yer 'Dâmgan'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 ];
 // IRANICA DOĞRULAMA TURU (9 Aralık 2026): HTTP 403 — okunamadı, madde değişmedi:

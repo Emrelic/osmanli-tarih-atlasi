@@ -119,11 +119,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"Şebinkarahisar hâkimi Pîr Hüseyin Bey, Erzincan ve Bayburt'u ele geçirdi. Akkoyunlu, bu fetihlerle Diyarbekir bölgesindeki çekirdeğinden kuzeye, Karadeniz'e açılan yollara doğru genişledi.",
   kaynak:"akkoyunlular" },
 
-{ kimlik:"m-008737","ic_not_b":"01.01.2027: «Eretna'ya geçti» başlığı haritayla çelişiyordu (1378'den Mutahharten). Dayanak: TDV «akkoyunlular» ve «erzincan» alıntıları (Erzincan kaydında; TDV bu oturumda kapalı, yeniden açılmadı).","toprak":true,  t:"1378-01-01", b:"Pîr Hüseyin Bey öldü, Erzincan ve Bayburt Eretna emîri Mutahharten'e geçti", gun:"1378", ic_not_gun:"1378 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["olum","toprak-kayip","konu-askeri","konu-kisiler"],
-  yer_id:"Erzincan",
-  d:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt, Eretna emîrlerinden Mutahharten'in eline geçti. On altı yılda kazanılan kuzey toprakları tek bir ölümle kaybedildi.",
-  kaynak:"akkoyunlular" },
 
 { kimlik:"m-008748","toprak":true,  t:"1379-01-01", b:"Ahmed Bey, Eretna kuvvetlerini Erzincan'da yendi", gun:"1379", ic_not_gun:"1379 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","savas","konu-askeri"],
@@ -305,11 +300,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"15 Receb 873 (29 Ocak 1469) günü Uzun Hasan, Çağatay hükümdarı Ebû Said Mirza Han'ı yenerek idam ettirdi. Timurlu hanedanının başındaki hükümdarın bir Türkmen hükümdarı eliyle idam edilmesi, İran'da Timurlu çağının kapandığı ve Akkoyunlu çağının açıldığı andır.",
   kaynak:"uzun-hasan" },
 
-{ kimlik:"m-009929","toprak":true,  t:"1469-04-01", b:"Hasan Ali öldürüldü — Karakoyunlu hanedanı sona erdi", ic_not_ham3_gun:"Şevval 873 / Nisan-Mayıs 1469 — ay hassasiyeti · ay TDV'de var, gün yok (`uzun-hasan`, `karakoyunlular`, `akkoyunlular`)", gun:"Şevval 873 / Nisan-Mayıs 1469 (günü bilinmiyor)", tur:"savas",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","olum","karakoyunlu","donum-noktasi","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"Hemedan",
-  d:"Şevval 873 (Nisan-Mayıs 1469) ayında Uzun Hasan'ın oğlu Uğurlu Mehmed, Hemedan yakınlarında Hasan Ali'yi öldürdü. Karakoyunlu Devleti tarih sahnesinden çekildi ve bütün toprakları Akkoyunlu'ya geçti.",
-  kaynak:"uzun-hasan · karakoyunlular" },
 
 { kimlik:"m-009925","toprak":true,  t:"1469-01-01", b:"Kirman ele geçirildi", gun:"H. 874 / 1469", ic_not_gun:"H. 874 / 1469 — yıl hassasiyeti · eski t 1469-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular`) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"fetih",
   onem:4, dunya:1, kapsam:"dis", etiket:["askeri","toprak","fetih","konu-askeri"],
@@ -348,11 +338,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"28 Rebîülevvel 878 (23 Ağustos 1473) günü Otlukbeli zaferinden on iki gün sonra Fâtih Sultan Mehmed Bayburt'u, ardından Şarkîkarahisar kalesini ele geçirdi. Osmanlı ordusu Akkoyunlu'yu takip etmedi ve savaş alanında iki üç gün kaldıktan sonra geri çekildi — yani Otlukbeli bir işgal değil, bir caydırma harekâtıydı ve Akkoyunlu'nun batıya bakışını kalıcı olarak kırdı.", ic_not_d:"⚠️ Bayburt'un atlas kaydı yoktur; `yer_id` kaydı bulunan Şarkîkarahisar'a verildi.",
   kaynak:"otlukbeli-savasi" },
 
-{ kimlik:"m-009984","toprak":true,  t:"1473-01-01", b:"Bitlis uzun bir kuşatmadan sonra alındı", gun:"1473", ic_not_gun:"1473 — yıl hassasiyeti · TDV `uzun-hasan`, `akkoyunlular`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","kusatma","toprak","konu-askeri"],
-  yer_id:"Bitlis",
-  d:"1473'te Biçenoğlu Süleyman Bey uzun süren bir kuşatmanın ardından Bitlis'i ele geçirdi. Otlukbeli yenilgisiyle aynı yıla düşen bu kazanç, Akkoyunlu'nun batıda çökerken doğuda hâlâ genişleyebildiğini gösterir.",
-  kaynak:"uzun-hasan" },
 
 { kimlik:"m-009994","toprak":true,  t:"1474-01-01", b:"Uğurlu Mehmed'in isyanı — Şiraz alındı, Tebriz Çekirli'nin eline geçti", gun:"H. 878 / 1474", ic_not_gun:"H. 878 / 1474 — yıl hassasiyeti · TDV `uzun-hasan`, `akkoyunlular`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"isyan",
   onem:5, dunya:1, kapsam:"ic", etiket:["isyan","ic-savas","hanedan","konu-askeri","konu-isyan","konu-hanedan"],

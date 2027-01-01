@@ -6,7 +6,7 @@
 window.EKOKUMA_ONEM_IRAN_1214 = [
 { id:"onem-iran-a-erdesir-soy-efsanesi-224-226", tur:"tartisma", yayin_adayi:true,
   baslik:"Erdeşîr'in soy kütüğü: Kârnâmag'ın kuruluş efsanesi ve 224–226 ayrımı",
-  olay:["0226-01-01|Erdeşîr Medâin'de şâhânşâh olarak taç giydi"],
+  olay:["0226-01-01|Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı"],
   kisa:"Kârnâmag, Erdeşîr'i Sâsân soyundan ve Kral Dârâ'nın ailesinden gösterir; iki modern makale bu soyu meşruiyet kurgusu sayar. Zafer 224'e, Medâin'deki taç 226'ya yazılır.",
   metin:"Kârnâmag-ı Ardaşîr-ı Pâpakân, geç Sâsânî dönemi Pehlevî metnidir: Erdeşîr, \"Pâpak'ın oğlu, Sâsân soyundan, Kral Dârâ'nın ailesinden\" diye tanıtılır. Macuch'a göre bu anlatıda Sâsân göçebeler arasında mütevazı bir çobandır; Pâpak kızını ona verir, doğan Erdeşîr'i hukukî evlat edinme terimiyle benimser. Başka anlatılarda Sâsân asker (Agathias), Pâpak ayakkabıcıdır; Taberî'de Sâsân Pars'ta küçük bir beydir. Macuch, Dârâ bağının meşruiyet için kurgulandığını söyler. Daryaee de her olası ilahî, kraliyet ve soylu bağın birden kullanılmasını, Erdeşîr'in bunların hiçbirinin varisi olmadığına işaret sayar; Dênkart IV ve Tansar Mektubu da meşruiyetini sorgular.\n\nTarihte ayrım şudur: Daryaee'nin tablosunda Ardavan 224'te yenilir, Erdeşîr 226'da Ktesifon'da taç giyer; Toğay zaferi 28 Nisan 224, Tisfûn'a gidişi 226 yazar. Kuruluş 224 mü 226 mı, \"kuruluş\"un neye denildiğine bağlıdır.",
   kesinlik:"tartismali",

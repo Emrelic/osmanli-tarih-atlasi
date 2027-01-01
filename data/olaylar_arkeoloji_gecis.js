@@ -154,20 +154,7 @@ window.OLAYLAR_ARKEOLOJI_GECIS = [
    "Ban Chiang"
   ]
  },
- { kimlik:"m-001311", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0349-01-01",
-  "k": "diger",
-  "b": "Meroe: sahip dönemi sona erer — Kus (Napata–Meroe) Krallığı",
-  "gun": "MS 349 (dönem ucu)",
-  "yer": "Kush krallığı — Meroe dönemi / Meroe",
-  "d": "Meroe: Kus (Napata–Meroe) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Treccani, Enciclopedia Italiana, 'Meroe' — «La fine del regno meroitico va posta probabilmente nella seconda metà del sec. III d. C.»", "ic_not_d":"DUNYA-1102 hücre 14 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye kush-krallik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak) dayanak olamaz, değiştirildi. Atlas künye aşımı 349 (Aksum fethi ~350 geleneği). Treccani (1935) bitişi MS 3. yy ikinci yarısı verir: çelişki, iki ucu da beyan edilmeli, karar verilmedi. Treccani: Aksumlı bir kral tarafından yıkıldı, adı bilinmiyor. Hakemli güncel kaynak (Ezana yazıtı RIE 189) açılmadı: okunmadı. Madde künye-türevi; yalnız künye kararına bağlı.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Meroe"
-  ]
- },
+ { kimlik:"m-001311", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"dis", bolge:1, t:"0349-01-01", k:"diger", b:"Meroe: Kus (Napata–Meroe) Krallığı sona erdi", gun:"MS 349 (dönemin kabul edilen sonu)", yer:"Kush krallığı — Meroe dönemi / Meroe", d:"Meroitik evresini yaşayan Kus (Napata–Meroe) Krallığı'nın Meroe'deki dönemi bu tarihle kapanır.", kaynak:"Treccani, Enciclopedia Italiana, 'Meroe' — «La fine del regno meroitico va posta probabilmente nella seconda metà del sec. III d. C.»", ic_not_d:"DUNYA-1102 hücre 14 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye kush-krallik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak) dayanak olamaz, değiştirildi. Atlas künye aşımı 349 (Aksum fethi ~350 geleneği). Treccani (1935) bitişi MS 3. yy ikinci yarısı verir: çelişki, iki ucu da beyan edilmeli, karar verilmedi. Treccani: Aksumlı bir kral tarafından yıkıldı, adı bilinmiyor. Hakemli güncel kaynak (Ezana yazıtı RIE 189) açılmadı: okunmadı. Madde künye-türevi; yalnız künye kararına bağlı.", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Meroe"], taraflar:["osmanli", "kush-krallik"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Meroe: Kus (Napata–Meroe) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.» ‖ önceki başlık: «Meroe: sahip dönemi sona erer — Kus (Napata–Meroe) Krallığı» ‖ «Meroe Krallığı (Meroitik evre): sona erer» (m-020101, devletler.js, 0349-01-01) kaynak sayılmayan atıf: Encyclopaedia Britannica 'Nubia' — https://www.britannica.com/place/Nubia (okundu, Wayback): 'Napata, about 592. The Kushite capital was then transferred to Meroe'; 'Meroe itself was destroyed between 320 and 350 by an expedition ... Aksum' notu: #580: b'den tasinan kaynak/calisma notu: (Meroe itself was destroyed between 320 and 350 by an expedition that was dispatched by Aeizanes, king of Aksum (Britannica))" },
  { kimlik:"m-001735", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0550-01-01",
   "k": "diger",
@@ -182,18 +169,5 @@ window.OLAYLAR_ARKEOLOJI_GECIS = [
    "Teotihuacan"
   ], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Atlasın 'sahip dönemi 0550 sona erer' kaydı yalnız gerileme başlangıcıdır; yakılma/devlet çöküşü Cowgill'e göre 600/650 CE. Aynı kaynak iki hassasiyeti ayırır. Bağımsız ikinci kaynak: Beramendi-Orosco vd. 2009 (550), okunmadı. Konvansiyon: radyokarbon/arkeomanyetik, kalibreli yıl. [k2: Cowgill 2015 böl. 9 (okundu): \"By 550 CE or perhaps a little earlier\" nüfus gerileme; yakılma \"around 600/650 CE\"; Beramendi-Orosco vd. 2009 yakılma ~550 (arkeomanyetik); Cowgill: yakılma Metepec fazı sonuna yakın] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: 'gerileme ≤550, yakılma ~600/650 (Cowgill 2015; Beramendi-Orosco 2009: 550)'; t=0550 'dönem sonu' ise 0600-0650 aralığı gözden geçirilmeli (karar Emre/KASA)"
  },
- { kimlik:"m-002399", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0700-01-01",
-  "k": "diger",
-  "b": "Monte Albán: sahip dönemi sona erer — Zapotek Devleti (Monte Alban)",
-  "gun": "MS 700 (dönem ucu)",
-  "yer": "Monte Albán",
-  "d": "Monte Albán: Zapotek Devleti (Monte Alban) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Kowalewski ve ark. 2025, LAA 36(2) https://www.cambridge.org/core/journals/latin-american-antiquity/article/radiocarbon-database-offers-new-perspectives-on-ancient-oaxaca/AA89CF7C77F733C0CB0846BF46E58BD0 — «Monte Albán IIIB-IV/Xoo Phase, broadly AD 500–1000»", "ic_not_d":"DUNYA-1102 hücre 19-21 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye zapotek-monte-alban — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js) dayanak olamaz, değiştirildi. t 700 faz ucu: MA IIIB-IV evresi 'broadly AD 500-1000'; devlet çözülmesi düzensiz, uzak merkezlerde ~AD 700. Winter/Joyce: ~AD 800 (arama özeti, sayfa açılmadı). İki görüş yazıldı, karar verilmedi.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Monte Albán"
-  ]
- }
+ { kimlik:"m-002399", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0700-01-01", k:"diger", b:"Monte Albán terk edildi: Zapotek Devleti (Monte Alban) dönemi sona erdi", gun:"MS 700 (dönem ucu)", yer:"Monte Albán", d:"MS 700'e gelindiğinde Monte Albán büyük ölçüde terk edilmiş ve harabeye dönmüştü; Zapotekler şehir devletlerine çekildi. Zapotek Devleti (Monte Alban) dönemi bu tarihle kapanır.", kaynak:"Kowalewski ve ark. 2025, LAA 36(2) https://www.cambridge.org/core/journals/latin-american-antiquity/article/radiocarbon-database-offers-new-perspectives-on-ancient-oaxaca/AA89CF7C77F733C0CB0846BF46E58BD0 — «Monte Albán IIIB-IV/Xoo Phase, broadly AD 500–1000» · https://www.ebsco.com/research-starters/anthropology/zapotecs-build-monte-alban/", ic_not_d:"DUNYA-1102 hücre 19-21 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye zapotek-monte-alban — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js) dayanak olamaz, değiştirildi. t 700 faz ucu: MA IIIB-IV evresi 'broadly AD 500-1000'; devlet çözülmesi düzensiz, uzak merkezlerde ~AD 700. Winter/Joyce: ~AD 800 (arama özeti, sayfa açılmadı). İki görüş yazıldı, karar verilmedi.", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Monte Albán"], taraflar:["osmanli", "zapotek-monte-alban"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Monte Albán: Zapotek Devleti (Monte Alban) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.» ‖ önceki başlık: «Monte Albán: sahip dönemi sona erer — Zapotek Devleti (Monte Alban)» ‖ «MS 700'e gelindiğinde Monte Albán büyük ölçüde terk edilmiş ve harabeye dönmüştü; Zapotekler şehir devletlerine çekildi.» (m-020678, devletler.js, 0700-01-01) notu: #580: b'den tasinan kaynak/calisma notu: (yıl yaklaşık)" }
 ];

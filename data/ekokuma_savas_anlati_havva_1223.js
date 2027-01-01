@@ -965,7 +965,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-dakya-105-seyir", tur:"savas-hikayesi",
   baslik:"Dakya (MS 101-106): Tapae, 102 barışı ve Decebalus'un 106'daki sonu",
-  olay:["0106-01-01|Trajan Sarmizegetusa'yı ikinci kez aldı; Decebalus intihar etti, Dak Krallığı sona erdi"],
+  olay:["0106-01-01|Trajanus Dakya'yı fethetti: Sarmizegetusa düştü, Decebalus öldü, Dacia eyaleti kuruldu"],
   kisa:"Cassius Dio'nun özetine göre Trajan 101-102'de Tapae'de savaştı, barış yaptı; 105'te Tuna üstünden köprüyle geçip Decebalus'u yendi ve Dacia'yı eyalet yaptı.",
   metin:"Dio (Xiphilinus özeti): Trajan Dakya seferinde Tapae'ye yaklaştığında karşısına büyük bir mantar getirildi; üstünde Latin harflerle, Buri ve öteki müttefiklerin Trajan'a dönmesini ve barışı korumasını tavsiye ettiği yazılıydı. Yine de savaştı, kendi safında çok yaralı gördü, düşmandan çok öldürdü; sargı bezi bitince kendi giysisini şeritlere böldüğü söylenir. Decebalus tekrar elçi yolladı; Trajan tahkim edilmiş dağları aldı, orada silahları, ele geçirilmiş makineleri ve Fuscus zamanında kaybedilen sancağı buldu; Lusius bir başka yönde çok sayıda düşman öldürdü. Barıştan sonra Trajan Sarmizegetusa kampından garnizonlar bırakıp İtalya'ya döndü, 'Dacicus' unvanını aldı. İkinci savaşta (a.d. 105) Tuna'yı köprüyle geçti, savaşı 'acele etmeden' yürüttü; başkent ve bütün topraklar işgal edilince Decebalus intihar etti, başı Roma'ya gönderildi, Dacia Roma'ya tabi oldu.",
   kesinlik:"yaklaşık",
@@ -975,7 +975,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-dakya-105-rakam", tur:"savas-hikayesi",
   baslik:"Dakya: Dio'nun özetinde ordu sayısı yok; hazine ve unvan",
-  olay:["0106-01-01|Trajan Sarmizegetusa'yı ikinci kez aldı; Decebalus intihar etti, Dak Krallığı sona erdi"],
+  olay:["0106-01-01|Trajanus Dakya'yı fethetti: Sarmizegetusa düştü, Decebalus öldü, Dacia eyaleti kuruldu"],
   kisa:"Dio'nun özetinde ordu büyüklüğü ve kayıp sayısı yok; Decebalus'un hazinesi Sargetia nehrinin yatağına gömülmüştü.",
   metin:"Dio'nun Epitome 68 metninde Dakya savaşlarının asker sayıları, ölü ve esir sayıları okunan kesitlerde verilmez (kaynakta yok). Okunan nitelikler: Trajan 'Dacicus' unvanını aldı; Roma tiyatrosunda gladyatör gösterisi düzenledi; Decebalus'un hazinesi nehir yatağına saklanmıştı. Decebalus, esirlerin yardımıyla Sargetia nehrinin akışını saptırmış, yatağı kazdırmış, çukura büyük miktarda gümüş, altın ve nem alabilecek değerli eşya atmış, üstüne taş ve toprak yığıp nehri geri döndürmüştü; metnin okunan bölümü hazinenin nasıl bulunduğunu vermez. Trajan'ın Dakya'da kurduğu şehir sayısı da verilmez; kronolojideki 'Dak Krallığı sona erdi' maddesi Britannica'dan alınan yıldır, Dio'dan değil.",
   kesinlik:"belirsiz",

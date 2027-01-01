@@ -231,11 +231,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Żółkiewski'nin kuvvetleri kat kat büyük bir Rus-İsveç ordusunu bozguna uğrattı ve Polonya garnizonu Moskova Kremlin'ine girdi. Rus tarihyazımının \"Karışıklıklar Devri\" dediği dönemin bu evresi, Polonya anlatısında doğuda erişilen en uç noktadır.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Klušino mūšis» https://www.vle.lt/straipsnis/klusino-musis/ — «Vyko 1610 07 04 prie Klušino» ; el-kitabi", yer_kon:[55.658,34.93] },
 
-{ kimlik:"m-012174","odak_yer":["Smolensk","Çernigov","Novgorod-Seversk"],"toprak":true,  t:"1618-12-11", b:"Deulino Mütarekesi — Smolensk ve Çernigov kazanıldı", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Moskova ile yapılan on dört buçuk yıllık mütareke Rzeczpospolita'ya doğuda en geniş sınırlarını verdi. Cumhuriyet bu tarihte yaklaşık bir milyon kilometrekareyle Avrupa'nın en büyük devletlerinden biriydi.",
-  kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Deulino paliaubos» https://www.vle.lt/straipsnis/deulino-paliaubos/ — «pasirašyta 1618 12 11 Deulino kaime» ; el-kitabi", yer_kon:[56.35,38.08], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-26) BULUNDU, tek kaynak, çift teyit YOK: 1 (11) Aralık 1618; \"1 (11) декабря 1618\"; Başkanlık Kütüphanesi (Rusya), https://www.prlib.ru/history/619800" },
 
 { kimlik:"m-012192","toprak":false,  t:"1620-10-07", b:"Cecora (Ţuţora) bozgunu — Hatman Żółkiewski öldürüldü", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri","konu-kisiler"],

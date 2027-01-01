@@ -341,7 +341,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-aleksios1-komnenos",
   "baslik": "I. Aleksios Komnenos kimdir?",
   "olay": [
-   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+   "1118-08-16|I. Aleksios öldü; oğlu II. Ioannes Komnenos taç giydi"
   ],
   "kisa": "Aleksios Komnenos, 1081'de Botaneiates'i devirip Komnenos hanedanını kuran ve Haçlılarla aynı dönemde imparatorluğu toparlayan hükümdardır.",
   "metin": "Aleksios 1057'de İstanbul'da doğdu; İsaakios Komnenos'un yeğeniydi. Irene Doukaina ile evlenip 1081'de III. Nikephoros Botaneiates'i tahttan indirdi ve İstanbul'u ele geçirdi. Venediklilerin ve IV. Heinrich'in desteğiyle Arnavutluk'a çıkan Robert Guiscard ile savaştı (1081-1085), ardından Türkler, Peçenekler, Kıpçaklar ve Sırplarla uğraştı. Haçlıları ağırladı; onlardan bağlılık yemini ve geri alacakları toprakları iade sözü istedi, 1096 İznik kuşatmasında yer aldı. Antakya'nın Bohemond'un eline geçmesi Latin-Yunan çatışmasını büyüttü. 1118'de öldü; yerine oğlu Ioannes geçti.",
@@ -355,7 +355,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-aleksios1-komnenos",
   "baslik": "I. Aleksios Komnenos nasıl hatırlandı?",
   "olay": [
-   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+   "1118-08-16|I. Aleksios öldü; oğlu II. Ioannes Komnenos taç giydi"
   ],
   "kisa": "Treccani onu olağan dışı değerde bir adam sayar; Haçlılarla kurulan ilişkinin ilerideki yıkımın tohumu olduğunu da belirtir.",
   "metin": "Treccani'nin Bizans uygarlığı maddesi, Aleksios ile iktidara olağan dışı değer ve yetenekte bir adamın geldiğini yazar. Dizionario di Storia onu hanedanın gerçek kurucusu sayar ve mutlakiyetçi yönetimiyle ekonomik-askerî yeniden örgütlenmesinin imparatorluğu güçlendirdiğini söyler. Aynı madde karanlık bir noktayı da kaydeder: Haçlılarla ortaya çıkan Latin-Yunan karşıtlığı ileride imparatorluğun yıkımının nedeni olacaktı. Kızı Anna Komnene'nin Aleksiad'ı dönemin başlıca kaynaklarındandır, ama aile yakınlığı göz önünde okunmalıdır.",
@@ -495,7 +495,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-vespasianus",
   "baslik": "Vespasianus kimdir?",
   "olay": [
-   "0069-07-01|Vespasianus İskenderiye ve Yahudiye'de ordular tarafından imparator ilan edildi"
+   "0069-07-01|Vespasianus İskenderiye'de imparator ilan edildi: Mısır'ın tahıl kaynağı iç savaşın kaderini belirledi"
   ],
   "kisa": "Vespasianus, 69 iç savaşından imparator olarak çıkan ve Flavius hanedanını kuran komutandır.",
   "metin": "17 Kasım 9'da Sabina'da Reate yakınında mütevazı bir ailede doğdu. Claudius döneminde Britannia'da başarılar kazandı, Africa'da valilik yaptı. Nero onu Yahudi isyanını bastırmakla görevlendirdi. 1 Temmuz 69'da Mısır'da orduları ona bağlılık yemini etti; Senato 22 Aralık'ta tanıdı. Hazineyi düzene soktu, Tito ve Domitianus'u vâris yaptı, censorluk üstlendi. Sınırları tahkim etti, Barış Tapınağı'nı ve Flavius amfitiyatrosunu (Colosseum) yaptırmaya girişti. 24 Haziran 79'da Cutilia'da öldü; son ana kadar devlet işleriyle uğraştı.",
@@ -509,7 +509,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-vespasianus",
   "baslik": "Vespasianus nasıl hatırlandı?",
   "olay": [
-   "0069-07-01|Vespasianus İskenderiye ve Yahudiye'de ordular tarafından imparator ilan edildi"
+   "0069-07-01|Vespasianus İskenderiye'de imparator ilan edildi: Mısır'ın tahıl kaynağı iç savaşın kaderini belirledi"
   ],
   "kisa": "Mali önlemleri yüzünden cimrilikle anıldı; modern madde ise onu barış ve düzeni geri getiren imparator sayar.",
   "metin": "Bersanetti'ye göre Vespasianus'un mali önlemleri ona eleştiri, taşlama ve açgözlülük-cimrilik ünü getirdi; yazar ise sonuçların amaca ulaştığını, kendisi için tutumlu olan imparatorun devlet çıkarı söz konusu olunca cömert davrandığını savunur. Aynı madde onu Roma'nın barışı, düzeni ve güveni borçlu olduğu büyük imparator diye över; Helvidius Priscus gibi karşıtlarını ve Kinik filozofları geçmişe saplanmış sayar. Son anda \"bir imparator ayakta ölmeli\" diyerek doğrulmaya çalıştığı aktarılır.",
@@ -1069,7 +1069,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-ioannes2-komnenos",
   "baslik": "II. Ioannes Komnenos kimdir?",
   "olay": [
-   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+   "1118-08-16|I. Aleksios öldü; oğlu II. Ioannes Komnenos taç giydi"
   ],
   "kisa": "II. Ioannes, babası Aleksios'un yeniden fetih siyasetini Anadolu, Balkanlar ve Kilikya'da sürdüren Komnenos imparatorudur.",
   "metin": "1088'de doğdu; 1092'den beri ortak imparatordu, 15 Ağustos 1118'de babasının yerine geçti ve büyük kız kardeşi Anna'nın taht iddiasını kırdı. Peçenek, Sırp ve Macar sorunlarıyla uğraştı; 1122'de başlayan Venedik savaşı Venediklilerin üstünlüğüyle bitti. Anadolu'da Kastamonu'yu geri aldı. 1136'da Kilikya'ya girip Adana, Tarsus ve Anazarbos'u aldı; 1137'de Antakya prensi Raimond'u üstünlüğünü tanımaya zorladı. Halep yönündeki sefer Şeyzer önünde sonuçsuz kaldı. Antakya'yı almayı tasarlarken 8 Nisan 1143'te ordugâhta öldü.",
@@ -1083,7 +1083,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-ioannes2-komnenos",
   "baslik": "II. Ioannes Komnenos nasıl hatırlandı?",
   "olay": [
-   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+   "1118-08-16|I. Aleksios öldü; oğlu II. Ioannes Komnenos taç giydi"
   ],
   "kisa": "Cognasso'ya göre Bizans geleneği onu erdemleri yüzünden \"Kaloioannes\" diye yüceltti.",
   "metin": "Francesco Cognasso, Bizans geleneğinin Ioannes'i yücelttiğini ve ona \"Kaloioannes\", yani iyi Ioannes adını verdiğini yazar; bunun sebebi beden güzelliğinden çok erdemleri ve güzel ahlaki nitelikleridir. Aynı maddede Cognasso, imparatorun Anadolu'daki Müslümanların gücünün tükendiğine inandığını ve yanıldığını da belirtir.",

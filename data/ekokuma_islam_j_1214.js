@@ -18,7 +18,7 @@ window.EKOKUMA_ISLAM_J = [
 
 { id:"islam-j-kufe-28-kasim-749-biat-zab-16-ocak-750", tur:"sebep-sonuc", yayin_adayi:true,
   baslik:"Abbâsî hilâfeti nasıl kuruldu: Ebü'l-Abbas'a Kûfe Camii'nde biat",
-  olay:["0749-11-28|Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu","0750-01-16|Büyük Zap Savaşı başladı: II. Mervân Abbâsî ordusuna yenildi"],
+  olay:["0749-11-28|Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu","0750-01-16|Zâb Savaşı başladı; Abdullah b. Ali, II. Mervân'ı yenerek Emevî ordusunu dağıttı."],
   kisa:"TDV'ye göre Ebü'l-Abbas 12 Rebîülâhir 132'de (28 Kasım 749) Kûfe Camii'nde ilk Abbâsî halifesi olarak biat aldı. Büyük Zâb'da savaş 16 Ocak 750'de başlayıp on gün sürdü.",
   metin:"TDV 'Ebü'l-Abbas es-Seffâh' maddesine göre ağabeyi İmam İbrâhim, Emevî Halifesi II. Mervân tarafından tutuklanıp Harran'a götürülürken ona biat edilmesini istemişti. Ebü'l-Abbas, ihtilâl ordusunun Kûfe'ye girmesinden bir ay sonra Safer 132'de (Ekim 749) Kûfe'ye geldi, ama pek sıcak karşılanmadı. Horasan ordusunun ileri gelenlerinin müdahalesiyle 12 Rebîülâhir 132 (28 Kasım 749) Cuma günü Kûfe Camii'nde ilk Abbâsî halifesi olarak biat aldı. Amcası Abdullah b. Ali komutasındaki ordu II. Mervân'la Büyük Zâb kıyısında 2 Cemâziyelâhir 132'de (16 Ocak 750) karşılaştı; on gün süren savaşta II. Mervân yenildi. Dımaşk 14 Ramazan 132'de (26 Nisan 750) Abbâsîler'in eline geçti.",
   kesinlik:"kesin",

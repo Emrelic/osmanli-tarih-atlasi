@@ -235,11 +235,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Hunyadi János'un komutasındaki Macar-Leh ordusu, Osmanlı'nın Balkan topraklarına derin bir kışlık sefer düzenledi; İzladi Geçidi'nde ağır kayıp verse de sefer Osmanlı'yı 1444 Edirne-Segedin barışına razı etti.",
   kaynak:"TDV `izladi`: İzladi Geçidi Muharebesi'nin Hunyadi'nin Uzun Sefer'i sırasında yaşandığı anlatılır", yer_id:"Belgrad" },
 
-{ kimlik:"m-009617","toprak":false,  t:"1444-11-10", devlet:"macaristan", b:"Varna Savaşı — Macar-Leh Kralı I. Ulászló'nun ölümü", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","hukumdar","toprak-kayip","konu-askeri","konu-kisiler","konu-hanedan"],
-  yer_id:"Varna",
-  d:"Edirne-Segedin barışını bozup yenilenen haçlı seferi, II. Murad'ın ordusu karşısında Varna'da tam bir bozgunla sonuçlandı; genç kral Ulászló savaş alanında öldürüldü. Yenilgi, Osmanlı'nın Balkanlar'daki konumunu on yıllarca kalıcı hâle getirdi ve Macaristan'ı bir kez daha naiplik idaresine (Hunyadi'nin valiliğine) soktu.",
-  kaynak:"TDV `varna`: Varna Savaşı'nın Osmanlı zaferiyle sonuçlandığı, Macar-Leh Kralı I. Ulászló'nun savaş meydanında öldürüldüğü anlatılır" },
 
 { kimlik:"m-009633","toprak":false,  t:"1446-06-05", devlet:"macaristan", b:"Hunyadi János'un Macaristan naibi (kormányzó) seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["idari","hukumdar","konu-idari","konu-hanedan"],
@@ -248,11 +243,6 @@ window.KRONOLOJI_MACARISTAN = [
   kaynak:"akademik: Engel (2001), s. 293-295", yer_id:"Peşte" },
 
 
-{ kimlik:"m-009776","toprak":false,  t:"1456-07-22", devlet:"macaristan", b:"Nándorfehérvár (Belgrad) Kuşatmasının püskürtülmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","kusatma","konu-askeri"],
-  yer_id:"Belgrad",
-  d:"Hunyadi János ile Capestranolu Giovanni'nin (Kapisztrán János) topladığı köylü-haçlı ordusu, II. Mehmed'in bizzat yönettiği kuşatmayı Belgrad önünde durdurdu; sultan yaralanarak geri çekildi. Zafer Macaristan'ı yetmiş yıl boyunca Osmanlı'nın büyük çaplı bir Tuna seferinden koruyacak, Katolik dünyasında öğle çanlarının çalınması bu zaferi anmak için başlatılacaktı.",
-  kaynak:"TDV `belgrad`: 1456 kuşatmasının Hunyadi János önderliğindeki savunmayla püskürtüldüğü, II. Mehmed'in yaralandığı anlatılır" },
 
 { kimlik:"m-009777","toprak":false,  t:"1456-08-11", devlet:"macaristan", b:"Hunyadi János'un veba salgınında ölümü", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","salgin","konu-kisiler","konu-hanedan","afet","afet-salgin"],
@@ -349,11 +339,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Ulászló'nun ölümüyle henüz çocuk yaştaki oğlu Lajos kral oldu; naiplik döneminde soylu hizipleri arasındaki çekişme devlet hazinesini ve savunma kapasitesini iyice zayıflattı — ülke on yıl sonra Mohaç'a bu çöküş içinde girecekti.",
   kaynak:"akademik: Engel (2001), s. 358-360" },
 
-{ kimlik:"m-010739","toprak":true,  t:"1521-08-29", devlet:"macaristan", b:"Nándorfehérvár'ın (Belgrad) Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Belgrad",
-  d:"Kanuni Sultan Süleyman'ın kişisel komutasındaki ordu, 1456'da Hunyadi'nin savunduğu Belgrad'ı altmış beş yıl sonra ele geçirdi; Macaristan'ın güney sınırındaki en güçlü kalesinin kaybı, Budin'e giden yolu açtı ve beş yıl sonraki Mohaç faciasının zeminini hazırladı.",
-  kaynak:"TDV `kanuni-sultan-suleyman`: 1521'de Belgrad'ın fethedildiği, bunun Macaristan seferlerinin önünü açtığı anlatılır" },
 
 
 // ══════════════════════════════════════════════════════════════════
@@ -409,11 +394,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Habsburg yönetiminin Kraliyet Macaristanı'nda Protestan soyluların mülk ve din haklarına yönelik baskıları, eski bir Habsburg kumandanı olan Bocskai'yi silahlı isyana yöneltti; hajdú (serbest asker) kuvvetleriyle hızla Kraliyet Macaristanı'nın büyük kısmını ele geçirdi ve Erdel prensi seçildi.",
   kaynak:"akademik: Kontler (2002), s. 154-155 — TDV `avusturya` maddesinde de Bocskai ayaklanması Osmanlı-Habsburg savaşının bir parçası olarak anılır", yer_kon:[47.417,21.983] },
 
-{ kimlik:"m-012047","toprak":false,  t:"1606-06-23", devlet:"macaristan-habsburg", b:"Viyana Barışı — Bocskai'nin din ve anayasal haklarının tanınması", tur:"antlasma", onem:5, dunya:2, kapsam:"ic",
-  etiket:["antlasma","din","kanun","konu-diplomasi","konu-din","konu-hukuk"],
-  yer_id:"Viyana",
-  d:"Rudolf'un imzaladığı barışla Kraliyet Macaristanı'ndaki Protestan soyluların din özgürlüğü, anayasal ayrıcalıkları ve Erdel'in bağımsızlığı resmen tanındı; bu, Habsburg merkezîleşmesine karşı Macar anayasacılığının kazandığı ilk büyük zaferdi.",
-  kaynak:"akademik: Kontler (2002), s. 155" },
 
 
 { kimlik:"m-012130","toprak":false,  t:"1613-10-23", devlet:"erdel", b:"Bethlen Gábor'un Erdel prensi seçilmesi", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
@@ -489,11 +469,6 @@ window.KRONOLOJI_MACARISTAN = [
 // VIII. RÁKÓCZİ BAĞIMSIZLIK SAVAŞI VE HABSBURG UZLAŞMASI (1697-1740)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-013034","toprak":false,  t:"1697-09-11", devlet:"macaristan-habsburg", b:"Zenta zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
-  etiket:["askeri","konu-askeri"],
-  yer_id:"",
-  d:"Prens Eugen komutasındaki Habsburg ordusu, Osmanlı ordusunu Tisza Nehri geçişi sırasında ağır biçimde yendi; zafer Karlofça müzakerelerinde Habsburg'un elini güçlendirdi ve Osmanlı'nın Macaristan'daki nihaî çekilişini kesinleştirdi.",
-  kaynak:"akademik: Kontler (2002), s. 167", yer_kon:[45.93,20.09] },
 
 
 { kimlik:"m-013105","toprak":false,  t:"1703-06-07", devlet:"macaristan-habsburg", b:"II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması", tur:"isyan", onem:5, dunya:2, kapsam:"ic",
@@ -632,11 +607,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Kölcsey Ferenc'in 1823 tarihli şiiri, Erkel Ferenc'in açtığı bir yarışmayı kazanan bestesiyle müziğe uyarlandı; eser 1903'te resmen millî marş kabul edilecek, bugün de Macaristan'ın millî marşı olarak kullanılmaya devam edecekti.",
   kaynak:"akademik: Kontler (2002), s. 219" },
 
-{ kimlik:"m-015438","toprak":false,  t:"1848-03-15", devlet:"macaristan-habsburg", b:"Pest Devrimi — 12 Nokta ve basın özgürlüğü", tur:"isyan", onem:5, dunya:4, kapsam:"ic",
-  etiket:["isyan","kanun","kultur","konu-isyan","konu-kultur","konu-hukuk"],
-  yer_id:"Peşte",
-  d:"Petőfi Sándor ve genç radikallerin önderliğinde Pest sokaklarına dökülen kalabalık, sansürsüz bir matbaadan '12 Nokta' bildirisini bastı ve basın özgürlüğünü fiilen ilan etti; aynı gün Viyana'daki devrimin haberiyle birleşen bu hareket, Macaristan'ı Habsburg tarihinin en köklü anayasal dönüşümüne sürükledi.",
-  kaynak:"akademik: Kontler (2002), s. 224-226", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` 1848-03-13 Viyana Mart Devrimi (dunya:4), Pest 03-15 ayrı ve bağımsız bir olay" },
 
 { kimlik:"m-015444","toprak":false,  t:"1848-04-11", devlet:"macaristan-habsburg", b:"Nisan Yasaları'nın (April Laws) onaylanması", tur:"kanun", onem:5, dunya:4, kapsam:"ic",
   etiket:["kanun","reform","konu-islahat","konu-hukuk"],
@@ -668,11 +638,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On bir ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu.",
   kaynak:"akademik: Kontler (2002), s. 231-232", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:3 (BİREBİR aynı)", yer_kon:[46.2667,21.6667] },
 
-{ kimlik:"m-015492","toprak":false,  t:"1849-10-06", devlet:"macaristan-habsburg", b:"Aradi Vértanúk — on üç Macar generalinin idamı", tur:"olum", onem:5, dunya:2, kapsam:"ic",
-  etiket:["darbe","olum","isyan","konu-kisiler","konu-isyan","konu-darbe"],
-  yer_id:"",
-  d:"Bağımsızlık savaşının on üç generali Arad'da idam edildi; aynı gün Peşte'de Başbakan Batthyány Lajos da kurşuna dizildi. Bu infazlar Macar millî hafızasında en derin travmalardan biri olarak kaldı ve tarih boyunca 6 Ekim yas günü olarak anılmaya devam etti.",
-  kaynak:"akademik: Kontler (2002), s. 232", yer_kon:[46.1866,21.3123] },
 
 // ══════════════════════════════════════════════════════════════════
 // XI. NEO-MUTLAKİYET VE AUSGLEICH (1849-1867)

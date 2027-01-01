@@ -13,10 +13,6 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
   d:"Haçlılar İstanbul'u ele geçirdi ve Bizans toprakları Partitio Romaniae ile paylaşıldı; Ege adalarının büyük bölümü kâğıt üzerinde Venedik'e düştü. Venedik bu adaları doğrudan yönetmeye gücü yetmediği için özel girişimcilerin fethine açtı. Nakşa Dukalığı da bu boşluğun ürünüdür.",
   kaynak:"Peter Lock, The Franks in the Aegean 1204-1500 (Longman, 1995) · Setton, The Papacy and the Levant, c. I" },
 
-{ kimlik:"m-006446","toprak":true,  t:"1205-01-01", b:"Marco Sanudo'nun sekiz gemiyle Nakşa'yı fethi", tur:"kurulus", onem:5, dunya:2, kapsam:"dis", yer_id:"Nakşa",
-  etiket:["toprak-kazanc","askeri","konu-askeri","konu-siyasi"],
-  d:"Venedikli Marco Sanudo, dogesi olmayan bir özel teşebbüsle sekiz gemi donatıp Nakşa'ya çıktı ve adayı Bizans muhafızlarından aldı. Rivayete göre gemilerini yaktırarak dönüşü imkânsız kıldı. Kikladlar'daki Latin hâkimiyeti bu tek adamın girişimiyle başlar.",
-  kaynak:"TDV 'naksa' md.: Marco Sanudo conquered the island with eight ships (1205) · Lock, The Franks in the Aegean · gün bilinmiyor" },
 
 { kimlik:"m-006479","toprak":true,  t:"1207-01-01", b:"Sanudo'nun 'Egeopelagos Dukası' unvanını alması — dukalığın kuruluşu", tur:"kurulus", onem:5, dunya:2, kapsam:"dis", yer_id:"Nakşa",
   etiket:["siyaset","kurulus","konu-siyasi"],

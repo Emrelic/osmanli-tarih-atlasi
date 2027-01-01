@@ -128,14 +128,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Elçi Justinus Colyer'in yıllarca süren çabası sonunda IV. Mehmed, 1612 ahidnâmesini esas alan yeni bir ahidnâme verdi ve Colyer'e büyükelçi pâyesi tanındı. TDV'ye göre bu metin, kapitülasyonların kaldırıldığı 1923 Lozan'a kadar Akdeniz'deki Hollanda varlığını şekillendirdi.",
   kaynak:"TDV `hollanda` (Osmanlı-Hollanda münasebetleri): Colyer'e büyükelçi pâyesi \"(1680)\"; IV. Mehmed'in yeni ahidnâmesi \"(1680)\"; metnin 1923 Lozan'a kadar belirleyici kalması" },
 
-{ kimlik:"m-013058","toprak":false,  t:"1699-01-26", b:"Karlofça Antlaşması — Hollanda elçisi Colyer arabuluculuk yaptı", tur:"diplomasi",
-  onem:3, dunya:4, kapsam:"dis", etiket:["diplomasi","antlasma","konu-diplomasi"],
-  devlet:"hollanda", yer_id:"",
-  ic_not_ham3_gun:"26 Ocak 1699 = 24 Receb 1110 (TDV `karlofca`)", gun:"26 Ocak 1699 = 24 Receb 1110 (TDV)",
-  yer_kon:[45.203,19.934],
-  d:"Hollanda elçisi Jacobus Colyer, İngiliz elçisi William Paget ile birlikte Osmanlı Devleti ile Kutsal İttifak arasında barış için aracılık yaptı. Hollanda'nın arabuluculuğu, Akdeniz ticaretinin savaşla kesilmemesi çıkarına dayanıyordu.",
-  kaynak:"TDV `karlofca`: Paget ile Colyer'in Amcazâde Hüseyin Paşa'ya aracılık teklif etmesi; imza \"24 Receb 1110 (26 Ocak 1699)\" · TDV `hollanda`: Colyer'in \"İngiliz elçisiyle birlikte\" aracılığı",
-  ic_not_d:"dunya:4 — Karlofça'nın öteki dosyalardaki değeriyle AYNI (kronoloji_ingiltere · _habsburg · _venedik). İngiliz tarafı kronoloji_ingiltere.js'te ayrı madde olarak duruyor; bu madde Hollanda tarafıdır." },
 
 { kimlik:"m-014060","toprak":false,  t:"1787-01-01", b:"Prusya müdahalesi — Patriot hareketi bastırıldı, V. Willem geri döndü", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","siyaset","konu-askeri","konu-siyasi"],
@@ -268,12 +260,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-014125", toprak:true, t:"1790-01-11", ic_not_kaynak:"LAB-3112b: önceki dayanak: Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak", b:"Belçika Birleşik Eyaletleri kuruldu", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", etiket:["kurulus", "konu-siyasi", "benelux"], devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi"], yer_id:"Brüksel", gun:"11 Ocak 1790", ic_not_ham_d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi; atlasta ayrı künyesi yoktur.", d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi. Konfederasyon hiçbir yabancı devletçe tanınmadı.", kaynak:"Traité d'union des États-Belgiques-Unis, Brüksel 11 Ocak 1790 (birincil belge, Moniteur neşri, fr.wikisource.org) ; Institut Destrée, «Proclamation de la république fédérale des États-Belgiques-Unis», https://connaitrelawallonie.wallonie.be/histoire/timeline/11-janvier-1790-proclamation-de-la-republique-federale-des-etats-belgiques-unis", taraflar:["avusturya-hollandasi", "brabant-dukaligi"], odak_yer:["Brüksel"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. «Brabant'ı da içeren Belçika Birleşik Devletleri 11 Ocak 1790'da ilan edildi (yabancı tanıma yok).» (m-026527, devletler.js, 1790-01-11) notu: LAB-3112b (yeniden sınama): t 1790-01-01 → 1790-01-11 / LAB-3112b: önceki başlık «Brabant'ı da içeren Belçika Birleşik Devletleri Ocak 1790'da ilan edildi (yabancı tanıma yok).» / LAB-3112b: önceki dayanak: https://en.wikipedia.org/wiki/Austrian_Netherlands + https://en.wikipedia.org/wiki/Duchy_of_Brabant ‖ «Belçika Birleşik Devletleri ilan edildi; yabancı tanıma görmedi.» (m-026526, devletler.js, 1790-01-11) notu: LAB-3112b (yeniden sınama): t 1790-01-01 → 1790-01-11 / LAB-3112b: önceki dayanak: https://en.wikipedia.org/wiki/Austrian_Netherlands" },
 
-{ kimlik:"m-014240","toprak":true,  t:"1794-06-26", odak_yer: ["Namur"], b:"Fleurus Muharebesi — Avusturya Alçak Ülkeleri Fransız işgaline girdi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","avusturya-hollandasi"], yer_id:"",
-  gun:"26 Haziran 1794",
-  d:"Jourdan'ın Sambre-et-Meuse Ordusu 26 Haziran 1794'te Fleurus'ta Koburg Prensi'nin Avusturya-Hollanda ordusunu yendi; Avusturya Hollandası ve Liège Prens-Piskoposluğu Fransız eline geçti (resmî ilhak 1 Ekim 1795).",
-  kaynak:"Treccani, Enciclopedia Italiana, «Belgio» (Storia), https://www.treccani.it/enciclopedia/belgio_%28Enciclopedia-Italiana%29/", taraflar:["fransa-cumhuriyet","avusturya-hollandasi"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-026570 1794-06-26 «Fleurus Savaşı sonrası Avusturya Alçak Ülkeler'i Fransa'ya bıraktı.» (devletler.js)", ic_not_kaynak:"GEZI-HABSBURG-KALAN2-3112: eski dayanak Britannica ve Wikipedia idi. İlhak 1 Ekim 1795 (m-014268); başlık «aldı» yerine «işgal»" },
+{ kimlik:"m-014240", toprak:true, t:"1794-06-26", odak_yer:["Namur"], b:"Fleurus Muharebesi — Avusturya Alçak Ülkeleri Fransız işgaline girdi", tur:"savas", onem:4, dunya:2, kapsam:"dis", etiket:["savas", "konu-siyasi", "benelux"], devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet", "avusturya-hollandasi"], yer_id:"", gun:"26 Haziran 1794", d:"Jourdan'ın Sambre-et-Meuse Ordusu 26 Haziran 1794'te Fleurus'ta Koburg Prensi'nin Avusturya-Hollanda ordusunu yendi; Avusturya Hollandası ve Liège Prens-Piskoposluğu Fransız eline geçti (resmî ilhak 1 Ekim 1795).", kaynak:"Treccani, Enciclopedia Italiana, «Belgio» (Storia), https://www.treccani.it/enciclopedia/belgio_%28Enciclopedia-Italiana%29/ · Treccani, Enciclopedia Italiana, 'Fleurus' ve 'Belgio', https://www.treccani.it/enciclopedia/fleurus_%28Enciclopedia-Italiana%29/", taraflar:["fransa-cumhuriyet", "avusturya-hollandasi", "liege-piskoposlugu"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-026570 1794-06-26 «Fleurus Savaşı sonrası Avusturya Alçak Ülkeler'i Fransa'ya bıraktı.» (devletler.js)", ic_not_kaynak:"GEZI-HABSBURG-KALAN2-3112: eski dayanak Britannica ve Wikipedia idi. İlhak 1 Ekim 1795 (m-014268); başlık «aldı» yerine «işgal»", ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Fleurus Savaşı: Fransa Cumhuriyeti Avusturya'yı yener; Liège'in kesin Fransız denetimine girişi hazırlanır.» (m-026571, devletler.js, 1794-06-26)" },
 
 { kimlik:"m-015117","toprak":true,  t:"1831-07-21", b:"I. Leopold Brüksel'de Belçikalıların Kralı olarak yemin etti", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],
@@ -282,33 +269,9 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Leopold, Place Royale'de kendisine okunan anayasaya yemin etti; yüz bir pare top atışı Belçikalılara bir kralları olduğunu duyurdu. Ulusal Kongre de aynı gün egemenliğini devretti. Hollanda kralı ağustos başında 50.000 kişilik orduyla saldırdı; Belçika'yı Fransız-İngiliz müdahalesi kurtardı.",
   kaynak:"H. Pirenne, Histoire de Belgique VII (archive.org histoiredebelgiq07pireuoft, okundu 01.01.2027), s. 30-32: «L’inauguration du roi eut lieu le 21 juillet» · Treccani, Enciclopedia Italiana «Belgio» (https://www.treccani.it/enciclopedia/belgio_(Enciclopedia-Italiana)/, okundu 01.01.2027): «L’intervento franco-inglese salvò il Belgio»", ic_not:"BATI3-0101: Britannica ve Vikipedi düştü. «Ulusal bayram» ve «2-12 Ağustos» okunan kaynaklarda yok, metinden çıktı; Pirenne: ateşkes 2 Ağustos’ta bozuldu, ordu iki gün sonra girdi." },
 
-{ kimlik:"m-018098","toprak":false,  t:"1940-05-14", b:"Rotterdam bombalandı", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","almanya"], yer_id:"Rotterdam",
-  gun:"14 Mayıs 1940",
-  d:"14 Mayıs 1940'ta Alman bombardıman uçakları Rotterdam şehir merkezini yıktı (tahmini 650-900 ölü; yaklaşık 80.000 kişi evsiz kaldı); diğer şehirlerin de bombalanması tehdidiyle Hollanda yüksek komutanlığı ertesi gün teslim oldu.",
-  kaynak:"Britannica «Netherlands — World War II»; Wikipedia «Rotterdam Blitz» · ikincil kaynak · Canon van Nederland, «Nazi-Duitsland valt Nederland binnen» (canonvannederland.nl/nl/kalender/05/1940-05-10)", ic_not:"ÇELİŞKİ (aynı Canon sayfası): görsel altyazı teslimi 14 Mayıs, gövde metni 15 Mayıs verir; atlasta teslim 1940-05-15. Bu madde yalnız bombardıman günüdür (14 Mayıs, iki metinde de aynı). Teslim günü için ikinci akademik kaynak okunmadı." },
 
-{ kimlik:"m-018100","odak_yer":["Amsterdam","Rotterdam"],"toprak":true,  t:"1940-05-15", b:"Hollanda ordusu teslim oldu — Alman işgali başladı", tur:"isgal",
-  onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","almanya"], yer_id:"",
-  gun:"15 Mayıs 1940",
-  d:"15 Mayıs 1940'ta General Winkelman Rijsoord'da Hollanda kara kuvvetlerinin teslim belgesini imzaladı. 10 Mayıs'ta başlayan Alman saldırısının Hollanda ayağı beş günde bitti.",
-  kaynak:"Parlement.com (PDC, Leiden Üniversitesi), «H.G. Winkelman»: teslim belgesi 15 Mayıs 1940, Rijsoord", "ic_not":"İKİZ4-0101: önceki kaynak alanı dayanak olamaz, buraya taşındı: «Britannica «Netherlands — World War II»; Wikipedia «Battle of the Netherlands» · ikincil kaynak»; Zeeland’daki direniş ve Kraliçe’nin gidiş günü yeni kaynakta ayrıca okunmadı. · BIRLESIK16-0101: bu iki ayrıntı okunmadığı için metinden çıkarıldı: «Zeeland'daki birlikler 17 Mayıs'a dek direndi», «Kraliçe Wilhelmina 13 Mayıs'ta Londra'ya gitmişti». B-BIRLESIK16-0101-1.", "ic_not_ikiz":"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Almanya karşısında teslim oldu» (m-029629, devletler.js, 1940-05-15) notu: LAB2-3112: t 1940-05-14 → 1940-05-15; dayanak: [tek kaynak] Winkelman teslim kararını 14 Mayıs 1940 akşamı (Rotterdam bombardımanı sonrası) verdi; teslim belgesi 15 Mayıs 1940'ta Rijsoord'da imzalandı (Parlement.com). USHMM'nin 14 Mayıs'ı karar/ilan günü, kronoloji_cok_hollanda 15 Mayıs imza günüdür. / LAB2-3112: önceki kaynak alanı: USHMM-KD: 'the Netherlands surrenders on May 14'" },
 
-{ kimlik:"m-018105","odak_yer":["Brüksel","Brüj (Brugge)"],"toprak":true,  t:"1940-05-28", b:"Belçika ordusu teslim oldu", tur:"isgal",
-  onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
-  devlet:"belcika", devletler:["belcika","almanya"], yer_id:"",
-  gun:"28 Mayıs 1940",
-  d:"III. Leopold 28 Mayıs 1940'ta Belçika ordusunun kayıtsız şartsız teslim olduğunu bildirdi; hükûmet sürgüne gitmeyi seçti. Belçika 1944 sonbaharına dek Alman askerî yönetimi altında kaldı.",
-  kaynak:"Britannica «Belgium — World War II»; Wikipedia «Belgian Campaign» · ikincil kaynak · USHMM, «Belgium surrenders on May 28»" },
 
-{ kimlik:"m-018356","toprak":true,  t:"1944-09-03", b:"Brüksel kurtarıldı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"belcika", devletler:["belcika","almanya"], yer_id:"Brüksel",
-  gun:"3 Eylül 1944",
-  d:"3 Eylül 1944'te İngiliz Muhafız Zırhlı Tümeni Brüksel'e girdi; ertesi gün Anvers limanı (4 Eylül) ele geçti.",
-  kaynak:"Britannica «Belgium — World War II»; Wikipedia «Liberation of Brussels» · ikincil kaynak" },
 
 { kimlik:"m-018373", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ikincil kaynak; Arnhem yerleşim listesinde YOK — yer_id boş","toprak":false,  t:"1944-09-17", b:"Market Garden Harekâtı başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],

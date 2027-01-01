@@ -58,7 +58,7 @@ window.EKOKUMA_OSMANLI_TDV = [
 
 { id:"sebep-sonuc-misir-seferi-kudus-30-aralik-1516-gazze-ridaniye-22-ocak-1517", tur:"sebep-sonuc", yayin_adayi:false,
   baslik:"Şam'dan Kahire'ye: Kudüs'e 30 Aralık 1516'da girdi, Gazze'den 9 Ocak'ta çıktı, Ridâniye 22 Ocak 1517",
-  olay:["1516-12-29|Yavuz Sultan Selim'in Kudüs'e gelişi","1517-01-24|Osmanlı'nın Kahire'ye girişi, Tomanbay'ın üç günlük direnişi"],
+  olay:["1516-12-29|Yavuz Sultan Selim'in Kudüs'e gelişi","1517-01-24|Osmanlı birliklerinin Kahire'ye ilk girişi"],
   kisa:"TDV'ye göre Yavuz 15 Aralık 1516'da Şam'dan çıktı, 30 Aralık'ta Kudüs'ü ziyaret etti, 2 Ocak 1517'de Gazze'ye girdi, 9 Ocak'ta çöle çıktı ve 22 Ocak'ta Ridâniye'de Memlük savunmasını dolaşarak yardı.",
   metin:"TDV 'Selim I' maddesine göre Tomanbay'ın sultan seçildiğini öğrenen Yavuz, Şam'da tartışmalı divanlardan sonra Mısır'a yürümeye karar verdi; Sinan Paşa'yı 4000 kişiyle Gazze'ye gönderdi, 15 Aralık'ta Şam'dan hareket etti. 26 Aralık'ta Celcûliye'de Sinan Paşa'nın Hanyunus'ta Canbirdi Gazâlî'nin kuvvetlerini dağıttığı haberi geldi; padişah 1500 kişiyle Kudüs'e gidip 30 Aralık'ta şehre girdi, Mescid-i Aksâ'da akşam, Kubbetü's-sahre'de yatsı namazını kıldı. 8 Zilhicce 922'de (2 Ocak 1517) Gazze'ye girdi, sefere karşı çıkan Vezir Hüseyin Paşa'yı idam ettirdi, 9 Ocak'ta Gazze'den ayrıldı. Tomanbay Mukattam'dan Nil'e hendek ve top hattı kurmuştu; plan hatta saldırmayıp Mukattam yanından dolaşmaktı. Savaş 22 Ocak'ta Ridâniye'de yapıldı, Memlük birlikleri dağıldı, Sinan Paşa öldü.",
   kesinlik:"kesin",

@@ -13,7 +13,7 @@ window.EKOKUMA_ROMA_BIZANS_B = [
 
 { id:"bizans-atina-iki-dusus-1456-1458", tur:"savas-hikayesi", yayin_adayi:false, teyit:"okundu",
   baslik:"Atina iki kez mi düştü? Şehir 1456'da, Akropolis iki yıl sonra",
-  olay:["1456-06-04|Turahanoğlu Ömer Bey'in Atina'yı alması","1458-06-04|Akropolis'in teslimi"],
+  olay:["1456-06-04|Atina'nın fethi","1458-06-04|Akropolis'in teslimi"],
   kisa:"Osmanlı kuvvetleri Atina'ya girdiğinde şehir değil, yalnızca aşağı kent düşmüştü: Akropolis'e çekilen son Floransalı dük iki yıl daha dayandı.",
   metin:"Gregorovius'a göre Ömer Paşa Attika'ya girip ülkeyi yağmalarken aşağı şehir savaşmadan teslim oldu, ama Akropolis'e kapanan Franco Acciaiuoli yeniçerilerin saldırılarını geri püskürttü. Semavi Eyice de aynı sırayı verir: şehrin idaresi 1456'da Ömer Bey'e verilince Franco Akropolis'e çekilip iki yıl kadar direndi. Ekim 1456 tarihli bir Venedik emri, Atina kontestabılı ile bazı vatandaşların Akropolis'i Venedik'e önerdiğini gösterir; yardım gelmedi. Franco, Sultan'ın yemini karşılığında Haziran 1458'de kaleyi teslim edip kendisine verilen Teb'e çekildi.",
   kesinlik:"kesin",
@@ -31,7 +31,7 @@ window.EKOKUMA_ROMA_BIZANS_B = [
 
 { id:"bizans-mora-fetih-tarihi-862-864", tur:"tartisma", yayin_adayi:false, teyit:"okundu",
   baslik:"Mora ne zaman alındı? Hicrî 862, hicrî 864 ve iki ayrı sefer",
-  olay:["1458-05-01|Kuzey Mora'nın fethi","1460-05-30|Mora Despotluğu ilhak edildi"],
+  olay:["1458-05-01|Kuzey Mora'nın fethi","1460-05-30|Mora Despotluğu'nun sonu: Mistra II. Mehmed'e teslim olur, Bizans'ın Mora'daki son hâkimiyeti biter"],
   kisa:"Osmanlı kronikleri Mora'nın alınışını hicrî 862 ve 864'e koyar; modern çalışmalar ise II. Mehmed'in 1458 ve 1460 olmak üzere iki sefer yaptığını yazar.",
   metin:"Necdet Öztürk'ün aktardığına göre Enverî, Âşıkpaşazâde ve Nerî Mora'nın fethini 862 (1457/58) olarak verir; Tursun Bey de Sultan'ın 862'de Mora seferine çıktığını yazar. Mistra, Selmenik ve Yıldızhisar gibi kaleler ise Âşıkpaşazâde ve Nerî'de 864 (1459/60) altında geçer. Modern makaleler ise iki ayrı sefer sayar: Fatih Mora'ya 1458 ve 1460'ta yürüdü; Mayıs 1460'tan sonbahara dek Modon, Koron, Navarin ve Salmenikon dışında bütün yarımada Osmanlı toprağına katıldı. Mistra'nın düştüğü günü bu kaynaklar vermez.",
   kesinlik:"tartismali",

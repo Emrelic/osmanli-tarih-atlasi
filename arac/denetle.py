@@ -4038,10 +4038,8 @@ BILINEN_AYRI = {
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
     ("Malaya Birliği kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birliğe katıldı",
      "Malaya Birliği kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birliğe katıldı"),
-    ("Ingiliz Hindistani bolundu: Hindistan Dominyonu (Delhi, Agra, Benares, Ahmedabad, Nagpur vb.) bagimsiz oldu",
-     "Meysur Racaligi Hindistan Dominyonu'na katildi"),
-    ("Meysur Racaligi Hindistan Dominyonu'na katildi",
-     "Racput devletleri (Codhpur, Caypur, Bikaner, Caysalmer, Bhuc) Hindistan'a katildi; Udaipur/Mewar katilimi 18 Nisan 1948'de"),
+    ("İngiliz Hindistanı bölündü: Hindistan Dominyonu (Delhi, Agra, Benâres, Ahmedâbâd, Nagpur vb.) bağımsız oldu", "Meysûr Racalığı Hindistan Dominyonu'na katıldı"),
+    ("Meysûr Racalığı Hindistan Dominyonu'na katıldı", "Racput devletleri (Codhpur, Caypûr, Bîkâner, Caysalmer, Bhuc) Hindistan'a katıldı; Udaipur/Mewar katılımı 18 Nisan 1948'de"),
     ("Bhopal Devleti Hindistan Birliği'ne katılır ve Başkomiser idaresindeki Bhopal Eyaleti olur; Bhopâl",
      "Travankur ve Koçin devletleri birleşir; Travankur-Koçin Birliği Hindistan'a katılır ve Trivandrum başkent olur"),
     ("Bhopal Devleti Hindistan Birliği'ne katılır ve Başkomiser idaresindeki Bhopal Eyaleti olur; Bhopâl",
@@ -4066,12 +4064,9 @@ BILINEN_AYRI = {
      "Malta, Birleşik Krallık'tan bağımsız oldu; Malta adası bağımsız devlete geçti."),
     ("Güney Rodezya hükûmeti tek taraflı bağımsızlık ilan etti (Umtali dahil)",
      "Rodezya, İngiltere'nin egemenliğini tanımayan rejimin yönetimine geçti (Salisbury, Bulavayo, Gveru, Binga vb.)"),
-    ("Aden kolonisi, Mukalla ve Kamaran Guney Yemen'e (Halk Cumhuriyeti) gecti, Ingiltere cekildi",
-     "Kesiri Sultanligi kaldirildi, Seyun Guney Yemen'e katildi"),
-    ("Aden kolonisi, Mukalla ve Kamaran Guney Yemen'e (Halk Cumhuriyeti) gecti, Ingiltere cekildi",
-     "Mahra Sultanligi kaldirildi, Sokotra Guney Yemen'e katildi"),
-    ("Kesiri Sultanligi kaldirildi, Seyun Guney Yemen'e katildi",
-     "Mahra Sultanligi kaldirildi, Sokotra Guney Yemen'e katildi"),
+    ("Aden kolonisi, Mukalla ve Kamaran Güney Yemen'e (Halk Cumhuriyeti) geçti, İngiltere çekildi", "Kesîrî Sultanlığı kaldırıldı, Seyûn Güney Yemen'e katıldı"),
+    ("Aden kolonisi, Mukalla ve Kamaran Güney Yemen'e (Halk Cumhuriyeti) geçti, İngiltere çekildi", "Mahra Sultanlığı kaldırıldı, Sokotra Güney Yemen'e katıldı"),
+    ("Kesîrî Sultanlığı kaldırıldı, Seyûn Güney Yemen'e katıldı", "Mahra Sultanlığı kaldırıldı, Sokotra Güney Yemen'e katıldı"),
     ("Solomon Adaları Britanya'dan bağımsız oldu",
      "Tuvalu (eski Ellice Adaları) Britanya'dan bağımsız oldu"),
     ("Solomon Adaları Britanya'dan bağımsız oldu",
@@ -4371,7 +4366,6 @@ BILINEN_AYRI = {
     #    Kadızadeliler hareketinin Köprülü Mehmed Paşa tarafından bas  ↔  Köprülü Mehmed Paşa'nın şartlı kabulle sadrazamlığa atanması
     # 🗑 SİLİNDİ 31 Ara 2026 (birlesik10-3112) — ÖLÜ İSTİSNA: Sofya'nın günü 1385-09-01 → 1383-03-06 taşındı (GUN-BEYAN-3112):
     #    Sofya'nın fethi  ↔  Niş'in fethi
-    ("Kudüs'ün kaybı", "Şam'ın kaybı"),
 
     # ⭐ "AYNI OLGU, AYNI SÖZLER" SINIFI — 7 Eylül 2026, `SINAV-KOSU8-0907`.
     # `olaylar_cukurova_0907.js`in altı maddesi inince ÜÇ şüpheli çift doğdu
@@ -4484,8 +4478,6 @@ BILINEN_AYRI = {
      "Zhou Kralı Weilie Zhao hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri"),  # no 12 AYRI: Zhou: Han / Zhao
     ("Zhou Kralı Weilie Wei hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri",
      "Zhou Kralı Weilie Zhao hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri"),  # no 13 AYRI: Zhou: Wei / Zhao
-    ('Capua: Roma Cumhuriyeti dönemi başlar',
-     "Latium: Latium düzenlendi (Latin Savaşı sonu): bölge Roma Cumhuriyeti'ne bağlandı"),  # no 14 AYRI: Capua / Latium
     ('Babil, Uruk: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu',
      'Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu'),  # no 16 AYRI: Babil / Ekbatana
     ("Zhang Han Yong Kralı oldu, başkent Feiqiu: Feiqiu (Xingping) Yong Krallığı'na geçti",
@@ -4500,8 +4492,6 @@ BILINEN_AYRI = {
      'Pompeius Seleukos Devleti’ni sona erdirdi: Şam Roma Suriye’sine katıldı'),  # no 31 AYRI: Kommagene / Seleukos sonu
     ("Pompeius Bithynia ile Pontus'un batısını birleştirip Bithynia et Pontus eyaletini kurdu",
      'Bithynia et Pontus (Bithynia kısmı) eyaleti: Karadeniz Ereğli Roma hâkimiyetine girdi'),  # no 32 PARCA: Bithynia et Pontus eyaleti (parça: Ereğli)
-    ("Raetia ve Noricum Roma'ya katıldı: Tiberius ve Drusus Alp ötesini aldı",
-     'Raetia: Roma eyaleti oldu'),  # no 36 PARCA: Raetia (parça)
     ("Raetia ve Noricum Roma'ya katıldı: Tiberius ve Drusus Alp ötesini aldı",
      "Noricum: Roma'ya boyun eğdi, Roma eyaleti oldu"),  # no 37 PARCA: Noricum (parça)
     ("Hâkimiyet değişimi — Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong)",

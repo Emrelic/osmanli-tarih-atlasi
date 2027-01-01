@@ -210,7 +210,6 @@ window.KRONOLOJI_RUSYA = [
   yer_id:"Azak",
   d:"I. Petro'nun Osmanlı'ya karşı Karadeniz'e açılmak için düzenlediği ilk Azak kuşatması, deniz gücü eksikliği yüzünden başarısız oldu; bu yenilgi Petro'yu hızla bir donanma inşa etmeye yöneltti.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{"kimlik":"m-013020","ic_not_dogu0101":"DOGU-0101: Rusya künyesindeki ikizi m-025948 silindi.","taraflar":["rusya","osmanli"],"toprak":true,"t":"1696-08-06","b":"I. Petro Azak'ı aldı","tur":"toprak-kazanc","onem":3,"dunya":3,"kapsam":"dis","etiket":["askeri","toprak","konu-askeri"],"yer_id":"Azak","d":"Yeni inşa edilen donanmanın desteğiyle ikinci kuşatmada Azak kalesi düştü; Rusya ilk kez Azak Denizi'nde bir liman kazandı. Kazanım kısa ömürlüydü — 1711 Prut yenilgisiyle geri verildi — ama Petro'nun \"denize açılma\" projesinin ilk somut adımıydı.","kaynak":"azak (TDV, doğrulanmış — data/olaylar*.js kullanıyor)","ic_not_kaynak":"devletler.js:289'dan taşındı","gun":"7 Muharrem 1108 / 6 Ağustos 1696","ic_not":"gün → 6 Ağustos 1696: TDV mustafa-ii ve azak 7 Muharrem 1108 (depodaki alıntı, bugün açılmadı); haritanın günü budur. 18-19 Temmuz Rus kaynaklarının çevrilmemiş Jülyen günüdür (Gregoryen 28-29 Temmuz). Çelişki açık: Ç-OSMANLI3-3012-1 · GEZI-OSMANLI3-3012"},
 { kimlik:"m-013029","toprak":false,  odak_yer:["Amsterdam","Londra","Viyana"], t:"1697-03-09", b:"Büyük Elçilik seferi başladı (1698'e dek)", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis",
   etiket:["diplomasi","kultur","konu-diplomasi","konu-kultur"],
   yer_id:"",
@@ -416,11 +415,6 @@ window.KRONOLOJI_RUSYA = [
   yer_id:"Aquincum-Óbuda-Pest",
   d:"I. Nikolay, Avusturya İmparatoru'nun çağrısı üzerine büyük bir orduyu Macaristan'a göndererek 1848 Macar bağımsızlık hareketini bastırmasına yardım etti. Bu müdahale, Rusya'nın \"Avrupa'nın jandarması\" olarak anıldığı muhafazakâr dış politikanın en açık göstergelerinden biridir.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{ kimlik:"m-015551","toprak":false,  t:"1853-10-04", b:"Kırım Savaşı başladı (1856'ya dek)", tur:"savas", onem:4, dunya:4, kapsam:"dis",
-  etiket:["askeri","savas","konu-askeri"],
-  yer_id:"İstanbul",
-  d:"\"Kutsal Yerler\" anlaşmazlığı bahanesiyle başlayan savaşta Osmanlı'ya (sonra İngiltere ve Fransa'ya) karşı savaşan Rusya, Sivastopol'un uzun kuşatmasının ardından ağır bir yenilgi aldı. Rus tarihyazımında bu yenilgi, ordunun ve devlet aygıtının geriliğini acı biçimde ortaya koyan, doğrudan 1861 Büyük Reformları'na yol açan bir millî sarsıntı olarak 1905 ve 1917'ye kadar uzanan bir öz-eleştiri geleneğinin başlangıç noktasıdır.",
-  kaynak:"kirim-savasi (TDV, doğrulanmış — data/olaylar*.js kullanıyor)", ic_not_kaynak:"devletler.js:297'den taşındı, doğrulandı", ic_not:"TOPLUKURAL-0101: savaşın sonucu başlıktan çıkarıldı." },
 { kimlik:"m-015589","toprak":false,  t:"1855-03-02", gun:"2 Mart 1855 (Jülyen 18 Şubat)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 18 Şubat 1855 Jülyen = 2 Mart 1855 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619361) «Император Николай I скончался 18 февраля (2 марта) 1855 г. в Санкт-Петербурге» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1855-02-18 Jülyen günüydü.", b:"I. Nikolay öldü, II. Aleksandr tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"St. Petersburg",
@@ -428,11 +422,6 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia · Riasanovsky & Steinberg, A History of Russia (OUP, 8. bs. 2010) — kitap, sayfa açılmadı [bilgi; teyit bekler]", ic_not_ikiz:"IKIZ-3112: kronoloji_cok_rusya.js 1855-03-02 «II. Aleksandr imparator oldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_ham_gun: 2 Mart 1855 (Gregoryen; Jülyen 18 Şubat)" },
 
 // === J) II. ALEKSANDR — BÜYÜK REFORMLAR (1855-1881) ==========================
-{ kimlik:"m-015610", t:"1856-03-30", b:"Paris Antlaşması — Kırım Savaşı sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis",
-  etiket:["antlasma","kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"Paris",
-  d:"Antlaşma, Karadeniz'i tarafsızlaştırarak Rusya'nın (ve Osmanlı'nın) burada donanma ve tersane bulundurmasını yasakladı, Besarabya'nın güneyini geri aldırdı. Rus tarihyazımında bu, 1774'ten beri süren Karadeniz üstünlüğünün geçici de olsa kaybı ve millî bir aşağılanma olarak hatırlanır — 1871'de tek taraflı feshedilecekti.",
-  kaynak:"kirim-savasi (TDV, doğrulanmış)" },
 { kimlik:"m-015730","toprak":false,  t:"1861-03-03", gun:"3 Mart 1861 (Jülyen 19 Şubat)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 19 Şubat 1861 Jülyen = 3 Mart 1861 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619069) «19 февраля (3 марта) 1861 г. в Петербурге император Александр II подписал манифест» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Gün imza günüdür (kamuoyuna ilan 5 (17) Mart 1861). Eski atlas günü 1861-02-19 Jülyen günüydü.", b:"Serfliğin kaldırılması", tur:"reform", onem:5, dunya:1, kapsam:"ic",
   etiket:["reform","ekonomi","konu-ekonomi","konu-islahat"],
   

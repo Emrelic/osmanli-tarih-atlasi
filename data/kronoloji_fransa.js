@@ -89,10 +89,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Philippe le Bel, kraliyet bürokrasisini ve merkezî otoriteyi güçlendiren, papalıkla ve Tapınak Şövalyeleri ile çatışacak bir hükümdarlık dönemi başlattı. Fransız krallığının Ortaçağ'ın sonuna doğru Avrupa'nın en güçlü merkezî devletine dönüşmesinin temeli bu dönemde atıldı.",
   kaynak:"standart ders kitabı bilgisi (Colin Jones, 'Cambridge Illustrated History of France') — bu madde için kaynak doğrudan görülmedi" },
 
-{ kimlik:"m-007920", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Grande Encyclopédie (archive), «Boniface VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/1986 — «du 7 septembre 1303, où le pape fut insulté par Sciarra Colonna» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1303-09-07", b:"Anagni Baskını — Papa VIII. Bonifacius'un tutuklanması", tur:"kriz", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["din","siyaset","kriz","konu-siyasi","konu-din"],
-  d:"Philippe le Bel'in adamı Guillaume de Nogaret, papalık vergilendirme yetkisini kraliyete bağlamak isteyen Bonifacius'u İtalya'da bastırıp kısa süre tutsak etti; Papa bir ay sonra öldü. Olay, kilise ile krallık arasındaki üstünlük dengesinin krallık lehine döndüğü dönüm noktası sayılır.",
-  kaynak:"Larousse, Grande Encyclopédie (archive), «Boniface VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/1986 — «du 7 septembre 1303, où le pape fut insulté par Sciarra Colonna»", yer_kon:[41.746,13.152] },
 
 { kimlik:"m-007973", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «papes d'Avignon» https://www.larousse.fr/encyclopedie/groupe-personnage/papes_d_Avignon/106906 — «de 1309 à 1376, firent d'Avignon la capitale de la papauté» ; standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01","toprak":false,  t:"1309-01-01", b:"Papalığın Avignon'a taşınması", tur:"din", onem:3, dunya:3, kapsam:"dis", yer_id:"Avignon",
   etiket:["din","siyaset","konu-siyasi","konu-din"],
@@ -169,10 +165,6 @@ window.KRONOLOJI_FRANSA = [
   d:"V. Henry'nin sayıca çok daha küçük İngiliz ordusu, çamura saplanan Fransız şövalye kuvvetini neredeyse tamamen imha etti; Fransız soylularının büyük bölümü öldü ya da esir düştü. Bozgun, savaşın en karanlık on yılını başlattı ve beş yıl sonra Troyes Antlaşması'na giden yolu açtı.",
   kaynak:"Larousse, Encyclopédie, «bataille d'Azincourt» https://www.larousse.fr/encyclopedie/divers/bataille_d_Azincourt/106999 — «bataille d'Azincourt (25 octobre 1415)»", yer_kon:[50.467,2.133] },
 
-{ kimlik:"m-009358", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «traité de Troyes» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Troyes/147556 — «traité de Troyes (21 mai 1420)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", t:"1420-05-21", b:"Troyes Antlaşması — İngiliz veraset iddiasının tescili", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", 
-  etiket:["antlasma","hanedan","toprak-kayip","konu-askeri","konu-diplomasi","konu-hanedan"],
-  d:"VI. Charles, kızı Catherine'i V. Henry ile evlendirerek İngiliz kralını kendi vârisi ve naibi ilan etti; öz oğlu Dauphin Charles veraset dışı bırakıldı. Antlaşma iki tacı fiilen birleştirdi ve Fransa'nın bağımsız varlığını en kırılgan anına taşıdı.",
-  kaynak:"Larousse, Encyclopédie, «traité de Troyes» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Troyes/147556 — «traité de Troyes (21 mai 1420)»", yer_id:"Troyes" },
 
 { kimlik:"m-009454", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «sainte Jeanne d'Arc» https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788 — «après quelques assauts, les Anglais lèvent le siège le 8 mai» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1429-05-08", b:"Jeanne d'Arc'ın Orléans kuşatmasını kaldırması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Orléans",
   etiket:["askeri","savas","din","konu-askeri","konu-din"],
@@ -237,10 +229,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fugger bankerlerinin finanse ettiği rüşvet kampanyasıyla İspanya Kralı Charles, imparator seçildi ve I. François'nın imparatorluk hırsı sona erdi. Yenilgi, iki hükümdar arasında ölene kadar sürecek kişisel ve jeopolitik rekabetin başlangıcı oldu — Osmanlı ile ittifakın da temel motivasyonu buydu.",
   kaynak:"Larousse, Encyclopédie, «Charles Quint» https://www.larousse.fr/encyclopedie/personnage/Charles_V/112815 — «Élu le 28 juin 1519, il coiffe la couronne impériale le 23 octobre 1520»" },
 
-{ kimlik:"m-010796", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille de Pavie» https://www.larousse.fr/encyclopedie/divers/bataille_de_Pavie/137310 — «bataille de Pavie (24 février 1525)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1525-02-24", b:"Pavia Savaşı — I. François'nın esir düşmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","hanedan","konu-askeri","konu-hanedan"],
-  d:"İspanyol-imparatorluk kuvvetleri Fransız ordusunu Pavia'da ağır yenilgiye uğrattı ve bizzat I. François'yı esir aldı; kral 'her şeyimi kaybettim, onurum ve canım dışında' diye yazdı. Esaret, on ay sonra Madrid Antlaşması'nı ve dolayısıyla Fransa'nın Osmanlı'ya elçi göndererek ittifak aramasını doğrudan tetikledi.",
-  kaynak:"Larousse, Encyclopédie, «bataille de Pavie» https://www.larousse.fr/encyclopedie/divers/bataille_de_Pavie/137310 — «bataille de Pavie (24 février 1525)»", yer_kon:[45.185,9.158] },
 
 { kimlik:"m-010801","toprak":false,  t:"1525-12-06", b:"Kanûnî Sultan Süleyman'ın Fransız elçisi Frangipani'yi kabulü", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["diplomasi","ittifak","konu-diplomasi"],
@@ -365,10 +353,6 @@ window.KRONOLOJI_FRANSA = [
   kaynak:"standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)" },
 
 
-{ kimlik:"m-012615","odak_yer":["Perpignan","Arras"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Jules Mazarin» https://www.larousse.fr/encyclopedie/personnage/Jules_Mazarin/132464 — «aboutirent à la signature le 7 novembre du traité des Pyrénées» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1659-11-07", b:"Pireneler Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","evlilik","konu-askeri","konu-diplomasi","konu-hanedan"],
-  d:"Fransa-İspanya savaşını bitiren antlaşmayla Fransa Roussillon ve Artois'nın bir kısmını kazandı; anlaşmanın parçası olarak XIV. Louis, İspanyol İnfantası Maria Theresa ile evlendi. Bu evlilik, kırk yıl sonra İspanya Veraset Savaşı'nın hukukî zeminini de hazırlayacaktı.",
-  kaynak:"Larousse, Encyclopédie, «Jules Mazarin» https://www.larousse.fr/encyclopedie/personnage/Jules_Mazarin/132464 — «aboutirent à la signature le 7 novembre du traité des Pyrénées»", yer_kon:[43.347,-1.79] },
 
 { kimlik:"m-012635", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Grande Encyclopédie (archive), «Mazarin (Jules)» https://www.larousse.fr/archives/grande-encyclopedie/page/8747 — «Mazarin mourut le 9 mars 1661 à Vincennes» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1661-03-09", b:"Mazarin'in ölümü ve XIV. Louis'nin şahsi saltanatının başlaması", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","idari","konu-idari","konu-kisiler","konu-hanedan"],
@@ -445,10 +429,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, asırlık düşmanı Habsburg Avusturya ile ittifak kurarak Prusya-İngiltere bloğuna karşı savaşa girdi; savaş Avrupa'da olduğu kadar Kuzey Amerika ve Hindistan'da da sürdü. Yedi yıl sonra imzalanacak Paris Antlaşması, Fransa'yı Kuzey Amerika sömürge imparatorluğunun neredeyse tamamından mahrum bırakacaktı.",
   kaynak:"Larousse, Encyclopédie, «Louis XV» https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430 — «en 1756, rompant avec la traditionnelle entente franco-prussienne, le roi opère le renversement des alliances»", kapsam_genis:true },
 
-{ kimlik:"m-013748","odak_yer":["Quebec","Montreal (Ville-Marie)"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Dictionnaire de l'Histoire de France (2005), «Paris (traité de) [1763]» https://www.larousse.fr/archives/histoire_de_france/page/923 — «confirmés par le traité de Paris le 10 février 1763» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1763-02-10", b:"Paris Antlaşması — Yeni Fransa'nın kaybı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", 
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Yedi Yıl Savaşları'nı bitiren antlaşmayla Fransa, Kanada'yı ve Mississippi'nin doğusundaki bütün topraklarını İngiltere'ye devretti; Fransız sömürge imparatorluğu Karayipler ve birkaç Hindistan mevkiine küçüldü. Yenilgi, mali ve askerî reform ihtiyacını görünür kılarak on beş yıl sonra Amerikan Bağımsızlık Savaşı'na müdahaleyi motive edecekti.",
-  kaynak:"Larousse, Dictionnaire de l'Histoire de France (2005), «Paris (traité de) [1763]» https://www.larousse.fr/archives/histoire_de_france/page/923 — «confirmés par le traité de Paris le 10 février 1763»", yer_id:"Paris" },
 
 { kimlik:"m-013884", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Louis XV» https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430 — «Le 10 mai 1774, il succombe à la petite vérole» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1774-05-10", b:"XVI. Louis'nin tahta çıkışı", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","konu-hanedan"],
@@ -460,10 +440,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, İngiltere'ye karşı on üç koloniyle resmî ittifak imzalayarak Amerikan Bağımsızlık Savaşı'na askerî ve mali destek verdi; bu müdahale 1763 yenilgisinin rövanşı olarak görüldü. Ancak savaşın maliyeti, zaten kırılgan olan devlet hazinesini iflasın eşiğine getirdi.",
   kaynak:"Larousse, Encyclopédie, «guerre de l'Indépendance américaine» https://www.larousse.fr/encyclopedie/divers/guerre_de_l_Ind%C3%A9pendance_am%C3%A9ricaine/124905 — «après la signature du traité de Paris, le 6 février 1778»", yer_id:"Paris" },
 
-{ kimlik:"m-014029","odak_yer":["Philadelphia","Boston (Massachusetts)"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «traité de Versailles» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Versailles/148668 — «traité de Versailles (3 septembre 1783)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1783-09-03", b:"Paris Antlaşması — Amerikan bağımsızlığının tanınması", tur:"antlasma", onem:3, dunya:5, kapsam:"dis", yer_id:"Paris",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Amerikan Bağımsızlık Savaşı'nı bitiren antlaşmalar Paris'te imzalandı; Fransa askerî zafer kazandı ama savaşın mali yükü devlet borcunu sürdürülemez düzeye taşıdı. Bu borç krizi, altı yıl sonra Etats-Généraux'nun toplanmasının doğrudan sebebi olacaktı.",
-  kaynak:"Larousse, Encyclopédie, «traité de Versailles» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Versailles/148668 — «traité de Versailles (3 septembre 1783)»" },
 
 { kimlik:"m-014031", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «les frères de Montgolfier» https://www.larousse.fr/encyclopedie/groupe-personnage/les_fr%C3%A8res_de_Montgolfier/133850 — «le premier vol humain, qu'accomplissent le 21 novembre 1783, au-dessus de Paris» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1783-11-21", b:"Montgolfier Kardeşler'in insanlı balon uçuşu", tur:"bilim", onem:3, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["bilim","konu-bilim"],
@@ -480,10 +456,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Toplantı salonundan dışlanan Üçüncü Zümre temsilcileri, bir tenis kortunda toplanıp Fransa'ya yeni bir anayasa yazılana kadar dağılmayacaklarına yemin etti. Yemin, kendini 'Millet Meclisi' ilan eden zümrenin kraliyet otoritesine açık meydan okuyuşuydu.",
   kaynak:"Larousse, Encyclopédie, «serment du Jeu de paume» https://www.larousse.fr/encyclopedie/divers/serment_du_Jeu_de_paume/125894 — «serment du Jeu de paume (20 juin 1789)»" },
 
-{ kimlik:"m-014106", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Révolution française» https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733 — «14 juillet. Prise de la Bastille.» ; standart ders kitabı bilgisi — 14 Temmuz 1789 tarihi tartışmasız kabul görür","toprak":false,  t:"1789-07-14", b:"Bastille'in düşmesi", tur:"isyan", onem:5, dunya:5, kapsam:"ic", yer_id:"Paris",
-  etiket:["isyan","kriz","askeri","konu-askeri","konu-siyasi","konu-isyan"],
-  d:"Paris halkı, kraliyet cephaneliği ve siyasî tutukevi olarak simgeleşen Bastille kalesini bastı; olay bugün de Fransa'nın millî bayramı olarak kutlanır. Düşüş, İhtilâl'in soyut anayasal tartışmadan sokak eylemine, geri dönüşü olmayan bir devrime dönüştüğü andır.",
-  kaynak:"Larousse, Encyclopédie, «Révolution française» https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733 — «14 juillet. Prise de la Bastille.» — 14 Temmuz 1789 tarihi tartışmasız kabul görür" },
 
 { kimlik:"m-014109", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «nuit du 4 août 1789» https://www.larousse.fr/encyclopedie/divers/nuit_du_4_ao%C3%BBt_1789/105784 — «Commencée le 4 août 1789, à 6 heures du soir» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1789-08-04", b:"Feodal İmtiyazların Kaldırılması Gecesi", tur:"reform", onem:4, dunya:4, kapsam:"ic", yer_id:"Paris",
   etiket:["reform","kanun","sosyal","konu-islahat","konu-sosyal","konu-hukuk"],
@@ -655,10 +627,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon ile Çar I. Aleksandr, İspanya'daki savaşın gölgesinde ittifaklarını tazelemek için Erfurt'ta bir araya geldi; görüşmeler görkemli ama sonuçları sınırlı kaldı. TDV maddesi bu buluşmayı Osmanlı-Fransa-Rusya üçgeni bağlamında ayrıca kaydeder.",
   kaynak:"TDV `fransa` maddesi (canlı) — Ekim 1808'de Erfurt'ta Napolyon-Çar Aleksandr görüşmesi" },
 
-{ kimlik:"m-014588","odak_yer":["Roma"],"toprak":true,  t:"1809-05-17", b:"Papalık topraklarının Fransa'ya ilhakı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", 
-  etiket:["isgal","din","konu-askeri","konu-din"],
-  d:"Napolyon, Kıta Ablukası'na direnen Papa VII. Pius'un topraklarını imparatorluğa ilhak etti; Papa'yı aforoz etmesi üzerine Fransız kuvvetleri onu tutuklayıp 1814'e kadar hapsetti.", ic_not_d:"Olay, `data/devletler.js`teki Papalık Devleti kaydında zaten işlenmiştir; bu maddede Fransa cephesinden özetlenir.",
-  kaynak:"Enciclopedia dei Papi (Treccani) «Pio VII», https://www.treccani.it/enciclopedia/pio-vii_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Mayıs 1809 (Viyana'da imzalanan ilhak kararı)", yer_id:"Viyana" },
 
 { kimlik:"m-014671", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «campagne de Russie» https://www.larousse.fr/encyclopedie/divers/campagne_de_Russie/141835 — «Le 24 juin, la Grande Armée ... franchit le Niémen» ; standart ders kitabı bilgisi — dunya:5, imparatorluğun askerî gücünün kalıcı biçimde kırılması nedeniyle","toprak":false,  t:"1812-06-24", b:"Napolyon'un Rusya Seferi'nin başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Moskova",
   etiket:["askeri","savas","kayip","konu-askeri"],

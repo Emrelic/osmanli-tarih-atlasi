@@ -156,11 +156,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"İmam el-Müeyyed Muhammed, 1619 antlaşmasını bozarak Osmanlı garnizonlarına karşı genel bir saldırıya geçti ve San'a'yı kuşattı; bu, imametin dokuz yıl sonra Osmanlı'yı Yemen'den tamamen çıkaracak son büyük seferberliğinin başlangıcıydı.",
   kaynak:"TDV `yemen`: '1036’da (1626) İmam Müeyyed ile barış bozulduğundan Zeydîler, San‘a’nın kuzey kesimini zaptettiler.'" },
 
-{ kimlik:"m-012258","toprak":true,  taraflar:["yemen-zeydi"], t:"1629-01-01", b:"Taiz imametin eline geçti", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"ic", etiket:["toprak-kazanc","konu-askeri"],
-  yer_id:"Taiz",
-  d:"Haydar Paşa'nın San'a'yı tutamayıp geri çekilmesiyle eş zamanlı olarak Taiz de imamet kuvvetlerinin eline geçti; Osmanlı idaresi artık yalnızca kıyı şeridine ve birkaç iç kaleye sıkışmıştı.", ic_not_d:"Tarih yerlesimler.js'teki Taiz kaydıyla (1629-01-01) birebir örtüşüyor.",
-  kaynak:"TDV `yemen`: 'Haydar Paşa 1038’de (1629) bir anlaşma ile San‘a’yı İmam Müeyyed’e bırakmak zorunda kaldı.'", ic_not_kaynak:"data/yerlesimler.js Taiz kaydıyla çapraz doğrulandı." },
 
 { kimlik:"m-012287","toprak":false,  odak_yer:["Sana","Zebîd"], taraflar:["yemen-zeydi"], t:"1630-08-01", b:"Kansu Paşa ile İmam Müeyyed arasında geçici anlaşma", tur:"antlasma",
   onem:2, dunya:1, kapsam:"ic", etiket:["antlasma","konu-diplomasi"],
@@ -218,11 +213,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Hamîdüddin hanedanının kurucusu İmam Yahyâ, Osmanlı idaresine karşı geniş çaplı bir ayaklanma başlattı — bu, imametin son ve en kalıcı önderi olacak, 1948'e kadar Yemen'i yönetecek bir liderin ilk hamlesiydi.", ic_not_d:"LAB-3112 d’den taşındı: (site ufkunun ötesinde)",
   kaynak:"TDV `yemen`: '1902’de İmam Yahyâ Hamîdüddin’in başlattığı ayaklanma sırasında Yemen Valisi Fâik Paşa San‘a’da kuşatıldı.'", yer_id:"Sana" },
 
-{ kimlik:"m-016677","toprak":true,  taraflar:["yemen-zeydi"], t:"1905-04-01", b:"İmam Yahyâ San'a'yı kuşatıp ele geçirdi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["savas","toprak-kazanc","konu-askeri"],
-  yer_id:"Sana",
-  d:"Ahmed Feyzi Paşa'nın San'a'ya girmesinden yalnızca birkaç ay önce, İmam Yahyâ kuvvetleri şehri kısa süreliğine ele geçirdi.", ic_not_d:"Tarih yerlesimler.js'teki San'a kaydında (1905-04-01 → 1905-09-01 arası 'yemen') GÜN GÜNÜNE bir mikro-pencere olarak görünüyor — haritanın en ince taneli doğrulamalarından biri.",
-  kaynak:"TDV `yemen` (dolaylı, 1905 olayları)", ic_not_kaynak:"data/yerlesimler.js Sana kaydındaki 1905-04-01/1905-09-01 penceresiyle birebir doğrulandı." },
 
 { kimlik:"m-016687","toprak":true,  taraflar:["yemen-zeydi"], t:"1905-09-01", b:"Ahmed Feyzi Paşa San'a'yı geri aldı", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
@@ -403,11 +393,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Lahsa'nın idari statüsü beylerbeyiliğe yükseltildi ve yerel Âl-i Hamîd kabilesi yönetimde söz sahibi oldu — Osmanlı'nın bölgeyi doğrudan değil yerel aracılar üzerinden yönetme eğiliminin bir örneği; bu eğilim on yedi yıl sonra Benî Hâlid'in bağımsızlığını ilan etmesini kolaylaştıracaktı.",
   kaynak:"TDV `lahsa`: 1553 sonrası: Lahsâ beylerbeyiliğe yükseltildi; Âl-i Hamîd kabilesi yönetimde.", yer_id:"Lahsa" },
 
-{ taraflar: ["benihalid"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js `benihalid` künyesi (TDV `lahsa` + akademik kaynak karışımı, künyenin kendi notunda belirtilmiş); TDV `lahsa` maddesi bu spesifik olayı doğrudan içermiyor (taneciklik boşluğu).", kimlik:"m-012724","toprak":true,  t:"1670-01-01", b:"Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","toprak-kazanc","konu-askeri","konu-siyasi"],
-  
-  d:"Berrâk b. Guraybir, Lahsa'nın merkezi Hufuf'u ele geçirip Osmanlı idaresine son vererek bedevi Benî Hâlid emirliğini kurdu.", ic_not_d:"bu, devletler.js'teki `benihalid` künyesinin f: alanıdır. TDV'nin `lahsa` maddesinde bu kuruluş olayı doğrudan anlatılmıyor — devletler.js'in kendi araştırdığı bilgiye güvenilerek DEVRALINDI.",
-  kaynak:"atlasın benihalid kaydı (TDV `lahsa` + akademik kaynak karışımı); TDV `lahsa` maddesi bu spesifik olayı doğrudan içermiyor (taneciklik boşluğu).", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-012963","toprak":false,  t:"1691-01-01", b:"Muhammed b. Berrâk, Necid'e akınlarını sürdürdü", tur:"toprak-kazanc",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],

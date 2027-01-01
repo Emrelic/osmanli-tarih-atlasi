@@ -152,7 +152,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "tur": "kimdir",
   "id": "kimdir-nadir-sah",
   "baslik": "Nadir Şah kimdir?",
-  "olay": ["1736-03-08|Nadir Şah, kendini şah ilan etti — Afşar Devleti kuruldu", "1747-06-20|Nadir Şah suikastla öldürüldü"],
+  "olay": ["1736-03-08|Nadir Şah, kendini şah ilan etti — Afşar Devleti kuruldu", "1747-06-20|Nâdir Şah'ın öldürülmesi — Afşar hâkimiyetinin dağılışı"],
   "kisa": "Safevî çöküşünün kargaşasında yükselip 1736'da şah olan, Delhi'ye kadar sefer yapan savaşçı hükümdar.",
   "metin": "Nadir, Safevî devletinin 1722'de Afgan isyancılar eliyle çökmesinin ardından gelen kargaşada yükseldi. 1729'da İsfahan'ı Afganlardan aldı ve İran platosunu yabancı işgalcilerden temizledi. 1736'da Mugan ovasında toplanan ileri gelenlerin önünde taç giydi. 1739'da Karnal'da Babürlü hükümdarı Muhammed Şah'ı yendi ve Delhi'yi yağmaladı; Hindistan'dan getirdiği servet sayesinde ülkesinde bir yıllık vergi affı ilan edebildi, yine de halkını malî yıkıma sürükledi. Saltanatının sonlarına doğru zulmü arttı; oğlu Rıza Kulu'nun gözlerine mil çektirdi. 1747'de suikastla öldürüldü.",
   "kesinlik": "kesin",
@@ -164,7 +164,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "tur": "karsi-anlati",
   "id": "hatirlandi-nadir-sah",
   "baslik": "Nadir Şah nasıl hatırlandı?",
-  "olay": ["1747-06-20|Nadir Şah suikastla öldürüldü"],
+  "olay": ["1747-06-20|Nâdir Şah'ın öldürülmesi — Afşar hâkimiyetinin dağılışı"],
   "kisa": "Yarı millî kahraman, yarı acımasız savaş ağası: Avrupa'da kurtarıcı, sonra zalim; İran'da 'İran'ın Napoléon'u'.",
   "metin": "Nadir daha tahta çıkmadan Avrupa basınında ülkesini kurtaracak yiğit olarak anıldı; 1739 Delhi yağmasından sonra bambaşka bir Nadir imgesi yayıldı. İngiliz tüccar Jonas Hanway onu hırs ve gaddarlıkla hareket eden bir gaspçı diye çizdi. Çevresindeki vakanüvisler ise soyunu ve askerî erdemini övdü, zulmünü görmezden geldi ya da kurbanları suçladı. Tarihçi Abbas İkbal'e göre Hindistan seferine kadar ülkesine iyi hizmet etti, sonra zulüm ve açgözlülük ağır bastı; Rıza Şah döneminde güçlü ve birleştirici asker olarak yüceltildi. Matthee'ye göre bugünün İranlıları onu ülkeyi yeniden canlandıran, işgali bitiren hükümdar diye beğenir; ama gaddarlığı ve yayılmacılığı onu sıkıntılı bir millî kahraman yapar.",
   "kesinlik": "tartismali",
@@ -235,7 +235,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-gazan-han",
   "baslik": "Gazan Han kimdir?",
   "olay": [
-   "1295-06-19|Gazan Han İslâm'ı kabul etti"
+   "1295-06-19|Gāzân Han Lâr vadisinde müslüman oldu ve Mahmud adını aldı"
   ],
   "kisa": "1295-1304 arasında hüküm süren, Müslüman olan ve yönetimi Reşîdüddin ile yeniden kuran İlhanlı hükümdarı.",
   "metin": "Gazan, Argun'un oğludur; babası Abaka adına doğuyu yönetirken Mazenderan'da doğdu, sonra Emîr Nevrûz'la birlikte doğu eyaletlerine vali oldu. Argun'un 1291'de ölümünden sonra doğuda merkezle yarışan bir saray kurdu; Baydu yakalanıp öldürülünce 1295'te iktidarı aldı. İslâm'ı kabul etti. İlk yılı karışıklık ve hizip kavgasıyla geçti; rakip gördüğü şehzadeler ve emîrler ortadan kaldırıldı. Güçlü Nevrûz 1297'de gözden düşünce Gazan bağımsız bir hükümdar olarak öne çıktı. 1298'de yönetimin başına Sa'düddin Sâvecî ile Reşîdüddin'i getirdi; bu dönem Moğol İran'ının en hareketli yönetim dönemi oldu. Suriye'ye yaptığı seferler kalıcı sonuç vermedi. 1304'te öldü, yerine Olcaytu geçti.",
@@ -249,7 +249,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-gazan-han",
   "baslik": "Gazan Han nasıl hatırlandı?",
   "olay": [
-   "1295-06-19|Gazan Han İslâm'ı kabul etti"
+   "1295-06-19|Gāzân Han Lâr vadisinde müslüman oldu ve Mahmud adını aldı"
   ],
   "kisa": "Veziri Reşîdüddin'in tarihinde ideal ve kutlu hükümdar; modern araştırma bu portrenin nasıl kurulduğunu inceler.",
   "metin": "Gazan'ın hatırasını en çok veziri Reşîdüddin'in Târîh-i Mübârek-i Gâzânî'si biçimlendirdi. Eser hükümdarını iffetli, güzel konuşan, sebatlı, dürüst, cömert ve dindar gösterir; ıslahat programını da dönemin Kübrevî tasavvuf ve siyaset ahlâkındaki ideal hükümdar ölçüsüne oturtur. Ölümünde İran şehirlerinde minarelerin çul örtülerle sarıldığını, yaşlı genç herkesin yas tuttuğunu anlatır. Stefan Kamola'ya göre Reşîdüddin, hamilerinin Cengiz soyuna dayanan Moğol geleneğini de içeren bir 'kutlu hükümdarlık' modelini temsil ettiği bir İlhanlı tarihi anlatısını kalıcılaştırmıştır. Yani bu parlak portre, hükümdarın hizmetindeki bir tarihçinin eseridir.",
@@ -1412,7 +1412,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "I. Erdeşîr kimdir?",
   "olay": [
    "0224-04-28|Hürmüzgân Savaşı: Erdeşîr Part hükümdarı V. Erdevân'ı yendi — Isfahan Sâsânî çekirdeğine girdi",
-   "0226-01-01|Erdeşîr Medâin'de şâhânşâh olarak taç giydi; Sâsânî İmparatorluğu kuruldu"
+   "0226-01-01|Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı"
   ],
   "kisa": "Fars eyaletinden çıkıp Part hâkimiyetini yıkan Sâsânî devletinin kurucusu.",
   "metin": "Erdeşîr, Fars'taki İstahr şehrinde dinî ve siyasî bakımdan güçlenen Sâsân ailesindendir; ailenin başında önce Sâsân, sonra Bâbek vardı ve ikisi de Part devletine bağlıydı. Devletleşme süreci Erdeşîr'in önderliğinde hız kazandı. Parta bağlı krallıkları birer birer etkisizleştirdikten sonra 224'te Hürmüzgân Muharebesi'nde Part şahı Ardavan'ı yendi; pek çok kaynak Sâsânî devletinin resmen bu zaferle kurulduğunu kaydeder. Toğay'a göre Part soyundan güçlü grupların direnişi sonrasında da sürdü; Ermenistan'ın onun döneminde Sâsânî denetimine girip girmediği ise tartışmalıdır.",
@@ -1427,7 +1427,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "I. Erdeşîr nasıl hatırlandı?",
   "olay": [
    "0224-04-28|Hürmüzgân Savaşı: Erdeşîr Part hükümdarı V. Erdevân'ı yendi — Isfahan Sâsânî çekirdeğine girdi",
-   "0226-01-01|Erdeşîr Medâin'de şâhânşâh olarak taç giydi; Sâsânî İmparatorluğu kuruldu"
+   "0226-01-01|Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı"
   ],
   "kisa": "Parlak bir şah; ama Part rekabetini sona erdiremeyen kurucu.",
   "metin": "Toğay'a göre Erdeşîr Sâsânî tarihinde parlak bir şah olarak görülür. Seleflerinin kazanımlarına dayanıp Part devletini ortadan kaldırmış, sonradan bu siyasî yapıyı Zerdüşt diniyle birleştirerek devleti içte ve dışta etkili kılmıştır. Kurduğu devlet dört yüz yıldan fazla yaşadı. Yazar öte yandan zaferin eksik yanını da vurgular: beş asırlık Part nüfuzu kolay kırılmadı ve Sâsânî-Part rekabeti devletin son dönemine kadar sürdü; Part soyundan Behram Çubin'in isyanını da bu rekabete bağlar.",

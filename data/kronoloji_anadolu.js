@@ -225,11 +225,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Süleyman Bey'in kendi akrabaları tarafından suikaste kurban gitmesinin ardından Alâeddin Bey iktidarı ele geçirdi; Alâeddin Bey'in 37 yıl sürecek uzun hükümdarlığı böyle başladı.",
   kaynak:"karamanogullari", odak_kimlik:["karaman"], kapsam_genis:true },
 
-{ taraflar: ["karaman"], kimlik:"m-008626","toprak":true,  t:"1366-01-01", b:"Alâeddin Bey, Konya'yı kalıcı olarak ele geçirip başkent yaptı", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
-  yer_id:"Konya",
-  d:"Alâeddin Bey, önceki dönemlerde el değiştirmeyi sürdüren Konya'yı 1366-67'de kalıcı olarak ele geçirdi ve şehri beyliğin başkenti yaptı; Karamanoğulları'nın Selçuklu mirasının en meşru vârisi olma iddiası bu şehirle somutlaştı.",
-  kaynak:"karamanogullari" },
 
 { kimlik:"m-008715","toprak":true,  taraflar:["karaman"], t:"1375-01-01", b:"Ermeni Krallığı'nın Memlüklere düşmesiyle Çukurova'ya doğru genişledi", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
@@ -426,11 +421,6 @@ window.KRONOLOJI_ANADOLU = [
 
 
 
-{ kimlik:"m-005010","toprak":false,  ayni:"m-005024", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»", taraflar:["selcuklu"], t:"1093-01-01", ic_not:"Post-it #227: 1092-01-01 Melikşah'ın ölümünden (19.11.1092) önceye düşüyordu; metin '1092 sonu - 1093 başı' diyor, m-005024 ile aynı yıl alındı.", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"ic", etiket:["Kılıcarslan", "tahta çıkış", "konu-hanedan"],
-  yer_id:"İznik",
-  d:"Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan, Yâvegiyye Türkmenleri'nden kalabalık bir topluluğu yanına alarak İznik'e döndü ve 1092 sonu - 1093 başında şehri Ebü'l-Kāsım'ın kardeşi Ebü'l-Gāzî'den teslim aldı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005058","toprak":false,  taraflar:["selcuklu"], t:"1096-10-21", b:"Halk Haçlı Seferi'nin (Pierre l'Ermite) imhası", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["Haçlı Seferi", "Pierre l'Ermite", "konu-askeri"],
@@ -438,12 +428,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Kılıcarslan, keşiş Pierre l'Ermite idaresindeki köylü ve maceracılardan oluşan Halk Haçlı Seferi ordusunu 1 Zilkade 489 / 21 Ekim 1096'da hemen hemen tamamen imha etti.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005076","toprak":true,  ayni:"m-005075", taraflar:["selcuklu"], t:"1097-06-19", b:"I. Haçlı Seferi: İznik Bizans'a teslim edildi, başkent Konya'ya taşındı", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["İznik", "I. Haçlı Seferi", "başkent", "konu-askeri", "konu-idari"],
-  yer_id:"İznik",
-  d:"I. Haçlı Seferi ordusunun kuşattığı İznik'te yardım ümidi kalmayan Selçuklu garnizonu, Bizans kumandanı Manuel Butumites'le anlaşarak şehri 19 Haziran 1097'de Bizans'a teslim etti; şehir Haçlılara değil Bizans'a geçti. Başkentini kaybeden I. Kılıcarslan, devletin merkezini Orta Anadolu'da Konya'ya taşımak zorunda kaldı — bu, Selçuklu tarihinin en kalıcı stratejik dönüşümlerinden biridir.",
-  kaynak:"selcuklular",
-  ic_not_kaynak:"IZNIK-1097-1010: başlık 'I. Haçlı Seferi İznik'i aldı' idi — TDV'ye göre şehir Haçlılara DEĞİL Bizans'a teslim edildi (D206). TDV `iznik` gövdesi GET 200 (10 Ekim 2026), birebir: \"… gören Türkler, Bizans Kumandanı Manuel Butumites’le anlaşarak şehri ona teslim ettiler (19 Haziran 1097).\" · TDV `haclilar`: \"Yardım alma ümidi kalmayan İznik garnizonu da şehri Bizans imparatoruna teslim etmeyi tercih etti (19 Haziran 1097). İznik’i ele geçirip yağmalayamayan Haçlılar bir hafta sonra …\" · TDV `selcuklular` (kaynak alanı) yalnız ay verir: \"… İznik kaybedildi (Haziran 1097) …\"; gün iznik/haclilar'dan. · TDV `konya`: \"Selçuklular’ın İznik’i 19 Haziran 1097’de Bizans’a teslim etmesi üzerine Selçuklu hükümdar ailesi tarafından Konya başşehir olarak seçildi.\"" },
 
 
 { kimlik:"m-005147","toprak":false,  taraflar:["selcuklu"], t:"1101-01-01", b:"Niksar'da Haçlı ordusunun yok edilmesi", tur:"savas",
@@ -466,11 +450,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Büyük Selçuklu Sultanı Muhammed Tapar, Anadolu'daki otorite boşluğu üzerine I. Kılıcarslan'ın büyük oğlu Melikşah'ı (Şâhinşah) Konya'ya gönderdi; Melikşah 503 (1110) yılında tahta oturdu.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005297","toprak":false,  taraflar:["selcuklu"], t:"1116-01-01", b:"I. Mesud'un kardeşinden tahtı alması", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"ic", etiket:["Mesud", "taht kavgası", "Danişmendliler", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"Kayınpederi Danişmendli Emîr Gazi'nin desteğiyle Mesud, hükümdarlığı ağabeyi Melikşah'ın elinden aldı (510/1116); Melikşah'ın gözlerine mil çekildi ve ertesi yıl öldürüldü.",
-  kaynak:"mesud-i" },
+{ kimlik:"m-005297", toprak:false, taraflar:["selcuklu", "danismendli"], t:"1116-01-01", b:"I. Mesud'un kardeşinden tahtı alması", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", etiket:["Mesud", "taht kavgası", "Danişmendliler", "konu-hanedan", "hanedan", "konu-siyasi"], yer_id:"Konya", d:"Kayınpederi Danişmendli Emîr Gazi'nin desteğiyle Mesud, hükümdarlığı ağabeyi Melikşah'ın elinden aldı (510/1116); Melikşah'ın gözlerine mil çekildi ve ertesi yıl öldürüldü. Mesud, I. Kılıcarslan'ın oğluydu; bu destek Danişmendlileri yeniden önemli bir siyasî güç hâline getirdi.", kaynak:"mesud-i · TDV: selcuklular (SELÇUKLULAR); TDV: danismendliler", gun:"510 / 1116 (yalnız yıl biliniyor)", kisiler:"I. Mesud, Melikşah (Şâhinşah), Emîr Gazi", ic_not_alinti:"Kardeşi Mesud, dirayetli bir hükümdar olan kayınpederi Dânişmendli Emîr Gazi’nin yardımıyla hükümdarlığı Melikşah’ın elinden aldı (510/1116).", ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «I. Mesud, kayınpederi Dânişmendli Emîr Gazi'nin desteğiyle Selçuklu tahtını aldı» (m-005294, kronoloji_cok_once1281_anadolu.js, 1116-01-01 · 510/1116 (TDV yıl verir)) metni: «Kılıcarslan'ın oğlu Mesud, ağabeyi Melikşah'ı Dânişmendli Emîr Gazi'nin yardımıyla tahttan indirdi. Bu sayede Dânişmendliler yeniden önemli bir siyasî güç hâline geldi.» notu: Melikşah'ın tahta çıkışı 503/1110 ayrı madde açılmadı (15 madde tavanı)." },
 
 { kimlik:"m-005501","toprak":true,  taraflar:["selcuklu"], t:"1134-01-01", b:"Emîr Gazi'nin ölümü, Ankara ve Kastamonu'nun ilhakı", tur:"toprak-kazanc",
   onem:2, dunya:1, kapsam:"ic", etiket:["Danişmendliler", "Ankara", "Kastamonu", "konu-askeri", "konu-kisiler"],
@@ -526,11 +506,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Bizans İmparatoru I. Manuel Komnenos, Selçuklu başkenti Konya'yı ele geçirmek amacıyla düzenlediği büyük seferde Frigya'daki Myriokephalon (Miryokefalon) geçidinde II. Kılıçarslan'a ağır bir yenilgiye uğradı (17 Eylül 1176). Bizans'ın Anadolu içlerine yönelik son büyük askerî girişimi olan bu bozgun, Anadolu'nun Türkleşmesinin artık geri döndürülemez olduğunu tescil etti — çağdaşları bu zaferi ikinci bir Malazgirt olarak andı.",
   kaynak:"selcuklular", yer_kon:[38.2967,29.735] },
 
-{ kimlik:"m-006008","toprak":true,  taraflar:["selcuklu"], t:"1178-01-01", b:"Danişmendli topraklarının Selçuklu Devleti'ne ilhakı", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"ic", etiket:["Danişmendliler", "ilhak", "Kayseri", "Malatya", "konu-askeri", "konu-siyasi"],
-  yer_id:"Kayseri",
-  d:"574'te (1178) Kayseri, Sivas, Niksar, Tokat, Amasya ve Malatya'yı elinde tutan Danişmendli topraklarının Selçuklu topraklarına katılmasıyla hem siyasî-millî birlik kuruldu hem de Anadolu Selçuklu Devleti büyük bir devlet durumuna yükseldi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-006080","toprak":true,  taraflar:["selcuklu"], t:"1184-01-01", b:"II. Kılıcarslan'ın ülkeyi on bir oğlu arasında taksimi", tur:"bolunme",
   onem:4, dunya:2, kapsam:"ic", etiket:["taksim", "şehzadeler", "konu-siyasi"],
@@ -614,11 +589,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. İzzeddin Keykâvus Şevval 616 (Ocak 1220) içinde Viranşehir yakınında öldü; kardeşi I. Alâeddin Keykubad Sivas'ta sultan ilân edilip ardından Konya'da halifenin de tasdikiyle tahta oturdu.",
   kaynak:"keykubad-i" },
 
-{ kimlik:"m-006705","toprak":true,  taraflar:["selcuklu"], t:"1222-01-01", b:"Alanya (Kalonoros)'ın fethi ve tersanenin kuruluşu", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Alanya","tersane","Akdeniz","imar","islahat","konu-askeri","konu-imar","konu-islahat"],
-  yer_id:"Alanya",
-  d:"I. Alâeddin Keykubad, Antalya'nın doğusundaki Kalonoros Kalesi'ni 619 (1222) yılında alıp yeniden inşa ettirerek Alâiye adını verdi; burada bir tersane kurdurdu.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006720","toprak":false,  odak_yer:["Antalya","Alanya"], taraflar:["selcuklu"], t:"1223-01-01", b:"Venedik ve Kıbrıs Frankları ile ticarî antlaşmalar", tur:"idari",
   onem:2, dunya:1, kapsam:"dis", etiket:["Venedik", "Kıbrıs", "ticaret antlaşması", "konu-idari", "konu-diplomasi"],
@@ -626,11 +596,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Antalya ve Alâiye limanlarının fethinin ardından deniz ticaretine hâkim olan Venedikliler ve Kıbrıs Frankları ile ticarî anlaşmalar yapılarak Selçuklu dış ticaretinin güvenliği ve gelişmesi sağlandı.",
   kaynak:"selcuklular", kapsam_genis:true },
 
-{ kimlik:"m-006728","toprak":true,  taraflar:["selcuklu"], t:"1224-01-01", b:"Suğdak seferi", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"dis", etiket:["Kırım", "Suğdak", "ticaret", "konu-askeri", "konu-ekonomi"],
-  yer_id:"",
-  d:"Hüsâmeddin Çoban komutasındaki Selçuklu donanması Karadeniz'in kuzeyindeki Suğdak şehrini fethetti (1224); Çoban burada bir cami yaptırıp görevliler tayin etti. Sefer Selçukluların ticarete verdiği önemi göstermektedir.",
-  kaynak:"selcuklular", yer_kon:[44.8482,34.9728] },
 
 { kimlik:"m-006731","toprak":false,  taraflar:["selcuklu"], t:"1224-06-01", b:"I. Keykubad'ın Konya'da hastane ve ulucamiler yaptırması", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["Konya", "hastane", "ulucami", "imar", "konu-bilim", "konu-imar"],
@@ -830,11 +795,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Döğer boyundan bir beyin oğlu olan Artuk Bey 1063'te Büyük Selçuklu Sultanı Alparslan'ın hizmetine girdi. Malazgirt zaferinin ardından Anadolu'ya geçti, sonra Suriye Selçuklu meliki Tutuş'un hizmetinde Kudüs bölgesine yerleşti. Oğulları Sökmen ve İlgazi'nin kuracağı Hasankeyf ve Mardin kolları onun adını taşıyacaktı.",
   kaynak:"artuklular" },
 
-{ taraflar: ["artuklu"], kimlik:"m-005157","toprak":true,  t:"1102-01-01", b:"Sökmen Bey Hasankeyf'i ele geçirip Artuklu kolunu kurdu", tur:"kurulus",
-  onem:5, dunya:3, kapsam:"ic", etiket:["kurulus", "Hasankeyf", "Sökmen", "konu-siyasi"],
-  yer_id:"",
-  d:"Musul Emîri Kürboğa'nın ölümünden sonra Hasankeyf naibi Türkmen Mûsâ, Artuk Bey'in oğlu Sökmen'den yardım istedi. Sökmen rakibi Çökürmüş'ü yenip Hasankeyf'i ele geçirdi ve burada Artuklular'ın Hasankeyf (Hısnıkeyfâ) kolunu kurdu. Bu kol 1232'ye kadar bölgede hüküm sürecekti.",
-  kaynak:"artuklular", yer_kon:[37.7128,41.4067] },
 
 { kimlik:"m-005207","toprak":true,  taraflar:["artuklu"], t:"1106-01-01", b:"Necmeddin İlgazi Mardin'i ele geçirip Mardin kolunu kurdu", tur:"kurulus",
   onem:5, dunya:3, kapsam:"ic", etiket:["kurulus", "Mardin", "İlgazi", "konu-siyasi"],
@@ -1264,11 +1224,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Aydınoğulları donanması Ege'deki deniz gücünü göstererek Sakız adasına akın düzenledi. Bu, beyliğin erken dönem deniz seferlerinden biridir.",
   kaynak:"aydinogullari" },
 
-{ taraflar: ["aydin", "bizans"], kimlik:"m-008171","toprak":true,  t:"1329-01-01", b:"İzmir Liman Kalesi'nin (Aşağı Kale) fethi", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["İzmir", "liman", "Martino Zaccaria", "Ceneviz", "konu-askeri", "konu-ulastirma"],
-  yer:"İzmir, Urla", yer_id:"İzmir",
-  d:"Aydınoğulları, Umur Bey'in kuşatmasıyla İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) 1317'den beri Aydınoğulları'ndaydı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
-  kaynak:"aydinogullari · H. Arslan, İnsan ve Toplum Bilimleri Araştırmaları Dergisi 5/2 (2016) · F. Adıtatar, Tarih Araştırmaları Dergisi 39/68 (2020), s. 183 ve 199" },
 
 { kimlik:"m-008228","toprak":false,  taraflar:["aydin"], t:"1334-01-01", b:"Mehmed Bey'in ölümü, Umur Bey'in cülûsu", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["Umur Bey", "cülus", "hükümdar", "konu-kisiler", "konu-hanedan"],
@@ -1377,11 +1332,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"II. Umur'un ölümünün ardından Fâtih İbrâhim Bey'in oğlu Cüneyd Bey, Alaşehir, Salihli ve Nif gibi yerleri de ele geçirerek beylik topraklarının tek hâkimi konumuna geldi. Cüneyd Bey'in yönetimi, Osmanlı şehzadeleriyle kurduğu değişken ittifaklarla belirlenecekti.",
   kaynak:"cuneyd-bey" },
 
-{ kimlik:"m-009281","toprak":true,  taraflar:["aydin"], t:"1414-03-23", kesinlik:"yil", ic_not_t:"1 Ocak → 23 Mart: hicrî 817 ile 1414’ün kesişiminin ilk günü, m-009302 ve haritayla aynı (yıl düzeyi) · DUZELT-MACAR-3112", b:"Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Çelebi Mehmed", "İzmir", "sürgün", "Niğbolu", "konu-askeri", "konu-demografi"],
-  yer_id:"İzmir",
-  d:"Osmanlı tahtını yeniden birleştiren I. Mehmed (Çelebi Mehmed), Cüneyd Bey üzerindeki baskısını artırarak İzmir'i ele geçirdi. Cüneyd Bey, Niğbolu sancakbeyliğine atanarak Anadolu'dan uzaklaştırıldı (817/1414-15).",
-  kaynak:"cuneyd-bey" },
 
 { kimlik:"m-009336","toprak":false,  odak_yer:["İzmir","Selanik","İstanbul"], taraflar:["aydin"], t:"1419-01-01", b:"Cüneyd Bey'in Düzmece Mustafa isyanına katılması", tur:"isyan",
   onem:3, dunya:2, kapsam:"ic", etiket:["Düzmece Mustafa", "isyan", "Selanik", "konu-isyan"],

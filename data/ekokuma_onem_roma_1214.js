@@ -15,7 +15,7 @@ window.EKOKUMA_ONEM_ROMA_1214 = [
 
 { id:"onem-roma-a-0106-trajan-sutunu-kaynak", tur:"tartisma",
   baslik:"Trajan Sütunu: Dak Savaşları'nın taş kroniği ne kadar güvenilir?",
-  olay:["0106-01-01|Trajan Sarmizegetusa'yı ikinci kez aldı"],
+  olay:["0106-01-01|Trajanus Dakya'yı fethetti: Sarmizegetusa düştü, Decebalus öldü, Dacia eyaleti kuruldu"],
   kisa:"Dak savaşlarının anlatı kaynakları kayıp; sütun kabartması en zengin görsel tanıktır, ama savaşı seçerek ve arındırarak gösterir. Decebalus'un ölümü dev bir meşenin altında verilir.",
   metin:"Trajan'ın kendi savaş anlatısı (Dacica) kaybolduğu için sütun, Dak savaşları için başlıca görsel tanıktır. Davies, sütundaki dağ savaşı sahnesinin Dio'nun anlatımıyla uyuştuğunu, ama sütunun savaşın resmî tasvirinin kaçınılmaz biçimde eksik kaldığını yazar. Fox ise kabartmanın bir belgeden çok kurulmuş bir imge olduğunu gösterir: Dak ormanı Roma'nın düzenli yapılarına karşıt kültürel zemin olarak çizilir, ağaçlar sahneye göre ayarlanır. Fox'un aktardığına göre Ferris sütunun savaşı “arındırdığını” söyler; Trajan'ın kayıp Dacica'sının sütunun genel niyetini etkilediği yaygın bir kabuldür. Decebalus'un son sahnesi (CXLV) kralı meşe altında, ölçeği büyütülmüş biçimde gösterir. Yani sütun hem değerli tanık hem de bir propaganda metnidir; bu yüzden ayrıntıları başka kaynakla sınanarak kullanılır.",
   kesinlik:"tartismali",
@@ -33,7 +33,7 @@ window.EKOKUMA_ONEM_ROMA_1214 = [
 
 { id:"onem-roma-a-0165-antonius-vebasi", tur:"sebep-sonuc",
   baslik:"Seleukeia'dan dönen ordu veba getirdi mi? Antoninus Vebası'nın ölçüsü tartışmalı",
-  olay:["0165-01-01|Romalılar Seleukeia ve Ktesifon'u aldı"],
+  olay:["0165-01-01|Avidius Cassius Seleukeia ve Ktesifon'u aldı"],
   kisa:"Kaynaklar vebayı Part seferinden dönen ordunun getirdiğini söyler. Ölüm oranı ise %1 ile %25-30 arasında tartışılır; bölgeye göre çok değişir.",
   metin:"Duncan-Jones'a göre veba 165'te Nisibis ve Smyrna'da görülür, 165/166'da ordu onu Roma'ya taşır; Galen 166'da Roma'dan ayrılır, 168'de Aquileia'daki ordu vebaya tutulur ve Verus dönüşte ölür. Ammianus (23.6.24) bulaşmanın İran sınırından Ren'e ve Galya'ya yayıldığını yazar. Teşhis olarak güncel araştırma çiçek hastalığını belirlemeye devam eder. Ölüm oranı için bazen “ortalama %25-30” öne sürülür, ama Duncan-Jones bölgesel farkı vurgular: Mısır'da Karanis'te vergi mükellefi sayısı 171'e kadar yaklaşık 25 yılda %33-47 düşer; Lydia mezar taşları 40 yılda %27 fazla ölüm gösterir. Gilliam'ın “küçük etki” görüşü artık genel kabul görmez. Newfield ise bir kitap incelemesinde tahminlerin %1'den %25'e uzandığını, Harper'ın bazı bölgelerde yaklaşık %10, bazılarında %20 dediğini ve karşıt görüşlerin kitapta çoğunlukla dipnotta kaldığını söyler.",
   kesinlik:"tartismali",

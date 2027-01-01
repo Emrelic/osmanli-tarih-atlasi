@@ -160,7 +160,6 @@ window.KRONOLOJI_GURCISTAN = [
   d:"6 Cemâziyelevvel 987 (1 Temmuz 1579) tarihinde Atabegli Mustafa (Menûçihr) Paşa ilk beylerbeyi tayin edilerek Çıldır, Ardanuç, Şavşat, Oltu ve Ahıska'yı kapsayan yeni bir eyalet kuruldu. 17. yüzyıl başında on beş sancağa ve 656 tımarlı sipahiden oluşan yaklaşık 1800 kişilik bir güce ulaştı; Osmanlı'nın Gürcistan'daki idari varlığının kurumsal iskeletini oluşturdu.",
   kaynak:"cildir-eyaleti (TDV, madde: cildir-eyaleti — içerik okundu, 2026-08-22)" },
 
-{"kimlik":"m-011804","toprak":true,"odak_yer":["Tiflis","Gori"],"t":"1590-03-21","b":"Ferhad Paşa Antlaşması — Gürcistan'ın büyük kısmı Osmanlı'da kaldı","gun":"998 (1590)","tur":"toprak-kayip","onem":5,"dunya":3,"kapsam":"dis","etiket":["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],"yer_id":"","kapsam_genis":true,"d":"On iki yıllık savaşı bitiren antlaşmayla Azerbaycan, Şirvan, Karabağ, Gürcistan'ın büyük kısmı ve Luristan'ın bir bölümü Osmanlı'ya bırakıldı; imparatorluk doğuda tarihinin en geniş sınırlarına ulaştı. Gürcü toprakları için bu, 1723'e kadar sürecek en yaygın Osmanlı hâkimiyeti dönemidir.","ic_not_d":"eski kaynak: ferhad-pasa-antlasmasi (TDV — müstakil maddesi yok, hükümleri luristan maddesinden derlenmiştir; zaten doğrulanmış, bkz. data/kronoloji_iran.js)","kaynak":"TDV luristan · safeviler · murad-iii — hükümler bu maddelerden; ferhad-pasa-antlasmasi slugu ÖLÜ (302). 21 Mart günü bu maddelerde YOK (yalnız 998/1590)","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-025410 1590-03-21 «Ferhad Paşa Antlaşması ile Gürcistan Osmanlı nüfuzuna girdi» (devletler.js)"},
 
 { kimlik:"m-012007","toprak":true,  t:"1603-10-21", b:"Tiflis'in Şah Abbas tarafından geri alınması", tur:"kayip", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kayip","konu-askeri"],
@@ -242,11 +241,6 @@ window.KRONOLOJI_GURCISTAN = [
 
 
 // === E) İMERETİ'NİN AYRI YAZGISI (1804-1810) =================================
-{ kimlik:"m-014463","toprak":true,  t:"1804-05-07", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"Kutaisi",
-  d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; İmereti Kralı II. Solomon 7 Mayıs 1804'te Elaznauri Antlaşması ile Rus himayesini kabul etti; krallık 1810'daki ilhaka kadar sürdü.", ic_not_d:"(bkz. devletler.js imereti künyesi notu) · TDV gurcistan İmereti ve Guriya için yalnız 1804 der; 7 Mayıs günü yalnız İmereti'nindir (Elaznauri), Guriya'nın günü bu kaynaklarda geçmiyor.", ic_not_takvim:"Jülyen 25 Nisan 1804 sayıldı = Gregoryen 7 Mayıs 1804 (makaleler takvimi belirtmiyor; Rus eski takvimi kabulü, BEYANLI)",
-  kaynak:"gurcistan (TDV, madde: gurcistan — 'İmeretiya ve Guriya [1804]') · İmereti'nin günü: H. Ertürk, «1806-1812 Osmanlı-Rus Savaşı Sırasında İmereti Krallığı'nın Siyasi Durumu», Dünya İnsan Bilimleri Dergisi 2025/2, s.270 (Tsurtsumia 2018: 75 atfıyla), https://dergipark.org.tr/tr/download/article-file/4890805 · N. Gümüş, «Son Gürcü Kralı II. Solomon'un Ruslara Karşı Mücadelesi ve Osmanlı Devleti ile İlişkileri», SÜİFD 22 (2006), s.106, https://dergipark.org.tr/tr/download/article-file/184344" },
 
 { kimlik:"m-014615","toprak":true,  t:"1810-03-04", b:"İmereti Krallığı'nın kesin ilhakı — Kral II. Solomon tahttan indirildi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi","konu-darbe"],
@@ -261,18 +255,8 @@ window.KRONOLOJI_GURCISTAN = [
   d:"Rus İmparatorluğu, ilhaktan on yıl sonra bin yılı aşkın süredir bağımsız olan Gürcü Ortodoks Kilisesi'nin otosefalisini kaldırıp Rus Ortodoks Kilisesi'ne bağladı; Gürcü kimliğinin dinî boyutunun da doğrudan Rus idaresine tâbi kılındığı bir dönüm noktasıdır.",
   kaynak:"ESBE (Brockhaus-Efron) «Грузинский экзархат», https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%8D%D0%BA%D0%B7%D0%B0%D1%80%D1%85%D0%B0%D1%82 (19.12.2026 okundu). Kaynağın verdiği: 1811 (katolikos Antoni II görevden alındı, katolikos unvanı kaldırıldı; 1783'ten beri kilise Sinod'a bağlıydı) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-015065","toprak":true,  t:"1829-09-14", b:"Edirne Antlaşması — Ahıska ve Ahılkelek Rusya'ya terkedildi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"Ahıska",
-  d:"1578 Çıldır zaferinden beri Osmanlı idaresinde olan ve Çıldır Eyaleti'nin merkezliğini yapan Ahıska, 1828-1829 savaşının sonunda imzalanan Edirne Antlaşması'yla Ahılkelek'le birlikte Rusya'ya terkedildi; eyalet beş kazaya küçülüp sonunda Erzurum'a bağlı bir sancak hâline geldi. Şehrin elden çıkışı Osmanlı Gürcüleri arasında derin bir üzüntü yarattı ve pek çok ağıda konu oldu.",
-  kaynak:"ahiska (TDV) + cildir-eyaleti (TDV — 'Ahıska ve Ahılkelek Rusya'ya terkedildi... eyalet beş kazaya düştü')", ic_not_kaynak:"bkz. data/olaylar_ek7.js" },
 
 // === G) BAĞIMSIZLIK VE SOVYET İŞGALİ (1918-1921) ==============================
-{ kimlik:"m-017315","toprak":true,  t:"1918-05-26", b:"Gürcistan Demokratik Cumhuriyeti'nin bağımsızlığını ilan etmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi"],
-  yer_id:"Tiflis",
-  d:"Rusya İmparatorluğu'nun dağılmasıyla Transkafkasya Sejmi'nden ayrılan Gürcistan, 26 Mayıs 1918'de bağımsızlığını ilan etti; 117 yıllık doğrudan Rus idaresinin ardından ilk bağımsız Gürcü devletidir.",
-  kaynak:"gurcistan (TDV, madde: gurcistan)", ic_not_kaynak:"bkz. devletler.js gurcistan-demokratik-cumhuriyeti künyesi" },
 
 { kimlik:"m-017625","toprak":true,  t:"1921-02-25", b:"Sovyet Rusya ordularının Tiflis'i işgali", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","konu-askeri"],

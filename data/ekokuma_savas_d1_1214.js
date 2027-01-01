@@ -68,7 +68,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "baslik": "IV. Haçlı Seferi: Mısır'a gidecek ordu neden İstanbul'u aldı?",
  "olay": [
   "1201-09-10|Bonifacio Soissons",
-  "1203-07-17|IV. Haçlı Seferi ordusu İstanbul'a"
+  "1203-07-17|Haçlılar İstanbul’a girdi; II. Isaakios ve IV. Aleksios tahta oturtuldu"
  ],
  "kisa": "Hedefi Mısır olan sefer, Venedik Dogesi Dandolo'nun etkisiyle Zara'yı (1202) ve İstanbul'u (1203-04) aldı; Latin İmparatorluğu kuruldu.",
  "metin": "■ NE ZAMAN/NEREDE\n1202-1204; Venedik, Zara, İstanbul.\n\n■ TARAFLAR VE İTTİFAKLAR\nHaçlılar + Venedik / Bizans.\n\n■ KOMUTANLAR/ÖNDERLER\nMontferrat'lı Boniface (komutayı Soissons'ta kabul etti), Venedik Dogesi Enrico Dandolo (fiilen yönlendirici).\n\n■ KUVVET VE KAYIP\nKaynakta sayı bulunamadı.\n\n■ SEBEP\nHedef Mısır'dı; nakliye borcu ve Bizans taht kavgası yönü değiştirdi.\n\n■ SEYİR\n1) Zara (1202). 2) İstanbul'a giriş ve II. İsaakios'un tahta çıkarılması (17 Temmuz 1203, atlas). 3) 13 Nisan 1204'te şehrin alınıp üç gün yağması.\n\n■ SONUÇ\nLatin İmparatorluğu kuruldu.\n\n■ HARİTADA\nİstanbul ve Bizans toprakları Latin devletlerine bölünür.",
@@ -471,7 +471,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
   "1914-11-02|Rusya Osmanlı",
   "1914-11-05|Britanya Kıbrıs",
   "1915-05-23|Avusturya-Macaristan'a savaş ilanı",
-  "1915-05-23|İtalya Avusturya",
+  "1915-05-23|Avusturya-Macaristan'a savaş ilanı",
   "1915-10-14|Bulgaristan Sırbistan'a savaş ilan ederek Merkezî Devletler yanında savaşa girdi",
   "1915-10-14|Bulgaristan Sırbistan'a",
   "1916-03-09|Portekiz",
@@ -538,7 +538,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "Hindiçini Savaşı: Dien Bien Phu'ya giden sekiz yıl",
  "olay": [
-  "1946-12-19|Hanoi ayaklanması"
+  "1946-12-19|Hanoi'de çarpışma başladı; Fransızlar kentin merkezini aldı"
  ],
  "kisa": "1946-54'te Fransa, Ho Şi Minh'in Viet Minh'ine karşı savaştı; 1954'te Dien Bien Phu yenilgisi ve Cenevre Anlaşmaları Vietnam'ı kuzey-güney bölerek Fransız yönetimini bitirdi.",
  "metin": "■ NE ZAMAN/NEREDE\nKasım 1946 (Haiphong, 20 Kasım) - Temmuz 1954; Vietnam, Laos, Kamboçya.\n\n■ TARAFLAR VE İTTİFAKLAR\nFransa ↔ Viet Minh (Ho Şi Minh). ABD Fransa'ya teçhizat ve teknik destek verdi.\n\n■ KOMUTANLAR/ÖNDERLER\nFransız: d'Argenlieu, Leclerc, Valluy, de Lattre de Tassigny, Salan, Navarre. Viet Minh: Võ Nguyên Giáp.\n\n■ KUVVET VE KAYIP\nToplam kuvvet kaynakta yok. Dien Bien Phu (Mart-Mayıs 1954): Fransız 2.200 ölü, yaklaşık 5.200 yaralı, 11.800 esir; Viet Minh 7.950 ölü, 15.000 yaralı. 1946-76 arasında (iki savaş) 3 milyondan fazla Vietnamlı öldü.\n\n■ SEBEP\nFontainebleau görüşmelerindeki belirsizlik, Mart 1946 Sainteny-Ho anlaşmasının Fransa'since bozulması, Kochinçin Cumhuriyeti ilanı, 20 Kasım 1946 Haiphong olayı.\n\n■ SEYİR\n1) 1946 sonu: Haiphong'dan Hanoi'ye şehir savaşı; Giáp 19 Aralık 1946'da savaş ilan etti. 2) 1947-53: Fransa şehirleri, Viet Minh kırsalı elinde tuttu. 3) 1954: Navarre'ın Dien Bien Phu planı çöktü.\n\n■ SONUÇ\nCenevre Anlaşmaları (1954): Vietnam komünist Kuzey ve Fransız yönetimindeki Güney olarak bölündü; 1956 birleşme gerçekleşmedi.\n\n■ HARİTADA\nFransız Hindiçini'nin sonu; Vietnam'ın iki devlete ayrılması.",

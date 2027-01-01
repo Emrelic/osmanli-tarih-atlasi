@@ -8,7 +8,7 @@ window.EKOKUMA_ISLAM_M = [
 
 { id:"islam-m-tutus-1095-berkyaruk-ve-danismend-1178", tur:"tartisma", yayin_adayi:true,
   baslik:"Tutuş Rey'de öldü (Şubat 1095), Dımaşk melikliği 1104'te bitti, Danişmendliler 1178'de ortadan kalktı: günler TDV'de var mı?",
-  olay:["1095-02-26|Berkyaruk Rey yakınında amcası Tutuş'u yendi; Tutuş öldü, Suriye Selçukluları Halep ve Dımaşk kollarına ayrıldı","1178-01-01|Danişmendli topraklarının Selçuklu Devleti'ne ilhakı"],
+  olay:["1095-02-26|Berkyaruk Rey yakınında amcası Tutuş'u yendi; Tutuş öldü, Suriye Selçukluları Halep ve Dımaşk kollarına ayrıldı","1178-01-01|Amasya Selçuklu topraklarına katıldı"],
   kisa:"TDV'ye göre Berkyaruk'la savaşan Tutuş Rey civarında bir savaşta, askerlerinin bir kısmı karşı tarafa geçtiği için Safer 488'de (Şubat 1095) öldü; Anadolu Selçukluları Danişmendliler'i 1178'de ortadan kaldırdı. İkisi için de TDV gün vermez.",
   metin:"TDV 'Selçuklular' maddesine göre Berkyaruk, Halife Muktedî tarafından 487'de (1094) sultan ilân edildi; Terken Hatun ile oğlu Mahmud'un aynı yıl içindeki ölümlerinden sonra Suriye Selçuklu hükümdarı amcası Tutuş'la mücadeleye girişti. Tutuş, Rey civarındaki savaşta askerlerinden bir kısmının karşı tarafa geçmesi yüzünden yenildi ve savaş meydanında öldü (Safer 488 / Şubat 1095). Suriye Selçuklularında Dımaşk Selçuklu Melikliği 1104'te sona erdi. TDV Anadolu Selçuklularının ancak Bizans'ı dize getirdikten (1176) ve Dânişmendliler'i ortadan kaldırdıktan (1178) sonra rahat nefes aldığını söyler.",
   kesinlik:"tartismali",

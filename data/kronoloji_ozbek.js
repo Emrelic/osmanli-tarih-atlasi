@@ -25,13 +25,6 @@ window.KRONOLOJI_OZBEK = [
 // m-010362 (Semerkant 1501) data/olaylar_2s_0919.js'e taşındı (EMRELIC 11.12.2026: s: kırılması oldu).
 
 
-{ kimlik:"m-010506", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV, madde: seybaniler + kronoloji_iran.js ile çapraz doğrulandı","toprak":false,  taraflar:["buhara"], t:"1510-12-02",
-  b:"Şeybânî Han'ın Merv'de yenilip öldürülmesi",
-  tur:"savas", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","hukumdar","buhara","konu-askeri","konu-kisiler","konu-hanedan"],
-  yer_id:"Merv (Mari)",
-  d:"Safevî Şahı İsmail, Şeybânî Han'ı Merv yakınında ağır bir yenilgiye uğratıp öldürdü; Horasan bir gecede Safevî'ye geçti. Bu, henüz on yıllık Şeybânî devleti için beklenmedik bir darbeydi ve ardından on yılı bulan bir hükümdar istikrarsızlığı dönemi getirdi.", ic_not_d:"`dunya` değeri kronoloji_iran.js'teki aynı olayla BİREBİR aynıdır. · LAB-3112 d’den taşındı: [Şeybânî/Buhara]",
-  kaynak:"TDV, madde: seybaniler" },
 
 { kimlik:"m-010795","toprak":true,  taraflar:["buhara"], t:"1525-01-01",
   b:"Ubeydullah Han Merv'i fethetti",
@@ -379,13 +372,6 @@ window.KRONOLOJI_OZBEK = [
   d:"Rus istilasının arifesinde tahta çıkan Seyyid Muhammed Rahim Bahadır Han, hanlığın Rus himayesine girişine (1873) ve devamında kırk altı yıl sürecek saltanatına şahitlik etti.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ kimlik:"m-016040","toprak":true,  odak_yer:["Hîve"], taraflar:["hive"], t:"1873-08-24", gun:"24 Ağustos 1873 (Jülyen 12 Ağustos)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 12 Ağustos 1873 Jülyen = 24 Ağustos 1873 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619484) «12 (24) августа 1873 г. … подписали мирный договор между Россией и Хивинским ханством» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Gendemiyan Antlaşması imza günü. Eski atlas günü 1873-08-12 Jülyen günüydü.",
-  b:"Hîve Hanlığı Rus himayesine girdi",
-  tur:"vassal", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","vassal","toprak-kayip","hive","konu-askeri","konu-siyasi"],
-  yer_id:"", odak_kimlik:["hive"],
-  d:"General Kaufmann'ın seferi Hîve'yi 10 Haziran 1873'te (Jülyen 29 Mayıs) teslim olmaya zorladı; üç ay sonra imzalanan Gendemiyan Antlaşması'yla hanlık resmen Rusya'nın himayesine girdi, dış işlerini kaybetti ama iç yönetimini 1920'ye kadar sürdürdü.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
-  kaynak:"TDV, madde: hive-hanligi", ic_not:"17.12 HAVVA: GÜN ÇİFT TEYİT — Schuyler, Turkistan II (24 Ağustos) + D. C. Boulger, England and Russia in Central Asia I (1879): «on the 12th (24th) day of August 1873»; aşağıdaki 'gün tek kaynak' notu geçersiz. | 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl), gün tek kaynak: Schuyler c.2: Kaufmann'ın Hîve Hanı'yla barış antlaşması 24 Ağustos (1873); Bosworth NID: Rus işgali 'AH 1290' (≈ 1873-03-01..1874-02-17) — kitaptaki '1878' miladî yılı AH 1290 ile çelişen basım hatasıdır; hicrî değer 1873 verir. Schuyler'in takvimi (Eski/Yeni) belirtilmemiş; atlas 1873-08-24 Gregoryen kabul edilmiş. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Uyarı: Rus kaynaklarında antlaşma '12 Ağustos (24 Ağustos)' diye çift yazılır; Schuyler'in 24 Ağustos'u Gregoryen gibi okunmuştur ama kaynak takvim vermez. | [01.01.2027: kaynak alanından taşınan çalışma notu] TDV, madde: hive-hanligi + kronoloji_rusya.js ile çapraz doğrulandı" },
 
 { kimlik:"m-016020","toprak":false,  taraflar:["hive"], t:"1873-01-01",
   b:"Osmanlı'nın Hîve'ye ittifak girişimi",

@@ -77,11 +77,6 @@
 window.KRONOLOJI_CIN = [
 
 
-{ kimlik:"m-007736","toprak":true,  taraflar:["yuan-hanedani"], t:"1287-01-01", b:"Pagan Krallığı'na (Birmanya) Yuan seferi", tur:"savas",
-  onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"",
-  d:"Kubilay'ın orduları Pagan Krallığı'nı yenip Yukarı Birmanya'da Moğol nüfuzu kurdu. Merkezî otorite kısa sürede zayıfladı ve bölge küçük beyliklere bölündü.",
-  kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[21.1717,94.8607] },
 
 { kimlik:"m-007641","toprak":false,  taraflar:["yuan-hanedani"], t:"1281-01-01", b:"Guo Shoujing'in Shoushi takvimi kabul edildi", tur:"bilim",
   onem:3, dunya:2, kapsam:"ic", etiket:["bilim","islahat","konu-bilim","konu-islahat"],
@@ -369,11 +364,6 @@ window.KRONOLOJI_CIN = [
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["dashun", "ming-hanedani"], "yer": "Pekin (Hanbalık), Datong, Kalgan (Zhangjiakou)", "ic_not": "DOGUASYA4-0101: silinen ikiz m-025678 1644-04-25 «Pekin'i ele geçirdi, Ming hanedanı sona erdi» (devletler.js); kaynağı: None · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: önceki d'nin kaynaksız cümleleri çıkarıldı (Ming'in çöküş sebepleri, 1662'ye dek direniş); yeni metin Hummel, «Chu Yu-chien» ve «Chiang Hsiang» maddelerinden · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: birleştirmede geri gelen kaynaksız cümle («Güneyde Ming adına direniş 1662'ye dek sürdü») yeniden silindi", kimlik:"m-012451","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025679 1644-04-25 «Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)» (data/devletler.js)","toprak":true,  t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
-  onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi"],
-  yer_id:"Pekin (Hanbalık)",
-  d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen sarayın arkasındaki tepede canına kıydı. Pekin haziran başına dek Li'nin elinde kaldı. Yol üstündeki Xuanhua'nın komutanı Jiang Xiang Li'ye teslim olmuştu; Datong da Li'nin yandaşlarının elindeydi.",
-  kaynak:"cin--ulke · Ming shi j.24: «丁未，昧爽，內城陷。帝崩於萬歲山» · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943) · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period (Washington 1943-44; archive.org in.ernet.dli.2015.280001-2, okundu), «Chiang Hsiang»: Hsüan-hua komutanı Li'nin Pekin yürüyüşünde teslim oldu; üç ay sonra «to attack Li's adherents in Shansi and to capture the city of Ta-t'ung» · Hummel, «Chu Yu-chien»: «surrounding it on April 23, 1644 … on April 25 … climbed to the top of Coal Hill and hanged himself … From April 25 until June 4, 1644, Peking was in the hands of Li»" },
 
 { taraflar: ["qing-hanedani", "dashun"], "yer": "Pekin (Hanbalık), Kalgan (Zhangjiakou)", kimlik:"m-012453","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025680 1644-06-06 «Pekin'i alarak Çin'e hâkim oldu» (data/devletler.js)","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -597,11 +587,7 @@ window.KRONOLOJI_CIN = [
   d:"Britanya ve Fransa orduları, tutsak alınan elçilik heyetine misilleme olarak Qing imparatorlarının yüz elli yıllık yazlık sarayı Yuanmingyuan'ı sistematik biçimde yağmalayıp ateşe verdi. Yıkım, hem Qing prestijine hem paha biçilmez bir sanat mirasına verilen kalıcı bir darbe oldu.",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["qing-hanedani"], kimlik:"m-015716","toprak":true,  t:"1860-10-24", b:"Pekin Sözleşmesi — Kowloon devredildi, afyon meşrulaştı", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"Pekin (Hanbalık)",
-  d:"İkinci Afyon Savaşı'nı bitiren Pekin Sözleşmesi, Kowloon yarımadasını Britanya'ya bırakıp afyon ticaretini yasallaştırdı ve daha fazla limanı yabancı ticarete açtı. Antlaşma, \"eşit olmayan antlaşmalar\" zincirinin en ağır halkalarından biriydi.",
-  kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+{ taraflar:["qing-hanedani", "hong-kong-ingiliz"], kimlik:"m-015716", toprak:true, t:"1860-10-24", b:"Pekin Sözleşmesi — Kowloon devredildi, afyon meşrulaştı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", etiket:["antlasma", "toprak-kayip", "konu-askeri", "konu-diplomasi"], yer_id:"Pekin (Hanbalık)", d:"İkinci Afyon Savaşı'nı bitiren Pekin Sözleşmesi, Kowloon yarımadasını Britanya'ya bırakıp afyon ticaretini yasallaştırdı ve daha fazla limanı yabancı ticarete açtı. Antlaşma, \"eşit olmayan antlaşmalar\" zincirinin en ağır halkalarından biriydi. Bırakılan kesim Boundary Street'e kadar uzanıyordu.", kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor · Convention of Peking (1860); Tsang, A Modern History of Hong Kong (2004). 1860-10-24: zh.wikisource.org/wiki/中英北京條約 (açıldı, okundu): sözleşme 咸豐十年九月十一日 = 24 Ekim 1860; 6. madde «茲大清大皇帝定即將該地界付與大英大君主並歷後嗣，並歸英屬香港界內». Eski değer 1860-10-18 Yuanmingyuan'ın yakıldığı gündü, sözleşme günü değil (Fransız sözleşmesi 25 Ekim: zh.wikisource 中法北京條約 咸豐十年九月十二日).", odak_yer:["Hong Kong"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Pekin Sözleşmesi ile Kowloon Yarımadası (Boundary Street'e kadar) Britanya'ya bırakıldı.» (m-027731, devletler.js, 1860-10-24)" },
 
 { kimlik:"m-015724","toprak":false,  taraflar:["qing-hanedani"], t:"1861-01-20", b:"Zongli Yamen kuruldu — ilk modern dışişleri organı", tur:"idari",
   onem:4, dunya:2, kapsam:"dis", etiket:["idari","diplomasi","islahat","konu-idari","konu-diplomasi","konu-islahat"],

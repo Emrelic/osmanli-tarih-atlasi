@@ -199,7 +199,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Varna'da ölen kralın başı: bal dolu kap",
   kisa:"Anlatıya göre Leh-Macar kralının başı bal içinde Bursa'ya gönderildi.",
   metin:"Franz Babinger'in Varna anlatısına göre savaş meydanında kalan Kral III. Vladislav'ın başını Rum dönmesi Koca Hızır Ağa kesip II. Murad'a sundu ve zengin bir armağan aldı. Sultan başı bal dolu bir kap içinde Bursa'ya yolladı. Halk bu korkunç zafer hediyesini şehir kapılarında büyük törenle karşıladı; kafatası Nilüfer Çayı'nda özenle yıkandı, bir mızrağa takıldı ve sokaklarda zaferle dolaştırıldı.\n\nSahnenin ayrıntıları savaş sonrası anlatılarına dayanır; bu yüzden kesin bilgi gibi değil, anlatı olarak okunmalıdır. Kralın savaşta öldüğü ise kronolojide kayıtlıdır.",
-  kesinlik:"rivayet", olay:["1444-11-10|Varna Muharebesi — Kral III. Władysław savaş alanında öldü"],
+  kesinlik:"rivayet", olay:["1444-11-10|Varna Zaferi"],
   kaynak:"Franz Babinger, \"Murad'dan Murad'a: Varna Savaşı'nın (1444) Öncesi ve Sonrası\", çev. Hüseyin Onur Ercan, Harp Tarihi Dergisi 7 (2023), s. 179-221",
   yayin_adayi:true, ic_not:"23.12 ilgili bölüm okundu." },
 
@@ -207,7 +207,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Kaçan komutanlara kadın kıyafeti cezası",
   kisa:"Sâdeddin'e göre II. Murad, Varna'da ilk hücumda kaçanları utandırarak cezalandırmak istedi.",
   metin:"Varna Savaşı'nın başında Haçlıların ilk saldırısı karşısında bazı Osmanlı komutanları kaçmıştı. Babinger'in Hoca Sâdeddin'den aktardığına göre zaferden sonra öfkeli II. Murad bunları ağır biçimde cezalandırmaya karar verdi: ağır suçlular idam edilecek, daha az suçlu görülenler ise kadın kıyafeti giydirilip ordugâhta dolaştırılacak ve askerin alayına bırakılacaktı.\n\nSâdeddin'e göre bu ağır cezanın uygulanmasını yalnız ileri gelenlerin itirazı engelledi.\n\nAyrıntı bir Osmanlı tarih geleneğinin aktarımıdır; anlatı olarak okunmalıdır.",
-  kesinlik:"rivayet", olay:["1444-11-10|Varna Muharebesi — Kral III. Władysław savaş alanında öldü"],
+  kesinlik:"rivayet", olay:["1444-11-10|Varna Zaferi"],
   kaynak:"Franz Babinger (çev. H. O. Ercan), Harp Tarihi Dergisi 7 (2023), s. 179-221 (Tâcü't-tevârîh'e atıfla)",
   yayin_adayi:true, ic_not:"23.12 ilgili bölüm okundu. Tâcü't-tevârîh ayrıca okunmadı." },
 

@@ -555,7 +555,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Morosini Eğriboz'da tıkandı: 40 toplu Karababa'yı almayan Venedik kuşatmayı bıraktı",
   "olay": [
-   "1688-10-20|Eğriboz kuşatmasının başarısızlığı"
+   "1688-10-20|Venedik'in Eğriboz kuşatmasının püskürtülmesi"
   ],
   "kisa": "Venedik, 1688 Temmuz'unda Eğriboz'u kuşattı; Karababa Kalesi'ni almayı göze alamadı, 12 Ekim'deki son saldırı da boşa gitti ve Morosini 20 Ekim'de kuşatmayı kaldırdı.",
   "metin": "Mora'yı ele geçiren Venedik'in asıl hedefi Eğriboz'du; harekât 1687'de mevsim yüzünden ertelenmişti ve Venedik kuşatmaya 1688 Temmuz'unda başladı. Osmanlılar boğazı gören Karababa Kalesi'ni yapmış, 40 topla donatmıştı. Kara ordusu komutanı Königsmark kaleyi küçüklüğü yüzünden almak istedi; susuzluk ve Livadiye'de bekleyen serasker Koca Arnavud Halil Paşa'nın kuvveti Venedik'i bundan caydırdı. Kuşatma uzadıkça Venedik saflarında kayıp arttı, Daniel Delfino ve Königsmark sıtmadan öldü. Morosini 12 Ekim'de Eğriboz Kalesi'ne son bir saldırı yaptı ve başarısız oldu; 20 Ekim'de kuşatmayı kaldırıp bölgeden ayrıldı. Makale, Karababa'yı almamayı stratejik hata sayar.",
@@ -580,7 +580,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Eğriboz 1688: 40 top, 191 muhafız ve Venedik'in 20 bin kaybı",
   "olay": [
-   "1688-10-20|Eğriboz kuşatmasının başarısızlığı"
+   "1688-10-20|Venedik'in Eğriboz kuşatmasının püskürtülmesi"
   ],
   "kisa": "Kul'a göre Karababa Kalesi 40 topluydu ve Haziran 1688 defterinde 191 askeri vardı; Venedik'in kuşatmadaki kaybı Zinkeisen'e atfen 20 bin asker olarak verilir.",
   "metin": "Karababa Kalesi 40 topla donatılmıştı. İnşasından sonra kaleye müstahfız, topçu ve cebecilerden oluşan 250 kişilik kuvvet yerleştirilmişti; kuşatmadan yaklaşık bir ay önceki, Haziran 1688 tarihli nefer defterinde asker sayısı 191'e düşmüştü. Venedik tarafında Morosini'nin son büyük savaşı, Zinkeisen'e atfen, donanmanın neredeyse üçte birine tekabül eden 20 bin askerine mal olmuştur. Eğriboz kalesindeki asker sayısı, Venedik ordusunun mevcudu, top, tüfek ve süvari sayıları ile Osmanlı zayiatı makalede verilmez.",
@@ -1055,7 +1055,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Bağdat 1917: Halil Paşa şehri savaşmadan boşalttı, İngilizler 11 Mart'ta girdi",
   "olay": [
-   "1917-03-11|İngiliz-Hint kuvvetleri Bağdat'ı işgal etti"
+   "1917-03-11|Bağdat'ın kaybı"
   ],
   "kisa": "Maude'un 13 Aralık 1916'da başlayan taarruzu 24 Şubat'ta Kut'u düşürdü; Altıncı Ordu 10/11 Mart gecesi Bağdat'ı tahliye etti, İngilizler 11 Mart'ta girdi.",
   "metin": "Kutü'l-Amâre zaferinden (29 Nisan 1916) sonra Dicle cephesi zayıflatılmış, 18. Kolordu (Albay Kâzım Karabekir) tek başına kalmıştı. General Maude 13 Aralık 1916'da çok üstün kuvvetle taarruza geçti; direniş 24 Şubat 1917'de Kut'un düşmesiyle kırıldı ve Maude 25 Şubat'tan itibaren Bağdat'a ilerledi. 18. Kolordu 5/6 Mart'ta Diyale'ye çekildi. 10 Mart akşamı 52. Tümen karargâhında toplanan savaş meclisi, Altıncı Ordu Komutanı Halil Paşa'nın önerisiyle Bağdat'ın terk edilmesine karar verdi; ağır hastalar şehirde bırakıldı. Kolordu 10/11 Mart gecesi, toz fırtınası altında şehri boşaltıp kuzeye çekildi. İngiliz piyadesi 11 Mart sabahı mevzilerin boş olduğunu görüp şaşırdı; Bağdat ele geçti.",
@@ -1080,7 +1080,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Bağdat 1917: 9.000 tüfeğe karşı 41.479 tüfek, 48 topa karşı 176 top",
   "olay": [
-   "1917-03-11|İngiliz-Hint kuvvetleri Bağdat'ı işgal etti"
+   "1917-03-11|Bağdat'ın kaybı"
   ],
   "kisa": "10 Mart 1917'de 18. Kolordunun muharip kuvveti 500 kılıç, 9.000 tüfek, 48 top; İngiliz Dicle Ordusu 3.864 kılıç, 41.479 tüfek, 176 top idi.",
   "metin": "Atabey'in aktardığı Mehmet Emin Bey'e göre 18. Kolordunun 10 Mart 1917'deki muharip kuvveti 500 kılıç, 9.000 tüfek ve 48 toptu; İngiliz Dicle Ordusu 3.864 kılıç, 41.479 tüfek ve 176 topa sahipti. Maude'un ordusu takviyelerle 160.000 kişiye, geri hizmetlerle 210.000'e çıkmıştı. Mayıs 1916'da 18. Kolordunun silah mevcudu, Genelkurmay ve Ali İhsan Sabis'e dayanarak 11.914 tüfek, 403 kılıç ve 57 top olarak verilir; başka bir dipnot aynı kolordu için 10.500 tüfek ve 50 top yazar. Halil Paşa, kolordunun İngilizleri 3 ay 10 gün tuttuğunu, İngilizlerin 'yarı yarıya' zayiat verdiğini, kolordu mevcudunun da yarıya indiğini söyler; kesin ölü, yaralı ya da esir sayısı kaynakta yoktur.",

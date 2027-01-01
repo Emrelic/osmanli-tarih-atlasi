@@ -178,10 +178,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Bizans'ın sonu, Venedik'in iki buçuk asırdır üzerine kurulu olduğu Doğu Akdeniz düzenini ortadan kaldırdı; şehirdeki Venedik kolonisi ağır kayıp verdi ve balyos idam edildi. Cumhuriyet bundan sonra ticaretini imparatorluğun mirasçısıyla anlaşarak sürdürmek zorunda kalacaktı.",
   kaynak:"Dikkat: Okunan TDV `venedik` maddesi 1453'ü Venedik açısından İŞLEMİYOR; tarih ortak listeden alındı. Venedik'e ETKİSİ için ayrı kaynak açılamadı — `bulunamadı`" },
 
-{ kimlik:"m-009751","toprak":false,  t:"1454-04-09", b:"Lodi Barışı — İtalya'da güçler dengesi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Milano ve Venedik delegeleri arasında iki taraflı görüşülen barış Lombardiya'da statükoyu kurdu: Venedik Polesine'i Ferrara'ya bıraktı, Milano'dan Crema'yı aldı ve Francesco Sforza'nın dukalık unvanını tanıdı. Bu barış İtalya'da kırk yıl sürecek beş devletli denge sisteminin temeli sayılır.",
-  kaynak:"Treccani, 'Venezia e la politica italiana: 1454-1530': \"La pace di Lodi fu negoziata bilateralmente tra delegati milanesi e veneziani nell'aprile 1454\"; Polesine Ferrara'ya, Crema Milano'dan, Sforza'nın unvanı tanındı · Dikkat: ayın GÜNÜ doğrulanmadı", yer_kon:[45.3142,9.5034] },
 
 // ══════════════════════════════════════════════════════════════════
 // III. OSMANLI İLE İLK BÜYÜK SAVAŞ VE OKYANUS DARBESİ (1463-1503)
@@ -205,10 +201,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Venice», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Venice (19.12.2026 okundu). Kaynağın verdiği: Bagnolo barışı 1484 (Polesine/Rovigo 1484 barışıyla Venedik'e geçti; madde 1482 başlangıç gününü taşıyor) [tarih çelişkili]",
   ic_not:"ÇELİŞKİ (V9a; madde değiştirilmedi): atlas t=1482-05-03; Treccani Storia di Venezia, Mallett, 'Venezia e la politica italiana: 1454-1530' (https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/): «L'attacco a Ferrara iniziato il 1° maggio 1482»; Polesine'in Venedik'e kalıcı geçişi Bagnolo Barışı «7 agosto 1484» (Venedik Apulia limanlarını iade etti, Polesine'de telafi). Koordinatör Mac'te okudu (9 Aralık 2026): Treccani sayfası «Il 1° maggio 1482 si scatenò su Ferrara l'attacco concertato di due armate» (aynı sayfada iki yerde 1° maggio); atlas günü 3 Mayıs, tek bağımsız kaynak yok → hakem bekliyor, t DEĞİŞMEDİ. | [01.01.2027: kaynak alanından taşınan çalışma notu] Encyclopaedia Britannica 11. baskı (1911) «Venice», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Venice (19.12.2026 okundu). Kaynağın verdiği: Bagnolo barışı 1484 (Polesine/Rovigo 1484 barışıyla Venedik'e geçti; madde 1482 başlangıç gününü taşıyor) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
-{ kimlik:"m-010188","toprak":true,  t:"1489-02-26", b:"Kıbrıs'ın devralınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Lefkoşa",
-  etiket:["toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
-  d:"Kraliçe Caterina Cornaro'nun tahttan feragatiyle Kıbrıs'ın idaresi doğrudan cumhuriyete geçti. Ada, Girit'ten sonra Venedik'in ikinci büyük denizaşırı toprağı oldu ve seksen bir yıl elde tutuldu.",
-  kaynak:"TDV `kibris` (gövdesi okundu): \"26 Şubat 1489'da tahttan feragat etmesiyle Kıbrıs'ın idaresini ellerine aldılar\"" },
 
 { kimlik:"m-010259","toprak":false,  odak_yer:["Venedik","Milano","Napoli"], t:"1494-09-01", b:"İtalya Savaşları'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","diplomasi","konu-askeri","konu-diplomasi"],
@@ -275,10 +267,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Venedik tek başına barış yaparak Nauplia ve Malvasia ile Ege'deki son mevzilerinden bazılarını bıraktı ve tazminat ödedi. Müttefiklerinden ayrı barış yapması, ticaret çıkarını ittifak dayanışmasının önünde tutmasının açık örneğidir.",
   kaynak:"TDV `venedik`: 1537-1540 çatışma dönemi · gün doğrulanmadı", yer_id:"İstanbul" },
 
-{ kimlik:"m-011519","toprak":true,  t:"1570-09-09", b:"Lefkoşa'nın düşüşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Lefkoşa",
-  etiket:["askeri","kusatma","toprak-kayip","konu-askeri"],
-  d:"Kıbrıs'ın fethi Lefkoşa'nın alınmasıyla başladı; şehir yağmalandı ve savunma çöktü. Ada, Girit'ten sonra Venedik'in en büyük denizaşırı varlığıydı.",
-  kaynak:"TDV `kibris` (gövdesi okundu): \"8 Rebîülâhir 978'de (9 Eylül 1570) Lefkoşe'nin fethiyle başlamış\"", ic_not_kaynak:"depo `savaslar.js` (1570-07-25 kuşatma başı)" },
 
 { kimlik:"m-011534","toprak":false,  t:"1571-05-20", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["ittifak","diplomasi","din","konu-diplomasi","konu-din"],
@@ -286,13 +274,8 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"HAKEMLİ KARAR: 20 Mayıs 1571 anlaşma/imza günü — TDV, Treccani DBI «Surian» ve Enciclopedia dei Papi (Treccani) birbirinden bağımsız üç kaynak 20 Mayıs'ı verir. Önceki atlas günü 25 Mayıs. · TDV İslâm Ansiklopedisi, 'İNEBAHTI DENİZ SAVAŞI' (özetten görüldü) https://islamansiklopedisi.org.tr/inebahti-deniz-savasi — «Kıbrıs’ı kurtarmak için bir Haçlı ittifakı kuruldu (20 Mayıs 1571).»",
   ic_not:"1571-05-25 → 1571-05-20 (venedik-HK). 25 Mayıs, capitula'nın okunup yemin edildiği gündür (Enciclopedia dei Papi; Archivio di Stato di Venezia SRSP XVI) — ayrı bir olay, bu maddenin günü değil; Pastor ve ASVe capitula metni açılmadı (okunmadı). Gün Gregoryen. Çeviri anahtarı yok (KRONOLOJI_VENEDIK çevrilmemiş). || ÖNCEKİ NOT (venedik-V9b2, hakemden önce): ÇELİŞKİ: atlas günü 25 Mayıs 1571; TDV 20 Mayıs 1571 der. 25 Mayıs yalnız arama sonuçlarında (Vikipedi/studenti.it/filodiritto '20-25 maggio') görüldü — dayanak sayılmadı. Hakem: TDV günü esas; bağımsız ≥2 akademik kaynak 25 Mayıs derse seçilir. t DEĞİŞTİRİLMEDİ; Mac'te Treccani/akademik teyit gerekir. | [01.01.2027: kaynak alanından taşınan çalışma notu] HAKEMLİ KARAR (MACAIR 9 ARALIK 2026; denetim/VENEDIK-HAKEM-1209.md): 20 Mayıs 1571 anlaşma/imza günü — TDV, Treccani DBI «Surian» ve Enciclopedia dei Papi (Treccani) birbirinden bağımsız üç kaynak 20 Mayıs'ı verir. Önceki atlas günü 25 Mayıs. ¦ TDV İslâm Ansiklopedisi, 'İNEBAHTI DENİZ SAVAŞI' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/inebahti-deniz-savasi — «Kıbrıs’ı kurtarmak için bir Haçlı ittifakı kuruldu (20 Mayıs 1571).»" },
 
-{"kimlik":"m-011537","toprak":true,"t":"1571-08-01","b":"Magosa'nın düşüşü — Kıbrıs'ın kaybı","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","yer_id":"Magosa","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"On bir aylık savunmanın ardından Magosa teslim oldu ve Kıbrıs'ın fethi tamamlandı. Komutan Marcantonio Bragadin'in öldürülmesi, Venedik'te İnebahtı seferinin en güçlü propaganda gerekçesi oldu.","kaynak":"TDV `kibris` (gövdesi okundu): \"9 Rebîülevvel 979'da (1 Ağustos 1571) Magosa'nın iltihakıyla tamamlanmıştır\"","kesinlik":"gun"},
 
 
-{ kimlik:"m-011570","odak_yer":["Lefkoşa","Magosa"],"toprak":true,  t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
-  etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
-  d:"Venedik Kıbrıs'ı Osmanlılara terk etmeyi ve 300.000 duka tazminat ödemeyi kabul etti. İnebahtı zaferinden bir buçuk yıl sonra imzalanan bu antlaşma, deniz zaferinin siyasî olarak nasıl sonuçsuz kalabildiğinin belgesidir; müttefikleri Venedik'i ayrı barış yapmakla suçladı.",
-  kaynak:"TDV `kibris` (gövdesi okundu): \"3 Zilkade 980 (7 Mart 1573) tarihli Osmanlı-Venedik Antlaşması ile ... Venedik Kıbrıs'ı Osmanlılar'a terketmeyi ve 300.000 duka tazminat ödemeyi kabul etmiştir\"" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. TARAFSIZLIK, ANAYASAL AYAR VE KRİZ (1573-1645)
@@ -371,10 +354,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Köprülü Mehmed Paşa'nın donanması Boğaz ablukasını kırdı ve Venedik'in İstanbul'u tehdit etme imkânı sona erdi. Girit Savaşı'nda inisiyatif kalıcı olarak Osmanlı'ya geçti.",
   kaynak:"atlasın savaş kaydı (1657-07-19)" },
 
-{ kimlik:"m-012720","toprak":true,  t:"1669-09-06", b:"Kandiye'nin teslimi — Girit'in kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"İki buçuk yıl süren son kuşatma aşamasının ardından on sekiz maddelik bir teslim anlaşması imzalandı ve Kandiye Osmanlılara bırakıldı. Dört buçuk asırlık Girit hâkimiyeti sona erdi; Venedik'te bu, deniz imparatorluğunun bittiği tarih sayılır. Adada yalnız Suda, Spinalonga ve Granbosa kaleleri Venedik'te kaldı.",
-  kaynak:"TDV `girit` (gövdesi okundu): \"9 Rebîülâhir 1080'de (6 Eylül 1669) imzalanan on sekiz maddelik bir teslim anlaşmasıyla\"; kuşatmanın \"iki buçuk yıl\" sürdüğü; Spinalonga ve Suda 1715'te, Granbosa 1692'de alındı" },
 
 
 { kimlik:"m-012860", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1685-06-01", b:"Mora seferinin başlaması — Morosini'nin taarruzu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Koron",
@@ -382,48 +361,22 @@ window.KRONOLOJI_VENEDIK = [
   d:"Francesco Morosini kumandasındaki büyük donanma Mora'ya çıkarma yaptı ve iki yıl içinde bütün yarımadayı ele geçirdi. Venedik iki yüz yıl sonra ilk kez Osmanlı'dan toprak alıyordu; Morosini'ye \"Peloponnesiacus\" unvanı verildi.",
   kaynak:"TDV `mora` (gövdesi okundu): \"1095 (1684) ile 1097 (1686) yılları arasındaki savaşlar sırasında Francesco Morosini kumandasındaki büyük bir donanma Mora'ya çıkarma yaparak bütün yarımadayı ele geçirdi\" · gün doğrulanmadı" },
 
-{ kimlik:"m-012902","toprak":true,  t:"1687-09-26", b:"Atina kuşatması: Parthenon patladı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
-  etiket:["askeri","kultur","konu-askeri","konu-kultur"],
-  d:"Morosini'nin ordusu Atina'yı kuşattı; Akropolis'te cephanelik olarak kullanılan Parthenon bir Venedik humbarasıyla infilak etti. Askerî olarak küçük, kültürel olarak kalıcı bir olaydır ve Mora seferinin en çok anılan sahnesidir.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'ATİNA' (https://islamansiklopedisi.org.tr/atina) (özetten görüldü) «21 Eylül 1687'de Francesco Morosini idaresindeki Venedikliler Atina'yı kuşattıklarında» (kuşatmanın BAŞLANGICI) · «caminin orta kısmının tamamen yıkılarak harap olduğu bilinmektedir» (patlama günü verilmiyor).",
-  ic_not:"V9c: patlama/Atina'nın alınma günü (atlas 26 Eylül) TDV'de YOK: yalnız kuşatma başlangıcı 21 Eylül 1687. 26 Eylül iddiası DOĞRULANMADI; t değişmedi. Aranacak: Mommsen 1941 AJA 'The Venetians in Athens and the destruction of the Parthenon in 1687' (TDV kaynakçası; okunmadı). | [01.01.2027: kaynak alanından taşınan çalışma notu] TDV İslâm Ansiklopedisi, 'ATİNA' (https://islamansiklopedisi.org.tr/atina) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «21 Eylül 1687'de Francesco Morosini idaresindeki Venedikliler Atina'yı kuşattıklarında» (kuşatmanın BAŞLANGICI)" },
-
-{ kimlik:"m-012924", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] depo `data/savaslar.js` (1688-10-20, 'Eğriboz savunması')","toprak":false,  t:"1688-10-20", b:"Eğriboz kuşatmasının başarısızlığı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Morosini'nin Eğriboz'u geri alma girişimi savunma karşısında kırıldı ve ordu salgınla eridi. Venedik'in Ege'deki en değerli kaybını telafi etme umudu burada bitti.",
-  kaynak:"atlasın savaş kaydı (1688-10-20)" },
 
 
-{ kimlik:"m-012998","toprak":true,  t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Venedik donanması Sakız adasını ele geçirdi ve Ege'de yeniden bir üs kazandı. Kazanç beş ay sürdü.",
-  kaynak:"TDV İslâm Ansiklopedisi, «sakiz-adasi» (islamansiklopedisi.org.tr/sakiz-adasi)" },
 
-{"kimlik":"m-013007","toprak":true,"t":"1695-02-22","b":"Sakız'ın geri kaybedilmesi","tur":"toprak-kayip","onem":3,"dunya":1,"kapsam":"dis","yer_id":"Sakız","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"Osmanlı donanması adayı geri aldı ve Venedik çekilmek zorunda kaldı. Kaybın sorumluları Venedik'te yargılandı; cumhuriyetin komutanlarını hesaba çekme geleneğinin son örneklerindendir.","kaynak":"TDV İslâm Ansiklopedisi, 'SAKIZ ADASI' (https://islamansiklopedisi.org.tr/sakiz-adasi) «Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı»: «Ancak Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı.»","ic_not":"TEYİTLİ: 22 Şubat 1695 = asker çıkarma ve kalenin alınışı (MACAIR Mac okuması); atlas 9 Şubat ile çelişki gerçek; ikinci bağımsız kaynak yok → tek TDV; t değişmedi. ÇELİŞKİ (V9c; t DEĞİŞTİRİLMEDİ): atlas t=1695-02-09; TDV 22 Şubat 1695 (çıkarma ve kalenin alınışı). Fark 13 gün; 1695 Jülyen/Rumî-Gregoryen (10 gün) kayması tek başına açıklamaz. TDV 'AHMED II' maddesinde 21 Eylül 1695 geçen ayrı bir ifade var (Malta/Papalık gemileri; farklı olay, okunmadı). Mac'te ikinci bağımsız kaynakla hakemli karar gerekir; teyit çıkmazsa TDV günü esastır. | [01.01.2027: kaynak alanından taşınan çalışma notu] TDV İslâm Ansiklopedisi, 'SAKIZ ADASI' (https://islamansiklopedisi.org.tr/sakiz-adasi) — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; TDV «Sakız Adası», Ali Fuat Örenç, birebir): «Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı»: «Ancak Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı.»","ic_not_t":"Eski gün 1695-02-09. İkinci bağımsız kaynak bulundu: K. M. Setton, Venice, Austria, and the Turks in the Seventeenth Century (1991) (OKUNDU 30.12.2026): Venedikliler Sakız’ı 21 Şubat 1695 gecesi boşalttı; TDV çıkarma ve alınış için 22 Şubat der. Dilimle hizalandı. Koşu 1228’e yetişmedi; 1228’den sonraki ilk tam koşuda görünür · DENIZ-KOMSU-3012"},
 
-{ kimlik:"m-013052","odak_yer":["Mora","Anabolu (Nauplion)"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `karlofca` slug CANLI ¦ `dunya:4` — Habsburg kronolojisiyle birebir aynı","toprak":true,  t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Antlaşmayla Mora yarımadası Venedik'te kaldı; cumhuriyet iki yüz yıl sonra ilk kez Osmanlı'dan toprak kazanarak bir savaştan çıktı. Bu kazanç Venedik'te büyük gurur kaynağı oldu ama yalnız on altı yıl sürdü.",
-  kaynak:"TDV `karlofca` madde CANLI · Habsburg kronolojisiyle birebir aynı", ic_not_kaynak:"depo `data/savaslar.js` (1699-01-26)", yer_kon:[45.2019,19.9339] },
+
 
 // ══════════════════════════════════════════════════════════════════
 // VII. SON SAVAŞ VE CUMHURİYETİN SONU (1700-1797)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-013232","toprak":false,  t:"1714-12-08", b:"Son Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", 
-  etiket:["askeri","konu-askeri"],
-  d:"Osmanlı Devleti Mora'yı geri almak için savaş ilan etti. Venedik bu savaşa yalnız girdi; Karlofça'nın kazancını koruyacak ne donanması ne müttefiki vardı.",
-  kaynak:"TDV `venedik`: 1714-1718 son çatışma dönemi", ic_not_kaynak:"depo `data/savaslar.js` (savas_basi 1714-12-08)", yer_id:"İstanbul" },
 
 { kimlik:"m-013245", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (kaynak '1715 yazı' diyor)","toprak":true,  t:"1715-09-07", b:"Mora'nın kaybı — Damad Ali Paşa harekâtı", gun:"26 Haziran – 7 Eylül 1715 (ordunun Mora'ya girişinden son kalenin teslimine)", ic_not_gun:"İKİ ADAY (Sarıkaya & Göger 2018): 1715-06-26 = ordunun Mora'ya GİRİŞİ (fetihnâme: \"mâh-ı Cumâdelâhıra'nın yigirmi üçüncü günü … Mora Cezîresi içine dühûl eyleyüp\", dipnot \"23 Cumâdelâhır 1127 = 26 Haziran 1715\") · 1715-09-07 = son kalenin teslimi (\"Benefşe de 7 Eylül’de teslim oldu\"). SEÇİLEN 09-07, çünkü makale yeniden hâkimiyeti bu teslimden SONRAKİ cümleye bağlıyor: \"Böylece Mora’daki Osmanlı hâkimiyeti yeniden tesis edildi\" — maddenin olayı (geri alınış/kayıp) girişi değil TAMAMLANMAYI anlatır. 06-26 bu maddenin değil, seferin BAŞLANGICININ günüdür · eski t 1715-07-01 kaynaksızdı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Anabolu (Nauplion)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Damad Ali Paşa'nın harekâtıyla Osmanlılar bir yaz mevsiminde bütün yarımadayı geri aldı; aynı sefer sırasında Girit'te kalan Suda ve Spinalonga kaleleri de düştü. Karlofça'nın kazancı on altı yılda geri verilmiş oldu.",
   kaynak:"TDV `mora` (gövdesi okundu): \"Damad Ali Paşa'nın askerî harekâtı sonucu (1127/1715 yazı) Mora'ya geri geldiklerinde\" · TDV `girit`: \"Spinalonga ile Suda kaleleri ... 1127 (1715) yılında ... Mora seferi sırasında fethedildi\" · gün doğrulanmadı (kaynak '1715 yazı' diyor) · gün: Hüseyin Sarıkaya & Veysel Göger, \"Mora’nın Yeniden Fethine Dair Osmanlıların Hazırladıkları Fetihnâme (1715)\", Tarih Dergisi 67 (2018), DOI 10.26650/TurkJHist.2018.369193" },
 
-{ kimlik:"m-013257", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `korfu` slug CANLI","toprak":false,  t:"1716-08-20", b:"Korfu savunması — son zafer", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Osmanlı kuşatması Korfu önünde kırıldı ve ada elde kaldı. Cumhuriyetin Osmanlı'ya karşı kazandığı son askerî başarıdır; Adriyatik kapısı 1797'ye kadar Venedik'te kaldı.",
-  kaynak:"TDV `korfu` madde CANLI", ic_not_kaynak:"depo `data/savaslar.js` (1716-08-20)" },
 
 
 { kimlik:"m-013293","toprak":false,  odak_yer:["Venedik"], t:"1720-01-01", b:"Silahlı tarafsızlık siyasetine geçiş", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis", yer_id:"", kapsam_genis:true,
@@ -454,10 +407,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Storia di Venezia, 'La fine della repubblica aristocratica' (https://www.treccani.it/enciclopedia/la-fine-della-repubblica-aristocratica_(Storia-di-Venezia)/) (özetten görüldü) «il 20 aprile un inconsulto tentativo da parte di una piccola nave francese di entrare nel porto di Venezia» · «fu impedito da Domenico Pizzamano, il deputato al castello di S. Andrea, con un bombardamento e un arrembaggio» · «che lasciò alcuni morti sulla tolda, tra i quali il comandante della nave» (parça alıntı; 'affare Laugier'). Atlas günü 1797-04-20 ÖRTÜŞÜR.",
   ic_not:"V9c: gün 20 Nisan 1797 tek akademik kaynakta; ikinci bağımsız kaynak okunmadı. Kaynak 'Lido' demiyor: 'porto di Venezia', S. Andrea kalesi (Lido ağzında). Gemi adı (Libérateur d'Italie) bu sayfada geçmedi; başka Treccani sayfasının arama özetinden, dayanak sayılmadı. || 17.12 EMRELIC K5-KALAN [teyit]: İki kaynak 20 Nisan 1797'de uyumlu (Da Mosto: akşam; gemi Liberateur, komutan Laugier). Yazar adı arama sonucundan alındı, metinde ayrıca doğrulanmadı. [k2: A. Da Mosto, 'Domenico Pizzamano', Nuovo Archivio Veneto, 1912, https://archive.org/stream/nuovoarchiviovenetons23/nuovoarchiviovenetons23_djvu.txt] | [01.01.2027: kaynak alanından taşınan çalışma notu] Storia di Venezia, 'La fine della repubblica aristocratica' (https://www.treccani.it/enciclopedia/la-fine-della-repubblica-aristocratica_(Storia-di-Venezia)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «il 20 aprile un inconsulto tentativo da parte di una piccola nave francese di entrare nel porto di Venezia»" },
 
-{ kimlik:"m-014312", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (kaynak 'Mayıs 1797' diyor)","toprak":true,  t:"1797-05-12", b:"Büyük Konsey'in kendini feshi — cumhuriyetin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Venedik",
-  etiket:["anayasa","askeri","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
-  d:"Napolyon'un tehdidi altında Büyük Konsey son kez toplandı ve cumhuriyeti feshetme kararı aldı; son doge Ludovico Manin görevi bıraktı. Bin yıllık cumhuriyet bir muharebe verilmeden sona erdi — Venedik belleğinde bu en ağır utanç anıdır.",
-  kaynak:"Treccani, 'Manìn, Ludovico': Manin, cumhuriyetin Fransız silahlarıyla devrildiği anda (Mayıs 1797) dogeydi; \"Il doge abbandonò il potere con dignitosa fermezza\" · gün doğrulanmadı (kaynak 'Mayıs 1797' diyor)" },
 
 
 ];
