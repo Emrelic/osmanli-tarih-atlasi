@@ -3500,3 +3500,12 @@ Woodhouse (Balkan Studies) 1 Kasım · DA Pam 20-243 «On 2 November the last or
 
 ## Ç-Y1912-0101-5 — Zanella’nın başkanlığı: 5 / 8 Ekim 1921 (1 Ocak 2027, DUZELT-Y1912-0101)
 Eski kayıt 5 Ekim (Vikipedi) · Treccani DBI: 5 Ekim Kurucu Meclisin açılışı, 8 Ekim başkanlık. KARAR: 8 Ekim. DURUM: KAPALI.
+
+## Ç-Y1912-0101-6 — Motril’in alınışı: Ocak / Şubat 1937 (1 Ocak 2027, DUZELT-Y1912-0101)
+Labrador Sierra (Cuadernos de Arte 55, 2024, s. 5; Gil Bracero 2004’ten) 10 Ocak 1937 · atlas kaydı Málaga’nın (8 Şubat) ardına koyar. KARAR: kayıt ay düzeyinde, beyanlı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-7 — Tiran’ın başkent oluşu: 1920 / 1923 (1 Ocak 2027, DUZELT-Y1912-0101)
+Hrvatska enciklopedija 1920 · Treccani (1937) 1923. KARAR: 1920 (yıl). DURUM: AÇIK.
+
+## Ç-Y1912-0101-8 — Selanik’in boşaltılması: 30 / 31 Ekim 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
+Hnilicka s. 41 «erst am 30. 10. 44 geräumt», s. 44 31 Ekim · Hronologija s. 898 çekilişi 31 Ekim altında anar. KARAR: 30 Ekim. DURUM: AÇIK.
