@@ -4595,3 +4595,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-396 (01.01.2027, HAVVA, harita gezisi): m-017021 (İngiliz Hindistanı, 1914-1916 Irak): açıklamada "TDV kendi içinde çelişiyor" diye bir çalışma notu okura görünüyor. Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-397 (01.01.2027, HAVVA, harita gezisi): m-029106 (Amritsar, 1919): "Cliyanvala Bağı" yazımı yanlış görünüyor (Calliyanvala olabilir), maddede kaynak alanı yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-398 (01.01.2027, HAVVA, harita gezisi): m-030135 (Nepal, 1951): Tribhuvan'ın dönüş günü 18 Şubat yalnız Vikipedi ve "genel bilgi"ye dayanıyor; dönüş ile ilan günü ayrılmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-399 (01.01.2027, HAVVA, harita gezisi): Yanlış kamera yeri, toplu düzeltme: Mapuçe'nin Şili'deki maddelerine (m-027732, m-027773, m-027870, m-028154, m-028189) Arjantin'deki "Beyan G36.5 B64.5" noktası yazılmış. Her maddeye kendi olay yeri yazılmalı. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-400 (01.01.2027, HAVVA, harita gezisi): m-028093 (Ranquel, 1878): antlaşma metinde Temmuz, madde günü 1 Ocak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-401 (01.01.2027, HAVVA, harita gezisi): m-028119 (Ranquel, 1879): Baigorrita'nın ölümü metinde Temmuz, madde günü 1 Ocak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-402 (01.01.2027, HAVVA, harita gezisi): m-027683 (Seminole, 1858): kamera yeri Fort Supply'ın göçün varış yeri olduğu şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-403 (01.01.2027, HAVVA, harita gezisi): m-015642 (Kosta Rika, 1858): Kosta Rika ile Panama arasında boyasız dilim var, nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-404 (01.01.2027, HAVVA, harita gezisi): m-028396 (Bagirmi, 1893): Râbih'in işgali ve tabilik veride hiç yok. Dış kaynak denenmedi.
