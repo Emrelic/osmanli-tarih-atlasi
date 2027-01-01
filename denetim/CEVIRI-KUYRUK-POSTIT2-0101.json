@@ -1,0 +1,879 @@
+{
+ "not": "DUZELT-POSTIT2-0101: yeni maddeler (Türkçe b, d, gun). ceviri_* dosyalarına dokunulmadı. m-944004: yalnız yer ve odak listesi, çeviri gerekmez.",
+ "silinen": [],
+ "degisen": [],
+ "yeni": [
+  {
+   "kimlik": "m-385201",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Tientsin'i aldı",
+   "d": "Temmuz 1937'de Pekin çevresinde büyüyen çatışmalar Tientsin'e sıçradı ve şehir bombalandı. Ağustos başında liman Japon ordusunun elindeydi.",
+   "gun": "Ağustos 1937 başı"
+  },
+  {
+   "kimlik": "m-385202",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Datong'u aldı",
+   "d": "Japon ordusu İç Moğolistan'dan Shanxi'ye yöneldi ve 13 Eylül 1937'de Datong'a girdi. Ertesi gün kentte Japonlara bağlı bir yerel komite kuruldu.",
+   "gun": "13 Eylül 1937"
+  },
+  {
+   "kimlik": "m-385203",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Baoding ve Zhengding'i aldı",
+   "d": "Pekin-Hankou demiryolu boyunca güneye inen Japon kolu 24 Eylül 1937'de Baoding'i, 8 Ekim'de Zhengding'i aldı.",
+   "gun": "24 Eylül 1937"
+  },
+  {
+   "kimlik": "m-385204",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Baotou'ya ulaştı",
+   "d": "Pekin-Suiyuan demiryolunu izleyen Japon kuvveti hattın sonundaki Baotou'yu 17 Ekim 1937'de aldı. Hohhot da aynı ilerleyişte Japon denetimine girdi.",
+   "gun": "17 Ekim 1937"
+  },
+  {
+   "kimlik": "m-385205",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Taiyuan'ı aldı",
+   "d": "Shanxi'nin merkezi Taiyuan 9 Kasım 1937'de Japonların eline geçti. Hankou demiryolundaki kol Handan yönünden Henan'a girdi ve 5 Kasım'da Anyang'ı aldı.",
+   "gun": "9 Kasım 1937"
+  },
+  {
+   "kimlik": "m-385206",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Shandong'un içlerine yayıldı",
+   "d": "Japonlar 5 Ocak 1938'de Yanzhou'yu aldı; Konfüçyüs'ün şehri Qufu da ellerine geçti. Japon kolları 19 Ocak'ta Shandong demiryolunda birleşince Jiaozhou ve Gaomi çevresi de denetime girdi.",
+   "gun": "5 Ocak 1938"
+  },
+  {
+   "kimlik": "m-385207",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Amoy'u işgal etti",
+   "d": "Japon donanması 10 Mayıs 1938 şafağında Amoy adasına asker çıkardı. Liman 11 Mayıs'ta alındı, adanın tamamı 13 Mayıs'ta ele geçirildi.",
+   "gun": "11 Mayıs 1938"
+  },
+  {
+   "kimlik": "m-385208",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Kaifeng ve Anqing'i aldı",
+   "d": "Xuzhou'nun düşmesinden sonra batıya yönelen Japonlar 6 Haziran 1938'de Kaifeng'i aldı. Yangtze boyunca ilerleyen ayrı bir kuvvet 12 Haziran'da Anqing'e girdi ve Hankou yolunu açtı.",
+   "gun": "6 Haziran 1938"
+  },
+  {
+   "kimlik": "m-385209",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Kanton'u aldı",
+   "d": "12 Ekim 1938'de Bias Körfezi'ne çıkan Japon kuvveti dokuz gün sonra, 21 Ekim'de Kanton'a girdi.",
+   "gun": "21 Ekim 1938"
+  },
+  {
+   "kimlik": "m-385210",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Wuhan düştü: Japonlar Wuchang'a girdi",
+   "d": "Yangtze üzerindeki Wuhan şehirleri Ekim 1938 sonunda düştü; Japonlar 26 Ekim sabahı Wuchang'a girdi. Demiryolu üzerindeki Xinyang 12 Ekim'de alınmıştı; Huangzhou çevresi de aynı harekâtta Japon denetimine geçti.",
+   "gun": "26 Ekim 1938"
+  },
+  {
+   "kimlik": "m-385211",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Nanchang'ı aldı",
+   "d": "Japonlar Jiangxi'nin merkezi Nanchang'ı 27 Mart 1939'da aldı. Aynı ayın başında, 4 Mart'ta kuzeydeki Haizhou limanını da işgal etmişlerdi.",
+   "gun": "27 Mart 1939"
+  },
+  {
+   "kimlik": "m-385212",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Swatow ve Chaozhou'yu aldı",
+   "d": "Japon ordu ve deniz birlikleri 21 Haziran 1939'da Swatow'a çıktı, 27 Haziran'da kuzeydeki Chaozhou'yu işgal etti.",
+   "gun": "21 Haziran 1939"
+  },
+  {
+   "kimlik": "m-385213",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Fuzhou'yu işgal etti",
+   "d": "Japon kuvvetleri Nisan 1941'de Fuzhou'yu işgal etti. Şehir eylül başında boşaltıldı.",
+   "gun": "21 Nisan 1941"
+  },
+  {
+   "kimlik": "m-385214",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Fuzhou'dan çekildi",
+   "d": "Japon birlikleri 3 Eylül 1941'de Fuzhou'yu boşalttı; şehir yeniden Çin yönetimine geçti.",
+   "gun": "3 Eylül 1941"
+  },
+  {
+   "kimlik": "m-385215",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Wenzhou'ya girdi",
+   "d": "Zhejiang harekâtında güneye inen Japonlar 11 Temmuz 1942'de Wenzhou limanını aldı. Çin kuvvetleri 15 Ağustos'ta şehri geri aldı.",
+   "gun": "11 Temmuz 1942"
+  },
+  {
+   "kimlik": "m-385216",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çin kuvvetleri Wenzhou'yu geri aldı",
+   "d": "Zhejiang harekâtının sonunda Japonlar kıyıdan çekildi; Wenzhou 15 Ağustos 1942'de yeniden Çin'in eline geçti.",
+   "gun": "15 Ağustos 1942"
+  },
+  {
+   "kimlik": "m-385217",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Zhengzhou'yu aldı",
+   "d": "Ichi-Go harekâtı Nisan 1944'te Henan'da başladı. Japonlar Pekin-Hankou demiryolunun kavşağı Zhengzhou'yu 22 Nisan'da aldı.",
+   "gun": "22 Nisan 1944"
+  },
+  {
+   "kimlik": "m-385218",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Changsha'yı aldı",
+   "d": "Daha önceki saldırılarda düşmeyen Changsha, Ichi-Go harekâtının ikinci evresinde 18 Haziran 1944'te Japonların eline geçti.",
+   "gun": "18 Haziran 1944"
+  },
+  {
+   "kimlik": "m-385219",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Hengyang kuşatmanın ardından düştü",
+   "d": "Hengyang'daki Çin garnizonu haftalarca direndi; şehir ve hava üssü 8 Ağustos 1944'te Japonların eline geçti.",
+   "gun": "8 Ağustos 1944"
+  },
+  {
+   "kimlik": "m-385220",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Guilin ve Nanning'i aldı",
+   "d": "Japonlar 10 Kasım 1944'te Guilin'i, 24 Kasım'da Nanning'i aldı. ABD hava kuvvetleri bölgedeki üslerini yitirdi; Çin'deki Japon cephesi Çinhindi'ndeki kuvvetlerle bağlantı aradı.",
+   "gun": "10 Kasım 1944"
+  },
+  {
+   "kimlik": "m-385221",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çin kuvvetleri Nanning'i geri aldı",
+   "d": "Japonlar Çinhindi'ne giden kara yolunu bırakıp kuzeye çekilirken Çin birlikleri 26 Mayıs 1945'te Nanning'i geri aldı.",
+   "gun": "26 Mayıs 1945"
+  },
+  {
+   "kimlik": "m-385222",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çin kuvvetleri Guilin'i geri aldı",
+   "d": "Çin birlikleri 27 Temmuz 1945'te Guilin'e girdi; şehir ay sonunda Japonlardan temizlendi.",
+   "gun": "31 Temmuz 1945"
+  },
+  {
+   "kimlik": "m-385223",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çin'deki Japon orduları bölge bölge teslim oldu",
+   "d": "Nanking'deki genel teslimden sonra Japon orduları bulundukları bölgelerde ayrı törenlerle silah bıraktı: 4 Eylül 1945'te Amoy, 13 Eylül'de Taiyuan ve Datong çevresi, 14'ünde Nanchang ve Jiujiang, 15'inde Changsha ve Hengyang, 16'sında Kanton, 18'inde Wuchang ve Huangzhou, 20'sinde Xinyang çevresi, 22'sinde Zhengzhou, Kaifeng ve Anyang, 24'ünde Xuzhou, Haizhou ve Anqing, 28'inde Swatow, Chaozhou, Hohhot ve Baotou, 10 Ekim'de Tientsin, Baoding, Zhengding ve Handan.",
+   "gun": "16 Eylül 1945"
+  },
+  {
+   "kimlik": "m-385224",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Jiaozhou ve Gaomi Japon işgalinden çıktı",
+   "d": "Qingdao'daki Japon kuvvetinin 25 Ekim 1945'te teslim olmasıyla limanın gerisindeki Jiaozhou ve Gaomi'de de Japon işgali sona erdi.",
+   "gun": "25 Ekim 1945"
+  },
+  {
+   "kimlik": "m-385225",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Qufu'da Japon işgali sona erdi",
+   "d": "Shandong'daki Japon ordusunun 27 Aralık 1945'te Jinan'da teslim olmasıyla Qufu çevresindeki işgal de sona erdi.",
+   "gun": "27 Aralık 1945"
+  },
+  {
+   "kimlik": "m-385226",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Tavoy'u aldı",
+   "d": "Siyam'dan Tenasserim'e giren Japonlar 19 Ocak 1942'de Tavoy'u ve hava alanını aldı. Güneyde yalnız kalan Mergui'nin garnizonu deniz yoluyla Rangun'a çekildi.",
+   "gun": "19 Ocak 1942"
+  },
+  {
+   "kimlik": "m-385227",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Moulmein'i aldı",
+   "d": "Japonlar Moei vadisi üzerinden Kawkareik'i geçip 31 Ocak 1942'de Moulmein'e girdi. Salween nehrini aşarak şubat ortasında Thaton'u da aldılar.",
+   "gun": "31 Ocak 1942"
+  },
+  {
+   "kimlik": "m-385228",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Orta Burma'ya ilerledi",
+   "d": "Pegu 7 Mart 1942'de, Rangun ertesi gün düştü; Arakan kıyısındaki Sandoway'in Rangun'la bağı koptu. Kuzeye yönelen Japonlar 30 Mart'ta Toungoo'yu, 2 Nisan'da Prome'yi, 20 Nisan'da Pyinmana'yı aldı; Loikaw ve Salween'in batısı da aynı günlerde elden çıktı.",
+   "gun": "30 Mart 1942"
+  },
+  {
+   "kimlik": "m-385229",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Japonlar Mandalay'ı ve Kuzey Burma'yı aldı",
+   "d": "Japonlar 19 Nisan 1942'de Yenangyaung petrol sahasını, 29 Nisan'da Burma Yolu'nun başındaki Lashio'yu aldı. Nisan sonunda Mandalay, Ava, Meiktila, Pagan ve Pakokku, mayıs başında Shwebo, Katha, Bhamo, Namkham ve Mrauk U çevresi ellerine geçti. Myitkyina 8 Mayıs'ta, Kengtung 28 Mayıs'ta alındı; Çin'e giden kara yolu kapandı.",
+   "gun": "30 Nisan 1942"
+  },
+  {
+   "kimlik": "m-385230",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Müttefikler Myitkyina'yı aldı",
+   "d": "Çin ve ABD birlikleri aylar süren kuşatmadan sonra 3 Ağustos 1944'te Myitkyina'yı aldı. Şehrin hava alanı Çin'e giden ikmal yolunu kısalttı.",
+   "gun": "3 Ağustos 1944"
+  },
+  {
+   "kimlik": "m-385231",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Müttefikler Bhamo'yu aldı",
+   "d": "İngiliz 36. Tümeni 10 Aralık 1944'te Katha'ya girdi; Çin birlikleri 15 Aralık'ta Bhamo'yu aldı.",
+   "gun": "15 Aralık 1944"
+  },
+  {
+   "kimlik": "m-385232",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kuzey Burma ve Arakan kurtarıldı",
+   "d": "Hint ve İngiliz birlikleri 10 Ocak 1945'te Shwebo'yu temizledi; Çin birlikleri 15 Ocak'ta Namkham'ı aldı ve Burma Yolu'nu açtı. Batı Afrika tümeni 25 Ocak'ta eski Arakan başkenti Mrauk U'ya (Myohaung) girdi.",
+   "gun": "15 Ocak 1945"
+  },
+  {
+   "kimlik": "m-385233",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Hint tümeni Meiktila'yı aldı",
+   "d": "14. Ordu şubat ortasında Pagan ve Pakokku çevresinde İravadi'yi geçti, 4 Mart 1945'te Japon ikmal merkezi Meiktila'yı aldı. Çin birlikleri 7 Mart'ta Lashio'ya girdi.",
+   "gun": "4 Mart 1945"
+  },
+  {
+   "kimlik": "m-385234",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Müttefikler Mandalay'ı geri aldı",
+   "d": "İngiliz 2. Tümeni 17 Mart 1945'te Ava kalesini aldı; Japonlar 20 Mart'ta Mandalay'daki Dufferin Kalesi'ni bıraktı.",
+   "gun": "20 Mart 1945"
+  },
+  {
+   "kimlik": "m-385235",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Müttefikler Rangun'a girdi",
+   "d": "Muson başlamadan güneye inen 14. Ordu 21 Nisan'da Pyinmana'yı, 22 Nisan'da Toungoo ve Yenangyaung'u, 2 Mayıs'ta Pegu ve Prome'yi aldı. Denizden çıkan 26. Hint Tümeni 3 Mayıs 1945'te Japonların bıraktığı Rangun'a girdi; Arakan kıyısındaki Sandoway de mayıs başında temizlendi.",
+   "gun": "3 Mayıs 1945"
+  },
+  {
+   "kimlik": "m-385236",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Burma'nın güneyi ve doğusu Japon işgalinden çıktı",
+   "d": "Savaşın sonuna dek Japonların elinde kalan Moulmein, Thaton, Tavoy, Mergui, Loikaw, Kengtung, Moei vadisinin ve Salween'in batısı, Japonya'nın 2 Eylül 1945'teki genel teslimiyle İngiliz yönetimine döndü.",
+   "gun": "2 Eylül 1945"
+  },
+  {
+   "kimlik": "m-385237",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "İngiliz ve Sovyet birlikleri İran şehirlerine girdi",
+   "d": "25 Ağustos 1941'de başlayan harekâtta Sovyet birlikleri 26 Ağustos'ta Tebriz'e, ertesi gün Urmiye'ye girdi. İran'ın ateşkesinden sonra İngilizler 30 Ağustos'ta Ahvaz'ı, Kirmanşah'ı ve Hemedan'ı işgal etti.",
+   "gun": "30 Ağustos 1941"
+  },
+  {
+   "kimlik": "m-385238",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çekoslovak Lejyonu Çelyabinsk'i ele geçirdi",
+   "d": "Trans-Sibirya hattındaki Çekoslovak Lejyonu silahsızlandırılmaya direndi ve 27 Mayıs 1918'de Çelyabinsk'i ele geçirdi; 2 Haziran'a kadar Zlatoust'a ulaştı. Bölge Sovyet yönetiminden çıktı ve Omsk'ta kurulan yönetime bağlandı.",
+   "gun": "27 Mayıs 1918"
+  },
+  {
+   "kimlik": "m-385239",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Altay ve Yukarı Yenisey'de Sovyet yönetimi düştü",
+   "d": "Haziran 1918'de Barnaul ve Krasnoyarsk'ta Sovyet yönetimi sona erince Zmeinogorsk ve Minusinsk yöreleri Omsk'taki geçici yönetime geçti. Temmuzda İrkutsk'un alınmasıyla İlimsk çevresi de onları izledi.",
+   "gun": "18 Haziran 1918"
+  },
+  {
+   "kimlik": "m-385240",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çek ve Beyaz birlikler Yekaterinburg'u aldı",
+   "d": "Ural'ın demiryolu kavşağı Yekaterinburg 25 Temmuz 1918'de Çek ve Beyaz birliklerin eline geçti. Çar ailesi şehirde sekiz gün önce öldürülmüştü.",
+   "gun": "25 Temmuz 1918"
+  },
+  {
+   "kimlik": "m-385241",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Ural ve Sibirya şehirleri Kolçak yönetimine geçti",
+   "d": "18 Kasım 1918 Omsk darbesiyle Direktuvar'ın yerini Amiral Kolçak aldı. Yekaterinburg, Zmeinogorsk, Minusinsk ve İlimsk gibi Direktuvar'a bağlı şehirler onun yönetimine girdi.",
+   "gun": "18 Kasım 1918"
+  },
+  {
+   "kimlik": "m-385242",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kolçak'ın ordusu Perm'i aldı",
+   "d": "General Gajda'nın birlikleri 24 Aralık 1918'de Perm'i aldı; çok sayıda esir ve büyük miktarda savaş gereci ele geçirdi.",
+   "gun": "24 Aralık 1918"
+  },
+  {
+   "kimlik": "m-385243",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kolçak'ın ordusu Ufa'yı aldı",
+   "d": "Kolçak'ın bahar taarruzunda Ufa 13 Mart 1919'da Beyazların eline geçti. İlerleyiş ilkbaharda buzların çözülmesiyle durdu.",
+   "gun": "13 Mart 1919"
+  },
+  {
+   "kimlik": "m-385244",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kızıl Ordu Ufa'yı geri aldı",
+   "d": "Karşı taarruza geçen Kızıl Ordu 11 Haziran 1919'da Ufa'yı geri aldı.",
+   "gun": "11 Haziran 1919"
+  },
+  {
+   "kimlik": "m-385245",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kızıl Ordu Perm ve Yekaterinburg'u aldı",
+   "d": "Kolçak'ın ordusu 3 Temmuz 1919'da Perm'i yitirdi. Kızıl birlikler Ural'ı aşarak 17 Temmuz'da Yekaterinburg'a girdi.",
+   "gun": "17 Temmuz 1919"
+  },
+  {
+   "kimlik": "m-385246",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Partizanlar Minusinsk ve İlimsk'i aldı",
+   "d": "Kolçak'ın cephe gerisinde büyüyen partizan hareketi 10 Eylül 1919'da İlimsk'i, 13 Eylül'de Minusinsk'i ele geçirdi.",
+   "gun": "13 Eylül 1919"
+  },
+  {
+   "kimlik": "m-385247",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kızıl Ordu Petropavlovsk'u aldı",
+   "d": "Geri çekilen Beyazları izleyen Kızıl Ordu 30 Ekim 1919'da Petropavlovsk'u (Kızılcar) işgal etti. İki hafta sonra Omsk da düştü.",
+   "gun": "30 Ekim 1919"
+  },
+  {
+   "kimlik": "m-385248",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Partizanlar Zmeinogorsk'u aldı",
+   "d": "Altay'daki partizan birlikleri 6 Aralık 1919'da Zmeinogorsk'u aldı; dört gün sonra Barnaul'a girdiler.",
+   "gun": "6 Aralık 1919"
+  },
+  {
+   "kimlik": "m-385249",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "İspanyol birlikleri Veracruz'u işgal etti",
+   "d": "Londra Sözleşmesi'ne dayanan ortak müdahalenin ilk kuvveti olarak İspanyollar 17 Aralık 1861'de Veracruz'a çıktı ve Cempoala çevresini de denetledi.",
+   "gun": "17 Aralık 1861"
+  },
+  {
+   "kimlik": "m-385250",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "İspanyollar çekildi, Veracruz Fransızlara kaldı",
+   "d": "Müttefikler Fransa'nın amaçları konusunda anlaşamayınca İngiltere ve İspanya çekildi. Son İspanyol birlikleri 24 Nisan 1862'de ayrıldı; Veracruz ve Cempoala çevresi Fransız ordusunun elinde kaldı.",
+   "gun": "24 Nisan 1862"
+  },
+  {
+   "kimlik": "m-385251",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Morelia'yı ve Michoacán'ı işgal etti",
+   "d": "Fransız ve müttefik Meksika birlikleri 30 Kasım 1863'te Morelia'ya direnişsiz girdi. Pátzcuaro gölü çevresindeki Pátzcuaro, Tzintzuntzan ve Ihuatzio da işgal bölgesine katıldı.",
+   "gun": "30 Kasım 1863"
+  },
+  {
+   "kimlik": "m-385252",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Guadalajara'yı aldı",
+   "d": "General Bazaine'in kolu 5 Ocak 1864'te Guadalajara'yı direnişsiz işgal etti; vali Arteaga önceden çekilmişti.",
+   "gun": "5 Ocak 1864"
+  },
+  {
+   "kimlik": "m-385253",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Campeche teslim oldu, Yucatán imparatorluğa katıldı",
+   "d": "Juárez'i destekleyen Campeche, Mérida'dan gelen kuvvetlerin ve Fransız gemilerinin baskısıyla 22 Ocak 1864'te teslim oldu. Maní, Sotuta ve Chichén Itzá yöresiyle birlikte bütün Yucatán imparatorluğu tanıdı.",
+   "gun": "22 Ocak 1864"
+  },
+  {
+   "kimlik": "m-385254",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Zacatecas'ı aldı",
+   "d": "Kuzeye ilerleyen Fransız kolu 6 Şubat 1864'te Zacatecas'ı işgal etti.",
+   "gun": "6 Şubat 1864"
+  },
+  {
+   "kimlik": "m-385255",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransız işgalindeki eyaletler Maximilian'ın imparatorluğuna bağlandı",
+   "d": "Maximilian'ın 10 Nisan 1864'te tahtı kabul etmesiyle Fransız ordusunun tuttuğu Veracruz, Cempoala, Guadalajara, Zacatecas, Michoacán'daki Pátzcuaro, Tzintzuntzan ve Ihuatzio ile Yucatán'daki Campeche, Mérida, Maní, Sotuta ve Chichén Itzá yöresi İkinci Meksika İmparatorluğu'na geçti.",
+   "gun": "10 Nisan 1864"
+  },
+  {
+   "kimlik": "m-385256",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransız donanması Acapulco'yu işgal etti",
+   "d": "Fransızlar 3 Haziran 1864'te Acapulco'yu imparatorluk adına işgal etti. Garnizon 14 Aralık'ta çekildi.",
+   "gun": "3 Haziran 1864"
+  },
+  {
+   "kimlik": "m-385257",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Durango'ya girdi",
+   "d": "General L'Hériller'in kolu 4 Temmuz 1864'te Durango'ya direnişle karşılaşmadan girdi; şehir imparatorluğa bağlandı.",
+   "gun": "4 Temmuz 1864"
+  },
+  {
+   "kimlik": "m-385258",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Saltillo ve Monterrey'i aldı",
+   "d": "General Castagny 20 Ağustos 1864'te Saltillo'yu, 26 Ağustos'ta Monterrey'i işgal etti; Juárez hükûmeti daha kuzeye çekildi.",
+   "gun": "26 Ağustos 1864"
+  },
+  {
+   "kimlik": "m-385259",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "İmparatorluk kuvvetleri Matamoros'u aldı",
+   "d": "General Mejía 26 Eylül 1864'te ABD sınırındaki Matamoros'u aldı.",
+   "gun": "26 Eylül 1864"
+  },
+  {
+   "kimlik": "m-385260",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Mazatlán'ı aldı",
+   "d": "Fransız filosu 13 Kasım 1864'te Mazatlán'ı kısa bir bombardımandan sonra işgal etti; Cezayirli nişancılar ve deniz erleri karaya çıktı.",
+   "gun": "13 Kasım 1864"
+  },
+  {
+   "kimlik": "m-385261",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Acapulco'yu boşalttı",
+   "d": "Haziranda imparatorluk adına işgal edilen Acapulco 14 Aralık 1864'te boşaltıldı; liman cumhuriyetçilere kaldı.",
+   "gun": "14 Aralık 1864"
+  },
+  {
+   "kimlik": "m-385262",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Oaxaca Fransızlara teslim oldu",
+   "d": "Porfirio Díaz'ın savunduğu Oaxaca kuşatmadan sonra 8 Şubat 1865'te düştü. Mitla, Zaachila ve Tilantongo yöreleri imparatorluğa geçti.",
+   "gun": "8 Şubat 1865"
+  },
+  {
+   "kimlik": "m-385263",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Cumhuriyetçiler Saltillo ve Monterrey'i geri aldı",
+   "d": "General Negrete 9 Nisan 1865'te Saltillo'ya, 12 Nisan'da Monterrey'e girdi. Kazanım iki ay sürdü.",
+   "gun": "12 Nisan 1865"
+  },
+  {
+   "kimlik": "m-385264",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Saltillo ve Monterrey'e döndü",
+   "d": "Jeanningros ve Brincourt'un birleşen kolları 7 Haziran 1865'te Saltillo'ya girdi; Negrete çekilince Monterrey de yeniden imparatorluk denetimine geçti.",
+   "gun": "7 Haziran 1865"
+  },
+  {
+   "kimlik": "m-385265",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Hermosillo'yu aldı",
+   "d": "Guaymas'tan yürüyen Albay Garnier 29 Temmuz 1865'te Sonora'daki Hermosillo'ya (eski adıyla Pitic) çatışmasız girdi.",
+   "gun": "29 Temmuz 1865"
+  },
+  {
+   "kimlik": "m-385266",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Chihuahua'ya girdi",
+   "d": "General Brincourt'un kolu 15 Ağustos 1865'te Chihuahua'ya girdi. Juárez on gün önce şehirden ayrılmış ve hükûmetini ABD sınırındaki Paso del Norte'ye taşımıştı.",
+   "gun": "15 Ağustos 1865"
+  },
+  {
+   "kimlik": "m-385267",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Chihuahua'dan çekildi",
+   "d": "ABD ile çatışmaktan çekinen Mareşal Bazaine'in emriyle Fransız birliği 29 Ekim 1865'te Chihuahua'dan ayrıldı; Juárez 20 Kasım'da şehre döndü.",
+   "gun": "29 Ekim 1865"
+  },
+  {
+   "kimlik": "m-385268",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Matamoros cumhuriyetçilere teslim oldu",
+   "d": "Camargo yenilgisinden sonra savunmasız kalan Matamoros'u General Mejía 23 Haziran 1866'da bıraktı. İmparatorluk ABD sınırındaki kapısını yitirdi.",
+   "gun": "23 Haziran 1866"
+  },
+  {
+   "kimlik": "m-385269",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Monterrey ve Saltillo'yu boşalttı",
+   "d": "Kuzeydoğudan çekilen Fransızlar Monterrey'i 26 Temmuz 1866'da, Saltillo'yu 5 Ağustos'ta boşalttı.",
+   "gun": "26 Temmuz 1866"
+  },
+  {
+   "kimlik": "m-385270",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Fransızlar Sonora'dan çekildi",
+   "d": "Son Fransız birlikleri 15 Eylül 1866'da Guaymas'tan gemilere bindi; Hermosillo ve Sonora'nın içleri cumhuriyetçilere kaldı.",
+   "gun": "15 Eylül 1866"
+  },
+  {
+   "kimlik": "m-385271",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Porfirio Díaz Oaxaca'yı geri aldı",
+   "d": "Miahuatlán zaferinden sonra Porfirio Díaz 30 Ekim 1866'da Oaxaca'yı aldı. Mitla, Zaachila ve Tilantongo yöreleri cumhuriyete döndü.",
+   "gun": "30 Ekim 1866"
+  },
+  {
+   "kimlik": "m-385272",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Cumhuriyetçiler Mazatlán, Durango ve Zacatecas'ı geri aldı",
+   "d": "Fransızlar 13 Kasım 1866'da Mazatlán'ı boşalttı. Çekilen kolların ardından cumhuriyetçiler 17 Kasım'da Durango'ya, 26 Kasım'da Zacatecas'a girdi.",
+   "gun": "17 Kasım 1866"
+  },
+  {
+   "kimlik": "m-385273",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Cumhuriyetçiler Guadalajara'yı aldı",
+   "d": "Çekilen bir Fransız birliği yolda yenildi; Guadalajara 19 Aralık 1866'da cumhuriyetçilerin eline geçti.",
+   "gun": "19 Aralık 1866"
+  },
+  {
+   "kimlik": "m-385274",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "İmparatorluk Michoacán'ı bıraktı",
+   "d": "General Méndez Morelia'yı boşaltıp Querétaro'ya çekildi. Pátzcuaro, Tzintzuntzan ve Ihuatzio Şubat 1867'de cumhuriyete döndü.",
+   "gun": "13 Şubat 1867"
+  },
+  {
+   "kimlik": "m-385275",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Veracruz teslim oldu, imparatorluğun son toprakları cumhuriyete döndü",
+   "d": "Başkentin 21 Haziran 1867'de düşmesinden sonra Veracruz 27 Haziran'da cumhuriyetçilere teslim oldu. Cempoala çevresi ile Yucatán'daki Campeche, Mérida, Maní, Sotuta ve Chichén Itzá yöresi de bu yaz yeniden cumhuriyet yönetimindeydi.",
+   "gun": "27 Haziran 1867"
+  },
+  {
+   "kimlik": "m-385276",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Golok boyları Qing'e bağlandı",
+   "d": "Yukarı Sarı Irmak'taki Tibetli Golok boylarının beyleri 1721'de Qing hanedanına bağlandı ve yüzbaşı unvanı aldı. Bugünkü Madoi ve Maqên yöresinde yönetim yine yerel beylerin elinde kaldı.",
+   "gun": "1721 [yalnız yıl]"
+  },
+  {
+   "kimlik": "m-385277",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Qing Hunchun'da garnizon kurdu",
+   "d": "Qing, Tumen nehrinin kuzeyindeki Hunchun'da 1714'te bir garnizon kurdu. Nehrin karşı yakasındaki Joseon buna itiraz etmişti; 150 asker üç bölük hâlinde yerleştirildi.",
+   "gun": "1714 [yalnız yıl]"
+  },
+  {
+   "kimlik": "m-385278",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Gwadar Umman'a katıldı",
+   "d": "Kalat Hanı 1784'te Gwadar'ı kendisine sığınan Umman şehzadesi Seyyid Sultan'a bırakmıştı. Seyyid Sultan 1792'de Maskat'ta tahtı ele geçirince liman Umman'a katıldı ve 166 yıl onun elinde kaldı.",
+   "gun": "1792 [yalnız yıl]"
+  },
+  {
+   "kimlik": "m-385279",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Pakistan Gwadar'ı Umman'dan satın aldı",
+   "d": "Pakistan, Mekran kıyısındaki Gwadar'ı 8 Eylül 1958'de Umman sultanından satın aldı. Liman 1792'den beri Umman'a bağlıydı.",
+   "gun": "8 Eylül 1958"
+  }
+ ],
+ "yer_adi": [
+  "Gwadar"
+ ]
+}
