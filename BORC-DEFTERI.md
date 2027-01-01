@@ -4722,3 +4722,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-523 (01.01.2027, HAVVA, harita gezisi): m-955002 (Siçuan, 1645): maddenin kendi notu Xuzhou'nun (Yibin) 1645 sonunda yeniden kaybedildiğini söylüyor, veride ise 28 Mart 1645'ten 1659'a kesintisiz Güney Ming. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-524 (01.01.2027, HAVVA, harita gezisi): m-023834 (Japonya, 1336): Go-Daigo'nun Yoshino'ya sığınması 1 Ocak yazılı, 1336 sonu olmalı; harita Kyoto'nun el değişimini 10 Aralık'ta gösteriyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-525 (01.01.2027, HAVVA, harita gezisi): Yoshino ve Tamsui: Güney Sarayı ile İspanyol Formosası için yerleşim noktası yok. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-526 (01.01.2027, HAVVA, harita gezisi): m-017934 (Çin, 1934): Ruijin, Uzun Yürüyüş'ün başladığı 10 Ekim'de Kuomintang'a geçiyor; fiilî giriş Kasım olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-527 (01.01.2027, HAVVA, harita gezisi): m-029807 (Mengjiang, 1945): çöküş günü 19 Ağustos, Kalgan'daki işgal ise veride 21, yeni veride 23 Ağustos'ta bitiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-528 (01.01.2027, HAVVA, harita gezisi): m-018438 (Ryukyu, 1945): Miyako ve Ishigaki, Okinawa çıkarmasının günü olan 1 Nisan'da ABD idaresine geçiyor; teslimden sonra olmalı. Dış kaynak denenmedi.
