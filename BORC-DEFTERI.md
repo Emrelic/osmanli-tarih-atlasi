@@ -4696,3 +4696,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-497 (01.01.2027, HAVVA, harita gezisi): m-031740 (Mostar, 1993): Eski Köprü'nün yıkılışı 8 değil 9 Kasım olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-498 (01.01.2027, HAVVA, harita gezisi): m-018836 (Kosova, 1991): madde toprak değişimi diye işaretli ama haritada sahiplik değişmiyor; Mitroviça ve Gilan'ın kuruluş günü de 22 Eylül 1991 yazılı, kentler daha eski. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-499 (01.01.2027, HAVVA, harita gezisi): Grude: Hersek-Bosna'nın ilan edildiği yer için yerleşim noktası yok. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-500 (01.01.2027, HAVVA, harita gezisi): Fiume (1920): m-029252/m-029253 ve m-029242/m-029243 aynı gün aynı olayı ikişer kez anlatıyor olabilir; m-029242 ve m-029252 Serbest Devlet'in künye başlangıcından (31 Aralık 1920) önce. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-501 (01.01.2027, HAVVA, harita gezisi): m-029254 (Carnaro, 1920): naipliğin sonu 29 Aralık, veride devir 31 Aralık. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-502 (01.01.2027, HAVVA, harita gezisi): m-029243 (Krk ve Cres, 1920): maddede anlatılan işgalin veride karşılığı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-503 (01.01.2027, HAVVA, harita gezisi): m-029320 (Fiume, 1922): İtalyan birliklerinin 17 Mart'ta girişinin veride işgal karşılığı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-504 (01.01.2027, HAVVA, harita gezisi): m-029296 (Fiume): günü yalnız Vikipedi'den alınmış. Akademik teyit denenmedi.
