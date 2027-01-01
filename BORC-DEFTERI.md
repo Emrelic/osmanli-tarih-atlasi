@@ -4601,3 +4601,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-402 (01.01.2027, HAVVA, harita gezisi): m-027683 (Seminole, 1858): kamera yeri Fort Supply'ın göçün varış yeri olduğu şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-403 (01.01.2027, HAVVA, harita gezisi): m-015642 (Kosta Rika, 1858): Kosta Rika ile Panama arasında boyasız dilim var, nedeni ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-404 (01.01.2027, HAVVA, harita gezisi): m-028396 (Bagirmi, 1893): Râbih'in işgali ve tabilik veride hiç yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-405 (01.01.2027, HAVVA, harita gezisi): m-028699 (Herero, 1904): toprak ayaklanmanın başladığı gün Alman'a geçiyor, gerçek hâkimiyet günü şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-406 (01.01.2027, HAVVA, harita gezisi): m-028711 (Nama, 1904): toprak savaş ilanı günü Alman'a geçiyor, gerçek hâkimiyet günü şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-407 (01.01.2027, HAVVA, harita gezisi): m-028624 (İspanyol Sahrası, 1900): sözleşmedeki sınıra göre güney kıyı 1900'de İspanyol olmalı mı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-408 (01.01.2027, HAVVA, harita gezisi): m-028224 (Alman Güneybatı Afrikası, 1884): himaye ilanı 7 Ağustos yerine Nisan 1884 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-409 (01.01.2027, HAVVA, harita gezisi): m-027697 (Senûsîler, 1859): kurucunun ölüm yeri Cağbûb olabilir, kamera yeri Ounianga yazılı. Dış kaynak denenmedi.
