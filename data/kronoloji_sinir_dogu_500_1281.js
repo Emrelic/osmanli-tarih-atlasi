@@ -10567,7 +10567,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Tilantongo",
+  "yer": "Tilantongo, Azcapotzalco",
   "yer_id": "Tilantongo",
   "etiket": [
    "toprak-degisimi",
@@ -10592,7 +10592,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Tilantongo",
+  "yer": "Tilantongo, Azcapotzalco",
   "yer_id": "Tilantongo",
   "etiket": [
    "toprak-degisimi",

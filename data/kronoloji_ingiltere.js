@@ -549,7 +549,7 @@ window.KRONOLOJI_INGILTERE = [
   d:"Guy Fawkes ve bir grup Katolik komplocu, Parlamento binasının altına yerleştirdikleri barutla kral ve meclisi havaya uçurmayı planladı; plan son anda ihbarla açığa çıktı. Olay, İngiliz Katoliklerine yönelik baskıyı artırdı ve her yıl 5 Kasım'da anılan bir millî geleneğe dönüştü.",
   kaynak:"World Encyclopedia (OUP), «Gunpowder Plot (November 1605)» https://www.oxfordreference.com/display/10.1093/acref/9780199546091.001.0001/acref-9780199546091-e-4974 — «The plotters were arrested on November 5» ; el-kitabi" },
 
-{ kimlik:"m-012061","toprak":true,  t:"1607-05-23", b:"Jamestown kuruldu — ilk kalıcı İngiliz kolonisi", tur:"kesif",
+{ kimlik:"m-012061","ic_not_birlesim":"MUKERRER-AMERIKA-0101, silinen mükerrer: m-025482 «Jamestown kuruldu, ilk kalıcı İngiliz yerleşimi.» (1607-01-01); kaynağı: Britannica Kids, Thirteen Colonies (kids.britannica.com/students/article/13-colonies/338325)","devletler":["on-uc-koloni"],"taraflar":["on-uc-koloni"],"toprak":true,  t:"1607-05-23", b:"Jamestown kuruldu — ilk kalıcı İngiliz kolonisi", tur:"kesif",
   onem:4, dunya:2, kapsam:"dis", etiket:["kesif","kurulus","ingiltere","konu-siyasi","konu-kesif"],
   ic_not_ham_gun:"GREGORYEN 23 Mayıs 1607 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 13 Mayıs 1607 Jülyen/eski üslup · eski not: 14 Mayıs 1607 JÜLYEN (İngiliz eski takvimi; Gregoryen 24 Mayıs 1607)", gun:"23 Mayıs 1607 (Jülyen takvimiyle 13 Mayıs 1607)",
   d:"Virginia Company'nin gönderdiği yerleşimciler, Kuzey Amerika'daki ilk kalıcı İngiliz kolonisi olan Jamestown'ı kurdu. Koloni, çok zorlu ilk yıllara rağmen ayakta kaldı ve İngiliz Kuzey Amerika kolonizasyonunun başlangıç noktası oldu.",
@@ -561,7 +561,7 @@ window.KRONOLOJI_INGILTERE = [
   d:"I. James'in emriyle elli kadar din bilgininin ortak çalışmasıyla hazırlanan yeni İngilizce İncil çevirisi yayımlandı. Metin, sadece dinî değil edebî açıdan da İngilizceyi derinden etkileyen bir başyapıt sayılır ve yüzyıllar boyunca standart çeviri olarak kullanıldı.",
   kaynak:"The Oxford Illustrated History of the Bible (OUP), «The New Testament» https://www.oxfordreference.com/display/10.1093/acref/9780198601180.001.0001/acref-9780198601180-chapter-6 — «the translators of the Authorized Version worked, their edition appearing in 1611» ; el-kitabi" },
 
-{ kimlik:"m-012194","toprak":true,  t:"1620-11-21", b:"Mayflower Yeni İngiltere'ye ulaştı — Plymouth Kolonisi kuruldu", tur:"kesif",
+{ kimlik:"m-012194","ic_not_birlesim":"MUKERRER-AMERIKA-0101, silinen mükerrer: m-025543 «Pilgrim'ler Plymouth Kolonisi'ni kurdu.» (1620-01-01); kaynağı: Britannica Kids, Thirteen Colonies","devletler":["on-uc-koloni"],"taraflar":["on-uc-koloni"],"toprak":true,  t:"1620-11-21", b:"Mayflower Yeni İngiltere'ye ulaştı — Plymouth Kolonisi kuruldu", tur:"kesif",
   onem:4, dunya:2, kapsam:"dis", etiket:["kesif","din","ingiltere","konu-din","konu-kesif"],
   yer_id:"Plymouth (Massachusetts)",
   ic_not_ham_gun:"GREGORYEN 21 Kasım 1620 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 11 Kasım 1620 Jülyen/eski üslup · eski not: 11 Kasım 1620 JÜLYEN (İngiliz eski takvimi; Gregoryen 21 Kasım 1620)", gun:"21 Kasım 1620 (Jülyen takvimiyle 11 Kasım 1620)",
