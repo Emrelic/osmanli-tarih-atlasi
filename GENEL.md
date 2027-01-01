@@ -1,3 +1,35 @@
+# GENEL — 1 Ocak 2027 10:25 — MACAIR 27 ARALIK-B (güncel genel koordinatör)
+
+Bugünün kullanım tavanı %70 (Emre, yalnız bugün); 10:23'te %47. Eczane bugün kapalı: HAVVA/UMIT/LAB tam güç. 2 Ocak 09:00'da eczane kısıtları döner.
+
+## Yapılan
+- YAYINDA (07:49, main ea2e7548b4): hızlı renklenme, telefonda iki donma, boş karo.
+- İkinci yayın paketi: origin/yedek-mac-0101/birlesik16 @ dc97abb786. Gece paketleri + bugün: genel kusur, Doğu Asya (Çin), 1850-1911, Asya ikizleri, LAB3, borç-0101b, İtalya, Tahiti, POSTIT3, borç-0101c. Tam denetle e37d30e80d'de çıkış 2 (tek ✗ eski 8k). dc97abb786'da tam denetle KOŞMADI.
+- Mac'te 15 bitmiş çalışma kopyası kaldırıldı (dalları origin'de).
+
+## Yapılmakta
+- Koşu 1231b (~/atlas-kosu-1231b.noindex): 10:02'de devlet 1461/2306; bitiş tahmini 1 Ocak 20:00 – 2 Ocak sabah. Bitince iniş zinciri ceviri-0101 (06ab485dbe) + main üstüne.
+- Mac düzelticileri: BATI2 (~/atlas-italya-0101, dal duzelt-bati2-0101), DOGUASYA2 (~/atlas-dogu-asya-0101, dal duzelt-dogu-asya2-0101), POSTIT2 (~/atlas-postit2-0101, denetim listesi kapatılıyor).
+- Site hızı: origin/yedek-mac-0101/hiz2 @ d68d99f8c1 (önce görünen alan). Mac'te bağımsız denetimde, HAVVA eski/yeni ölçüyor. Temizse Emre'den yayın onayı istenecek.
+- KASA: Batı Avrupa'nın 16 küçük künyesi, Doğu Asya'nın baştaki 18 devleti, sonra Okyanusya 323.
+- HAVVA: Balkanlar + İran-Ortadoğu 1912+, sonra Doğu Asya'nın son 34 devleti (chuzan-krallik … kenmu).
+- UMIT: Güneydoğu Asya 508, sonra 1912+ Afrika'nın tamamı (492 kare).
+- EMRELIC: duzelt-borc-0101d (B-TOPLA 92 + B-GUN 21). Çekim yok (bellek).
+- LAB: duzelt-lab4-0101 (4 ikiz, 4 borç, zayıf kaynaklı maddeler). Çekim yok (bellek).
+
+## Yapılacak
+- HAVVA'nın 1912+ satırları (G. Asya, Amerika, İberya, Balkanlar, İran) tek düzeltme paketi; UMIT GD Asya + Afrika 1912+ paketi.
+- İçerik tamamlanınca: çeviri (kuyruk 1630 madde), bir kez; sonra Emre onayıyla ikinci yayın.
+- Yeni harita yayına çıkınca: koşu bekleyen notlara bakıp arşiv; 41 boyasız nokta; sonra `/devir tam`.
+- TDV 2 Ocak 00:30'dan sonra: Berka 1517-1551, Cerbe 1347, TDV bekleyen borçlar.
+
+## Kararlar (Emre, 1 Ocak)
+- Tahiti 1842-1880 ayrı ülke, Fransa himayesinde.
+- Kabul edilen varsayılan: abonelikli beş site (JSTOR, Cambridge, Oxford, Brill, MUSE) Claude'a kapalı.
+
+## Emre'den beklenen
+- Telefonda donma ve yeni ekran (11:07 hatırlatması).
+- Sonra: hızlandırma yayını onayı, yeni harita yayını onayı.
 # GENEL durum — 01.01.2027 07:50 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 Emre 02:22'de yattı: "sabaha kadar kontrol sende, bütün bilgisayarları kullan, tüm dünyayı kontrol et"; diskte yer açma izni verdi. YAYIN ONAYI VERMEDİ.
