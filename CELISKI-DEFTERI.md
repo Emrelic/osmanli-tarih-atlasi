@@ -3741,3 +3741,15 @@ J. W. Kaye III, s. 160: Kandehar’a gelen ilk haberde 8 Mart 1842 · aynı eser
 
 ## Ç-YUNANISYAN-0101-2 (Eğriboz’un boşaltılması, 1 Ocak 2027)
 TDV «egriboz»: 1831 (önceki okuma) · Mendelssohn Bartholdy II, s. 221 (okundu): Kapodistrias’ın başkanlığında (Ekim 1831’e dek) tamamlanmadı · 21 Temmuz 1832 düzenlemesi md. 4-5 (Holland, okundu): önceden bırakılıp hâlâ Osmanlı elinde olan yerler 31 Aralık 1832’ye dek boşaltılacak. KARAR: 1831 bırakıldı; gün okunmadığı için Atina’nın 12 Nisan 1833 günü beyanla yazıldı. Gün için AÇIK.
+
+## Ç-SIRPISYAN-0101-1 (Sırbistan özerklik fermanının günü, 1 Ocak 2027)
+TDV «sirbistan»: 17 Ekim 1830 (önceki okuma) · Yakschitch 1907, s. 475-476: 2 Ekim’de görüşme sürüyordu, iki belge «entre le 20 et le 22 octobre» imzalandı · Hertslet II, no. 150 (İngiliz Parlamentosu çevirisi): «Constantinople, October, 1830» · ferman metninin Fransızca çevirisi: 7 Rebîülevvel 1246, «29 août 1830» (Cunibert 1855, Noradounghian II no. 63, Yakschitch eki; üçü aynı çeviri, tek tanık) · Miller 1923: Miloş’un beratı 3 Ağustos 1830 · 12 Aralık 1830 Belgrad’da okunuş (Yakschitch s. 478) · 1815: Maraşlı Ali Paşa’nın sözlü düzenlemesi, Divan onaylamadı (Ranke XVIII). KARAR: tâbi prenslik 17 Ekim 1830’da başlar. Ekim ayını TDV’den bağımsız iki kaynak doğrular; 20-22 Ekim’in ikinci tanığı yok, TDV günü kalır. 29 Ağustos, eylül ve ekimde süren görüşmelerle bağdaşmaz. 1815 hukukî devir değildir.
+
+## Ç-SIRPISYAN-0101-2 (Böğürdelen’in isyancılara teslimi, 1 Ocak 2027)
+TDV «bogurdelen»: 26 Ocak 1806 (önceki okuma) · Yakschitch 1907, s. 112-113: senet 6 Şubat 1807, giriş ertesi gün · Ranke IX: Belgrad’ın düşüşünden sonra, Şubat (1807). Ağustos 1806’daki Mişar Savaşı’nda kale Osmanlı elindeydi (Ranke IX). KARAR: KAPANDI, 7 Şubat 1807. 26 Ocak, Jülyen takvimde aynı gündür; TDV’de yıl yanlış.
+
+## Ç-SIRPISYAN-0101-3 (Belgrad Kalesi’nin alınışı, 1 Ocak 2027)
+Aslantaş: Ocak 1807 · Yakschitch 1907, s. 112: 6 Ocak 1807 · Ranke s. 177-178: Süleyman Paşa iç kalede kaldı, 7 Mart 1807’de ayrıldı. KARAR: kale 6 Ocak 1807 (ay Aslantaş’la teyitli); 7 Mart paşanın gidişi ve kıyımdır. Şehir 12 Aralık 1806 (Ranke ve Yakschitch).
+
+## Ç-SIRPISYAN-0101-4 (Belgrad’ın geri alınışı, 1 Ocak 2027)
+Atlas 5 Ekim 1813 (kaynaksız), kente giren Hurşid Ahmed Paşa · Yakschitch 1907, s. 312: 7 Ekim 1813, Receb Paşa · Aslantaş: Ekim 1813. KARAR: 7 Ekim 1813, Receb Paşa.

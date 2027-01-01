@@ -1,5 +1,5 @@
 {
- "not": "YUNANISYAN-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
+ "not": "YUNANISYAN-0101 ve SIRPISYAN-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-972848",
@@ -45,10 +45,76 @@
    "kimlik": "m-957008",
    "dosya": "data/olaylar_ek5.js",
    "t": "1828-10-05"
+  },
+  {
+   "kimlik": "m-972850",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-03-18"
+  },
+  {
+   "kimlik": "m-972851",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-04-30"
+  },
+  {
+   "kimlik": "m-972852",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-05-31"
+  },
+  {
+   "kimlik": "m-972853",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1806-02-01"
+  },
+  {
+   "kimlik": "m-972854",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1809-08-23"
+  },
+  {
+   "kimlik": "m-972855",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1809-10-01"
+  },
+  {
+   "kimlik": "m-948003",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1805-11-20"
+  },
+  {
+   "kimlik": "m-948004",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1806-12-12"
+  },
+  {
+   "kimlik": "m-014513",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1807-01-06"
+  },
+  {
+   "kimlik": "m-014515",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1807-02-07"
+  },
+  {
+   "kimlik": "m-014700",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1813-10-07"
+  },
+  {
+   "kimlik": "m-015097",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1830-10-17"
+  },
+  {
+   "kimlik": "m-015098",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1830-10-17"
   }
  ],
  "silinen": [],
  "kunyeler": [
-  "yunanistan"
+  "yunanistan",
+  "sirbistan-prensligi"
  ]
 }

@@ -6454,10 +6454,19 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 ## YUNANISYAN-0101 (1 Ocak 2027; Yunanistan 1821-1833 sahipliği)
 
 - [ ] B-YUNANISYAN-0101-1 (bulunamadı): Eğriboz, Karistos ve Oreoi’nin Osmanlılarca boşaltıldığı gün; 12 Nisan 1833 Atina’nın günüdür (beyanlı).
-- [ ] B-YUNANISYAN-0101-2 (açılamadı): G. Finlay, History of Greece VII (1877; archive.org historyofgreecef07finluoft) ve Noradounghian II (archive.org recueildactesin01turkgoog): indirme zaman aşımına uğradı. TDV «fransa», «oniki-ada» ve «egriboz» kapalıydı, yeniden okunacak.
+- [ ] B-YUNANISYAN-0101-2 (açılamadı): G. Finlay, History of Greece VII (1877; archive.org historyofgreecef07finluoft) indirme zaman aşımına uğradı; Noradounghian II (archive.org recueildactesin01turkgoog) sonradan indi, yalnız no. 63 (Sırp fermanı) okundu, Yunan belgeleri okunmadı. TDV «fransa», «oniki-ada» ve «egriboz» kapalıydı, yeniden okunacak.
 - [ ] B-YUNANISYAN-0101-3 (denenmedi): Şeytan Adaları (İskiathos, İskopelos, Alonisos), İskiros ve Sire’nin isyana katılma günü; bu adalarda 24 Nisan 1830’a dek işgal taraması yok. Finlay II adaları 1823’te Yunan çetelerinin elinde gösterir.
 - [ ] B-YUNANISYAN-0101-4 (denenmedi): Salona’nın Nisan 1821’de Yunanlara geçişi ve geri alınışı (Finlay I, s. 197); harita yalnız 29 Kasım 1828’den sonrasını gösterir.
 - [ ] B-YUNANISYAN-0101-5 (denenmedi): Modon, Koron, Patras, Arkadya ve Karytaina’da Fransız seferi birliğinin (Ekim 1828’den) kaleleri Yunanlara bıraktığı günler; `isg: fransa` yazılmadı. İbrahim Paşa’nın 1825-28’de tuttuğu öteki Mora yerleri de (Kalavrita, Vostitsa, Gördüs…) tek tek sınanmadı.
 - [ ] B-YUNANISYAN-0101-6 (denenmedi): Eleusis ile Salamis’in kendi günleri: Eleusis’te işgal günleri Atina’dan, Salamis ve Egina’da isyan günü Mora’dandır.
 - [ ] B-YUNANISYAN-0101-7 (denenmedi): İzdin’in Yunanlara fiilen teslim günü; 30 Ağustos 1832 Londra Konferansı’nın sınır kararıdır.
-- [ ] B-YUNANISYAN-0101-8 (karar bekliyor): Sırbistan 1804-1830: 17 yer ilk isyan yıllarında (1805/07/10-1813) doğrudan `s:` Sırbistan; Yunanistan ölçüsüyle Osmanlı `d:` + `isg:` olması gerekir. Tablo `denetim/TABLO-SIRBISTAN-1804-1830-0101.tsv`; veri değişmedi.
+- [x] B-YUNANISYAN-0101-8 (KAPANDI, 1 Ocak 2027): Sırbistan 1804-1830 aynı ölçüyle yazıldı: 17 yer Osmanlı `d:` + `isg:` (SIRPISYAN-0101).
+
+## SIRPISYAN-0101 (1 Ocak 2027; Sırbistan 1804-1830 sahipliği)
+
+- [ ] B-SIRPISYAN-0101-1 (bulunamadı): Kragujevac, Orašac, Takova (Nisan 1804 sonu), Golubac (Pasarofça’nın günü), Hisarcık, Çaçak ve Ćuprija (1807 başı) için yerin kendi günü; işgal dilimleri bölge tanıklığıyla beyanlı.
+- [ ] B-SIRPISYAN-0101-2 (bulunamadı): Ağustos 1809’da alınan Pasarofça ve Yagodina’nın Ekim 1809’da boşaltıldığı gün; kaynak yalnız ayı ve ülkeyi söyler (Yakschitch s. 201). Golubac bu dilimi Pasarofça’dan alır.
+- [ ] B-SIRPISYAN-0101-3 (bulunamadı): Kladovo’nun 1813’te geri alındığı gün; Belgrad’ın 7 Ekim’i yazıldı. Böğürdelen’in 1813 günü de okunmadı: garnizon, Kara Yorgi’nin 3 Ekim’de geçtiği duyulunca bir gece kaleyi bıraktı.
+- [ ] B-SIRPISYAN-0101-4 (denenmedi): Böğürdelen’in 30 Nisan 1804 teslimi (Yakschitch II. bölüm) ve kalenin 1806’ya dek yeniden Osmanlı garnizonuna geçişi; haritada yok.
+- [ ] B-SIRPISYAN-0101-5 (denenmedi): Alacahisar ile Paraćin’in Ocak-Şubat 1806’da isyancılara geçişi (Yakschitch s. 84; m-972853), Negotin’in Temmuz 1813 sonunda düşüşü, Užice ile Soko: 17 yerin dışında kaldıkları için `isg:` yazılmadı.
+- [ ] B-SIRPISYAN-0101-6 (açılamadı): TDV «sirbistan» (17 Ekim 1830) ve «bogurdelen» (26 Ocak 1806) bu turda kapalıydı; önceki atlas okuması kullanıldı. 1830 fermanının gününü veren ikinci bağımsız kaynak bulunamadı, yalnız ay teyitli.

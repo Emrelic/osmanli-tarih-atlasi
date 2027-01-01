@@ -611,13 +611,13 @@ window.OLAYLAR_EK10 = [
   kaybedilen:["Böğürdelen (Šabac)"],
   kaynak:"bogurdelen", duygu:["😔"], yer_id:"Böğürdelen (Šabac)" },
 
-{ taraflar: ["osmanli"], kimlik:"m-014515","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1806-01-26", k:"kayip", etiket:["toprak-kayip","isyan","konu-askeri","konu-isyan"],
-  b:"Böğürdelen'in Kara Yorgi'ye teslimi — Birinci Sırp İsyanı'nda ilk kale",
-  gun:"26 Ocak 1806", yer:"Böğürdelen (Šabac), Sava nehri kıyısı",
+{ taraflar: ["osmanli"], kimlik:"m-014515","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1807-02-07", k:"kayip", etiket:["toprak-kayip","isyan","konu-askeri","konu-isyan"],
+  b:"Böğürdelen Kalesi’nin Kara Yorgi’ye teslimi",
+  gun:"7 Şubat 1807", yer:"Böğürdelen (Šabac), Sava nehri kıyısı",
   kisiler:"III. Selim, Karadjordje (Kara Yorgi) Petroviç",
-  d:"1804'te Belgrad'daki dayı ve yamakların baskısına tepki olarak başlayan, sonra milliyetçi bir karakter kazanan ilk Sırp ihtilâli sırasında Böğürdelen Kalesi 26 Ocak 1806'da Kara Yorgi'ye teslim edildi. Sava üzerindeki bu kale, isyancıların ele geçirdiği ilk büyük Osmanlı istihkâmıdır ve Belgrad'ın düşüşünü haber verir. İsyan 1813'te bastırılıp Belgrad geri alınınca kale de Osmanlı idaresine döndü; ancak 1830 fermanının garnizon şartıyla Böğürdelen, Belgrad, Semendire ve Fethülislâm ile birlikte özerk Sırbistan'ın içinde Osmanlı askerinin kaldığı dört kaleden biri olarak tanımlandı ve 1867'de garnizonu çekilene kadar bu statüde kaldı.",
+  d:"Mişar bozgunundan sonra beş paşa ve birçok Bosnalı Türk Böğürdelen Kalesi’ne sığınmıştı. Belgrad düşünce isyancılar kaleyi kuşatmaya hazırlandı; Bosna valisinin izniyle 6 Şubat 1807’de teslim senedi imzalandı. Ertesi gün Türkler Bosna’ya çekildi, Kara Yorgi kaleye girip 1000 kişilik bir garnizon bıraktı. İsyan 1813’te bastırılınca kale Osmanlı idaresine döndü. 1830 fermanından sonra da Osmanlı garnizonu kalede kaldı ve 1867’de çekildi.",
   kaybedilen:["Böğürdelen (Šabac)"],
-  kaynak:"bogurdelen", duygu:["😔"], yer_id:"Böğürdelen (Šabac)" },
+  kaynak:"G. Yakschitch, L’Europe et la résurrection de la Serbie (1907; archive.org IA41552823_0002, okundu 01.01.2027), s. 112-113 · L. Ranke, A History of Servia and the Servian Revolution (archive.org historyofservias00rankuoft, okundu), IX. bölüm: «In February, Schabaz yielded» · TDV «bogurdelen» (26 Ocak 1806 der; 1867)", duygu:["😔"], yer_id:"Böğürdelen (Šabac)", ic_not:"SIRPISYAN-0101: gün 1806-01-26 → 1807-02-07 (Ç-SIRPISYAN-0101-2)." },
 
 { taraflar: ["osmanli"], kimlik:"m-009778","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1457-01-01", k:"fetih", etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
   b:"Podgorica'nın Osmanlı topraklarına katılması — Zeta ovasının denetim altına alınması",

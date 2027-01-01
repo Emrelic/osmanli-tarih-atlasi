@@ -1397,7 +1397,8 @@ window.DEVLETLER = [
 { id:"sirbistan-prensligi", ad:"Sırbistan Prensliği", tur:"prenslik", bolge:"balkanlar",
   f:"1804-02-14", t:"1882-03-06", baskent:"Belgrad", harita:"sirbistan",
   tabi:[{f:"1817-01-01", t:"1878-07-13", ust:"osmanli"}],
-  ozet:"Sırp devlet sürekliliğinin bir evresi (ülke sürekliliği): 1804 Karacorce isyanı, 1830 özerklik fermanı ve 1878 Berlin Kongresi bağımsızlığıyla ilerledi; 1882'de krallığa dönüştü.",
+  ic_not_f:"SIRPISYAN-0101: 1804-1813 isyan yönetimidir, haritada yalnız işgal taramasıyla görünür. Sahiplik (tâbi prenslik) 17 Ekim 1830 fermanıyla başlar; 1815 düzenlemesi sözlüydü.",
+  ozet:"1804'te Kara Yorgi'nin başlattığı isyanla doğdu; isyan yönetimi 1813'te bastırıldı. 1815 isyanından sonra Miloş Obrenoviç başknez olarak tanındı. Ekim 1830 fermanı Sırbistan'ı Osmanlı Devleti'ne bağlı özerk bir prenslik yaptı, 1878 Berlin Kongresi bağımsızlığını tanıdı; 1882'de krallığa dönüştü.",
   kaynak:"sirbistan",
   kronoloji:[
   ]
