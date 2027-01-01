@@ -4759,3 +4759,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-560 (01.01.2027, HAVVA, harita gezisi): m-031753 dolayı (Çad, 1994): Libya'nın Aozou'dan çekilişi için (aday gün 30 Mayıs 1994) kronoloji maddesi yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-561 (01.01.2027, HAVVA, harita gezisi): m-031933 dolayı (Eritre, 2000): Etiyopya ilerleyişi (Barentu, Tessenei, Zalambessa) için işgal kaydı ve madde yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-562 (01.01.2027, HAVVA, harita gezisi): Dahomey, 1961: São João Baptista de Ajudá'nın Portekiz'den alınışı (aday gün 1 Ağustos 1961) veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-563 (01.01.2027, HAVVA, harita gezisi): m-028636 (Avustralya, 1901): Barton hükümeti Mart'taki seçimden önce, 1 Ocak 1901'de kurulmuş olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-564 (01.01.2027, HAVVA, harita gezisi): m-016785 (Avustralya, 1911): Kuzey Bölgesi 1901-1911 arasında Güney Avustralya'nın parçası olarak federasyondaydı, veride ayrı koloni olarak duruyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-565 (01.01.2027, HAVVA, harita gezisi): m-027671 (Yeni Zelanda, 1863): King Country 1863'ten sonra da Maori Kralı'nın elinde kalmış olabilir, veride Yeni Zelanda görünüyor. Dış kaynak denenmedi.
