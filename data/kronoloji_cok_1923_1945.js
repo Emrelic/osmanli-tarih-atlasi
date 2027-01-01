@@ -106,7 +106,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1923 seçiminde çoğunluğu alamayan Carías'ın kuvvetlerinin Tegucigalpa'yı ele geçirmesiyle büyüyen iç savaş, ABD temsilcisi Sumner Welles'in aracılığı ve Guatemala, El Salvador, Nikaragua ve Kosta Rika delegelerinin tanıklığında Amapala'da imzalanan paktla bitti. General Vicente Tosta geçici başkan ilan edildi; kurucu meclis seçimi ve genel af öngörüldü.",
   kaynak:"FRUS 1924 c. II d261 'The Pact of Amapala' (Amapala, 3 Mayıs 1924) https://history.state.gov/historicaldocuments/frus1924v02/d261 (özet) · ELAHC 'Carías Andino, Tiburcio' : 1924'te kuvvetleri Tegucigalpa'yı aldı (özet)" },
 
-{ kimlik:"m-017775","toprak":true,  t:"1924-05-08",
+{ kimlik:"m-017775","odak_yer":["Klaipėda (Memel)"],"toprak":true,  t:"1924-05-08",
   b:"Klaipeda Sözleşmesi: Memel bölgesi üzerinde Litvanya egemenliği tanındı",
   tur:"toprak-kazanc",
   onem:4,
@@ -463,7 +463,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Muzeum Józefa Piłsudskiego w Sulejówku 'Józef Piłsudski 1867–1935' https://muzeumpilsudski.pl/en/jozef-pilsudski-1867-1935-2/ : \"The demonstration turned – unfortunately – on May 12, 1926 in Warsaw, into a three-day struggle between soldiers who sided with Piłsudski and soldiers loyal to President Stanislaw Wojciechowski and the Constitution.\" · Polish History Museum, 'Józef Piłsudski: The Father of independent Poland' (polishhistory.pl): \"In May 1926, Piłsudski... launched a coup d'état... Within three days (12–15 May 1926), his forces seized control of Warsaw\"; Library of Congress Poland study: \"in 1926 he assumed power in a coup that followed four years of ineffectual government... sanacja\"; historycentral.com (destekleyici): \"His army entered the city on May 12, 1926\"", ic_not_ikiz:"IKIZ-3112: kronoloji_polonya.js 1926-05-12 «Mayıs Darbesi — Piłsudski Varşova'ya yürüyüp iktidarı ele geçirdi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not: Pencere 12-15 Mayıs (polishhistory.pl); bazı kaynaklar 12-14 Mayıs. Başlangıç günü alındı. Ölü sayıları ve cumhurbaşkanı/başbakan istifa ayrıntıları (Wojciechowski, Witos) arama özetinden olduğundan gövdeye YAZILMADI." },
 
 
-{ kimlik:"m-017809","toprak":true,  t:"1926-06-05",
+{ kimlik:"m-017809","odak_yer":["Musul"],"toprak":true,  t:"1926-06-05",
   b:"Ankara Antlaşması: Musul Irak'a bırakıldı",
   tur:"toprak-kayip",
   onem:4,
@@ -834,7 +834,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'EMÂNULLAH HAN' https://islamansiklopedisi.org.tr/emanullah-han : \"Bazı kabilelerin desteğini sağladıysa da Rusya ve İngiltere’den istediği yardımı elde edemeyince harekâtını yarıda kesip geri döndü ve 23 Mayıs 1929’da Hindistan’a kaçtı.\"",
   ic_not_d:"Konum Kandehar (harekât üssü) — çıkış noktası kaynakta yok." },
 
-{ kimlik:"m-017838","toprak":true,  t:"1929-06-03",
+{ kimlik:"m-017838","odak_yer":["Tacna","Arica"],"toprak":true,  t:"1929-06-03",
   b:"Lima Antlaşması: Tacna Peru'ya, Arika Şili'ye bırakıldı",
   tur:"antlasma",
   onem:4,
@@ -1127,7 +1127,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   ic_not_d:"24.1.1931: üç kaynak (Hansard, EI Nallino, EI Colonizzazione). Del Boca, «Graziani», DBI 58 şehrin 19.1.1931'de alındığını yazar (Ç-KUFRA-1931). Eski t 1931-01-01 yalnız ay teyidiydi." },
 
 
-{ kimlik:"m-017862","toprak":true,  t:"1931-07-10",
+{ kimlik:"m-017862","odak_yer":["Doğu Grönland"],"toprak":true,  t:"1931-07-10",
   b:"Norveç Doğu Grönland'da 'Eirik Raudes Land'i işgal ettiğini ilan etti",
   tur:"toprak-kazanc",
   onem:3,
@@ -1928,7 +1928,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Bulgaristan' https://islamansiklopedisi.org.tr/bulgaristan : \"19 Mayıs 1934’te ... Zveno adlı faşizan kuruluşla birlikte eyleme geçerek bir darbe yaptı\" · LoC Country Study Bulgaria 'The Crises of the 1930s' http://countrystudies.us/bulgaria/16.htm (özet)",
   ic_not_d:"1935 kraliyet diktatörlüğü yalnız YIL olarak var (USHMM 'In 1935, Boris established a royal dictatorship') — ayrı madde yazılmadı." },
 
-{ kimlik:"m-017923", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t:"1934-05-20",
+{ kimlik:"m-017923","odak_yer":["Necran","Cîzân"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t:"1934-05-20",
   b:"Tâif Antlaşması: Suudi-Yemen savaşı bitti, Necran ve Cîzân Suudi kaldı",
   tur:"antlasma",
   onem:4,
@@ -1943,7 +1943,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak: "UN Treaty Collection kaydı 30.12.2026'da yeniden açıldı: Cidde, 20 Mayıs 1934 · Western Arabia and the Red Sea (B.R. 527, 1946), s. 302: savaş Şubat 1934'te başladı, Mayıs'taki antlaşmayla ihtilaflı şerit Suûdî krallığına katıldı (OKUNDU) · önceki: UN Treaty Collection 'Treaty of Islamic friendship and Arab brotherhood (Treaty of Taif) between the Kingdom of Saudi Arabia and the Kingdom of Yemen' https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800667a7 (özet: 'Jeddah, 20 May 1934'; yürürlük '22 June 1934') · TDV 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1934 Tâif Antlaşması'yla Necran ve Cîzân Suudi topraklarına katıldı) · Encyclopedia of the Modern Middle East and North Africa, 'Ta'if, Treaty of al-' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/taif-treaty-al (özet: Hudeyde'den çekilme, Mayıs 1934)",
   ic_not_d:"UNTC kaydı akit yerini 'Jeddah' veriyor; antlaşmanın adı ve Encyclopedia.com Tâif diyor — yer çelişkisi, kamera Tâif'e kondu. Savaşın başlama günü kaynakta bulunamadı, ayrı madde yazılmadı." },
 
-{ kimlik:"m-017924","toprak":true,  t:"1934-05-24",
+{ kimlik:"m-017924","odak_yer":["Leticia"],"toprak":true,  t:"1934-05-24",
   b:"Rio Protokolü: Peru, Leticia'da Kolombiya egemenliğini tanıdı",
   tur:"antlasma",
   onem:3,
@@ -3054,7 +3054,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ANTAKYA' https://islamansiklopedisi.org.tr/antakya : \"Türkiye garantör sıfatıyla 5 Temmuz 1938’de Hatay’a askerî birliklerini soktu.\"",
   ic_not_d:"Bir gün önceki Türk-Fransız askerî anlaşması (3/4 Temmuz 1938) kaynakta görülmedi, yazılmadı. Toprak sahipliği bu tarihte değişmez (işgal değil, ortak garanti)." },
 
-{ kimlik:"m-018015","toprak":true,  t:"1938-07-21",
+{ kimlik:"m-018015","odak_yer":["Lengua misyonu (Paraguay Chaco)","Fortín Muñoz (General Díaz)"],"toprak":true,  t:"1938-07-21",
   b:"Chaco Barış Antlaşması Buenos Aires'te imzalandı",
   tur:"antlasma",
   onem:4,
@@ -3115,7 +3115,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Rusofil ve Ukraynofil gruplar anlaşarak Karpat Rutenyası'nda özerk bir hükûmet kurdu. Ukraynacı kanat denetimi aldı ve bölge 'Karpat-Ukrayna' adını aldı.",
   kaynak:"LoC Country Study Czech Republic 'Second Republic, 1938-39' https://countrystudies.us/czech-republic/29.htm : \"agreed on the establishment of an autonomous government, which was constituted on October 8, 1938.\"" },
 
-{ kimlik:"m-018024","toprak":true,  t:"1938-10-10",
+{ kimlik:"m-018024","odak_yer":["Lengua misyonu (Paraguay Chaco)","Fortín Muñoz (General Díaz)"],"toprak":true,  t:"1938-10-10",
   b:"Chaco hakem kararı: Chaco Boreal'in büyük kısmı Paraguay'a verildi",
   tur:"toprak-kazanc",
   onem:5,
@@ -3623,7 +3623,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of His Holiness the Dalai Lama, 'Chronology of Events' https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events : \"Enters Lhasa after three-month journey from Amdo\" (8 Ekim 1939)",
   ic_not_d:"İkinci cümlenin 'Amdo Çin denetiminde / teslim koşulu' kısmı açılan kaynakta YOK — yayından önce çıkarın ya da kaynaklayın. Kaynak resmî ama taraf kurum (sürgündeki Dalai Lama ofisi)." },
 
-{ kimlik:"m-018078","toprak":true,  t:"1939-10-10",
+{ kimlik:"m-018078","odak_yer":["Vilnius"],"toprak":true,  t:"1939-10-10",
   b:"Sovyet-Litvanya paktı: Vilnius Litvanya'ya bırakıldı, Sovyet üsleri kabul edildi",
   tur:"antlasma",
   onem:4,
@@ -4470,7 +4470,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Archivo Nacional de Costa Rica, 'Un momento con la historia — Mayo' https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/317-mayo-2023?Itemid=437 : \"El 01 de mayo de 1941 se firma el Tratado de Límites Echandi Montero-Fernández Jaén\" … \"que establece la frontera definitiva entre Costa Rica y Panamá y pone fin a una prolongada disputa\"", ic_not_kaynak:"(WebFetch çıktısı; özet olarak da okunabilir)",
   ic_not_d:"İmza yeri (San José) ve imzacıların sıfatları yalnız Vikipedi/arama özetinde; Archivo Nacional sayfası yer vermiyor. Sınır hattının adları (Sixaola, Burica) kaynakta yok — genel bilgi; haritaya işlenecekse hat ayrıca kaynaklanmalı. Tür: iki taraf için de 'toprak' kesinleşmesi — 'toprak-kazanc' etiketi yaklaşık." },
 
-{ kimlik:"m-018175","toprak":true,  t:"1941-05-09",
+{ kimlik:"m-018175","odak_yer":["Battambang","Champasak","Luang Prabang"],"toprak":true,  t:"1941-05-09",
   b:"Tokyo Barış Sözleşmesi: Fransa Laos ve Kamboçya'dan toprakları Tayland'a bıraktı",
   tur:"toprak-kazanc",
   onem:4,
@@ -4886,7 +4886,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1942, c. V, belge 42 (28 Ocak 1942) ve belge 32 (22 Ocak 1942), history.state.gov · Library of Congress Research Guides, «Brazil in World War II»",
   ic_not_d:"ÇELİŞKİ: ELAHC 'Rio Conference' Arjantin ve Şili'nin ilişkiyi 1943 ve 1945'te kestiğini yazıyor; FRUS (Ríos'un mektubu) Şili için 20 Ocak 1943, OH Arjantin için 26 Ocak 1944 veriyor → ELAHC'deki sıralama hatalı görünüyor. · LAB2-3112 düzeltme: önceki «Konferansı'nın son günü Brezilya, Ekvador, Peru, Paraguay ve Uruguay Mihver devletleriyle diplomatik ilişkilerini kes»; dayanak: [birincil belge; yalnız Brezilya] FRUS 1942 V d42: Brezilya ilişki kesmeyi 28 Ocak 1942 akşamı konferansın kapanış konuşmasında ilan etti. Öteki ülkelerin (Peru, Uruguay, Paraguay, Ekvador) günleri FRUS ch2 belgelerinde (d23-d42) yok; bu madde t=28 Ocak için yalnız Brezilya'yı ve konferans kapanışını doğrular.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Konferans 15-28 Ocak 1942; ilişki kesme günleri ülkeden ülkeye farklı. Tek madde 'beş devlet 28 Ocak' diyor: kaynaklarla çelişme olasılığı yüksek. Çift teyit yok; ülke-gün ayrımı FRUS 1942 v05 ülke bölümlerinden okunmalı. [k2: Encyclopedia.com 'Rio Conference (1942)' (okundu: Brezilya, Ekvador, Peru, Paraguay, Uruguay Ocak 1942'de ilişkileri kesti; tek gün yok); FRUS 1942 v05 ch2 sayfası okundu ama tarih gövdesi yok; arama özetleri ülkeye göre farklı günler veriyor (Peru-Uruguay ~23-25 Ocak, Bolivya-Paraguay 26 Ocak, Brezilya 28 Ocak) — gövde OKUNMADI] ÖNERİ (uygulanmadı, karar KASA/Emre): Bölme önerisi: ülke başına ayrı gün (Peru, Uruguay, Paraguay, Ekvador, Brezilya) ya da t=28 Ocak 'konferans kapanışı' olarak beyan edilip ilişki kesme günleri ic_not'a yazılsın. Neden: tek günün beş ülkeye uygulanması kaynaklarla uyuşmuyor.", ic_not_b:"LAB2-3112 düzeltme: önceki «Konferansı: Brezilya, Peru, Ekvador, Paraguay ve Uruguay Mihver'le ilişkiler»; dayanak: [birincil belge; yalnız Brezilya] FRUS 1942 V d42: Brezilya ilişki kesmeyi 28 Ocak 1942 akşamı konferansın kapanış konuşmasında ilan etti. Öteki ülkelerin (Peru, Uruguay, Paraguay, Ekvador) günleri FRUS ch2 belgelerinde (d23-d42) yok; bu madde t=28 Ocak için yalnız Brezilya'yı ve konferans kapanışını doğrular.", ic_not_kaynak:"LAB2-3112: önceki kaynak alanı: Library of Congress Research Guides, 'Brazil in World War II' https://guides.loc.gov/brazil-us-relations/brazil-world-war-ii (özet) · Encyclopedia.com 'Rio Conference (1942)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/rio-conference-1942 (özet)" },
 
-{ kimlik:"m-018238","toprak":true,  t:"1942-01-29",
+{ kimlik:"m-018238","odak_yer":["San José de los Nuevos Icaguates","Santo Tomé de los Andoas","Montalvo (Pastaza)"],"toprak":true,  t:"1942-01-29",
   b:"Rio Protokolü: Ekvador tartışmalı Amazon topraklarının büyük kısmını Peru'ya bıraktı",
   tur:"antlasma",
   onem:5,
@@ -5431,7 +5431,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 vol. II, doc. 721 (Winant, Londra 9 Ağustos 1943) https://history.state.gov/historicaldocuments/frus1943v02/d721 : “have learnt with satisfaction of the Swedish Government’s announcement that the transit traffic through Sweden of German war materials and troops on leave will cease finally on August 15th and August 20th, respectively.”",
   ic_not_d:"Transitin başlangıcı (Temmuz 1940): Hansard 17 Temmuz 1940 'Swedish Government's decision to permit soldiers passing from Norway to Germany to travel through Swedish territory' der ama karar gününü vermez — '1940 transit anlaşması' maddesi gün bulunamadığı için yazılmadı." },
 
-{ kimlik:"m-018285","toprak":true,  t:"1943-08-20",
+{ kimlik:"m-018285","odak_yer":["Kedah (Alor Setar)","Terengganu (Kuala Terengganu)","Kengtung"],"toprak":true,  t:"1943-08-20",
   b:"Japonya dört Malay eyaletini ve iki Şan eyaletini Tayland'a devretti",
   tur:"toprak-kazanc",
   onem:4,
@@ -5680,7 +5680,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Historisches Lexikon der Schweiz 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"Der gravierendste Zwischenfall war die Bombardierung von Schaffhausen am 1. April 1944 mit 40 Toten, über 100 Verletzten und dem Verlust von Kulturgütern.\"",
   ic_not_d:"HLS satırı bombardıman eden gücü adlandırmıyor, yalnız 'Die Alliierten vergüteten' diyor; abd taraflara konmadı. 'Yanlışlıkla' nitelemesi genel bilgidir, HLS satırında yok — koordinatör başlıktan çıkarabilir." },
 
-{ kimlik:"m-018319","toprak":true,  t:"1944-05-08",
+{ kimlik:"m-018319","odak_yer":["Prag","Ungvár (Uzhhorod)"],"toprak":true,  t:"1944-05-08",
   b:"Beneš-Sovyet anlaşması: Kızıl Ordu'nun kurtardığı topraklar Çekoslovak sivil yönetimine",
   tur:"antlasma",
   onem:2,
@@ -5953,7 +5953,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Amerikan birlikleri 10 Eylül 1944'te Lüksemburg'u kurtardı. Almanlar cepheyi Moselle boyunca tutunca Aralık 1944'te karşı taarruza geçtiler; Ardenler Muharebesi ülkenin kuzey ve doğusunu yeniden savaş alanına çevirdi.",
   kaynak:"Luxembourg hükûmeti, 'The Second World War' https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html : “On 10 September 1944, Luxembourg was liberated by the American army.”" },
 
-{ kimlik:"m-018370","toprak":true,  t:"1944-09-12",
+{ kimlik:"m-018370","odak_yer":["Kişinev (Chișinău)","Çernovitz (Çernivtsi)"],"toprak":true,  t:"1944-09-12",
   b:"Moskova mütarekesi: Besarabya-K. Bukovina SSCB'ye, Viyana Hakemliği geçersiz",
   tur:"antlasma",
   onem:4,
@@ -5998,7 +5998,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Nationalmuseet 'German occupation (1940-1945)' https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/ : “On 19 September 1944 the Germans dissolved the Danish police, which was seen as a potential military threat.”",
   ic_not_d:"'Son silahlı kamu gücü' yorumu editörün; kaynak yalnız 'potansiyel askerî tehdit olarak görülen polis dağıtıldı' der." },
 
-{ kimlik:"m-018376","toprak":true,  t:"1944-09-19",
+{ kimlik:"m-018376","odak_yer":["Petsamo (Peçenga)","Helsinki"],"toprak":true,  t:"1944-09-19",
   b:"Moskova Mütarekesi: Petsamo Sovyetlere geçti, Porkkala kiralandı",
   tur:"toprak-kayip",
   onem:5,
@@ -6118,7 +6118,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'France' https://history.state.gov/countries/france : “On October 23, 1944, the Department of State issued a press release announcing the recognition of the PGFR by the U.S. Government”" },
 
 
-{ kimlik:"m-018394","toprak":true,  t:"1944-10-28",
+{ kimlik:"m-018394","odak_yer":["Serez","Üsküp","Gümülcine"],"toprak":true,  t:"1944-10-28",
   b:"Moskova mütarekesi: Bulgaristan Yunan ve Yugoslav topraklarından çekildi",
   tur:"toprak-kayip",
   onem:4,
@@ -6206,7 +6206,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 4.htm : \"April Yugoslavia recognizes communist government in Albania.\" ve \"November Soviet Union recognizes provisional government\"",
   ic_not_d:"GÜN BULUNAMADI (Nisan 1945)." },
 
-{ kimlik:"m-018409","toprak":true,  t:"1945-01-20",
+{ kimlik:"m-018409","odak_yer":["Peşte"],"toprak":true,  t:"1945-01-20",
   b:"Moskova mütarekesi: Macaristan 1937 sınırlarına döndü",
   tur:"toprak-kayip",
   onem:5,
@@ -6786,7 +6786,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'World War II in the Pacific' https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific : 14 Ağustos 1945 Japonya teslim olmayı kabul etti (özet); LoC Country Studies Japan http://countrystudies.us/japan/33.htm : imparatorun teslimiyet çağrısı (özet)",
   ic_not_d:"LoC Country Studies Indonesia teslimiyeti 15 Ağustos diye verir (Japonya saatiyle yayın günü); USHMM günü tutuldu." },
 
-{ kimlik:"m-018486","toprak":true,  t:"1945-08-14",
+{ kimlik:"m-018486","odak_yer":["Urga (Ulan Batur)"],"toprak":true,  t:"1945-08-14",
   b:"Çin-Sovyet antlaşmasıyla Çin, Moğolistan'ın bağımsızlığını tanımayı kabul etti",
   tur:"diplomasi",
   onem:4,

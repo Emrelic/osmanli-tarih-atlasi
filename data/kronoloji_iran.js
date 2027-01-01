@@ -165,7 +165,7 @@ window.KRONOLOJI_IRAN = [
   etiket:["askeri","savas","konu-askeri"],
   d:"[Safevî] Safevî'deki veraset krizinden yararlanan III. Murad, Kafkasya ve Azerbaycan'a sefer düzenledi; on iki yıl süren savaş Safevî için ağır toprak kayıplarıyla, Ferhad Paşa Antlaşması'yla sonuçlandı.",
   kaynak:"ferhad-pasa-antlasmasi (TDV — MÜSTAKİL MADDESİ YOK, hükümleri luristan maddesinden derlendi)", kapsam_genis:true },
-{ kimlik:"m-011803","toprak":true,  t:"1590-03-21", b:"Ferhad Paşa (İstanbul) Antlaşması — büyük toprak kaybı", gun:"998 (1590)", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-011803","odak_yer":["Tebriz","Tiflis"],"toprak":true,  t:"1590-03-21", b:"Ferhad Paşa (İstanbul) Antlaşması — büyük toprak kaybı", gun:"998 (1590)", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis",
   etiket:["antlasma","kayip","konu-askeri","konu-diplomasi"],
   d:"[Safevî] Şah Muhammed Hüdâbende'nin oğlu I. Abbas, iç kargaşayı bastırmak için Osmanlı'nın ağır şartlarını kabul etti: Azerbaycan, Şirvan, Karabağ, Gürcistan'ın büyük kısmı ve Luristan'ın bir bölümü Osmanlı'ya bırakıldı. İran tarihyazımında bu, Safevî devletinin en dip noktalarından biri ve Şah Abbas'ın sonraki 20 yıllık toparlanma-intikam siyasetinin doğrudan tetikleyicisi sayılır.", ic_not_d:"eski kaynak: ferhad-pasa-antlasmasi (TDV — müstakil maddesi yok) + luristan (TDV, doğrulanmış)",
   kaynak:"TDV luristan · safeviler · murad-iii — hükümler bu maddelerden; ferhad-pasa-antlasmasi slugu ÖLÜ (302). 21 Mart günü bu maddelerde YOK (yalnız 998/1590)", yer_id:"İstanbul" },

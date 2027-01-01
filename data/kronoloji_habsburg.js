@@ -587,7 +587,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Gottfried Semper ve Carl von Hasenauer'in planlarıyla Ringstrasse üzerinde yeni Burgtheater'in inşasına başlandı. Salon akustiği yetersiz kaldığı için 1897'de yeniden yapıldı; tiyatro, Alman dilli sahnenin en itibarlı kurumu sayıldı.",
   kaynak:"Wien Geschichte Wiki, 'Burgtheater (Gebäude)': \"The first groundbreaking for the new Burgtheater occurred on December 16, 1874; the plans were by Gottfried Semper and Carl von Hasenauer, and the auditorium had to be rebuilt in 1897 due to poor acoustics\"" },
 
-{ kimlik:"m-016160", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `bosna-hersek` slug CANLI ¦ Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1878-07-13", b:"Berlin Kongresi — Bosna-Hersek'in işgal ve idare yetkisi", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Berlin",
+{ kimlik:"m-016160","odak_yer":["Saraybosna"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `bosna-hersek` slug CANLI ¦ Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1878-07-13", b:"Berlin Kongresi — Bosna-Hersek'in işgal ve idare yetkisi", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Berlin",
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek üzere Bosna-Hersek'i işgal ve idare etme hakkını aldı. Toprak hukuken Osmanlı'da kaldı; bu ikili durum otuz yıl sürecek ve 1908 krizini doğuracaktı.",
   kaynak:"Die Welt der Habsburger, 'Okkupation Bosniens 1878': Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek için Bosna-Hersek'i işgal ve idare hakkını aldı · TDV `bosna-hersek` madde CANLI · gün doğrulanmadı", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
