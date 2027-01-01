@@ -1,3 +1,29 @@
+# GENEL — 01.01.2027 22:30 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+## Yapılan
+- YAYIN 20:00 (Emre onayı): hiz2, origin/main 14ba14c102.
+- birlesik16 @ 201a56973e (yedek-mac-0101/birlesik16): önceki paketler + İKİZ1-6, 1768 kuralı (TOPLU-KURAL), DEVLETSIZ1/2, SAVAS-ISGAL. Birleşim denetimi a62cea3a4a'da GİRER.
+- Denetimi geçen, birleşmekte: YUNAN-ISYAN (ce712e8a35; Yunan 1821-30, Sırp 1804-30, Bulgaristan 1908-09, Bosna 1908-09), TOPRAK1 (ea5bfe77a8), K2 kuruluş (19271b8d05), UKRAYNA1917 (99fd5cece6).
+- İKİZ7 74cdc1ad41 (yedek ikiz7): denetimde. Madde 31.493; öncelikli yinelemelerden 11 kaldı, toplam 547 okunmadı.
+
+## Yapılmakta
+- Yeni harita (koşu 1231b) dolgusu 22:27'de 241/272; sonra birleştirme (~4 sa). Uyanış b55o0ip0e. Taban ~/atlas-inis-1231b 55ce728742; main 14ba14c102 merge + inis1231b/dolgu_sonrasi.sh + tam denetle + görsel bakış + kapı --kuru + Emre onayı.
+
+## Durduruldu (haftalık %68; devam en erken PAZAR 03.01, tavan %79)
+- HAVVA: kalan 204 kare (6. sıranın son 4'ü, 7-14. sıralar), HAM öbekler yeniden çekilecek. origin/gezi-iberya-kalan-3112 @ 9c30d0bdf3: 245 satır, 83 kesin.
+- EMRELIC: kalan sıra 15 (m13), 18 (m14). origin/gezi-toprak-emrelic-0101 @ 1ccd51db3e: 142 satır, 20 kesin.
+- KASA: boşluk gezisi 139-252'nin kalanı; çekim sürebilir. origin/gezi-kafkas-3112.
+- UMIT: 253-352 bitti (94/100), @ 530cbcd5a9. LAB cevap vermiyor.
+- Bu bulguların düzeltmesi (TOPRAK2 paketi), ikinci yayının çevirisi (~5.000 madde x 22 dil; bedel ölçülmedi), tam denetle, ikinci yayın.
+
+## Kararlar (01.01)
+- Tek taraflı ilan sahiplik değiştirmez; tanınmaya dek eski sahip + isg: Yunanistan 24.4.1830, Bulgaristan 19.4.1909, Bosna 26.2.1909, Sırbistan tâbilik 17.10.1830, Girit/Sisam 24.7.1923.
+- Avusturya 1938-45 `s: almanya` kalır. Tesalya 2.7.1881 (TDV bekliyor). 1849 Macaristan künye motor listesinde.
+- Genel Hükûmet, Danzig, Vilnius, Doğu Polonya: eski sahip + işgal. Küba 1898-1902 isg abd. Caracas 5.7.1811.
+- Britannica kampanyası (1.290 madde) Emre'nin bedel kararına kadar başlamaz.
+
+## Emre'den beklenen
+- Sabah yeni harita yayın onayı. Telefonda 1683 oynatma denemesi. Sonra: Baltık 1940-91; Britannica bedeli.
 # GENEL durum — 01.01.2027 gece — MACAIR 27 ARALIK-B (genel koordinatör)
 
 ## Yayında (main)
