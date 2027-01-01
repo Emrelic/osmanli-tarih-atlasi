@@ -4434,3 +4434,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-235 (01.01.2027, HAVVA, harita gezisi): Vijayanagara 1646-01-01: Vellor ve Arkot'un 1646-1656 arasında sahipsiz kalması şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-236 (01.01.2027, HAVVA, harita gezisi): Maratha 1659-01-01: Şivâcî'nin elindeki Pûne ve Raygad 1674'e dek Âdilşâhî renginde. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-237 (01.01.2027, HAVVA, harita gezisi): Maratha 1751-01-01: Orissa'nın antlaşmadan önce Bengal Nevablığı yerine Bâbürlü boyanması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-238 (01.01.2027, HAVVA, harita gezisi): m-026477 (Kodiak): olay Alutiiq'te m-026476 ile mükerrer, Aleut kronolojisinde Aleut künyesinin sonu yapılmış; dayanağı kuşkulu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-239 (01.01.2027, HAVVA, harita gezisi): m-026936 (Pacific Fur Company, 1812): madde gününde Fort Kamloops ve geniş çevresi İngiliz Kuzey Amerikası boyanıyor; egemenlik 1812'de başlamamış olabilir. Dış kaynak denenmedi.
