@@ -6404,3 +6404,45 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-HAVVABOSLUK-0101-25 (denenmedi): Salobreña noktası yok (1489).
 - [ ] B-HAVVABOSLUK-0101-26 (bulunamadı): Varna, Şumnu, Prevadi, Balçık'ta 1878-79 Rus işgalinin günleri; eldeki kaynaklarda yok.
 - [ ] B-HAVVABOSLUK-0101-27 (bulunamadı): Vilnius'un 13 Temmuz 1944'te, Danzig'in 30 Mart 1945'te alınış günlerinin akademik dayanağı (eldekiler fandom/Vikipedi; Encyclopaedia Judaica Litvanya için 12 Temmuz 1944 der). Danzig'de sahiplik günü Polonya kararnamesine dayanır, etkilenmez.
+
+## TOPLUKURAL-0101 (1768 kuralı, antlaşma günü, İran 1914-18, HAVVA tablosu; 1 Ocak 2027, dal duzelt-toplu-kural-0101)
+
+- [ ] B-TOPLUKURAL-0101-1 (bulunamadı): Sicilya 1718: 12 kentin İspanyollara teslim günü okunmadı (kayıt çıkarma gününü tutuyor); bu yüzden sahiplik olarak çevrilmedi.
+- [ ] B-TOPLUKURAL-0101-2 (denenmedi): Bastia 1553-59: Fransız-Osmanlı alınışından sonra kesintisiz tutulduğu okunmadı; işgal olarak kaldı.
+- [ ] B-TOPLUKURAL-0101-3 (denenmedi): Brugge ve Gent 1300: Fransız ordusunun Flandre’ye giriş günü yazılı; kentlerin teslim günü okunmadı.
+- [ ] B-TOPLUKURAL-0101-4 (denenmedi): Ternate 1606: Halmahera’da yerleşim noktası yok, ada Ternate’nin boyasını alıyor; nokta eklenmeli.
+- [ ] B-TOPLUKURAL-0101-5 (denenmedi): Belçika 1706-15: teslim alınan kentlerde garnizonun sahibi (İngiliz-Hollanda ortak idaresi) yerine göre okunmadı.
+- [ ] B-TOPLUKURAL-0101-6 (açılamadı): Dese 1533 (Adal) ve Tiflis 1524 günleri: TDV 02.01 00:30’a dek kapalı.
+- [ ] B-TOPLUKURAL-0101-7 (denenmedi): Veraset Savaşı günleri: Tortosa 1 ↔ 22 Eylül 1705; Barselona bitişi 11 ↔ 12 Eylül 1714; Dénia’nın 1705 dönemi yok.
+- [ ] B-TOPLUKURAL-0101-8 (bulunamadı): Gazne ve Kâbil’deki İngiliz işgalinin bitişi (6 Eylül 1842, 6 Ocak 1842) okunan iki kitapta gün olarak görülmedi.
+- [ ] B-TOPLUKURAL-0101-9 (denenmedi): Koçin 1795, Kolam, Guam 21 Haziran 1898 ve Lombardiya Haziran 1859 işgal günleri: önceki kayıttan taşındı, yeniden okunmadı.
+- [ ] B-TOPLUKURAL-0101-10 (bulunamadı): Karolin ve Mariana 1899 (Almanya): okunan makalenin metni bozuk, özet yalnız yıl veriyor; imza günü yazılmadı.
+- [ ] B-TOPLUKURAL-0101-11 (denenmedi): İmza günü eksik kalanlar: İyon adaları 29 Mart 1864, Nagapatnam 1781, Korsika 1794-96, Vinh Long Haziran 1867 (MJP ilanı 25 Haziran, veri 1 Haziran), Keta 1850, Nikobar 1868, Samoa 1900, Tobago.
+- [ ] B-TOPLUKURAL-0101-12 (denenmedi): Eupen, Malmedy, Saar, Kuzey Schleswig ve Fransız Devrimi ilhaklarında sahiplik günü antlaşma imzasıyla eşlenmedi; Alsas-Loren 1918 bilerek bırakıldı (Versay md. 51 devri 11 Kasım 1918’e götürür).
+- [ ] B-TOPLUKURAL-0101-13 (bulunamadı): İran 1914-18: Mahabad, Erâk, Burûcird, Nihâvend ile Ahvaz, Abadan, Muhammere’deki İngiliz garnizonunun günleri; Meşhed 1918; Urmiye 1910-14 Rus işgali.
+- [ ] B-TOPLUKURAL-0101-14 (bulunamadı): İran: Rus birliklerinin yerlerden çekilme günleri, Kum, Kâşân ve Isfahan’ın bitişi, Buşehr’in bitişi, Kuzeybatı İran’da İngilizlerin 1921 çekilme günü.
+- [ ] B-TOPLUKURAL-0101-15 (bulunamadı): Serez ve Drama’nın Ağustos 1916’da Bulgarlarca işgal günü: okunan iki kaynak bölge için 18 Ağustos der, kentleri tek tek vermez.
+- [ ] B-TOPLUKURAL-0101-16 (açılamadı): Dârfûr’un İngiliz Sudanı’na resmî ilhak günü: atlas 6 Kasım 1916 (sultanın ölümü) yazar; National Archives kapalı, TDV kapalı.
+- [ ] B-TOPLUKURAL-0101-17 (denenmedi): EMRE KARARI: Batı Sahra 1976’dan beri hukuken çözülmemiş bölge. Seçilen varsayılan: s: Sahra Arap Demokratik Cumhuriyeti, üstünde Fas (güneyde 1979’a dek Moritanya) işgal taraması; Bir Lahlu ve Tifariti tabanda da böyleydi. Başka boya istenirse altı nokta birlikte değişmeli.
+- [ ] B-TOPLUKURAL-0101-18 (açılamadı): Angra de Cintra Antlaşması (1 Nisan 1958) metni ve 10 Nisan teslimi bu turda okunmadı; iki gün de önceki kayıttan.
+- [ ] B-TOPLUKURAL-0101-19 (bulunamadı): ABD-Meksika savaşı: San José, Santa Bárbara, Fort Ross, Tucson, Santa Rita ve Yuma’nın işgal günü; San Diego’nun 1846 güzündeki kısa kaybı; Albuquerque ve Taos’un kendi günü (Santa Fe günü yazıldı).
+- [ ] B-TOPLUKURAL-0101-20 (denenmedi): KARAR: Küba 1898-1902. Paris md. I egemenliği kimseye devretmez; veri s: abd. Öneri: Küba künyesi 10 Aralık 1898’e açılıp üstüne isg: abd konması ya da ABD askerî idaresi künyesi (yeni boya ister).
+- [ ] B-TOPLUKURAL-0101-21 (denenmedi): KARAR: Caracas ve 11 Venezuela yeri 19 Nisan 1810’da genel kaptanlıktan «İspanya»ya dönüyor. Öneri: genel kaptanlık künyesi 5 Temmuz 1811’e uzatılsın.
+- [ ] B-TOPLUKURAL-0101-22 (denenmedi): EMRE KARARI: Musul 24 Temmuz 1923’ten Irak; Lozan md. 3 sınırı sonraya bırakır, kural ise imzayı (5 Haziran 1926) ister. LOZAN-1223 kararı değiştirilmedi.
+- [ ] B-TOPLUKURAL-0101-23 (bulunamadı): Merv, Aşkabad, Kızılarvat, Krasnovodsk 30 Nisan-14 Temmuz 1918: Türkistan ÖSSC’ye mi Sovyet Rusya’ya mı bağlı; LoC Turkmenistan sayfası bu aralığı vermiyor.
+- [ ] B-TOPLUKURAL-0101-24 (denenmedi): Gebze ve Kandıra 1918-23: kimin işgal ettiği okunmadı.
+- [ ] B-TOPLUKURAL-0101-25 (denenmedi): Yunan İç Savaşı’nın sonu: Grammos kırılması 28 Ağustos, m-030086 30 Ağustos 1949; gün kaynağı yok.
+- [ ] B-TOPLUKURAL-0101-26 (açılamadı): İzladi Derbendi 12 Aralık 1443: m-024522 Osmanlı bozgunu, m-009605 «savunma zorlukla tutundu» der; TDV kapalı.
+- [ ] B-TOPLUKURAL-0101-27 (denenmedi): Trablusşam’ın yeni yerinde kuruluşu fetih gününe yazılı; ayrı günü okunmadı.
+- [ ] B-TOPLUKURAL-0101-28 (denenmedi): Iximché: metin İspanyolların iki ay içinde kenti boşalttığını söyler, veri 1527’ye dek İspanya; boşaltma ve yıkılış günü okunmadı.
+- [ ] B-TOPLUKURAL-0101-29 (denenmedi): Kragujevac 1 Kasım 1915: kenti Alman birliği aldı, boya Avusturya-Macaristan; idarenin ne zaman geçtiği okunmadı.
+- [ ] B-TOPLUKURAL-0101-30 (denenmedi): Eksik noktalar: Përmet, Fier, Vermont, Puerto Cabello, Coro, Cumaná, New Echota, Oklahoma’daki kızılderili yurtları, Yakova (1992 öncesi), Cezayir Peñón’u (1510-29). Her biri kuruluştan 2000’e kaynaklı zincir ister.
+- [ ] B-TOPLUKURAL-0101-31 (denenmedi): Peru 1824: kıyı ve yaylada boyasız parçaların nedeni ölçülmedi (koşu gerekir). El Paso del Norte noktası Juárez’e taşındı; ABD yakasında El Paso için nokta yok.
+- [ ] B-TOPLUKURAL-0101-32 (denenmedi): Tantauco günü: 14 ↔ 15 Ocak 1826 (m-014975, m-014976); ikiz birleştirilirken kaynak okunmalı.
+- [ ] B-TOPLUKURAL-0101-33 (denenmedi): Fûmen: Gîlân ve Kaçar dönemleri yok; nokta yalnız 1281 öncesi sahnede kullanılıyor.
+- [ ] B-TOPLUKURAL-0101-34 (denenmedi): 1 Haziran 1913 Yunan-Sırp antlaşmasındaki sınır hükmü okunmadı; m-016922 başlığı Bükreş’i anlatıyor.
+- [ ] B-TOPLUKURAL-0101-35 (bulunamadı): Bar: İtalyan birliklerinin 1918-19’daki ayrılış günü; 26 Kasım 1918 yazıldı.
+- [ ] B-TOPLUKURAL-0101-36 (açılamadı): Maddesi olmayan kırılmalar: Thonon, Annemasse, Gex 1567; Gex 1589 (HLS kapalı). Maddesi ölçüm evreni dışındaki dosyada olanlar: Olomouc 1469, Milano 1499/1515/1521, Quebec 1759, Montreal 1760.
+- [ ] B-TOPLUKURAL-0101-37 (bulunamadı): Ezherî hükûmetinin düştüğü gün (1956): LoC yalnız «haziranda PDP kuruldu» der; 1 Haziran en erken sınırdır.
+- [ ] B-TOPLUKURAL-0101-38 (açılamadı): Tekirdağ ve Çorlu’nun geri alınışı 13 ↔ 14 Temmuz 1913: iki makale DergiPark’ta (kapalı).
+- [ ] B-TOPLUKURAL-0101-39 (açılamadı): Özet üzerinden ya da önceki kayıttan kullanılan TDV günleri (Batı Trakya 22 Mayıs 1920, Sisam 11 Kasım 1912) TDV açılınca yeniden okunmalı.

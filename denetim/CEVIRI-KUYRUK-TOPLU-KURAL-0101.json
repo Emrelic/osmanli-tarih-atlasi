@@ -1,0 +1,473 @@
+{
+ "not": "TOPLUKURAL-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-010585",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1515-09-13"
+  },
+  {
+   "kimlik": "m-010889",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1531-01-01"
+  },
+  {
+   "kimlik": "m-012617",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1659-11-07"
+  },
+  {
+   "kimlik": "m-013720",
+   "dosya": "data/kronoloji_cok_kuzey_amerika_k2.js",
+   "t": "1760-09-08"
+  },
+  {
+   "kimlik": "m-014290",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1796-07-11"
+  },
+  {
+   "kimlik": "m-014394",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1800-09-05"
+  },
+  {
+   "kimlik": "m-014456",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-12-20"
+  },
+  {
+   "kimlik": "m-014467",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1804-03-10"
+  },
+  {
+   "kimlik": "m-014874",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1819-02-22"
+  },
+  {
+   "kimlik": "m-015448",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1848-05-30"
+  },
+  {
+   "kimlik": "m-015551",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1853-10-04"
+  },
+  {
+   "kimlik": "m-015572",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1853-12-30"
+  },
+  {
+   "kimlik": "m-015664",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1859-06-04"
+  },
+  {
+   "kimlik": "m-015679",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1859-06-04"
+  },
+  {
+   "kimlik": "m-015700",
+   "dosya": "data/olaylar_lab19_2s.js",
+   "t": "1860-06-14"
+  },
+  {
+   "kimlik": "m-015889",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1867-03-30"
+  },
+  {
+   "kimlik": "m-016847",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1912-10-18"
+  },
+  {
+   "kimlik": "m-016907",
+   "dosya": "data/olaylar.js",
+   "t": "1913-05-30"
+  },
+  {
+   "kimlik": "m-016915",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1913-06-29"
+  },
+  {
+   "kimlik": "m-016929",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1913-09-29"
+  },
+  {
+   "kimlik": "m-017171",
+   "dosya": "data/olaylar_p0917dunya.js",
+   "t": "1916-11-06"
+  },
+  {
+   "kimlik": "m-017177",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-03-13"
+  },
+  {
+   "kimlik": "m-017340",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1918-09-29"
+  },
+  {
+   "kimlik": "m-017505",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1919-11-27"
+  },
+  {
+   "kimlik": "m-017553",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1920-05-27"
+  },
+  {
+   "kimlik": "m-017689",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1922-03-15"
+  },
+  {
+   "kimlik": "m-018181",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-06-22"
+  },
+  {
+   "kimlik": "m-018758",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-02-26"
+  },
+  {
+   "kimlik": "m-018772",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-08-10"
+  },
+  {
+   "kimlik": "m-025145",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1537-04-21"
+  },
+  {
+   "kimlik": "m-026471",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1783-09-03"
+  },
+  {
+   "kimlik": "m-027158",
+   "dosya": "data/devletler.js",
+   "t": "1823-11-10"
+  },
+  {
+   "kimlik": "m-028252",
+   "dosya": "data/devletler.js",
+   "t": "1885-11-14"
+  },
+  {
+   "kimlik": "m-028254",
+   "dosya": "data/devletler.js",
+   "t": "1885-11-14"
+  },
+  {
+   "kimlik": "m-028564",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1898-12-10"
+  },
+  {
+   "kimlik": "m-028844",
+   "dosya": "data/devletler.js",
+   "t": "1913-06-29"
+  },
+  {
+   "kimlik": "m-030303",
+   "dosya": "data/devletler.js",
+   "t": "1956-06-01"
+  },
+  {
+   "kimlik": "m-030741",
+   "dosya": "data/devletler.js",
+   "t": "1967-06-05"
+  },
+  {
+   "kimlik": "m-031001",
+   "dosya": "data/devletler.js",
+   "t": "1975-11-11"
+  },
+  {
+   "kimlik": "m-038982",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-08-13"
+  },
+  {
+   "kimlik": "m-940109",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1916-02-28"
+  },
+  {
+   "kimlik": "m-942001",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1821-07-10"
+  },
+  {
+   "kimlik": "m-967005",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1469-05-31"
+  },
+  {
+   "kimlik": "m-970232",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1916-07-01"
+  },
+  {
+   "kimlik": "m-970233",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1916-08-10"
+  },
+  {
+   "kimlik": "m-970238",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1918-11-18"
+  },
+  {
+   "kimlik": "m-972800",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1495-07-07"
+  },
+  {
+   "kimlik": "m-972801",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1512-06-10"
+  },
+  {
+   "kimlik": "m-972802",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1502-06-22"
+  },
+  {
+   "kimlik": "m-972803",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1503-01-01"
+  },
+  {
+   "kimlik": "m-972804",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1717-09-01"
+  },
+  {
+   "kimlik": "m-972805",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1706-09-24"
+  },
+  {
+   "kimlik": "m-972806",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1800-10-01"
+  },
+  {
+   "kimlik": "m-972807",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-05-30"
+  },
+  {
+   "kimlik": "m-972808",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1839-08-07"
+  },
+  {
+   "kimlik": "m-972809",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-01-13"
+  },
+  {
+   "kimlik": "m-972810",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1879-10-12"
+  },
+  {
+   "kimlik": "m-972811",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1880-08-11"
+  },
+  {
+   "kimlik": "m-972812",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1860-03-24"
+  },
+  {
+   "kimlik": "m-972813",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1859-11-10"
+  },
+  {
+   "kimlik": "m-972814",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-08-04"
+  },
+  {
+   "kimlik": "m-972815",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1862-06-05"
+  },
+  {
+   "kimlik": "m-972816",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-04-30"
+  },
+  {
+   "kimlik": "m-972817",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-01-30"
+  },
+  {
+   "kimlik": "m-972818",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-05-01"
+  },
+  {
+   "kimlik": "m-972819",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-06-02"
+  },
+  {
+   "kimlik": "m-972820",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-08-08"
+  },
+  {
+   "kimlik": "m-972821",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-11-12"
+  },
+  {
+   "kimlik": "m-972822",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-12-20"
+  },
+  {
+   "kimlik": "m-972823",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-02-26"
+  },
+  {
+   "kimlik": "m-972824",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-04-29"
+  },
+  {
+   "kimlik": "m-972825",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1917-03-31"
+  },
+  {
+   "kimlik": "m-972826",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1917-11-07"
+  },
+  {
+   "kimlik": "m-972827",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-03-24"
+  },
+  {
+   "kimlik": "m-972828",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-06-08"
+  },
+  {
+   "kimlik": "m-972829",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1920-05-01"
+  },
+  {
+   "kimlik": "m-972830",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1921-03-01"
+  },
+  {
+   "kimlik": "m-972831",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-08-24"
+  },
+  {
+   "kimlik": "m-972832",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1920-08-10"
+  },
+  {
+   "kimlik": "m-972833",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1969-01-04"
+  },
+  {
+   "kimlik": "m-972834",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-07-07"
+  },
+  {
+   "kimlik": "m-972835",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-08-13"
+  },
+  {
+   "kimlik": "m-972836",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-08-18"
+  },
+  {
+   "kimlik": "m-972837",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-09-29"
+  },
+  {
+   "kimlik": "m-972838",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1847-01-10"
+  }
+ ],
+ "silinen": [
+  {
+   "kimlik": "m-014450",
+   "t": "1803-04-30",
+   "b": "Louisiana Satın Alma Antlaşması — Fransa Mississippi'nin batısını ABD'ye sattı"
+  },
+  {
+   "kimlik": "m-015678",
+   "t": "1859-11-10",
+   "b": "Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması"
+  },
+  {
+   "kimlik": "m-015689",
+   "t": "1860-03-24",
+   "b": "Torino Antlaşması — Nice ve Savoya'nın Fransa'ya devri"
+  },
+  {
+   "kimlik": "m-015698",
+   "t": "1860-06-14",
+   "b": "Savoya ve Nice'in resmen Fransa'ya teslimi"
+  },
+  {
+   "kimlik": "m-015764",
+   "t": "1862-06-05",
+   "b": "Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı"
+  },
+  {
+   "kimlik": "m-016908",
+   "t": "1913-05-30",
+   "b": "Londra Antlaşması — Enez-Midye hattının batısı Balkan müttefiklerine bırakıldı"
+  },
+  {
+   "kimlik": "m-016910",
+   "t": "1913-05-30",
+   "b": "Londra Antlaşması: Midye-Enez hattının batısı Balkan müttefiklerine, Girit Yunanistan'a bırakılır"
+  },
+  {
+   "kimlik": "m-016912",
+   "t": "1913-05-30",
+   "b": "Londra Antlaşması"
+  }
+ ],
+ "kunyeler": []
+}
