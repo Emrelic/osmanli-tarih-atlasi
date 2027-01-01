@@ -235,11 +235,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Hunyadi János'un komutasındaki Macar-Leh ordusu, Osmanlı'nın Balkan topraklarına derin bir kışlık sefer düzenledi; İzladi Geçidi'nde ağır kayıp verse de sefer Osmanlı'yı 1444 Edirne-Segedin barışına razı etti.",
   kaynak:"TDV `izladi`: İzladi Geçidi Muharebesi'nin Hunyadi'nin Uzun Sefer'i sırasında yaşandığı anlatılır", yer_id:"Belgrad" },
 
-{ kimlik:"m-009617","toprak":false,  t:"1444-11-10", devlet:"macaristan", b:"Varna Savaşı — Macar-Leh Kralı I. Ulászló'nun ölümü", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","hukumdar","toprak-kayip","konu-askeri","konu-kisiler","konu-hanedan"],
-  yer_id:"Varna",
-  d:"Edirne-Segedin barışını bozup yenilenen haçlı seferi, II. Murad'ın ordusu karşısında Varna'da tam bir bozgunla sonuçlandı; genç kral Ulászló savaş alanında öldürüldü. Yenilgi, Osmanlı'nın Balkanlar'daki konumunu on yıllarca kalıcı hâle getirdi ve Macaristan'ı bir kez daha naiplik idaresine (Hunyadi'nin valiliğine) soktu.",
-  kaynak:"TDV `varna`: Varna Savaşı'nın Osmanlı zaferiyle sonuçlandığı, Macar-Leh Kralı I. Ulászló'nun savaş meydanında öldürüldüğü anlatılır" },
 
 { kimlik:"m-009633","toprak":false,  t:"1446-06-05", devlet:"macaristan", b:"Hunyadi János'un Macaristan naibi (kormányzó) seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["idari","hukumdar","konu-idari","konu-hanedan"],
