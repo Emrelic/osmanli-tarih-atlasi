@@ -1,2 +1,3 @@
 borc_id	kimlik	suphe	nerede_arandi	durum
 B-GEZI-DOGU-ASYA-0101-1	chengdu,chongqing (yerlesimler_asya.js)	Sichuan 1368-01-23'ten beri Ming gorunuyor; 1371'e dek Ming Xia (Ming Yuzhen) devleti. devletler.js'te Xia kunyesi yok: yeni kunye + BOYALAR (motor/kunye isi, renkler.py tuzu)	gezi karesi Ming 010 ve veri	denenmedi
+GEZI-DA-02	qing-hanedani (1871-01-02..1912) + 52 devlet	Harita karesi cekilmedi: 01.01 07:51 yeniden baslatildi, ilk karede Claude Code sistem bellegi kritik diye durdurdu (bos RAM ~1,3 GB, bassiz Chrome ~1,5 GB ister). Kendiliginden yeniden baslatilmaz; Emre'nin izni ya da baska makine (MAC/EMRELIC) gerekir	LAB gezi_goruntu.mjs	yapilamadi (RAM)
