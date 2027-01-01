@@ -2144,7 +2144,7 @@ function atlamaBasla(once, simdi) {
   ATLAMA_RENK.concat(ATLAMA_CIZGI).forEach(function (ad) { a.gizli[ad] = 1; });
   // Eski günün süren yaslaması, renkler yazıldıktan sonra bitip yeni günün gövdelerine yazmasın.
   if (typeof _dYaslaIsi !== "undefined") {
-    if (_dYaslaIsi) { _dYaslaIsi = null; _dYaslaGosterge(false); }
+    if (_dYaslaIsi) _dYaslaBirak();
     _dYaslaImza = null;
   }
   harita.getContainer().classList.add("atlamada");
@@ -3929,14 +3929,17 @@ harita.on("load", function () {
   //   toprağa taşan 2-4 px'lik bir tâbi kuşağından başka bir şey değildi.
   //   İmparatorluk halesi (osmanlı+tâbi dış hattı) DEĞİŞMEDİ. Her tâbi devletin
   //   kendi hattı `vassal-ic-sinir` (bkz. `vassalIcSinirGuncelle`).
+  var VASSAL_HAT_BOYA = { "line-color": "#6d0d1c", "line-opacity": 0.85,
+    "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.7, 5, 1.1, 8, 1.6] };
   harita.addLayer({ id: "vassal-dolgu", type: "fill", source: "vassal",
     paint: { "fill-color": TABI_RENK, "fill-opacity": 1 } });
   // Dolgunun HEMEN ÜSTÜNDE, himaye şeritlerinin altında.
+  // SEVERIN-0101: dış hat DOLGUNUN KENDİ kenarıdır (aynı kaynak) — renkten sapamaz.
+  harita.addLayer({ id: "vassal-dis-sinir", type: "line", source: "vassal",
+    layout: { "line-cap": "round", "line-join": "round" }, paint: VASSAL_HAT_BOYA });
   harita.addSource("vassal-ic", agirKaynak());
   harita.addLayer({ id: "vassal-ic-sinir", type: "line", source: "vassal-ic",
-    layout: { "line-cap": "round", "line-join": "round" },
-    paint: { "line-color": "#6d0d1c", "line-opacity": 0.85,
-      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.7, 5, 1.1, 8, 1.6] } });
+    layout: { "line-cap": "round", "line-join": "round" }, paint: VASSAL_HAT_BOYA });
 
   // 🆕 HİMAYE ŞERİDİ (kuyruk ⑫, Emre — 2 Eylül 2026): "Himaye ince Osmanlı
   // kırmızısı şerit ile o ülke topraklarını çevreleyen bir yapı olarak
@@ -7530,6 +7533,12 @@ function isyanGuncelle(t) {
 // 🔴 "Yalnız iki FARKLI grubun paylaştığı kenar" kuralı DENENDİ, REDDEDİLDİ
 //   (1550-06-01): Karpat sırtında Erdel ile Eflak/Boğdan peteklerinin köşeleri
 //   birebir çakışmıyor (sırta yaslanan sınır), sınır parça parça çıktı.
+// 🔴 SEVERIN-0101 (Emre, 1 Ocak 2027; 1458 Turnu Severin/Tırgu Jiu): petekten çizilen
+//   DIŞ hat renkten sapıyordu — motor sahipsiz peteği (Kladovo, Sarmizegetusa) bölüp
+//   komşulara emdirir, hat ise peteği bütün sayar. ⇒ dış hat artık `vassal-dis-sinir`
+//   (dolgunun kendi kenarı); burada yalnız iki FARKLI tâbi grubun ARASI çizilir: ortak
+//   kenar, ya da karşısında VIC_YAKIN° içinde öteki grubun kenarı duran kenar (Karpat
+//   sırtı). İkinci hâlde çift hat çıkmasın diye adı önce gelen grubun kenarı alınır.
 // ⚠️ Kimliksiz (`kid` ve `k` yok) dönem grup DEĞİLDİR, hat almaz — ama
 //   kimlikli komşusunun hattında DELİK açar (Brassó/Segesvár/Erdel Belgradı
 //   Erdel'in dışında görünüyordu; 18 Ekim'de veride `kid` tamamlandı). O
@@ -7580,10 +7589,12 @@ function _vicSahipsiz(t) {
 // katıyordu; Bahmut 86 kenarının 1'ini Kırım'la paylaştığı için Kırım hattını aldı, oysa boyada
 // Don Kazak/Rus yeşiline emilmişti → yeşil toprağın ortasında koyu kırmızı halka. Şimdi sahipsiz
 // petek ancak yerleşim noktası o günün tâbi DOLGUSUNUN (`vassal` kaynağı, rötuşlu) içindeyse
-// katılır. Sonuç dönem başına önbellekte (dolgu yalnız dönem değişince değişir).
+// katılır. Sonuç dolgu verisi başına önbellekte.
 function _vicTabiIcinde(j) {
-  if (VIC.icDonem !== aktifDonem) {
-    VIC.icDonem = aktifDonem; VIC.icSonuc = {}; VIC.icHalka = [];
+  // SEVERIN-0101: anahtar dönem değil dolgunun KENDİSİ — dilim sonradan inince aynı dönemin
+  // dolgusu yeniden kurulur; dönem anahtarı eksik dolguyla alınmış "dışarıda"yı saklıyordu.
+  if (VIC.icDonem !== window._VAS_VERI) {
+    VIC.icDonem = window._VAS_VERI; VIC.icSonuc = {}; VIC.icHalka = [];
     ((window._VAS_VERI && window._VAS_VERI.features) || []).forEach(function (f) {
       var g = f.geometry; if (!g) return;
       var P = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
@@ -7609,6 +7620,38 @@ function _vicTabiIcinde(j) {
   }
   return (VIC.icSonuc[j] = ic);
 }
+var VIC_YAKIN = 0.03;   // ~3 km: sırta yaslanan iki kenarın en çok ayrıldığı ara (ızgara kenarı)
+// dis: [[grup, p1, p2], …] — her grubun dış kenarları. Dönen: iki grubun arasındaki çizgiler.
+function _vicAraHat(dis, ortak) {
+  var izgara = new Map(), S = VIC_YAKIN, cizgiler = [], cizildi = new Set(), i, j, k;
+  for (k = 0; k < dis.length; k++) {
+    var e = dis[k], a = e[1], b = e[2];
+    if (ortak.get(e[3]) > 1) continue;
+    // kenar boyunca ızgara gözleri
+    var n = Math.max(1, Math.ceil(Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])) / S)), son = null;
+    for (i = 0; i <= n; i++) {
+      var goz = Math.floor((a[0] + (b[0] - a[0]) * i / n) / S) * 100000 + Math.floor((a[1] + (b[1] - a[1]) * i / n) / S);
+      if (goz === son) continue;
+      son = goz;
+      var o = izgara.get(goz);
+      if (!o) izgara.set(goz, [e[0]]);
+      else if (o.indexOf(e[0]) < 0) o.push(e[0]);
+    }
+  }
+  dis.forEach(function (e) {
+    if (ortak.get(e[3]) > 1) {
+      if (!cizildi.has(e[3])) { cizildi.add(e[3]); cizgiler.push([e[1], e[2]]); }
+      return;
+    }
+    var x = Math.floor((e[1][0] + e[2][0]) / 2 / S), y = Math.floor((e[1][1] + e[2][1]) / 2 / S), karsi = false;
+    for (i = -1; i < 2; i++) for (j = -1; j < 2; j++) {
+      var o = izgara.get((x + i) * 100000 + y + j);
+      if (o) for (k = 0; k < o.length; k++) { if (o[k] < e[0]) return; if (o[k] > e[0]) karsi = true; }
+    }
+    if (karsi) cizgiler.push([e[1], e[2]]);
+  });
+  return cizgiler;
+}
 function vassalIcSinirGuncelle(t) {
   if (!haritaHazir || !harita.getSource("vassal-ic")) return;
   var etkin = [];
@@ -7633,7 +7676,7 @@ function vassalIcSinirGuncelle(t) {
     return;
   }
   VIC.imza = imza;
-  var G = window.PETEK_GOVDE, PP = window.PETEK_GOVDE_PARCA, kenar = {}, cizgiler = [];
+  var G = window.PETEK_GOVDE, PP = window.PETEK_GOVDE_PARCA, kenar = {};
   function _vicKenarlar(j, fn) {
     (G[j] || []).forEach(function (pi) {
       (PP[pi] || []).forEach(function (h) {
@@ -7648,29 +7691,38 @@ function vassalIcSinirGuncelle(t) {
   etkin.forEach(function (e) {
     _vicKenarlar(e.j, function (ak, p1, p2) {
       var anh = e.g + "#" + ak, o = kenar[anh];
-      if (!o) kenar[anh] = { n: 1, p: [p1, p2] };
+      if (!o) kenar[anh] = { n: 1, p: [e.g, p1, p2, ak] };
       else o.n++;
       (kenarGrup[ak] = kenarGrup[ak] || {})[e.g] = 1;
     });
   });
   var etkinJ = {};
   etkin.forEach(function (e) { etkinJ[e.j] = 1; });
-  sahipsiz.forEach(function (j) {
-    if (etkinJ[j]) return;
+  // Sahipsiz petek yalnız başka bir sahipsize komşu olabilir: atanan petek komşusunu da bağlar.
+  var kalan = sahipsiz.filter(function (j) { return !etkinJ[j]; }), once = -1;
+  while (kalan.length && kalan.length !== once) { once = kalan.length; kalan = kalan.filter(function (j) {
     var say = {}, en = null;
     _vicKenarlar(j, function (ak) {
       var m = kenarGrup[ak];
       if (m) for (var g in m) say[g] = (say[g] || 0) + 1;
     });
     for (var g in say) if (en === null || say[g] > say[en]) en = g;
-    if (en === null) return;
+    if (en === null) return true;
     _vicKenarlar(j, function (ak, p1, p2) {
       var anh = en + "#" + ak, o = kenar[anh];
-      if (!o) kenar[anh] = { n: 1, p: [p1, p2] };
+      if (!o) kenar[anh] = { n: 1, p: [en, p1, p2, ak] };
       else o.n++;
+      (kenarGrup[ak] = kenarGrup[ak] || {})[en] = 1;
     });
-  });
-  for (var anh in kenar) if (kenar[anh].n === 1) cizgiler.push(kenar[anh].p);
+    return false;
+  }); }
+  var dis = [], ortak = new Map();
+  for (var anh in kenar) if (kenar[anh].n === 1) {
+    var p = kenar[anh].p;
+    dis.push(p);
+    ortak.set(p[3], (ortak.get(p[3]) || 0) + 1);
+  }
+  var cizgiler = _vicAraHat(dis, ortak);
   harita.getSource("vassal-ic").setData({ type: "FeatureCollection",
     features: cizgiler.length ? [{ type: "Feature", properties: {},
       geometry: { type: "MultiLineString", coordinates: cizgiler } }] : [] });

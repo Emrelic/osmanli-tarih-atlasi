@@ -98,3 +98,70 @@ Yerel sunucu, başsız Chrome, YÜK ALTINDA (1 dk yükü 4-20, harita üretimi s
 Açılış (1453, 4 çift): perde ortancası 4,48 → 4,75 sn (aralıklar iç içe); perde + yaslama 7,7 → 6,5 sn.
 Ölçülmedi: 6 işçiyle süre ve bellek, art arda uzak yıl gezmede bellek (iki denemede de 2 GB'ı aştı), gerçek telefon, Safari.
 Kalan küçük iz: ülke içi ince çizgiler kalkınca yerlerinde yer yer 1-2 piksellik soluk çizik görünüyor (1945 Venezuela, 2000 Mısır).
+
+## İkinci tur: yerel gövde (01.01.2027, dal `hiz2-0101`)
+Sebep: 1951'de 634 hat için 23.805 kesim isteği, 106 işçi-saniye. En büyük pay (27 sn), 20-45 bin köşelik gövdelerin bütün hâlde
+küçük şeritlerle kesilmesi (2.560 kesişim, 11,6 milyon köşe). `_dYerel` gövdenin şerit kutusu dışındaki zincirini kısaltır (1,4 milyon köşe),
+`_dPayDus`/`_dPayKat` büyüyen payın uzak poligonlarını kesime sokmaz: 106 → 59 işçi-sn. Ekrana değen işler toplamın ~%20-25'i.
+Aynı makine, 2 işçi, yük altında (eski · yeni, sn): 1951 72,1/66,2/69,7 · 42,4/45,3/46,3; 2000 95,3/98,6 · 58,5/66,1; 1914 49,6/59,2 · 34,4/39,3.
+Çıktı: 1453 ve 1683 birebir; 1914, 1951, 2000'de birebir DEĞİL (toplam simetrik fark 19, 456, 350 km², iki taraf ayrı sayılır). Büyük farklar
+eskinin kütüphane hatası: Walcheren (164 km²) Belçika'daydı, Negev'de 64 km² Mısır'daydı; yenide Hollanda ve İsrail'de.
+Kalan pay: gövde birleştirme (22 sn, 15'i düşen ve yeniden denenen kesimler), şerit kurulumu (17 sn), şerit engelleri (10 sn).
+İşçi mesajlarını düz diziye paketlemek denendi: %1-5, alınmadı.
+
+### Çıktı farklarının örneklemi
+1914, 1951, 2000: 0,005 km²'den büyük 229 fark parçası, toplam 432 km². Büyükler (Walcheren, Negev) dışından rastgele 15'i
+(tohum 20270101), ölçüt en yakın hattın yanı ve parçanın kaç sahibi olduğu: 11'i düzelme, 4'ü kötüleşme (0,014-0,088 km²).
+Kötüleşen dördü aynı tür: eskide hattın yanlış yanındaki renk, yenide hat boyunca boş kıl. Bütün 229 parçada üst üste binme
+80 → 21 (32,1 → 0,8 km²), boş kıl 23 → 97 (1,7 → 4,6 km²; en büyüğü 0,3 km²).
+
+### Görünen alan önce
+Şeridi ekrana (+%10) değen hatlar baştan sona işlenip yazılır, kalanı arkadan gelir; son birleştirme ilk turun gövdelerini yeniden kullanır.
+Hatların %70'inden çoğu ekrandaysa ya da 60'tan az hat varsa tek tur. Kaydırmada yeni görünen hat varsa sıra 250 ms sonra yeniden kurulur.
+Aynı makine, 2 işçi, yük altında; sn, eski (ea2e7548b4) → yeni görünen / yeni toplam:
+| | 1951 | 2000 |
+|---|---|---|
+| 1920×911 z5.5 | 73,2 · 78,8 → 19,5 · 19,7 / 48,8 · 49,7 | 94,7 · 93,7 → 19,5 · 17,7 / 69,1 · 64,7 |
+| telefon 412×915 (tek ölçüm) | 69,7 → 16,9 / 44,4 | 86,1 → 17,2 / 61,6 |
+Son hâl 1453, 1683, 1914, 1951, 2000'de cb010e0169 ile birebir. İlk yazmanın ekran içi, son hâlden 0 (1914), 2,3 (1951), 2,3 km² (2000) farklı.
+Görünen alanın kalan süresinin çoğu çakışma işçisini beklemektir (1951: ilk tur 4,4 sn'de hazırdı, işçi 15,1 sn'de bitti).
+
+### Yazı, gün damgası, çakışma beklemesi (01.01.2027, d68d99f8c1 sonrası)
+Emre'nin 1683 bulgusu: yazı telefonda hep açıktı. İş asılı kalmıyordu; her gün değişiminde ve çakışma işçisi bitince baştan başlıyordu.
+Başsız Chrome, 2 işçi, 1683; yazının açık kaldığı sn / izlenen sn (telefon 412×915, işlemci 4x yavaş; gerçek telefon değil):
+| | ea2e7548b4 telefon | d68d99f8c1 telefon | yeni telefon | ea2e7548b4 masaüstü | yeni masaüstü |
+|---|---|---|---|---|---|
+| tek tarihte bekleme | 9,4 | 6,5 | 0 | 4,6 | 0 |
+| 15 adım, 2 sn arayla | 34,0 / 39,9 | 30,4 / 37,8 | 0 / 38,5 | 23,6 / 32,8 | 0 / 32,1 |
+| oynatma | 27,1 / 31,6 | 11,6 / 31,1 | 0 / 32,0 | 6,5 / 30,6 | 0 / 30,4 |
+Bu tablodaki 0'lar ara sürümdendir ve kısmen gizlemeydi (telefonda 5-7 sn ham hat yazısız kalıyordu); geçerli ölçüm aşağıdadır.
+Kural: ekrandaki hat aralıksız 1,5 sn ham kaldıysa bildirim yanar, gün değişimi süreyi sıfırlamaz. Oynatırken ve art arda günlerde
+küçük simge, beklerken yazı; telefonda "Sınırlar oturuyor…". 1683, [5,46] z5.5 (ekranda hat var), telefon kipi, sn:
+| | yazı önce (e59f4e5992) | yazı sonra | simge sonra | bildirimsiz en uzun ham, önce → sonra |
+|---|---|---|---|---|
+| bekleme | 6,1 | 6,3 | 0 | 1,1 → 1,0 |
+| 15 adım + bitişi | 26,1 | 1,9 | 31,7 | 4,4 → 1,1 |
+| oynatma 30 sn | 2,3 | 0 | 11,8 | 4,3 → 1,0 |
+Geri kaçma: oturmuş ekran, çakışma sonucu ya da veri dilimi inince ham yazılıyordu. Dilim yapay indirilerek, son hâlden farklı piksel:
+1914 36 → 14.232 → 36, 1951 13 → 1.578 → 13 (e59f4e5992); 17b60c40b9'da ikisinde de geri kaçma yok.
+İşçiler öldürülünce (1683 ve 1951) iş bitti, yazı kapandı; asılan istekler 10 sn'de düştü.
+Bellek (telefon kipi, beş durak, iş bitince JS yığını): 499 · 508 (ea2e7548b4), 497 (d68d99f8c1), 504 · 493 MB (e59f4e5992): fark yok.
+Uzak yıllarda kesintisiz gezinmede bütün sürümler başsız Chrome'da 3 GB sınırına 1-5 dakikada dayandı; 15 dakikalık eğilim ÖLÇÜLEMEDİ.
+AÇIK: telefon kipinde kesintisiz oynatmanın 2. dakikasında, iş sürerken JS yığını canlıdan fazla: ea2e7548b4 627-689, d68d99f8c1 697,
+yeni 769-809 MB. Ara sonuç belleğini silmek farkı kapatmadı; sebebi bulunamadı. Gerçek telefonda ölçülmedi.
+Gün damgası: 1870 → 1873 → 1870 → 1871 → 0,3 sn sonra 1870 → kaydırma (işçi 400 ms geciktirildi): 06e616e807 1870 ekranına iki kez 1871
+yazdı ve harita bozuk kaldı; düzeltmeden sonra yanlış yazma yok, son hâl öncekiyle birebir.
+Kaydırma: 1951'de son birleştirme sürerken İber'e atlayınca d68 ham sınırı 6,5 sn yazısız gösterdi; 06e616e807'de yazı açık kaldı.
+İlk tur çakışma işçisini beklemez (bu Mac, 1951, 2 işçi): görünen alan 22,7 → 7,5 sn; 2000: 23,4 → 9,7. Toplam belirgin değişmedi (65 → 57, 89 → 85).
+Son hâl 17b60c40b9'da 1453, 1683, 1914, 1951, 2000 için d68 ile birebir.
+Çakışma işçisinin süresi: 2000'de kesişim sınaması 9,8 ve farklar 9,3 sn. Kesişim kutuya kısaltıldı (28,1 → 13,8 sn, düğümde, çıktı birebir).
+Farkı kısaltmak çıktıyı değiştirdi, alınmadı.
+Kaydırma takılması: işçi mesajları değil. Profilde en uzun parça `kenarHesapla`nın ana parçacıktaki birleştirmesi (~0,8 sn), bellek temizliği
+(0,6-0,9 sn) ve haritanın kendi çizimi. Düzeltilmedi.
+
+### Kalıcı çare: yaslanmış gövdeyi koşuda üretmek (yapılmadı, Emre kararı)
+1. Aynı hesap koşu sonunda her dönem için bir kez yapılır, gövdeler hatta oturmuş olarak yayınlanır; tarayıcıda kesim kalmaz.
+2. Gövde hem devlet dönemine hem o gün etkin hatlara bağlıdır: her hat başlangıç ve bitişi yeni bir gövde sürümü demektir, veri büyür (ölçülmedi).
+3. Yalnız değişen gövdeyi fark olarak saklamak büyümeyi sınırlar; hukukî/fiilî görünüm iki ayrı sonuç ister.
+4. Hat verisi değişince yaslama adımı yeniden koşar; petek koşusundan ayrı, kısa bir adım olabilir (süresi ölçülmedi).
+5. Motor dosyalarına dokunmadan, koşu çıktısını okuyan ayrı bir betikle bir yılda denenip boyut ve süre ölçülmeli.
