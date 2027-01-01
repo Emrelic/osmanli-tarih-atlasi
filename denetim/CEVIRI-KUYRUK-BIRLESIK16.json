@@ -1,8 +1,8 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1344,
-  "silinen": 680,
+  "madde": 1368,
+  "silinen": 711,
   "kunye": 57
  },
  "maddeler": [
@@ -286,6 +286,18 @@
     "BIRLESIK16"
    ],
    "d": "11 Temmuz 1302'de Flandre şehir milisleri Kortrijk yakınında Robert d'Artois komutasındaki Fransız şövalye ordusunu ağır bir bozguna uğrattı; Flandre kontlarının Fransa karşısındaki özerkliği korundu, şehirlerin siyasî ağırlığı arttı."
+  },
+  {
+   "kimlik": "m-007904",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1302-08-31",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Caltabellotta Barışı (31 Ağustos 1302) Federico III'ün anakara Kalabriya mülklerinden vazgeçmesini ve adanın Trinacria Krallığı olarak Aragon kolunda kalmasını getirdi; Reggio Anjou'lu Napoli Krallığı'na geçti. Antlaşma Sicilya Akşamı'nın fiilî bölünmesini hukuken tescil etti: ada Aragon hanedanına, anakaradaki Napoli Krallığı Anjou hanedanına kaldı ve iki ayrı Sicilya tacı V. Alfonso'nun birleştirmesine kadar sürdü."
   },
   {
    "kimlik": "m-007919",
@@ -1331,6 +1343,18 @@
    "d": "Brabant dükü Philippe de Saint-Pol 4 Ağustos 1430'da çocuksuz öldü; Brabant ve Limburg Burgonya Dükü İyi Philip'e (amcazadesi) geçti. Dükalık böylece Burgonya Hollandası'na girdi. Bu olayda ilgili yerleşimler: Brüksel, Anvers (Antwerpen), Leuven, 's-Hertogenbosch, Breda, Eupen."
   },
   {
+   "kimlik": "m-009497",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1433-04-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Wittelsbach'lı Jacoba, 12 Nisan 1433 Lahey Antlaşması'yla Hollanda, Zeeland ve Hainaut kontluklarını Burgonya Dükü Philip'e bıraktı. 1428 Delft Antlaşması'yla düke vâris ve fiilî efendi olarak boyun eğen kontes, izinsiz evlenme yasağını bir Zeeland soylusuyla evlenerek çiğneyince unvanlarından vazgeçmek zorunda kalmıştı; Frizya üzerindeki hakları da düke geçti ve Burgonya Alçak Ülkeler'in büyük kısmına hâkim oldu. Bu olayda ilgili yerleşimler: Amsterdam, Rotterdam, Leiden, Delft, Middelburg, Mons, Lahey (Den Haag)."
+  },
+  {
    "kimlik": "m-009503",
    "dosya": "data/kronoloji_cok_derin_asya_afrika_1024.js",
    "t": "1434-01-01",
@@ -1353,6 +1377,18 @@
     "BALKAN-DOGU-0101"
    ],
    "gun": "Mart 1438"
+  },
+  {
+   "kimlik": "m-009602",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1443-11-22",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Görlitzli Elisabeth'in mirasçı Burgonya Dükü III. Philippe'e (İyi Philip) devir anlaşmasının ardından Burgonya kuvvetleri Ağustos 1443'te Saksonya dükü Wilhelm'i destekleyen muhalefete karşı dükalığa girdi ve 22 Kasım 1443'te bir gece baskınıyla Lüksemburg şehrini aldı; Saksonyalı kale garnizonu kısa süre sonra teslim oldu ve Lüksemburg Dükalığı Burgonya Hollandası'na katıldı (1482'den itibaren Habsburg). Bu olayda ilgili yerleşimler: Lüksemburg, Arlon, Bastogne, Neufchâteau, Virton, Wiltz, Clervaux, St. Vith."
   },
   {
    "kimlik": "m-009670",
@@ -1632,6 +1668,18 @@
    ],
    "eski_t": "1480-08-17",
    "gun": "3 Ağustos 1480 (donanmanın ayrılışı)"
+  },
+  {
+   "kimlik": "m-010123",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1482-03-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Maria 27 Mart 1482'de atından düşerek öldü; mirası oğlu Philip'e (Yakışıklı) kaldı, Maximilian vasi oldu. Burgonya Mirası Savaşı'nı 23 Aralık 1482 Arras Antlaşması sonlandırdı; Flandre Maximilian'da kaldı; antlaşma asıl Burgonya dükalığının Fransa'da kaldığını da teyit etti. Bu olayda ilgili yerleşimler: Dordrecht, Haarlem."
   },
   {
    "kimlik": "m-010156",
@@ -2122,6 +2170,18 @@
    "b": "Kayor Jolof’tan ayrılıp bağımsız krallık oldu",
    "d": "Atlantik kıyısındaki eyalet, damel unvanlı kendi hükümdarlarının yönetimine geçti ve bölgenin güçlü krallıklarından biri oldu.",
    "yer": "Kayor"
+  },
+  {
+   "kimlik": "m-011216",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1552-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Piskopos-kontların yönettiği, Alman İmparatorluğu'na bağlı Toul 1552'de Fransa'ya katıldı (Metz, Verdun ile birlikte Üç Piskoposluk); hukuken 1648 Vestfalya'da onaylandı."
   },
   {
    "kimlik": "m-011230",
@@ -2699,6 +2759,18 @@
     "GUNEY-ASYA-0101"
    ],
    "eski_t": "1622-06-01"
+  },
+  {
+   "kimlik": "m-012294",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1631-04-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Son dük Francesco Maria II 28 Nisan 1631'de öldü; Papa VIII. Urbanus devoluzione ile dükalığı Kilise Devleti'ne kattı."
   },
   {
    "kimlik": "m-012344",
@@ -3337,6 +3409,18 @@
    "d": "II. Vittorio Amedeo, kısa süre önce elde ettiği Sicilya tacını Avusturya ile takas ederek Sardinya Krallığı unvanını aldı; Savoya hanedanı böylece \"dük\"lükten \"kral\"lığa yükseldi — bu unvan bir buçuk asır sonra birleşik İtalya'nın kraliyet çatısı olacaktı. Torino'dan Savoya'nın merkezi Chambéry'ye kadar hanedanın bütün toprakları bu tarihten itibaren Sardinya Krallığı çatısı altında yönetildi."
   },
   {
+   "kimlik": "m-013305",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1720-08-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Saluzzo bu tarihte el değiştirdi: Savoya Dükalığı → Sardinya-Piyemonte Krallığı (aynı hanedan)."
+  },
+  {
    "kimlik": "m-013334",
    "dosya": "data/kronoloji_rusya.js",
    "t": "1722-07-29",
@@ -3902,6 +3986,18 @@
    "d": "Zubov'un 1796 seferinde Rus kuvvetleri Haziran 1796'da savaşmadan, önce Bakü'ye, ertesi gün Kuba'ya girdi; her iki hanlık Şubat 1797'deki tam çekilişe kadar Rus işgalinde kaldı."
   },
   {
+   "kimlik": "m-014315",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1797-06-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Napolyon'un İtalya Seferi sırasında Cenova, 1576 aristokratik anayasası feshedilip doge makamı ile Altın Kitap soyluluğu kaldırılarak Fransız modelinde bir Ligurya Cumhuriyeti'ne dönüştürüldü; yedi yüzyıllık bağımsız Ceneviz Cumhuriyeti böylece resmen sona erdi. Venedik'ten yalnız bir ay sonra İtalya'nın iki büyük deniz cumhuriyeti aynı yaz aynı elden yıkılmış oldu."
+  },
+  {
    "kimlik": "m-014354",
    "dosya": "data/olaylar_ek5.js",
    "t": "1798-10-23",
@@ -4103,6 +4199,42 @@
    "yer": "Tilsit, Suwałki, Marijampolė"
   },
   {
+   "kimlik": "m-014590",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1809-05-17",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Roma ve Papalık Devleti'nin kalan toprakları (Umbria dahil) Fransa'ya ilhak edildi; ilhakı aforozla karşılayan VII. Pius tutuklandı ve 1814'e dek Fransız gözetiminde tutuldu. Bu kararnameyle Perugia (Umbria) Fransız İmparatorluğu'na katıldı."
+  },
+  {
+   "kimlik": "m-014601",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1809-10-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "14 Ekim 1809 Schönbrunn Barışı'nın 3. maddesiyle Avusturya, Görz Kontluğu'nu, Trieste'yi, Karniyola'yı ve Karintiya'nın Villach dairesini (Tarvis dahil) Napolyon'a bıraktı; bu topraklar İlirya Eyaletleri olarak 1813'e dek Fransız idaresinde kaldı. Aynı antlaşmayla Habsburg'un Sava'nın güneyindeki Hırvat toprakları (Cetin/Cetingrad, Drežnik Grad, Gospić) ve Brač adası da İlirya Eyaletleri'ne (Fransa) katıldı. Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer. Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer."
+  },
+  {
+   "kimlik": "m-014602",
+   "dosya": "data/kronoloji_cok_fransa.js",
+   "t": "1809-10-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Wagram yenilgisinden sonra Avusturya 14 Ekim 1809'da Viyana'daki Schönbrunn Sarayı'nda imzalanan barışla batı Karintiya'yı, Gorizia'yı, Trieste'yi, Ljubljana merkezli Krayna'yı ve Sava'nın güneyindeki sivil ve askerî Hırvatistan'ı (Sisak, Karlovac, Kostayniçe, Gospić, Udbina, Cetin/Cetingrad, Drežnik) Fransa'ya bıraktı. Napolyon aynı gün bu toprakları, İtalya Krallığı'ndan ayırdığı eski Venedik Dalmaçyası ve İstriyası (Krk, Cres, Rab gibi Kvarner adaları dahil) ile Dubrovnik ve Kotor'la birleştirerek Ljubljana merkezli İlirya Eyaletleri'ni kurdu. Avusturya böylece denize çıkışını yitirdi; eyaletler 1813'e dek Fransız idaresinde kaldı."
+  },
+  {
    "kimlik": "m-014622",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1810-07-09",
@@ -4166,6 +4298,30 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "1804–1813 Rus-İran savaşının sonunda imzalanan Gülistan Antlaşması (md. II) ile İran Gence, Şeki, Şirvan, Bakü, Karabağ, Derbend, Kuba ve Talış hanlıklarını Rusya'ya bıraktı. Revan ve Nahçıvan hanlıkları İran'da kaldı. Antlaşma 24 Ekim 1813'te imzalandı (Jülyen takvimiyle 12 Ekim). Bu antlaşmayla Dağıstan (Tarki, Agrahan), Şirvan hanlığı (Şamahı) ve Karabağ hanlığı (Şuşa, Berde) Rusya'ya bırakıldı. 1804'ten beri Rus garnizonunda olan Gümrü de bu günden itibaren Rusya'dadır."
+  },
+  {
+   "kimlik": "m-014709",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1813-11-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Fransız garnizonunun Amsterdam'dan çekilmesinin ardından 15 Kasım 1813'te halk ayaklandı; hareketi Haarlem, Leiden, Utrecht, Lahey, Rotterdam vb. izledi. Dordrecht Kasım-Aralık 1813 genel kurtuluşu içinde Hollanda'ya döndü. Bu olayda ilgili yerleşimler: Dordrecht, Haarlem."
+  },
+  {
+   "kimlik": "m-014711",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1813-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Fransız yönetiminin Kasım 1813 ayaklanmalarıyla çöküşü sürerken son stathouderin oğlu Willem Frederik on sekiz yıllık sürgünden İngiltere üzerinden dönerek 30 Kasım 1813'te Scheveningen'e çıktı, Birleşik Felemenk'in egemenliğini üstlendi ve Hollanda yeniden bağımsız oldu. Viyana Kongresi'nden sonra güney Felemenk'i de kapsayan krallığın başında I. Willem adıyla kral oldu. Bu olayda ilgili yerleşimler: Leiden, Delft, Arnhem."
   },
   {
    "kimlik": "m-014720",
@@ -4630,6 +4786,18 @@
    "gun": "3 Şubat 1839"
   },
   {
+   "kimlik": "m-015276",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1839-04-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "19 Nisan 1839 Londra Antlaşması Lüksemburg'u dil sınırı boyunca böldü: Arlon, Bastogne, Neufchâteau ve Virton Belçika'da kaldı, Wiltz ve Clervaux (doğu kısmı) Hollanda kralına bağlı Büyük Dükalığa verildi; Hollanda'ya batı kısmının karşılığı olarak Limburg dükalığı tazminat verildi. Bu olayda ilgili yerleşimler: Wiltz, Clervaux, Arlon, Bastogne, Neufchâteau, Virton."
+  },
+  {
    "kimlik": "m-015354",
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "1842-08-29",
@@ -4847,6 +5015,18 @@
    "d": "Amerikan konsolosu Townsend Harris ile imzalanan ticaret antlaşması, yeni limanları (Kanagawa, Nagasaki, Niigata, Hyōgo) ticarete açtı, yabancılara konsolosluk yargısı ve düşük gümrük verdi. Kısa sürede Hollanda, Rusya, İngiltere ve Fransa'yla benzerleri imzalandı; bu eşitsiz antlaşmalar zinciri Meiji döneminin başlıca dış politika hedeflerinden birini doğurdu. Hükûmet imparatorun onayını almadan imzaladığı için karşı çıkanlar şogunluğu gayrimeşru ilan etti ve Sonnō jōi hareketi güçlendi."
   },
   {
+   "kimlik": "m-015664",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1859-06-04",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı; 8 Haziran'da III. Napolyon ile II. Vittorio Emanuele Milano'ya girdi ve Milano, Bergamo, Brescia ile Valtellina Sardinya Krallığı'na geçti. Hukukî devir Kasım 1859 Zürih Barışı'yladır."
+  },
+  {
    "kimlik": "m-015674",
    "dosya": "data/kronoloji_italya.js",
    "t": "1859-07-11",
@@ -4926,6 +5106,18 @@
     "HAVVA1850-0101"
    ],
    "d": "İngiltere, Kali ile Gorakhpur arasında, 1816’da aldığı ovaları Nepal’e geri verdi; Nepalganj ve Dhangarhi çevresi Nepal’e döndü. Antlaşmanın 3. maddesi yeni sınırın kâgir direklerle işaretlendiğini söyler; Genel Vali 15 Kasım 1860’ta onayladı."
+  },
+  {
+   "kimlik": "m-015728",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1861-02-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "II. Francesco'nun sığındığı son kale Gaeta, üç aylık kuşatmanın ardından İtalyan-Piyemonte kuvvetlerine teslim oldu; kral sürgüne çıktı. Garibaldi'nin seferi ve Piyemonte ordusunun güneye inişiyle başlayan çöküş de tamamlandı; krallık 21 Ekim 1860 plebisitiyle Sardinya'ya ilhak edilmişti, toprakları 17 Mart 1861'de ilân edilen İtalya Krallığı'nın parçası oldu. İki Sicilya Krallığı'nın altı yüzyıllık kesintisiz siyasî varlığı böylece fiilen sona erdi."
   },
   {
    "kimlik": "m-015738",
@@ -5052,6 +5244,18 @@
     "HAVVA1850-0101"
    ],
    "d": "Hudson's Bay Company, 19 Kasım 1869'da imzaladığı devir senediyle bölgedeki haklarını İngiliz tacına bıraktı; taç da toprakları Kanada'ya verdi; şirkete 300.000 sterlin ödendi. Kızıl Irmak direnişi yüzünden gecikmeli olarak 15 Temmuz 1870'te yürürlüğe giren devirle Kri ve Dene yurtlarının büyük kısmı, halklara danışılmadan Kanada'nın idaresine geçti. Sonraki Numaralı Antlaşmalar (1871-1921) bu devrin sonucudur."
+  },
+  {
+   "kimlik": "m-015960",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1870-09-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Fransa-Prusya Savaşı'nda III. Napolyon'un devrilmesi, Roma'yı koruyan Fransız garnizonunu geri çekince İtalyan birlikleri şehre girdi ve papa Vatikan'a çekildi; İtalya Krallığı Roma'yı ilhak ederek papanın dünyevi iktidarına son verdi. Böylece bin yılı aşkın süredir varlığını sürdüren Papalık Devleti sona erdi ve Roma'yı da birliğe katan İtalya Krallığı siyasî bir güç olarak Avrupa ve dünya sahnesine çıktı. Bu, sonraki yarım yüzyıl için doğrudan sonuç doğuran bir olaydır: birleşmiş İtalya, 1911'de Trablusgarp'ı ve Oniki Ada'yı Osmanlı'dan alacak devlettir."
   },
   {
    "kimlik": "m-015969",
@@ -5318,6 +5522,18 @@
    ],
    "d": "15 Kasım 1889'daki darbe monarşiyi devirdi ve Brezilya Birleşik Devletleri Cumhuriyeti'ni ilan etti. Paraguay ile sınır değişmedi. Bu hat 1872 Loizaga–Cotegipe Antlaşması'yla çizilmiş ve 1874'te işaretlenmişti; Iguazú ağzından Apa ağzına uzanıyordu. Apa ağzı ile Bahía Negra arasındaki Paraguay nehri kesimi 1927'ye kadar antlaşmayla tanımlanmadı. Desterro, Paranaguá ve Vitória’nın bulunduğu eski imparatorluk eyaletleri de federasyonun eyaletleri oldu.",
    "yer": "Desterro (Florianópolis), Paranaguá, Vitória (Espírito Santo)"
+  },
+  {
+   "kimlik": "m-016420",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1890-11-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "III. Willem 23 Kasım 1890'da erkek varissiz öldü; Hollanda tahtına kızı Wilhelmina çıktı, Lüksemburg'da Salik kuralı ve Nassau hanedan antlaşması gereği Nassau-Weilburg'lu Adolphe büyük dük oldu ve Hollanda ile şahsî birlik sona erdi. Bu olayda ilgili yerleşimler: Lüksemburg, Wiltz, Clervaux."
   },
   {
    "kimlik": "m-016425",
@@ -5942,6 +6158,18 @@
    "d": "Fransız yardımıyla yeniden düzenlenen Rumen ordusu Rus birlikleriyle birlikte Temmuz 1917'de taarruza geçti. Mărăşti (24 Temmuz–1 Ağustos), Mărăşeşti (6 Ağustos–3 Eylül), Oituz (8-21 Ağustos) ve Cireşoaia (9-10 Eylül) muharebeleri, kimi tarihçilere göre İtilâf'ın 1917'deki tek başarılarıydı."
   },
   {
+   "kimlik": "m-017236",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1917-10-31",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Allenby kumandasındaki İngiliz ordusu 31 Ekim 1917'de Birüssebi yöresini ele geçirdi; Gazze de aynı yıl düştü ve Filistin'de İngiliz askerî idaresi kuruldu. Böylece 1906 Refah–Taba hattının iki yakası da İngiliz denetimine girdi ve hat, hukuken Osmanlı toprağı sayılan Filistin ile İngiliz himayesindeki Mısır arasında fiilî bir sınır olarak yeniden işledi."
+  },
+  {
    "kimlik": "m-017240",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1917-11-07",
@@ -6124,6 +6352,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "General Pavlo Skoropadski'nin Kiev'deki darbesi sırasında toprak sahipleri kongresi onu Ukrayna hatmanı ilan etti ve Merkezî Rada devrildi; Halk Cumhuriyeti'nin adı Ukrayna Devleti oldu. Yeni hükümet Merkezî Devletlerle diplomatik ilişkilerini düzene koydu; Skoropadski son Ukrayna hatmanıdır."
+  },
+  {
+   "kimlik": "m-017381",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1918-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı."
   },
   {
    "kimlik": "m-017384",
@@ -6841,6 +7081,18 @@
    ],
    "d": "Molotov'un 26 Haziran 1940 ültimatomunu Romanya 28 Haziran'da kabul etti; Kızıl Ordu aynı gün Besarabya'yı, Kuzey Bukovina'yı ve Hertsa bölgesini işgal etti, tahliye 3 Temmuz'a kadar sürdü. Bu devirle Besarabya'nın tamamı (Kişinev, Bălți, Soroka, Orhei, Kahul, Bolgrad, Kili) SSCB'ye geçti. Ağustos 1940'ta Moldova Sovyet Sosyalist Cumhuriyeti kuruldu. Molotov-Ribbentrop gizli protokolünde Sovyet ilgi alanı sayılan Besarabya böylece Sovyet haritasına katıldı.",
    "yer": "Kişinev"
+  },
+  {
+   "kimlik": "m-018117",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1940-07-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Ateşkesi onaylamak için Vichy'de toplanan Senato ve Temsilciler Meclisi, Laval'in ısrarıyla Pétain'e yeni anayasa çıkarma yetkisi verdi (569 kabul, 80 ret, 18 çekimser). Ertesi gün Pétain 'Fransız Devleti'nin başına geçti, hükümet Vichy'de kaldı. Üçüncü Cumhuriyet böylece fiilen sona erdi; anayasal olarak askıya alınan düzen hukuken 9 Ağustos 1944 Ordonnance'ına dek sürmüş sayıldı."
   },
   {
    "kimlik": "m-018125",
@@ -7669,11 +7921,12 @@
     "d"
    ],
    "dal": [
-    "AFRIKA-METIN-0101"
+    "AFRIKA-METIN-0101",
+    "LAB3-0101"
    ],
    "eski_b": "Gine (Konakri, Labe, Kankan) Fransa'dan ayrilip bagimsizligini ilan etti",
    "b": "Gine (Konakri, Labe, Kankan) Fransa'dan ayrılıp bağımsızlığını ilan etti",
-   "d": "28 Eylül 1958 anayasa referandumunda Gine Fransız Topluluğu'na hayır oyu verdi; Ahmed Sekou Ture önderliğinde 2 Ekim 1958'de bağımsızlık ilan edildi. Bu olayla Timbo, Bisandugu, Beyla, Nzerekore ve Dingiray (Dinguiraye) (Gine) Gine idaresine geçti."
+   "d": "28 Eylül 1958 anayasa referandumunda Gine Fransız Topluluğu'na hayır oyu verdi; Topluluk'u reddeden tek toprak olan Gine'de Ahmed Sekou Ture önderliğindeki Bölge Meclisi 2 Ekim 1958'de bağımsızlığı ilan etti; Fransa bütçe yardımını kesti. Bu olayla Timbo, Bisandugu, Beyla, Nzerekore ve Dingiray (Dinguiraye) (Gine) Gine idaresine geçti."
   },
   {
    "kimlik": "m-018642",
@@ -17972,6 +18225,42 @@
    "yer": "Mobile (Fort Charlotte), Biloxi (Fort Maurepas)"
   },
   {
+   "kimlik": "m-991028",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1738-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Viyana barışıyla Novara ve Tortona Sardinya Krallığı'na geçti."
+  },
+  {
+   "kimlik": "m-991032",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1736-05-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "Viyana barışı uyarınca dukalıklar Avusturya'ya bırakıldı."
+  },
+  {
+   "kimlik": "m-991035",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1749-03-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB3-0101"
+   ],
+   "d": "İspanya infantı Don Felipe 8 Mart 1749'da dukalığına vardı."
+  },
+  {
    "kimlik": "m-991046",
    "dosya": "data/kronoloji_sinir_italya_1115b.js",
    "t": "1559-04-03",
@@ -17979,9 +18268,9 @@
     "d"
    ],
    "dal": [
-    "BIRLESIK16"
+    "LAB3-0101"
    ],
-   "d": "1536'dan beri Fransız işgalinde olan Savoya, 3 Nisan 1559'da imzalanan Cateau-Cambrésis barışıyla Emanuele Filiberto'ya iade edildi; Fransa bazı kaleleri bir süre elinde tuttu. Fransız birliklerinin şehirleri hangi gün boşalttığı bilinmiyor. Tarih antlaşmanın günüdür."
+   "d": "1536'dan beri Fransız işgalinde olan Savoya, 3 Nisan 1559'da imzalanan Cateau-Cambrésis barışıyla Emanuele Filiberto'ya iade edildi; Fransa bazı kaleleri bir süre elinde tuttu."
   },
   {
    "kimlik": "m-991048",
@@ -19973,6 +20262,15 @@
    "kalan": "m-007892"
   },
   {
+   "kimlik": "m-007903",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1302-08-31",
+   "b": "Caltabellotta Antlaşması — bölünmenin resmileşmesi",
+   "kalan": "m-007904"
+  },
+  {
    "kimlik": "m-007908",
    "dal": [
     "BIRLESIK16"
@@ -20268,6 +20566,33 @@
    "t": "1427-01-01",
    "b": "Ming, Vietnam'dan çekildi — Lê hanedanı kuruldu",
    "kalan": "m-009437"
+  },
+  {
+   "kimlik": "m-009498",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1433-04-12",
+   "b": "Lahey Antlaşması — Hainaut, Hollanda, Zeeland ve Frizya Burgonya'ya katıldı",
+   "kalan": "m-009497"
+  },
+  {
+   "kimlik": "m-009603",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1443-11-22",
+   "b": "Burgonya'nın Lüksemburg'u ele geçirmesi — III. Philippe (İyi) dükalığa el koydu",
+   "kalan": "m-009602"
+  },
+  {
+   "kimlik": "m-009604",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1443-11-22",
+   "b": "İyi Philippe Lüksemburg'u alır: Lüksemburg Burgonya Dükalığı'na geçer",
+   "kalan": "m-009602"
   },
   {
    "kimlik": "m-009693",
@@ -20711,6 +21036,15 @@
    "kalan": "m-014252"
   },
   {
+   "kimlik": "m-014316",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1797-06-14",
+   "b": "Cumhuriyetin ilgası — Ligurya Cumhuriyeti'nin kurulması",
+   "kalan": "m-014315"
+  },
+  {
    "kimlik": "m-014406",
    "dal": [
     "BIRLESIK16"
@@ -20729,6 +21063,24 @@
    "kalan": "m-014517"
   },
   {
+   "kimlik": "m-014589",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1809-05-17",
+   "b": "Napolyon'un Papalık topraklarını ilhak etmesi",
+   "kalan": "m-014590"
+  },
+  {
+   "kimlik": "m-014603",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1809-10-14",
+   "b": "Schönbrunn Antlaşması: Avusturya Adriyatik kıyısını Fransa'ya bırakır (İlirya eyaletleri)",
+   "kalan": "m-014602"
+  },
+  {
    "kimlik": "m-014623",
    "dal": [
     "BIRLESIK16"
@@ -20745,6 +21097,15 @@
    "t": "1810-07-09",
    "b": "Holland Krallığı Fransız İmparatorluğu'na ilhak edildi",
    "kalan": "m-014622"
+  },
+  {
+   "kimlik": "m-014712",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1813-11-30",
+   "b": "Willem Frederik Scheveningen'e çıktı — Fransız idaresinin sonu",
+   "kalan": "m-014711"
   },
   {
    "kimlik": "m-014742",
@@ -20811,6 +21172,24 @@
    "kalan": "m-015649"
   },
   {
+   "kimlik": "m-015665",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1859-06-04",
+   "b": "Magenta Savaşı",
+   "kalan": "m-015664"
+  },
+  {
+   "kimlik": "m-015666",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1859-06-04",
+   "b": "Magenta Savaşı: Fransa-Sardinya ordusu Avusturya'yı yener, Lombardiya boşaltılır",
+   "kalan": "m-015664"
+  },
+  {
    "kimlik": "m-015699",
    "dal": [
     "BIRLESIK16"
@@ -20827,6 +21206,15 @@
    "t": "1860-10-21",
    "b": "Halkoylaması — İki Sicilya'nın İtalya Krallığı'na katılımı",
    "kalan": "m-015713"
+  },
+  {
+   "kimlik": "m-015729",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1861-02-13",
+   "b": "Gaeta'nın teslimi: Napoli Krallığı (İki Sicilya) sona erer, İtalya birliğine katılır",
+   "kalan": "m-015728"
   },
   {
    "kimlik": "m-015858",
@@ -20872,6 +21260,15 @@
    "t": "1884-11-06",
    "b": "Britanya Yeni Gine'nin güneydoğusunda koruma bölgesi ilan etti (Port Moresby)",
    "kalan": "m-016283"
+  },
+  {
+   "kimlik": "m-016421",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1890-11-23",
+   "b": "III. Willem'in ölümü: Lüksemburg Hollanda ile şahsî birlikten ayrılır",
+   "kalan": "m-016420"
   },
   {
    "kimlik": "m-016487",
@@ -21349,6 +21746,24 @@
    "t": "1333-07-04",
    "b": "Kenmu Restorasyonu ile şogunluk yıkıldı, imparator kısa süreliğine doğrudan iktidara döndü",
    "kalan": "m-008213"
+  },
+  {
+   "kimlik": "m-023818",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1333-09-20",
+   "b": "Azzone Visconti Bergamo'yu aldı, şehir Milano senyörlüğüne katıldı",
+   "kalan": "m-008219"
+  },
+  {
+   "kimlik": "m-023819",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1333-09-20",
+   "b": "Azzone Visconti'nin birlikleri Bergamo'yu ele geçirdi",
+   "kalan": "m-008219"
   },
   {
    "kimlik": "m-023825",
@@ -22404,6 +22819,15 @@
    "kalan": "m-010118"
   },
   {
+   "kimlik": "m-024774",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1482-03-27",
+   "b": "Düşes Mary öldü (27 Mart 1482); miras Habsburg (Hollanda/Flandre) ve Fransa (asıl Burgonya) arasında paylaşıldı, aynı yıl Arras Antlaşması Fransa'nın dükalık topraklarındaki hâkimiyetini teyit etti",
+   "kalan": "m-010123"
+  },
+  {
    "kimlik": "m-024787",
    "dal": [
     "BALKAN-DOGU-0101"
@@ -22681,6 +23105,15 @@
    "t": "1527-01-01",
    "b": "Sind hâkimi Hüseyin Şah Argun sultanlığa son verdi",
    "kalan": "m-010828"
+  },
+  {
+   "kimlik": "m-025089",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1528-09-12",
+   "b": "Andrea Doria, Fransız nüfuzunu kırıp aristokratik cumhuriyet anayasasını kurdu",
+   "kalan": "m-010852"
   },
   {
    "kimlik": "m-025090",
@@ -23113,6 +23546,15 @@
    "t": "1579-01-01",
    "b": "Osmanlı tarafından tamamen ilhak edildi",
    "kalan": "m-970154"
+  },
+  {
+   "kimlik": "m-025389",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1581-07-26",
+   "b": "Terk Beyannamesi: Genel Devletler II. Felipe'ye bağlılıktan çekildi.",
+   "kalan": "m-011708"
   },
   {
    "kimlik": "m-025392",
@@ -23952,6 +24394,15 @@
    "kalan": "m-014252"
   },
   {
+   "kimlik": "m-026584",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1795-01-19",
+   "b": "Amsterdam'da özgürlük ilanı; Fransız desteğiyle Batav Cumhuriyeti başladı.",
+   "kalan": "m-014254"
+  },
+  {
    "kimlik": "m-026587",
    "dal": [
     "BIRLESIK16"
@@ -23968,6 +24419,15 @@
    "t": "1795-08-03",
    "b": "Greenville Antlaşması imzalandı",
    "kalan": "m-014263"
+  },
+  {
+   "kimlik": "m-026598",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1795-10-01",
+   "b": "Prens-Piskoposluk Fransa Cumhuriyeti'ne katılır.",
+   "kalan": "m-014267"
   },
   {
    "kimlik": "m-026607",
@@ -23995,6 +24455,15 @@
    "t": "1796-02-16",
    "b": "Kolombo İngilizlere teslim, Hollanda Seylanı sona erdi",
    "kalan": "m-014279"
+  },
+  {
+   "kimlik": "m-026622",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1797-06-14",
+   "b": "Napolyon tarafından ilga edildi",
+   "kalan": "m-014315"
   },
   {
    "kimlik": "m-026632",
@@ -24112,6 +24581,15 @@
    "t": "1807-07-07",
    "b": "Tilsit Antlaşmaları (7-9 Temmuz 1807) ile Yedi Ada Fransa'ya bırakılır.",
    "kalan": "m-014554"
+  },
+  {
+   "kimlik": "m-026897",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1809-05-17",
+   "b": "Napolyon, Papalık topraklarını Fransız İmparatorluğu'na ilhak etti; Papa VII. Pius'u aforoz etmesi üzerine Fransız kuvvetleri Papa'yı tutuklayıp 1814'e kadar hapsetti",
+   "kalan": "m-014590"
   },
   {
    "kimlik": "m-026984",
@@ -24267,6 +24745,15 @@
    "kalan": "m-015075"
   },
   {
+   "kimlik": "m-027255",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1830-10-04",
+   "b": "Brüksel'deki devrimle Hollanda'dan bağımsızlık ilan edildi",
+   "kalan": "m-015094"
+  },
+  {
    "kimlik": "m-027260",
    "dal": [
     "BIRLESIK16"
@@ -24382,6 +24869,15 @@
    "t": "1839-01-01",
    "b": "İngilizler Aden'i alır; Abdâlî sultanı Lahic'e çekilir, Haziran'da dostluk senedi imzalar",
    "kalan": "m-015272"
+  },
+  {
+   "kimlik": "m-027391",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1839-04-19",
+   "b": "Birinci Londra Antlaşması: batı kısmı (Arlon) Belçika'ya verildi; Hollanda'ya Limburg dükalığı tazminat verildi.",
+   "kalan": "m-015276"
   },
   {
    "kimlik": "m-027394",
@@ -24618,6 +25114,15 @@
    "kalan": "m-015687"
   },
   {
+   "kimlik": "m-027741",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1861-02-13",
+   "b": "Gaeta teslim oldu; Bourbon krallığının son direnişi sona erdi (İtalya Krallığı Mart 1861'de kuruldu)",
+   "kalan": "m-015728"
+  },
+  {
    "kimlik": "m-027747",
    "dal": [
     "BIRLESIK16"
@@ -24688,6 +25193,24 @@
    "t": "1870-07-15",
    "b": "Devir yürürlüğe girdi; Rupert Toprakları Kanada'ya geçti (300.000 sterlin).",
    "kalan": "m-015952"
+  },
+  {
+   "kimlik": "m-027961",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1870-09-20",
+   "b": "Roma'yı alarak birleşmeyi tamamladı",
+   "kalan": "m-015960"
+  },
+  {
+   "kimlik": "m-027962",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1870-09-20",
+   "b": "İtalya Krallığı Roma'yı ilhak etti, dünyevi iktidarı sona erdi",
+   "kalan": "m-015960"
   },
   {
    "kimlik": "m-027964",
@@ -24805,6 +25328,15 @@
    "t": "1889-01-01",
    "b": "İmparator Yohannes IV Mart 1889'da Mahdîlerle savaşta öldü (Metemma/Gallabat); Menelik'in imparatorluğunun yolu açıldı.",
    "kalan": "m-016396"
+  },
+  {
+   "kimlik": "m-028356",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1890-11-23",
+   "b": "III. Willem öldü; Hollanda tahtı Wilhelmina'ya, Lüksemburg Nassau-Weilburg'lu Adolph'a geçti; şahsî birlik bitti.",
+   "kalan": "m-016420"
   },
   {
    "kimlik": "m-028358",
@@ -25266,6 +25798,24 @@
    "kalan": "m-018105"
   },
   {
+   "kimlik": "m-029636",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1940-07-10",
+   "b": "Ulusal Meclis Pétain'e tam yetki verdi, Fransız Devleti kuruldu",
+   "kalan": "m-018117"
+  },
+  {
+   "kimlik": "m-029637",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1940-07-10",
+   "b": "Vichy'de toplanan Parlamento Mareşal Pétain'e olağanüstü tam yetki verdi (III. Cumhuriyet fiilen sona erdi; anayasal olarak askıya alındı, hukuken 9 Ağustos 1944 Ordonnance'ına dek sürdü)",
+   "kalan": "m-018117"
+  },
+  {
    "kimlik": "m-029648",
    "dal": [
     "BIRLESIK16"
@@ -25644,6 +26194,15 @@
    "kalan": "m-018634"
   },
   {
+   "kimlik": "m-030386",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1958-10-02",
+   "b": "Gine 'hayır' oyuyla bağımsızlığını ilan etti; Birlik/Topluluktan ayrılan ilk üye oldu.",
+   "kalan": "m-018639"
+  },
+  {
    "kimlik": "m-030410",
    "dal": [
     "BIRLESIK16"
@@ -26011,6 +26570,15 @@
    "t": "1945-02-04",
    "b": "Yalta Konferansı başladı",
    "kalan": "m-018415"
+  },
+  {
+   "kimlik": "m-039331",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1958-10-02",
+   "b": "Gine bağımsızlığını ilan etti (Topluluk'u reddeden tek toprak)",
+   "kalan": "m-018639"
   },
   {
    "kimlik": "m-039336",
