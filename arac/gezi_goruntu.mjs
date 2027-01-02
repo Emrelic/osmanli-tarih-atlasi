@@ -1,6 +1,7 @@
 // GEZİ GÖRÜNTÜSÜ — sıradaki Osmanlı (ya da `--devlet <kimlik>`) maddelerinin haritasını başsız Chrome'la çeker (30 Aralık 2026).
 //
 //   node arac/gezi_goruntu.mjs <baş gün> <bitiş gün> <adet> <çıktı klasörü> [site] [--devlet <kimlik>]
+//   node arac/gezi_goruntu.mjs - - - <çıktı klasörü> <site> --liste <liste.json>   karışık liste: [{k,b,d,t,dev | dizi,n}] (2 Ocak 2027)
 //
 // Sırayı `gezi_madde.js sirada osmanli` verir; site maddeye kendi tıklamasıyla (`olayaGit`) gider, kamera sitenindir.
 // Başka devlette site önce o devlete odaklanır (`ODAK_AYARLA`), maddeye odak gezintisiyle (`ODAK_GEZINTI.git`) gider.
@@ -8,16 +9,17 @@
 // Görüntüye BAKAN okuyucudur; bu betik `bakti` yazmaz. Kendi Chrome'unu açar (her 40 maddede yenisini) ve yalnız onu kapatır.
 // Çıkış: 0 tamam · 1 yanlış kullanım · 2 ölçülemedi · 3 madde kalmadı.
 import { spawn, spawnSync } from "node:child_process";
-import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 const argv = process.argv.slice(2), di = argv.indexOf("--devlet"), DEVLET = di < 0 ? "osmanli" : argv.splice(di, 2)[1];
+const li = argv.indexOf("--liste"), LISTE = li < 0 ? null : argv.splice(li, 2)[1];
 const [bas, bit, adet, cikti, SITE = "https://kronoatlas.com/"] = argv;
 if (!cikti || !DEVLET) { console.error("kullanım: gezi_goruntu.mjs <baş> <bitiş> <adet> <klasör> [site] [--devlet <kimlik>]"); process.exit(1); }
-const r = spawnSync(process.execPath, [join(dirname(fileURLToPath(import.meta.url)), "gezi_madde.js"), "sirada", DEVLET, adet, bas, bit], { encoding: "utf8", maxBuffer: 1 << 26 });
+const r = LISTE ? { status: 0, stdout: "" } : spawnSync(process.execPath, [join(dirname(fileURLToPath(import.meta.url)), "gezi_madde.js"), "sirada", DEVLET, adet, bas, bit], { encoding: "utf8", maxBuffer: 1 << 26 });
 if (r.status) { console.error(r.stdout + r.stderr); process.exit(r.status); }
-const L = [...r.stdout.matchAll(/^(\S+#\d+) · (.*)\n  (.*)\n  \S*\?(?:madde=([A-Z0-9_]+):(\S+?):(\d+)&)?gun=/gm)].map(m => ({ k: m[1], b: m[2], d: m[3], dizi: m[4], t: m[5] ?? m[1].split("#")[0], n: +m[6] }));
+const L = LISTE ? JSON.parse(readFileSync(LISTE, "utf8")) : [...r.stdout.matchAll(/^(\S+#\d+) · (.*)\n  (.*)\n  \S*\?(?:madde=([A-Z0-9_]+):(\S+?):(\d+)&)?gun=/gm)].map(m => ({ k: m[1], b: m[2], d: m[3], dizi: m[4], t: m[5] ?? m[1].split("#")[0], n: +m[6] }));
 if (!L.length) { console.error("ÖLÇÜLEMEDİ: liste okunamadı"); process.exit(2); }
 mkdirSync(cikti, { recursive: true });
 const CHROME = [process.env.CHROME, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "C:/Program Files/Google/Chrome/Application/chrome.exe",
@@ -53,7 +55,7 @@ const ac = async () => {
   await c("Emulation.setDeviceMetricsOverride", { width: 1200, height: 760, deviceScaleFactor: 1, mobile: false });
   await c("Page.navigate", { url: SITE });
   // Başka devlette ODAK_AYARLA da beklenir: yavaş makinede (LAB, 30.12) harita hazır olup app.js'in sonu yetişmeyince bütün maddeler HATA verdi.
-  const hazir = "typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA" + (DEVLET === "osmanli" ? "" : "&&typeof ODAK_AYARLA==='function'&&!!window.ODAK_GEZINTI");
+  const hazir = "typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA" + (DEVLET === "osmanli" && !LISTE ? "" : "&&typeof ODAK_AYARLA==='function'&&!!window.ODAK_GEZINTI");
   // Site hazır olmadan çekilen kareler yalnız açılış ekranını gösterir (31.12.2026, KASA: iki künyenin 33 karesi). Sayfa en çok
   // iki kez yeniden yüklenir; yine olmazsa araç ÖLÇÜLEMEDİ der ve durur, geçersiz kare üretmez.
   let acildi = false;
@@ -69,10 +71,11 @@ const ac = async () => {
 const satir = [];
 for (let i = 0; i < L.length; i++) {
   if (i % TAZELE === 0) { await kapat(); await ac(); }
-  const m = L[i];
+  const m = L[i], GENEL = DEVLET; {
+  const DEVLET = LISTE ? (m.dizi ? "osmanli" : m.dev) : GENEL;
   // Osmanlı: maddenin kendisi `olayaGit`e. Başka devlet: sitenin odak yolu (acilis.js `uygula`).
-  const git = DEVLET === "osmanli"
-    ? `const o=(window[${JSON.stringify(m.dizi)}]||[]).filter(x=>x&&x.t===${JSON.stringify(m.t)})[${m.n}];if(!o)return'MADDE YOK';
+  const git = (LISTE ? `if(window.__gzDev!==${JSON.stringify(DEVLET)}){window.__gzDev=${JSON.stringify(DEVLET)};window.__gzBos=false;}` : "") + (DEVLET === "osmanli"
+    ? `${LISTE ? "ODAK_AYARLA('__sifirla__');" : ""}const o=(window[${JSON.stringify(m.dizi)}]||[]).filter(x=>x&&x.t===${JSON.stringify(m.t)})[${m.n}];if(!o)return'MADDE YOK';
     const once=harita.getCenter().toArray()+'';olayaGit(o.gi==null?Object.assign({},o,{gi:gunIdx(o.t)}):o,false,true);`
     : `ODAK_AYARLA(${JSON.stringify(DEVLET)});const uy=x=>x.t===${JSON.stringify(m.t)}&&x.b.startsWith(${JSON.stringify(m.b)});
     let o=ODAK_GEZINTI.liste().find(x=>uy(x.m));
@@ -88,7 +91,7 @@ for (let i = 0; i < L.length; i++) {
     // Yukarıdaki jumpTo sitenin haberi olmadan kamerayı ülkeye açar; site ise öncekiyle aynı odaktaki maddede kamerayı oynatmaz
     // ("zaten oradayız"). Sıfırlanmazsa ilk kare ve aynı yerdeki ikinci madde dünya ölçeğinde çıkar (01.01.2027, Perpignan 1475).
     sonUcusKonumAnahtari=null;_otoSon=null;
-    const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
+    const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`);
   const ifade = `(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
     // YASLAMA (31.12.2026): renkler belgeli sınır hattına oturana dek ekranda HAM gövde durur (sahte dilim, kama). Hesap 1,2 sn
@@ -120,6 +123,6 @@ for (let i = 0; i < L.length; i++) {
   if (g?.data) writeFileSync(join(cikti, ad), Buffer.from(g.data, "base64"));
   satir.push(`${ad} | ${m.k} | ${z} | ${m.b} | ${m.d.slice(0, 260)}`);
   writeFileSync(join(cikti, "liste.txt"), satir.join("\n") + "\n");   // koşu yarıda kalırsa da liste resimlerle uyumlu
-}
+} }
 console.log("tamam", satir.length, "→", cikti);
 await bitir(0);
