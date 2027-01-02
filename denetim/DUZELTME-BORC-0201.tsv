@@ -1,0 +1,374 @@
+borc	satir	karar	aciklama	kaynak	degisen_kimlik	metin_denetimi
+LAB2-70	4810	zaten yapılmış	m-017514 1920-07-03 gününde, kaynağı değişmiş	veri	-	
+B-TOPLA-3112-137	4585	zaten yapılmış	m-017514 1920-07-03, m-232974 1920-04-22	veri	-	
+B-PAR-2	3953	zaten yapılmış	Rodos, İstanköy ve öteki adalarda isg ingiltere 1945-05-08 > 1947-03-31; m-018465 ve m-981043 var	Hellenic Parliament Foundation /393, /395 (okundu): «On 31 March 1947 administration transfer»	-	
+B-DUZELT-FRANSA-3112-1	4228	zaten yapılmış	Cahors ingiltere 1360-10-24 > 1369-01-01 yazılı	Tout 1905 (kayıtta); deremilitari.org, Savy (okundu)	-	
+B-AMERIKA-3112-7	4354	zaten yapılmış	Bratislava, Žilina, Nitra, Trenčín ve Prešov’da isg almanya 1944-08-29’dan kurtuluşa dek yazılı	veri	-	
+B-ITALYA-0101-50	5896	zaten yapılmış	m-972840 (Palermo), m-972841 (Messina) var; Katanya ve Agrigento 02.01.2027’de m-972841’e bağlandı; Trapani ile Sirakuza işgal dışıydı	Corbett 1739 ve Armstrong 1892 (kayıttaki okuma)	m-972841	eklenen: «Katanya ve Agrigento da İspanyolların elindeydi» (kaynak: yalnız Siraküza, Trapani, Milazzo dışarıda)
+B-AY2-2	3750	zaten yapılmış	Çongqing 1644-07-23 daxi-zhang, 1645-03-28 guney-ming; Çengdu 1644-09-09 daxi-zhang	veri	-	
+B-OSMANLI-3112-77	4665	zaten yapılmış	Mohaç 1526’da Macar yönetiminde kalıyor, Osmanlı dilimi 1542’den	veri	-	
+B-AMERIKA-0101-05	5754	zaten yapılmış	New Orleans ve St. Louis 1800-10-01 fransa-cumhuriyet, 1803-04-30 abd; antlaşma günü kuralı. Ayrıntı: New Orleans «ispanya», St. Louis «yeni-ispanya» kimliğiyle duruyor	Avalon: San Ildefonso, Paris (kayıtta)	-	
+B-BIT-14	3279	zaten yapılmış	Yenipazar isg almanya 1941-04-17 > 1944-11-30 yazılı	Hronologija NOR (kayıtta)	-	
+B-SINIR-1223-2	253	zaten yapılmış	Katye isg israil-devleti 1967-06-09 > 1976-02-22, madde m-981045	FRUS (kayıtta)	-	
+satir-3657	3657	zaten yapılmış	Katye isg israil-devleti 1967-06-09 > 1976-02-22 yazılı	FRUS (kayıtta)	-	
+satir-2714	2714	zaten yapılmış	Şan noktaları 1886-01-01’den İngiliz yönetiminde, Loikaw karenni 1889-1948	veri	-	
+B-HAVVA1850-0101-13	5946	zaten yapılmış	sikkim-krallik tabi: hindistan-cumhuriyeti himayesi 1950-12-05 > 1975-05-16 var; antlaşma metni md. II bu turda okundu	ir.nbu.ac.in (antlaşma metni): «Sikkim shall continue to be a Protectorate of India»	-	
+B-TOPLUKURAL-0101-25	6486	zaten yapılmış	Grammos kırılması 30 Ağustos 1949, m-030086 ile aynı gün; Vitsi 28 Ağustos’ta beyanlı	Oxford Companion to Military History (kayıtta)	-	
+D-H2000-1215-5	739	zaten yapılmış	m-031715 (Eritre 1993-05-24) ve m-032034 (Cidde 2000-06-12) var	veri	-	
+B-DOGU-0101-20	5746	kuralla kapandı	1768 öncesi teslim alınıp tutulan yer sahip değiştirir (TOPLU-KURAL); Polotsk 1563-1579 s: dilimi kalır	kural	-	
+B-TOPLA-3112-66	4515	kuralla kapandı	antlaşma imza günü sahiplik günüdür; harita 19 Ocak 1493’te kalır, fiilî teslim 10 Eylül 1493 kayıtta beyanlı	kural	-	
+B-SD-HAVVA-1223-7	2353	kaynakla çözüldü	Kamerun’un güney şehirlerinde Fransız dilimi 1916-03-04’ten; m-017114 ve m-017105 düzeltildi. Yaunde’nin İngiliz-Fransız kuvvetlerince alınış günü okunmadı	MJP Perpignan cm1919: «Le Cameroun est alors partagé de facto le 4 mars 1916»	Duala, Yaunde, Kribi, Bertua, Yokadouma, Moloundou; m-017114, m-017105	eklenen: güney Fransız payındaydı (12 Mart telgrafı); çıkan: 18 Şubat’ta paylaşım
+B-AFRIKA1912D-0101-1	6371	kaynakla çözüldü	Cabo Juby 1912-11-27’den ispanya; m-016884 bağlandı	27 Kasım 1912 sözleşmesi md. 2 (zaguan.unizar.es 56942); Martínez Milán (redalyc 58644847004)	Cabo Juby; m-016884	çıkan: Britannica dayanağı, İfni; eklenen: asker 1916’da çıktı (Blanco Vázquez)
+B-DUZELT-ISVEC-3112-5	4264	kısmen çözüldü	Parma ve Piacenza 1515-10-13 fransa, 1521-11-20 papalik (m-939005, m-939006); Bologna 1849-02-09 > 1849-05-16 Roma Cumhuriyeti (m-939010). KALAN: Ferrara, Ravenna, Rimini’nin 1849 günleri (arandı: Spada c. 3, iki arama; bulunamadı); 1860 katılışında Treccani «Ravenna» 18 Mart der	Sismondi c. 14: «evacuava Parma e Piacenza»; Treccani EI Parma, Piacenza, Ravenna; Spada c. 3 s. 547-548	Parma, Piacenza, Bolonya; m-939005, m-939006, m-939010, m-010742, m-015469	bütün cümleler Sismondi/Spada’da görüldü
+B-DEVLETSIZ1-0101-7	6440	kısmen çözüldü	Brescia 1509-05-24 fransa, 1512-02-02 venedik, 1512-02-19 fransa, 1512-10 (ay, beyanlı) ispanya, 1516-05-26 venedik; Vicenza 1509-06-05; m-985185 ikizi birleşti. KALAN: Bergamo (1509 girişi, Haziran 1512 ayaklanması ve sonraki el değiştirmelerin günleri Sismondi’de yok)	Sismondi c. 13-14; Treccani DBI Avogadro, Gritti, Trissino	Brescia, Vicenza; m-939002, m-939003, m-939004, m-981046; silinen m-985185	cümleler Sismondi’de görüldü; İspanyol günü yok, beyanlı
+B-ITALYA-0101-07	5853	kısmen çözüldü	Napoli 1501-08-19 > 1503-05-14 fransa (m-939001). KALAN: taşra (Gaeta noktası 1861’den başlar; L’Aquila’nın günü okunmadı; Taranto 1 Mart 1502’de İspanyollara geçti, Treccani, atlasta künye ayrımı yok)	Sismondi c. 13: «19 agosto. I Francesi entrano in Napoli e Gaeta»; Treccani EI Napoli	Napoli; m-939001	bütün cümleler Sismondi’de görüldü
+B-KUZEY-0101-03	4979	kısmen çözüldü	Helsinki isg rusya 1713-05-22 > 1721-09-10 (m-939007). KALAN: Turku 8 Eylül 1713’te alındı, aynı ay boşaltıldı, 1714’teki dönüş günü bulunamadı; Hämeenlinna, Pori, Vaasa, Oulu, Kokkola, Savonlinna günleri bulunamadı (doria.fi ve utupub.fi 403 verdi)	НИУ ВШЭ Биохроника 246184999: garnizon «ночью оставил крепость»; ВЭ Сытина «Або»	Helsinki; m-939007, m-013318	bütün cümleler kaynakta görüldü; Gregoryen gün çevrildi
+B-AMERIKA-3112-3	4350	kaynakla çözüldü	Worms isg fransa-cumhuriyet 1792-10 (ay) > 1793-03-30; m-939008, m-939009	Hist. Museum der Pfalz gravür yazısı: «am 30 Mertz 1793 … die Frantzosen Worms verlassen»; Treccani Worms; Grab, AfS	Worms; m-939008, m-939009	bütün cümleler kaynakta görüldü
+B-SAVAS-ISGAL-0101-23	6581	kaynakla çözüldü	Vranje isg bulgaristan-kralligi 1941-04-19 > 1944-09-07, almanya 1944-09-10 (beyanlı) > 1944-10-11; s: yugoslavya, tutarsız 6 Ekim kalktı	Stojanović 2025 (DOI 10.5937/gufv2502077S); Hronologija NOR s. 874: «ušle u Vranje i Bujanovac, koje su napustili bugarski vojnici»	İvranye (Vranje); m-018144, m-984027	eklenen iki cümle kaynakta görüldü; Alman dönüş günü beyanlı
+B-ITALYA-0101-10	5856	kaynakla çözüldü	Cremona ve Alessandria 1499-1521 dilimleri yazıldı; Pavia, Como, Novara, Legnano zaten vardı	Sismondi c. 13: «I Francesi entrarono in Alessandria nella susseguente mattina»	Cremona, Alessandria; m-010322, m-972801, m-997920, m-010742	cümleler Sismondi’de görüldü; kent günü olmayanlar Milano gününe beyanla bağlandı
+B-ITALYA-0101-54	5900	kaynakla çözüldü	Novara m-010322 ve m-991043’e bağlandı	Sismondi c. 13	m-010322, m-991043	
+B-ITALYA-0101-51	5897	kaynakla çözüldü	Ancona m-014384’e (1799-09-30) bağlandı	Treccani Ancona (m-976002 kaydı)	m-014384	eklenen: garnizon kasıma dek dayandı
+LAB2-7	4745	kaynakla çözüldü	m-010410 günü 14 Mayıs 1503; çift teyit, Testa’nın 16 Mayıs’ı kayıtta	Sismondi c. 13: «il suo solenne ingresso il 14 di maggio»; Treccani EI Napoli	m-010410	gün eklendi
+B-BIRLESIK16-0101-SARDINYA1720	5981	kaynakla çözüldü	m-013306, m-013308 ile birleşti; «İspanya’dan» ifadesi düzeltildi	Treccani EI ve Dizionario di Storia «Sardegna» (kayıttaki okuma)	m-013308; silinen m-013306	çıkan: «iki yüzyıllık»; eklenen: 1717 İspanyol işgali (Kalyari kaydındaki DBI Alberoni)
+B-TOPRAK1-0101-17	6650	kaynakla çözüldü	İstaravşan (Ura-tepe) buhara başlangıcı 1841-10-01 (sıra işareti, beyanlı); m-947014’e bağlandı	Howorth II/2 s. 793, Nalivkine s. 171-172 (m-947014 kaydındaki okuma; bu turda yeniden açılmadı)	İstaravşan; m-947014	metin değişmedi
+B-TOPLA-3112-63	4512	kaynakla çözüldü	m-013142 metninden «beylerbeyi» çıktı; kuvvetler Batı Beyi Mustafa Bûşelâgim’e bağlandı	maddenin kendi kaynakları	m-013142	çıkan: «beylerbeyi»
+LAB2-128	4888	kaynakla çözüldü	m-029248 yalnız 2 Aralık 1920 iktidar devrini anlatıyor; Gümrü Antlaşması m-017607’de. Hovannisian IV bu turda açılmadı	m-017606 kaydı	m-029248	çıkan: antlaşma başlıktan
+B-GEZI-OSMANLI11-3112-4	4111	kısmen çözüldü (not)	ARANDI: Varna halkı Rus birliklerini 27 Temmuz / 8 Ağustos 1878’de karşıladı (Известия на Съюза на учените – Варна 2014); kentten çekilme günü okunmadığı için dilim yazılmadı. Şumnu, Prevadi, Balçık, Kozluca günü BULUNAMADI (arama)	su-varna.org pp_08_20.pdf	-	
+B-TOPLA-3112-73	4522	bulunamadı	ARANDI: Oman, Peninsular War I (gutenberg 53264): Elvas ve Almeida’da Fransız garnizonu, Loison Santarém’de tabur bıraktı; kentlere giriş günü yok, dilim yazılmadı	Oman I	-	
+B-BALKAN-HARITA-0101-22	5249	bulunamadı	ARANDI: Pap Tibor (analecta.hu 11936): kaldırma kararı 26 Ağustos 1860, ilanı 27 Aralık; ilçe listesi ve 18 Kasım 1849 patent metni yok. Künye, boya ve iki madde hazır; harita dilimi için ilçe listesi gerekir	Pap Tibor, analecta.hu	-	
+B-TOPRAK1-0101-19	6652	bulunamadı	ARANDI (Palembang): iki arama, yalnız Vikipedi türü gün (1 Temmuz 1821); Lontar makalesi giriş istedi, dbnl kapalı	-	-	
+B-SAVAS-ISGAL-0101-7	6565	açılamadı	ARANDI: Ekim 1944 günleri için akademik metin bulunamadı; ih-revista.edu.al HTTP 526	-	-	
+B-TOPRAK1-0101-1	6634	açılamadı	ARANDI (Dénia): başlangıç 17/18 Ağustos 1705, bitiş 17 Kasım 1708 yalnız gazete ve haber sitelerinde; raco.cat ve core.ac.uk kapalı listede, ddd.uab.cat ile publicacions.iec.cat zaman aşımı, enciclopedia.cat ve RiMe metninde gün yok	-	-	
+B-DOGU-0101-13	5739	açılamadı	ARANDI: 22 Mart 1882 için üç arama; journals.rudn.ru 403, öteki sonuçlar Vikipedi türü ya da yıl düzeyinde	-	-	
+B-SIRPISYAN-0101-4	6608	bulunamadı	ARANDI: 1804 teslimi için yalnız Vikipedi türü sonuç (1 Mayıs 1804; 17 Nisan diyen de var)	-	-	
+B-Y1912-0101-04	6077	bulunamadı	ARANDI: 1920 devri «sonbahar» düzeyinde (D. Tasić 2007, CEEOL 214079 özeti); gün veren yalnız radyo ve ajans (6-8 Kasım); dlib.si zaman aşımı	-	-	
+B-GEZI-3012-FELEMENK	3166	zaten yapılmış	Brüksel 1585-03-10, Ypres 1584-04-07, Gent 1584-09-17, Anvers 1585-08-17, Nieuwpoort 1583-07-16 dilimleri yazılı; Mechelen atlasta nokta değil	veri	-	
+B-DOGUASYA-0101-04	5916	açılamadı	DENENDİ: zh.wikisource.org kapalı listede, Qing shi gao j.6 açılmadı	-	-	
+B-ITALYA-0101-05	5851	açılamadı	ARANDI: Treccani kotası doldu, «Corte» sayfası okunmadı; nokta eklenmedi	-	-	
+B-OSMANLI-3112-97	4685	açılamadı	Kurukin’in metni açılmadı; gün değişmedi	-	-	
+B-OSMANLI-3112-98	4686	açılamadı	Kurukin’in metni açılmadı; gün değişmedi	-	-	
+B-ORTAAVRUPA-3112-5		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-OSMANLI-3112-74		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-ITALYA-0101-12	5858	denenmedi	veri görüldü: 1859 ucu Zürih gününde (10 Kasım). 1796-05-15 > 1797-07-09 fransa-cumhuriyet s: olarak yazılı; 1768 sonrası kuralına göre işgal olmalı, bütün Lombardiya grubu birlikte taşınmalı	-	-	
+B-BATI3-0101-01	6052	denenmedi	künye kararı gerekir: hollanda dilimleri 26 Temmuz 1581’de başlar, 1572-1581 isyancı yönetim için künye yok	-	-	
+B-K2-KURULUS-0101-3		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-OSMANLI-3112-81	4669	bulunamadı	ARANDI: antlaşmanın 1847 İngilizce çevirisi (ikinci elden, kurdistanica.com, yalnız arama özeti) Kotur ve Makü kalelerini iki tarafın yıkacağını söyler, sahibini yazmaz; S. Ateş’in makalesi kapalı (Cambridge)	-	-	
+B-YUNANISYAN-0101-3		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-ORTAAVRUPA-3112-4	4717	kısmen çözüldü	Lutsk isg avusturya 1915-08-31 > 1916-06-07 (m-939011, m-939012). Ventspils ve Kovel 1915 günü BULUNAMADI (yalnız Vikipedi türü); öteki maddeler denenmedi	Rauchensteiner s. 452, 527; DHM LeMO	Lutsk (Łuck); m-939011, m-939012	bütün cümleler kaynakta görüldü
+B-SD-HAVVA-1223-1		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DUZELT-TOPRAKSIZ-0101-15		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DOGU-0101-11		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-TOPLA-3112-62		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-OSMANLI-3112-85		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+LAB2-135		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-BALKAN-HARITA-0101-10		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DUZELT-TOPRAKSIZ-0101-11		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DUZELT-TOPRAKSIZ-0101-27		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DUZELT-TOPRAKSIZ-0101-30		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-AFRIKA3-0101-04	5825	açılamadı	ARANDI: 16 Kasım 1898 yalnız UNISA tezinin arama özetinde (site kapalı); scientiamilitaria.journals.ac.za zaman aşımı, NWU tezinde gün yok	-	-	
+B-ITALYA-0101-29		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-ITALYA-0101-34		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-AFRIKA1912D-0101-2		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-TOPRAK1-0101-22		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+satir-3026		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-GEZID-93HARBI		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+BIRLESIK-T2-2		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-KAYNAK374-1		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-GEZI-AFRIKA-3012-D5		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-GEZI-ORTAASYA-3012-7		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-OSMANLI-3112-90		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+LAB2-6		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-BALKAN-HARITA2-0101-3		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-FRANSA-0101-08		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-FRANSA-0101-14		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DUZELT-TOPRAKSIZ-0101-10		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DUZELT-TOPRAKSIZ-0101-17		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-AFRIKA3-0101-21		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-ITALYA-0101-03		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-ITALYA-0101-09		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-HAVVA1850-0101-26		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-HAVVA1850-0101-36		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-POSTIT3-0101-06		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-BIRLESIK16-0101-BREZILYA3		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-Y1912-0101-24		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-Y1912-0101-43		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DOGUASYA4-0101-06		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-AFRIKA1912B-0101-6		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-HAVVABOSLUK-0101-18		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-HAVVABOSLUK-0101-34		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-TOPLUKURAL-0101-12		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-TOPRAK1-0101-16		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-DEVLETSIZ-1217-A	114	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-DEVLETSIZ-1217-A			
+A-PI226-1217	115	yineleme	KAPANDI 02.01.2027: yineleme, bkz. A-PI226-1217 (ilk kopya)			
+B-EMRELIC-1215-1	148	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-EMRELIC-1215-1			
+B-EMRELIC-1215-2	149	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-EMRELIC-1215-2			
+B-HAVVA-1215-5	152	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-HAVVA-1215-5			
+B-HAVVA-1215-1	161	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-HAVVA-1215-1			
+B-HAVVA-1215-2	162	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-2 (ilk kopya)			
+B-HAVVA-1215-3	163	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-3 (ilk kopya)			
+B-HAVVA-1215-4	164	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-4 (ilk kopya)			
+B-HAVVA-1215-5	165	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-HAVVA-1215-5			
+B-EMRELIC-1215-3	168	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1215-3 (ilk kopya)			
+B-EMRELIC-1215-4	169	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1215-4 (ilk kopya)			
+B-HAVVA-1215-6	171	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-6 (ilk kopya)			
+B-HAVVA-1215-7	172	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-7 (ilk kopya)			
+B-HAVVA-1215-8	173	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-8 (ilk kopya)			
+B-HAVVA-1215-9	174	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-9 (ilk kopya)			
+B-EMRELIC-1215-3	175	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1215-3 (ilk kopya)			
+B-HAVVA-1215-10	176	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-10 (ilk kopya)			
+B-HAVVA-1215-11	177	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-11 (ilk kopya)			
+B-HAVVA-1215-12	178	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-12 (ilk kopya)			
+B-EMRELIC-1215-3	179	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1215-3 (ilk kopya)			
+B-HAVVA-1215-10	180	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-10 (ilk kopya)			
+B-HAVVA-1215-11	181	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-11 (ilk kopya)			
+B-HAVVA-1215-12	182	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1215-12 (ilk kopya)			
+satir-289	289	zaten yapılmış	KAPANDI 02.01.2027: 603fc29fe ana dalda			
+B-DEVLETSIZ-1217-C2	386	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-DEVLETSIZ-1217-C2 (ilk kopya)			
+A-DOLGU-KENAR-1	640	zaten yapılmış	KAPANDI 02.01.2027: ba86d27ab ana dalda			
+D-EKSEKME-1212-1	656	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-EKSEKME-1212-1			
+D-IRAN-1213-2	689	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-IRAN-1213-2			
+D-IRAN-1213-3	690	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-IRAN-1213-3			
+D-IRAN-1213-4	691	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-IRAN-1213-4 (ilk kopya)			
+D-IRAN-1213-2	692	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-IRAN-1213-2			
+D-IRAN-1213-3	693	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-IRAN-1213-3			
+D-IRAN-1213-4	694	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-IRAN-1213-4 (ilk kopya)			
+D-MISIR-1214-1	695	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-MISIR-1214-1			
+D-H2000-1214-1	719	açık bırakıldı				
+D-GUN-1951-1970-3	750	zaten yapılmış	KAPANDI 02.01.2027: m-030291 ve m-030294 silinmiş, kalan m-018624 1956-04-07			
+D-GUN-1971-2000-8	777	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-GUN-1971-2000-8			
+B-YDD-1216-1	853	zaten yapılmış	KAPANDI 02.01.2027: m-011815 ve kırılma 1591-03-13’te			
+B-HAVVA-1216-ULUSAL-2	1569	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1216-ULUSAL-2 (ilk kopya)			
+B-HAVVA-1216-ULUSAL-2	1570	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1216-ULUSAL-2 (ilk kopya)			
+B-EMRELIC-1217-4	1571	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-4 (ilk kopya)			
+B-EMRELIC-1216-3	1646	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-3 (ilk kopya)			
+B-EMRELIC-1216-4	1647	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-4 (ilk kopya)			
+B-EMRELIC-1216-5	1648	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-5 (ilk kopya)			
+D-KABILE-KAPSAM-1216	1649	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-KABILE-KAPSAM-1216			
+D-TARTISMA-1216k	1650	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1216 (ilk kopya)			
+D-YD-CELISKI-1216	1652	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-YD-CELISKI-1216 (ilk kopya)			
+D-UMIT-BECKWITH-CHI5-1216	1654	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-BECKWITH-CHI5-1216 (ilk kopya)			
+D-UMIT-JSTOR-1216	1656	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-JSTOR-1216 (ilk kopya)			
+D-UMIT-TEYIT3-1216	1658	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-1216 (ilk kopya)			
+D-UMIT-TEYIT3-SON-1216	1660	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-SON-1216 (ilk kopya)			
+D-UMIT-TEYIT3-R10-1217	1661	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-R10-1217 (ilk kopya)			
+D-UMIT-TEYIT3-R11-1217	1662	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-R11-1217 (ilk kopya)			
+D-UMIT-TEYIT3-DUR-1217	1663	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-DUR-1217 (ilk kopya)			
+D-UMIT-DUZELT-1217	1664	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-DUZELT-1217 (ilk kopya)			
+B-EMRELIC-1217-5	1665	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-5 (ilk kopya)			
+D-UMIT-TEYIT3-R10-1217	1700	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-R10-1217 (ilk kopya)			
+D-UMIT-TEYIT3-R11-1217	1701	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-R11-1217 (ilk kopya)			
+D-UMIT-TEYIT3-DUR-1217	1702	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-TEYIT3-DUR-1217 (ilk kopya)			
+D-UMIT-DUZELT-1217	1703	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-DUZELT-1217 (ilk kopya)			
+B-EMRELIC-1217-5	1704	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-5 (ilk kopya)			
+B-POSTIT-280-289-1	1916	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-POSTIT-280-289-1			
+B-POSTIT-280-289-2	1917	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-POSTIT-280-289-2			
+C-UMIT-1219-bosluk1	1956	yineleme	KAPANDI 02.01.2027: yineleme, bkz. C-UMIT-1219- (ilk kopya)			
+C-UMIT-1219-bosluk2	1957	yineleme	KAPANDI 02.01.2027: yineleme, bkz. C-UMIT-1219- (ilk kopya)			
+B-EMRELIC-1215-8	2002	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1215-8 (ilk kopya)			
+satir-2004	2004	yineleme	KAPANDI 02.01.2027: yineleme, bkz. S-GIRIS-1216-1 (ilk kopya)			
+D-SEYAHAT-1215	2005	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-SEYAHAT-1215 (ilk kopya)			
+F-1221-KUCUK-DEVLET	2015	yineleme	KAPANDI 02.01.2027: yineleme, bkz. F-1221-KUCUK-DEVLET (ilk kopya)			
+F-1221-DOGU-ALMANYA	2016	yineleme	KAPANDI 02.01.2027: yineleme, bkz. F-1221-DOGU-ALMANYA (ilk kopya)			
+F-1221-BEL-LUX	2017	yineleme	KAPANDI 02.01.2027: yineleme, bkz. F-1221-BEL-LUX (ilk kopya)			
+satir-2037	2037	zaten yapılmış	KAPANDI 02.01.2027: 4ae50d116 ana dalda			
+B-EMRELIC-1220-G2	2056	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1220-G2 (ilk kopya)			
+B-EMRELIC-1220-G2-OSM	2057	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1220-G2-OSM (ilk kopya)			
+D-IRAN-1215	2064	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-IRAN-1215 (ilk kopya)			
+D-KOMSU-1215	2065	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-KOMSU-1215 (ilk kopya)			
+D-TARTISMA-1215f	2066	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215g	2067	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215h	2068	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215i	2069	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-KABILE-1215	2070	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-KABILE-1215 (ilk kopya)			
+C-SV-1214-1	2071	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. C-SV-1214-1			
+C-SV-1214-2	2072	yineleme	KAPANDI 02.01.2027: yineleme, bkz. C-SV-1214-2 (ilk kopya)			
+A-SV-1214-1	2073	yineleme	KAPANDI 02.01.2027: yineleme, bkz. A-SV-1214-1 (ilk kopya)			
+D-ONEM-BIZANS-1214-1	2074	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-ONEM-BIZANS-1214-1			
+D-ONEM-BIZANS-1214-2	2075	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-ONEM-BIZANS-1214-2 (ilk kopya)			
+D-ONEM-BIZANS-1214-3	2076	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-ONEM-BIZANS-1214-3 (ilk kopya)			
+D-ONEM-BIZANS-1214-4	2077	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-ONEM-BIZANS-1214-4 (ilk kopya)			
+satir-2078	2078	yineleme	KAPANDI 02.01.2027: yineleme, bkz. S-GIRIS-1216-1 (ilk kopya)			
+B-MAC-1215B-1	2088	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215B-1 (ilk kopya)			
+B-MAC-1215B-3	2089	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215B-3 (ilk kopya)			
+B-EMRELIC-1216-YD-T1	2090	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-YD-T1 (ilk kopya)			
+F-1221-PLJEVLJA	2091	yineleme	KAPANDI 02.01.2027: yineleme, bkz. F-1221-PLJEVLJA (ilk kopya)			
+B-EMRELIC-1216-YD-T1	2093	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-YD-T1 (ilk kopya)			
+B-EMRELIC-1216-YD-T2	2094	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-YD-T2 (ilk kopya)			
+D-H2000-1214-11	2097	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-H2000-1214-11			
+D-H2000-1214-12	2098	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1214-12 (ilk kopya)			
+D-H2000-1214-13	2099	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1214-13 (ilk kopya)			
+D-H2000-1215-1	2100	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-1 (ilk kopya)			
+D-H2000-1215-2	2101	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-2 (ilk kopya)			
+D-H2000-1215-3	2102	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-H2000-1215-3			
+D-H2000-1215-4	2103	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-4 (ilk kopya)			
+D-H2000-1215-5	2104	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-5 (ilk kopya)			
+D-H2000-1215-8	2105	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-8 (ilk kopya)			
+D-H2000-1215-7	2106	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-H2000-1215-7			
+D-H2000-1215-6	2107	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-6 (ilk kopya)			
+D-GUN-1971-2000-1	2108	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1971-2000-1 (ilk kopya)			
+D-GUN-1971-2000-2	2109	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1971-2000-2 (ilk kopya)			
+D-GUN-1971-2000-3	2110	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1971-2000-3 (ilk kopya)			
+D-GUN-1971-2000-4	2111	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1971-2000-4 (ilk kopya)			
+D-GUN-1971-2000-5	2112	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1971-2000-5 (ilk kopya)			
+D-GUN-1971-2000-6	2113	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-GUN-1971-2000-6			
+D-GUN-1971-2000-7	2114	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1971-2000-7 (ilk kopya)			
+D-GUN-1951-1970-1	2115	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1951-1970-1 (ilk kopya)			
+D-GUN-1951-1970-2	2116	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1951-1970-2 (ilk kopya)			
+D-GUN-1951-1970-3	2117	zaten yapılmış	KAPANDI 02.01.2027: m-030291 ve m-030294 silinmiş, kalan m-018624 1956-04-07			
+D-GUN-1951-1970-4	2118	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1951-1970-4 (ilk kopya)			
+D-GUN-1951-1970-5	2119	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1951-1970-5 (ilk kopya)			
+D-GUN-1931-1950-1	2120	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1931-1950-1 (ilk kopya)			
+D-GUN-1931-1950-2	2121	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1931-1950-2 (ilk kopya)			
+D-GUN-1931-1950-3	2122	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1931-1950-3 (ilk kopya)			
+D-GUN-1931-1950-4	2123	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1931-1950-4 (ilk kopya)			
+D-GUN-1900-1930-1	2124	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1900-1930-1 (ilk kopya)			
+D-GUN-1900-1930-2	2125	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1900-1930-2 (ilk kopya)			
+D-GUN-1900-1930-3	2126	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1900-1930-3 (ilk kopya)			
+D-GUN-1900-1930-4	2127	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-GUN-1900-1930-4 (ilk kopya)			
+D-MAC1-1215-1	2128	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC1-1215-1 (ilk kopya)			
+D-MAC-1214-6	2129	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC-1214-6 (ilk kopya)			
+D-MAC-1214-7	2130	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC-1214-7 (ilk kopya)			
+D-MAC-1214-8	2132	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC-1214-8 (ilk kopya)			
+D-MAC2-1215-1	2133	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC2-1215-1 (ilk kopya)			
+D-MAC2-1215-2	2134	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC2-1215-2 (ilk kopya)			
+D-MAC2-1215-3	2135	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC2-1215-3 (ilk kopya)			
+D-MAC2-1215-4	2136	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC2-1215-4 (ilk kopya)			
+D-MAC2-1215-5	2137	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC2-1215-5 (ilk kopya)			
+D-MAC2-1215-6	2138	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-MAC2-1215-6 (ilk kopya)			
+D-HAVVA-ABHAZYA-1218d	2140	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-HAVVA-ABHAZYA-1218 (ilk kopya)			
+D-HAVVA-TANINMA-1218b	2145	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-HAVVA-TANINMA-1218 (ilk kopya)			
+satir-2147	2147	yineleme	KAPANDI 02.01.2027: yineleme, bkz. S-GIRIS-1215-1 (ilk kopya)			
+D-SEYAHAT-1215	2148	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-SEYAHAT-1215 (ilk kopya)			
+D-KABILE-1215	2149	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-KABILE-1215 (ilk kopya)			
+D-GUN-1971-2000-8	2150	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-GUN-1971-2000-8			
+D-GUN-1971-2000-8	2151	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-GUN-1971-2000-8			
+D-GUN-1971-2000-8	2152	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-GUN-1971-2000-8			
+D-ALTIGUN-1215-1	2153	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-ALTIGUN-1215-1			
+D-ALTIGUN-1215-1	2154	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-ALTIGUN-1215-1			
+D-GUN-1971-2000-8	2156	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-GUN-1971-2000-8			
+satir-2157	2157	yineleme	KAPANDI 02.01.2027: yineleme, bkz. S-GIRIS-1215-1 (ilk kopya)			
+D-H2000-1215-K4	2158	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-K4 (ilk kopya)			
+D-H2000-1215-K5	2159	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-K5 (ilk kopya)			
+D-H2000-1215-K6	2160	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-K6 (ilk kopya)			
+D-H2000-1215-K7	2161	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-K7 (ilk kopya)			
+D-H2000-1215-K8	2162	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-K8 (ilk kopya)			
+D-H2000-1215-K9	2163	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-K9 (ilk kopya)			
+B-MAC-1215C-1	2164	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215C-1 (ilk kopya)			
+B-MAC-1215C-2	2165	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215C-2 (ilk kopya)			
+B-MAC-1215C-3	2166	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215C-3 (ilk kopya)			
+B-MAC-1215C-4	2167	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215C-4 (ilk kopya)			
+B-MAC-1215C-5	2168	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215C-5 (ilk kopya)			
+B-MAC-1215C-6	2169	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-1215C-6 (ilk kopya)			
+D-H2000-1214-11	2173	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-H2000-1214-11			
+D-H2000-1214-12	2174	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1214-12 (ilk kopya)			
+D-H2000-1214-13	2175	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1214-13 (ilk kopya)			
+D-H2000-1215-1	2176	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-1 (ilk kopya)			
+D-H2000-1215-2	2177	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-2 (ilk kopya)			
+D-H2000-1215-3	2178	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-H2000-1215-3			
+D-H2000-1215-4	2179	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-4 (ilk kopya)			
+D-H2000-1215-5	2180	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-5 (ilk kopya)			
+D-H2000-1215-8	2181	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-8 (ilk kopya)			
+D-H2000-1215-7	2182	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. D-H2000-1215-7			
+D-H2000-1215-6	2183	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-H2000-1215-6 (ilk kopya)			
+B-HAVVA-1217-HIZLIYOL	2203	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1217-HIZLIYOL (ilk kopya)			
+B-EMRELIC-1217-6	2204	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-6 (ilk kopya)			
+B-EMRELIC-1217-1	2205	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-1 (ilk kopya)			
+B-EMRELIC-1217-2	2206	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-2 (ilk kopya)			
+B-EMRELIC-1217-3	2207	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1217-3 (ilk kopya)			
+D-UMIT-GUN-HARITA-1217	2208	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-GUN-HARITA-1217 (ilk kopya)			
+D-UMIT-GUN-HARITA-1217	2209	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-UMIT-GUN-HARITA-1217 (ilk kopya)			
+B-HAVVA-1217-CEVIRI	2210	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1217-CEVIRI (ilk kopya)			
+D-YD-CELISKI-1216	2212	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-YD-CELISKI-1216 (ilk kopya)			
+D-ALTIGUN-1215-1	2214	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-ALTIGUN-1215-1			
+D-ALTIGUN-1215-1	2215	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-ALTIGUN-1215-1			
+D-KUNYE-1215	2216	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-KUNYE-1215 (ilk kopya)			
+D-GUN-1971-2000-8	2217	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-GUN-1971-2000-8			
+D-TARTISMA-1215b	2223	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215b-C	2224	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-BIZANS-1215	2225	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-BIZANS-1215 (ilk kopya)			
+D-IRAN-1215	2226	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-IRAN-1215 (ilk kopya)			
+D-KOMSU-1215	2227	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-KOMSU-1215 (ilk kopya)			
+D-TARTISMA-1215f	2228	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215g	2229	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215h	2230	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-TARTISMA-1215i	2231	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TARTISMA-1215 (ilk kopya)			
+D-KABILE-VARSAYILAN-1216	2232	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-KABILE-VARSAYILAN-1216 (ilk kopya)			
+D-TEYIT-T2-KALAN-1216	2233	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-TEYIT-T2-KALAN-1216 (ilk kopya)			
+D-YD-CELISKI-1216	2235	yineleme	KAPANDI 02.01.2027: yineleme, bkz. D-YD-CELISKI-1216 (ilk kopya)			
+satir-2236	2236	yineleme	KAPANDI 02.01.2027: yineleme, bkz. S-GIRIS-1216-1 (ilk kopya)			
+B-EMRELIC-1215-8	2237	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1215-8 (ilk kopya)			
+B-EMRELIC-1216-1	2238	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-1 (ilk kopya)			
+B-EMRELIC-1216-PAY5	2239	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-PAY5 (ilk kopya)			
+B-EMRELIC-1216-PAY6	2240	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-PAY6 (ilk kopya)			
+B-EMRELIC-1216-PAY7	2241	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-EMRELIC-1216-PAY7 (ilk kopya)			
+B-HAVVA-1225-217	2572	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-HAVVA-1225-217 (ilk kopya)			
+satir-2599	2599	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-2600	2600	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-2780	2780	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-2782	2782	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-2785	2785	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+B-346	2934	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-346 (ilk kopya)			
+B-EMRELIC-1229-621	3028	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-EMRELIC-1229-621			
+B-KASA-2912-ODAK	3065	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-KASA-2912-ODAK (ilk kopya)			
+B-KASA-2912-KRUJA	3066	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-KASA-2912-KRUJA (ilk kopya)			
+B-MAC-2912-ONCEDEN	3067	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-MAC-2912-ONCEDEN (ilk kopya)			
+B-GEZI-IRAN-3012-1	3106	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-1			
+B-GEZI-IRAN-3012-2	3107	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-2			
+B-GEZI-IRAN-3012-3	3108	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-3			
+B-GEZI-IRAN-3012-4	3109	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-GEZI-IRAN-3012-4			
+B-GEZI-IRAN-3012-5	3110	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-GEZI-IRAN-3012-5			
+B-GEZI-IRAN-3012-6	3111	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-6			
+B-GEZI-IRAN-3012-7	3112	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-7			
+B-GEZI-IRAN-3012-8	3113	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-8			
+B-GEZI-IRAN-3012-9	3114	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-9			
+B-GEZI-IRAN-3012-10	3115	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-10			
+B-GEZI-IRAN-3012-11	3116	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-IRAN-3012-11			
+B-GEZI-IRAN-3012-12	3117	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-GEZI-IRAN-3012-12			
+B-GEZI-IRAN-3012-13	3118	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-GEZI-IRAN-3012-13			
+B-GEZI-IRAN-3012-14	3119	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-GEZI-IRAN-3012-14			
+satir-3421	3421	zaten yapılmış	KAPANDI 02.01.2027: m-017165 ve m-017543 silinmiş; kalanlar m-017164 (1916-09-22) ve m-017544 (1920-04-23)			
+AMDZ-3012-1	3479	açık bırakıldı				
+AMDZ-3012-3	3481	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. AMDZ-3012-3			
+AMDZ-3012-4	3482	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. AMDZ-3012-4			
+B-GEZI-ORTAASYA-3012-9	3606	zaten yapılmış	KAPANDI 02.01.2027: m-015988 ile m-945036 birleşmiş (kronoloji_sinir_komsu.js, 1871-07-04)			
+B-BIRLESIK-3012-T6-3	3775	zaten yapılmış	KAPANDI 02.01.2027: dört kent de 1762-11-03 (veride görüldü)			
+B-BIRLESIK-3012-T6-4	3776	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-BIRLESIK-3012-T6-4			
+B-BIRLESIK-3012-T7-DASHUN	3793	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-BIRLESIK-3012-T7-DASHUN			
+satir-3909	3909	yineleme	KAPANDI 02.01.2027: yineleme, bkz. OSMANLI-0101 (ilk kopya)			
+satir-3910	3910	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-3911	3911	yineleme	KAPANDI 02.01.2027: yineleme, bkz. DENIZ-KOMSU-3012 (ilk kopya)			
+satir-3912	3912	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-3913	3913	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+satir-3915	3915	yineleme	KAPANDI 02.01.2027: yineleme, bkz. ilk kopya (ilk kopya)			
+B-GEZI-OSMANLI5-3012-9	3939	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-GEZI-OSMANLI5-3012-9			
+B-KASA3-3012-HAWAII	4005	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-KASA3-3012-HAWAII			
+B-TOPLA-3112-71	4520	zaten yapılmış	KAPANDI 02.01.2027: m-016784 silinmiş, kalan m-949802 (1911-06-08)			
+B-OSMANLI-3112-104	4692	zaten yapılmış	KAPANDI 02.01.2027: m-301213 silinmiş, kalan m-016239 (1882-11-30)			
+B-DUZELT-IBERYA-ASYA-0101-31	5024	zaten yapılmış	KAPANDI 02.01.2027: m-015321 silinmiş, kalan m-015320 (1840-10-08)			
+B-DUZELT-IBERYA-ASYA-0101-32	5025	zaten yapılmış	KAPANDI 02.01.2027: m-015321 silinmiş, kalan m-015320 (1840-10-08)			
+B-DUZELT-BALKAN-0101-143	5208	zaten yapılmış	KAPANDI 02.01.2027: m-009812 ve m-024616 tek maddede birleşmiş (olaylar_ek.js, 1459-06-20)			
+B-AFRIKA2-0101-01	5272	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-01 (ilk kopya)			
+B-AFRIKA2-0101-02	5273	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-02 (ilk kopya)			
+B-AFRIKA2-0101-03	5274	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-03 (ilk kopya)			
+B-AFRIKA2-0101-05	5276	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-05 (ilk kopya)			
+B-AFRIKA2-0101-07	5278	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-07 (ilk kopya)			
+B-AFRIKA2-0101-09	5280	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-09 (ilk kopya)			
+B-AFRIKA2-0101-10	5281	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-10 (ilk kopya)			
+B-AFRIKA2-0101-11	5282	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-11 (ilk kopya)			
+B-AFRIKA2-0101-12	5283	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-12 (ilk kopya)			
+B-AFRIKA2-0101-13	5284	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır B-AFRIKA2-0101-13			
+B-AFRIKA2-0101-14	5285	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-AFRIKA2-0101-14			
+B-AFRIKA2-0101-17	5288	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-17 (ilk kopya)			
+B-AFRIKA2-0101-18	5289	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-18 (ilk kopya)			
+B-AFRIKA2-0101-19	5290	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-19 (ilk kopya)			
+B-AFRIKA2-0101-20	5291	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-20 (ilk kopya)			
+B-AFRIKA2-0101-21	5292	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-AFRIKA2-0101-21			
+B-AFRIKA2-0101-22	5293	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-AFRIKA2-0101-22 (ilk kopya)			
+B-DUZELT-AFRIKA-METIN-0101-70	5366	zaten yapılmış	KAPANDI 02.01.2027: m-028712 birleştirilip silinmiş			
+B-BIRLESIK16-1	5579	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-BIRLESIK16-1 (ilk kopya)			
+B-BIRLESIK16-2	5580	yineleme	KAPANDI 02.01.2027: yineleme, bkz. B-BIRLESIK16-2 (ilk kopya)			
+B-DUZELT-ASYA-METIN-0101-2	5974	zaten yapılmış	KAPANDI 02.01.2027: m-025471 silinmiş, kalan m-012001 (1603-03-24)			
+B-AFRIKA1912B-0101-12	6340	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-AFRIKA1912B-0101-12			
+B-DEVLETSIZ2-0101-12	6518	zaten yapılmış	KAPANDI 02.01.2027: kapalı kopyası var, bkz. B-DEVLETSIZ2-0101-12			
+B-KUSUR6-0101-5	6664	zaten yapılmış	KAPANDI 02.01.2027: m-015913 silinmiş, kalan m-015914 (1868-07-05)			
+D-H2000-1214-1	718	yineleme (eski sürüm)	KAPANDI 02.01.2027: eski sürüm, güncel satır D-H2000-1214-1			

@@ -179,15 +179,15 @@ window.OLAYLAR_EK20 = [
 //    TDV'de %0 ölçülmüş. Dayanak standart akademik anlatı (Utrecht-Rastatt
 //    sonrası düzenlemeler, 1720 Lahey Antlaşması).
 { kimlik:"m-013308","toprak":true,  bolge:1, t:"1720-09-02", ic_not_t:"Treccani Dizionario di Storia 'Sardegna': 'Vittorio Amedeo II di Savoia, che prese possesso dell'isola il 2 sett. 1720' · Enc. Italiana 'Sardegna': 'preso appena possesso della Sardegna (2 settembre 1720)'; Britannica 24 Ağustos 1720 'formally took possession' (9 gün fark, ic_not); eski 1720-02-24 hiçbir kaynakta yok (KASA SALI kuyruğu 44-ek, koordinatör kararı, KASA 4 Kasım 2026)",
-  b:"Sardinya İspanya'dan Savoya hânedanına geçti — Sardinya Krallığı doğdu",
+  b:"Savoya hânedanı Sardinya'yı teslim aldı — Sardinya Krallığı doğdu",
   tur:"antlasma",
-  onem:1, dunya:2, kapsam:"dis",
+  onem:4, bolge_onem:3, dunya:2, kapsam:"dis",
   etiket:["toprak-kayip","konu-askeri","konu-diplomasi","konu-kisiler","konu-hanedan"],
   yer:"Kalyari (Cagliari)",
   yer_id:"Kalyari (Cagliari)",
   kisiler:"",
-  d:"İspanya Veraset Savaşı'nı kapatan düzenlemelerin son halkasında Sardinya adası İspanya'dan alınarak Savoya hânedanına verildi; Savoya dükü karşılığında Sicilya'yı bıraktı ve Sardinya Kralı unvanını aldı. Cagliari ve Sassari böylece iki yüzyıllık İspanyol idaresinden çıktı. Doğan Sardinya Krallığı, bir buçuk asır sonra İtalyan birliğini kuracak devletin çekirdeğidir — yani 1870'te Roma'ya giren İtalya Krallığı'nın kökü buraya iner.", ic_not_d:"⚠️ TDV'nin Sardinya maddesi adanın müslüman ve Akdeniz tarihini anlatıyor, XVIII. yüzyıl hânedan devirlerine girmiyor; kapsayıcı İtalya maddesinde de 1720 geçmiyor. Bu kayıt standart akademik anlatıya dayanır.",
-  kaynak:"Treccani, Dizionario di Storia (2011), madde \"Sardegna\", https://www.treccani.it/enciclopedia/sardegna_(Dizionario-di-Storia)/ — \"Vittorio Amedeo II di Savoia, che prese possesso dell'isola il 2 sett. 1720\" (okuma 24.11.2026; t: günü doğrulandı). Yıl düzeyinde ikinci kaynak: Treccani, Enciclopedia italiana, \"Sardegna\" (1720). Britannica 24 Ağustos 1720 günü ic_not_t'de; Britannica sayfası 403 verdi, okunmadı. TDV Sardinya/İtalya maddeleri 1720'yi kapsamıyor (önceki oturum tespiti, yeniden okunmadı)." },
+  d:"İspanya Veraset Savaşı'nı kapatan düzenlemelerin son halkasında Sardinya adası Savoya hânedanına verildi. Adayı 1717'de İspanya işgal etmişti; Londra Antlaşması onu Sicilya'ya karşılık II. Vittorio Amedeo'ya bıraktı ve Savoya yönetimi adayı 2 Eylül 1720'de teslim aldı; Savoya dükü karşılığında Sicilya'yı bıraktı ve Sardinya Kralı unvanını aldı. Cagliari ve Sassari böylece İspanyol idaresinden çıktı. Doğan Sardinya Krallığı, bir buçuk asır sonra İtalyan birliğini kuracak devletin çekirdeğidir — yani 1870'te Roma'ya giren İtalya Krallığı'nın kökü buraya iner.", ic_not_d:"⚠️ TDV'nin Sardinya maddesi adanın müslüman ve Akdeniz tarihini anlatıyor, XVIII. yüzyıl hânedan devirlerine girmiyor; kapsayıcı İtalya maddesinde de 1720 geçmiyor. Bu kayıt standart akademik anlatıya dayanır.",
+  kaynak:"Treccani, Dizionario di Storia (2011), madde \"Sardegna\", https://www.treccani.it/enciclopedia/sardegna_(Dizionario-di-Storia)/ — \"Vittorio Amedeo II di Savoia, che prese possesso dell'isola il 2 sett. 1720\" (okuma 24.11.2026; t: günü doğrulandı). Yıl düzeyinde ikinci kaynak: Treccani, Enciclopedia italiana, \"Sardegna\" (1720). Britannica 24 Ağustos 1720 günü ic_not_t'de; Britannica sayfası 403 verdi, okunmadı. TDV Sardinya/İtalya maddeleri 1720'yi kapsamıyor (önceki oturum tespiti, yeniden okunmadı).","odak_yer":["Kalyari (Cagliari)", "Sasari (Sassari)", "Alghero", "Oristano"],"ic_not":"B-BIRLESIK16-0101-SARDINYA1720 (02.01.2027): silinen ikiz m-013306 1720-09-02 «Savoya hanedanı Sardinya'yı devraldı» bu maddeye katıldı. Hak Avusturya'nındı, ada fiilen İspanyol işgalindeydi."},
 
 // ═══ GECE PARTİSİ · KRONOLOJİ kovası — ilk 10'un ilk üçü ═══
 // 📌 KOŞU KAYDI: bu maddeler 30 Ağustos koşusu 00:32'de girdiyi anlık

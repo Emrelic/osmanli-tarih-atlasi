@@ -644,10 +644,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Fas'taki Rif Savaşı için asker sevkine tepki gösteren Barselona işçi sınıfı, kilise ve manastırları hedef alan şiddetli bir ayaklanma başlattı; hükümetin sert bastırması ve anarşist eğitimci Francisco Ferrer'in idamı Avrupa kamuoyunda büyük tepki yarattı.",
   kaynak:"standart akademik kaynak (Payne)" },
 
-{ kimlik:"m-016884","toprak":true,  t:"1912-11-27", gun:"27 Kasım 1912 Fransız-İspanyol Madrid antlaşması (30 Mart 1912 Fas-Fransa Fes antlaşmasıdır)", b:"Fas Protektorası'nın kurulması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", 
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Fransa ile imzalanan antlaşmayla İspanya, Fas'ın kuzey (Rif) ve güney (İfni-Tarfaya) bölgelerinde bir himaye yönetimi kurdu; bu, İspanya'nın 1898 sonrası tek ciddi sömürge genişlemesiydi ve on yıl içinde ağır bir askerî bataklığa (Rif Savaşı) dönüşecekti.",
-  kaynak:"Encyclopaedia Britannica, 'Morocco — the protectorate': İspanyol bölgesi 27 Kasım 1912 Fransız-İspanyol antlaşmasıyla · S. G. Payne, Politics and the Military in Modern Spain (1967)", yer_id:"Fas (Fez)" },
 
 { kimlik:"m-017648","toprak":false,  t:"1921-07-22", b:"Annual Felaketi — Rif Savaşı'nda ağır bozgun", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
