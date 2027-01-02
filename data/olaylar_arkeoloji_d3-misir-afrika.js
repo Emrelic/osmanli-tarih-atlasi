@@ -67,7 +67,7 @@ window.OLAYLAR_ARKEOLOJI_D3_MISIR_AFRIKA = [
   "kaynak_turu": "arkeoloji",
   "ic_not_d": "TEK DEĞER MÖ 1480 (kaynak aralık vermiyor) → orta nokta uygulanmaz. Kaynaktan okunan: «Egyptian Occupation, 1480-1080 B.C. 'Conquest of Nubia by the Egyptian pharaohs of the New Kingdom.'». Sayfa kendi iclerinde tutarsiz: Final Kerma 1480-1450 ile Misir isgalinin 1480 baslangici cakisir; I. Thutmosis 1496-1483 isgal basindan once biter. Bronk Ramsey 2010 (95% hpd): III. Thutmosis tahta cikisi 1498-1474 (Shaw/Hornung okullari 1479/1479). Yeni Krallik SONU/Ucuncu Ara Donem basi icin okunmus kaynak yok: Bronk Ramsey 2010 yalnizca XX. Hanedan'in kral cikislarini verir (Ramses XI cikisi 95%: 1116-1090) - dinastinin bitisi DEGIL."
  },
- { kimlik:"m-000297","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1,  "odak_yer":["Aba"], 
+ { kimlik:"m-000297","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1,  "odak_yer":["Zaria (Zazzau)"], 
   "t": "-1499-01-01",
   "k": "gelisme",
   "b": "Nok Kültürü (Orta Nijerya): Nok Kültürü başlar",

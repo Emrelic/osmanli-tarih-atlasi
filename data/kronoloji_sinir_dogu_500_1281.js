@@ -7029,7 +7029,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "tunus-beyligi-fransiz",
    "tunus-ocagi"
   ],
-  "b": "Bardo Antlaşması: Tunus Fransız himayesine girdi — Kartaca",
+  "b": "Bardo Antlaşması: Tunus Fransız himayesine girdi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
