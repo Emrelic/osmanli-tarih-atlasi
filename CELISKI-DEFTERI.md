@@ -2904,3 +2904,12 @@ Atlas: 1538-04-26, dayanak yalnız Britannica · Bernard Lavallé, Francisco Piz
 
 ## Ç-HAVVA-0201-9 — Orange Prensi Willem kanun dışı ilan edildi, mallarına el konuldu (m-038734, 2 Ocak 2027, HAVVA)
 Atlas: 1568-01-24, dayanak yalnız Britannica · J. L. Motley, The Rise of the Dutch Republic, 1568 bölümü (Gutenberg 4815) + George Edmundson, History of Holland, 1922 (Gutenberg 14971); https://gutenberg.org/cache/epub/4815/pg4815-images.html ; https://www.gutenberg.org/cache/epub/14971/pg14971-images.html · ÇELİŞEN: 24 Ocak'ta kanun dışı ilan edildi, mallarına el konuldu → Ocak'ta yargı önüne çağrıldı; ceza 28 Mayıs'ta fermanla. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-10 — Santa Cruz Markisi Azorlar'da (São Miguel açıkları) Prior António'nun filosunu yendi (m-038758, 2 Ocak 2027, HAVVA)
+Atlas: 1582-07-27, dayanak yalnız Britannica · Juan Rodríguez Garat, "«En la Tercera el francés»", Revista de Historia Naval 162 (2023), https://armada.defensa.gob.es/archivo/mardigitalrevistas/rhn/2024/162/artículo1.pdf ; Ernesto Iglesias Almeida, "La gran victoria naval española de 1582...", Revista General de Marina (2012), https://armada.defensa.gob.es/archivo/rgm/2012/0 · ÇELİŞEN: 27 Temmuz 1582 → 26 Temmuz 1582 | ÇELİŞEN: bu yenilgiyle Azorlar'ı üs yapma girişimi çöktü → Terceira ancak 26 Temmuz 1583 çıkarmasıyla alındı. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-11 — I. Oscar tahta çıktı — reform dönemi başladı (m-039027, 2 Ocak 2027, HAVVA)
+Atlas: 1844-03-04, dayanak yalnız Britannica · Terje Bratberg ve Magnus A. Mardal, "Oscar 1.", Store norske leksikon, https://snl.no/Oscar_1. ; Claus Bjørn, "Karl 14. Johan", lex.dk, https://lex.dk/Karl_14._Johan · ÇELİŞEN: 4 Mart 1844 → 8 Mart 1844 | KAYNAKTA YOK: tahta çıkıştan kısa süre sonra Riksdag'a reform tasarıları ve zümrelerin sınırlı kabulü. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-12 — Gustav II Adolf Riga'yı kuşatmaya başladı (Livonya seferi) (m-038784, 2 Ocak 2027, HAVVA)
+Atlas: 1621-08-23, dayanak yalnız Britannica · Ojārs Spārītis, "Die kartographische Darstellung der Belagerung Rigas von Georg Schwengeln (1621)", https://publishup.uni-potsdam.de/files/5998/artikel_Sparitis_69_92.pdf · ÇELİŞEN: kuşatma 23 Ağustos'ta (13 Ağustos JÜ) başladı → kuşatma dönemi 5 Ağustos-16 Eylül, kral 9 Ağustos'ta geldi, halka 10 Ağustos'ta kapandı. Veriye yazılmadı. AÇIK.
