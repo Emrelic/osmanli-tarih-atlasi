@@ -3908,7 +3908,7 @@ window.KRONOLOJI_COK_1923_1945 = [
 
 
 
-{ "ic_not": "BORC-0101C BALKAN-0101-54: Nisan 1941 (kayıttaki USHMM tablosu). · eski gün 1941-01-01", kimlik:"m-018146","toprak":true,  t:"1941-04-01",
+{ "ic_not": "BORC-0101C BALKAN-0101-54: Nisan 1941 (kayıttaki USHMM tablosu). · eski gün 1941-01-01", kimlik:"m-018146", "odak_yer":["Subotica (Szabadka)", "Zenta"], "yer_id":"Subotica (Szabadka)", "kesinlik":"ay","toprak":true,  t:"1941-04-01",
   b:"Macaristan Bačka ve Baranja'yı ilhak etti",
   tur:"toprak-kazanc",
   onem:4,
@@ -4956,7 +4956,7 @@ window.KRONOLOJI_COK_1923_1945 = [
 
 
 
-{ kimlik:"m-018265", "toprak":true,  t:"1943-11-01", ic_not_t:"LAB-3112: t 1943-01-01 → 1943-11-01; dayanak: 'November, 1943'", kesinlik:"ay",
+{ kimlik:"m-018265", "odak_yer":["Mukden (Şenyang)", "Taipei", "Penghu (Pescadores)", "Kahire"], "toprak":true,  t:"1943-11-01", ic_not_t:"LAB-3112: t 1943-01-01 → 1943-11-01; dayanak: 'November, 1943'", kesinlik:"ay",
   b:"Kahire Konferansı: Mançurya, Tayvan ve Peskadorlar'ın Çin'e iadesi kararlaştırıldı",
   tur:"diplomasi",
   onem:4,

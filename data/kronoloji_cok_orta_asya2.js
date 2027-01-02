@@ -73,11 +73,11 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
 
 
 
-{ kimlik:"m-015662","toprak":true,  t:"1859-05-01", b:"Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı", tur:"fetih", onem:3, dunya:1, kapsam:"dis",
-  etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","afganistan"], yer_id:"Feyzâbâd (Bedahşan)", taraflar:["afganistan","kunduz-hanligi"],
-  d:"Kabil Emiri Dost Muhammed Han, Kandahar'ı (1855) aldıktan sonra Belh'i ve kuzey hanlıklarını Afgan yönetimine bağladı; Kunduz'un alınışıyla Bedahşan da tâbi kılındı. Bu, Afganistan'ın kuzeydoğusunda Pamir eteklerine kadar uzanan hâkimiyetin başlangıcıdır; Abdurrahman Han 1883'te bir adım daha ileri gidecekti.",
-  kaynak:"Britannica, «Afghanistan — Dōst Moḥammad (1826–39; 1843–63)» · Ludwig W. Adamec, Historical Dictionary of Afghanistan (Scarecrow Press, 4. bs., 2012). Sayfa verilmedi (web özeti okundu).",
-  gun:"Mayıs–Haziran 1859", ic_not_gun:"Mayıs–Haziran 1859 (web özeti (çoğunlukla Vikipedi); gün bulunamadı). Atlasın Feyzâbâd 1859-01-01 kırılması yıl temsilîdir.",
+{ kimlik:"m-015662", "odak_yer":["Kunduz", "Feyzâbâd (Bedahşan)", "Chah Ab"],"toprak":true,  t:"1859-01-01", kesinlik:"yil", b:"Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı", tur:"fetih", onem:3, dunya:1, kapsam:"dis",
+  etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","afganistan"], yer_id:"Feyzâbâd (Bedahşan)", taraflar:["afganistan", "katagan-mirligi"],
+  d:"Dost Muhammed Han'ın Afgan kuvvetleri 1859'da Kunduz'u Katagan Özbeklerinden aldı. Kunduz'a bağlı Bedahşan da Afgan hâkimiyetini tanıdı.",
+  kaynak:"H. Yule, J. Wood, A Journey to the Source of the River Oxus (yeni bs., Londra 1872) içinde, s. xli: «in 1859 they conquered Kunduz from the Kataghans» · TDV İslâm Ansiklopedisi, «Bedahşan»: 1859, Dost Muhammed Han (Feyzâbâd kaydındaki okuma)",
+  gun:"1859", ic_not_gun:"Yalnız yıl; eski «Mayıs-Haziran» teyitsiz web özetindendi.",
   ic_not_d:"Belh'in Afgan hâkimiyetine geçişi (haritada 1841-01-01 buhara→afganistan) Britannica'da 1859 (kuzey hanlıkları), başka bir özette 1850 diye görünüyor; atlasın 1841 günü 9-18 YIL ERKEN olabilir. Kaynak metniyle sınanmadı: YERLESIM-ONERI.md. · LAB-3112 d’den taşındı: bağladı (Britannica bunu 1859'a koyar);" },
 
 { kimlik:"m-015806","toprak":false,  t:"1864-06-01", b:"Kuça'da Müslüman ayaklanması — Doğu Türkistan'da Qing yönetimi çökmeye başladı", tur:"isyan", onem:4, dunya:2, kapsam:"ic",

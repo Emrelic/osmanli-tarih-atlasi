@@ -463,7 +463,7 @@ window.KRONOLOJI_RUSYA = [
   kapsam_genis:true,
   d:"Binlerce genç narodnik (halkçı) aydın, köylüleri devrimci fikirlerle bilinçlendirmek amacıyla kırsala göç etti; hareket köylülerin ilgisizliği ve devlet baskısıyla büyük ölçüde başarısız oldu, ama Rus devrimci hareketinin sonraki, daha radikal (terörist) aşamalarına zemin hazırladı.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{ kimlik:"m-016161","toprak":true,  t:"1878-07-13", b:"Berlin Antlaşması — San Stefano kazanımları geriletildi", tur:"antlasma", onem:3, dunya:4, kapsam:"dis",
+{ kimlik:"m-016161", "odak_yer":["Sofya", "Filibe", "Tırnova", "Niş"],"toprak":true,  t:"1878-07-13", b:"Berlin Antlaşması — San Stefano kazanımları geriletildi", tur:"antlasma", onem:3, dunya:4, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"Berlin",
   d:"Bismarck'ın arabuluculuğunda toplanan Berlin Kongresi, Bulgaristan'ı üçe bölerek ve Rusya'nın Balkanlar'daki nüfuzunu sınırlayarak San Stefano'nun kazanımlarını büyük ölçüde geri aldı. Rus tarihyazımında bu, askerî zaferin diplomatik olarak \"çalınması\" biçiminde anılan, milliyetçi kamuoyda derin bir hayal kırıklığı yaratan bir dönemeçtir.",

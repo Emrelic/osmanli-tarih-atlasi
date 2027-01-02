@@ -265,11 +265,11 @@ window.KRONOLOJI_BIZANS = [
   d:"Trakya'nın kuzeyindeki en önemli şehir alınarak Balkan içlerine giden yol açıldı. Bizans'ın Avrupa'daki toprakları başkentin çevresindeki dar bir şeride indi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1363'te Edirne ve Filibe'yi zaptettikten sonra Edirne'yi başşehir yapmak suretiyle» ; el-kitabi" },
 
-{ "ic_not": "BORC-0101C BALKAN-0101-13: Ağustos 1366 işlendi; alıntıda fail (Amadeo) adı yok. (gün kırılmaya bağlı, taşınmadı: 1366-08-01)", "gun": "Ağustos 1366", kimlik:"m-008621","toprak":true,  t:"1366-01-01", b:"Savoyalı Amadeo Gelibolu'yu geri aldı — tek Batı yardımı", tur:"toprak-kazanc",
+{ "ic_not": "BORC-0101C BALKAN-0101-13: Ağustos 1366 işlendi; alıntıda fail (Amadeo) adı yok. (gün kırılmaya bağlı, taşınmadı: 1366-08-01)", "gun": "Ağustos 1366", kimlik:"m-008621","toprak":true,  t:"1366-08-01", kesinlik:"ay", b:"Savoyalı Amadeo Gelibolu'yu geri aldı — tek Batı yardımı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   yer_id:"Gelibolu",
   d:"İmparatorun kuzeni olan Savoya kontu küçük bir haçlı filosuyla gelip Gelibolu'yu geri aldı ve Bulgarların elindeki imparatoru kurtardı. Bizans'ın Batı'dan gerçekten aldığı tek somut askerî yardım budur; kale 1376'da yeniden Osmanlılara verilecekti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Murad I» https://islamansiklopedisi.org.tr/murad-i — «Gelibolu'yu aldı (Zilhicce 767 / Ağustos 1366)» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1366-08-23; güvenilir kaynağın tarihi: 1366-08; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Murad I» https://islamansiklopedisi.org.tr/murad-i — «Gelibolu'yu aldı (Zilhicce 767 / Ağustos 1366)» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1366-08-23; güvenilir kaynağın tarihi: 1366-08; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014) · TOPRAK3-0201: yıldan aya alındı; TDV alıntısı ayı verir, harita kırılması da 1366-08-01. Osmanlı bakışı m-008629." },
 
 { kimlik:"m-008649","toprak":false,  t:"1369-01-01", b:"Edirne Osmanlı başşehri oldu — Bizans kuşatıldı", tur:"toprak-kayip",
   onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],

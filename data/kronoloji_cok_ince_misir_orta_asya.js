@@ -26,11 +26,11 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     taraflar:["funj"], etiket:["konu-siyasi"] },
 
   // ── DÂRFÛR (Keira) ──
-  { kimlik:"m-016263", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  sonra:["m-016275"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü»", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1883-12-01", kesinlik:"ay", yer_id:"El-Fâşir", k:"siyasi",tur:"siyasi", b:"Dârfûr, Mısır valisince Mehdî kuvvetlerine teslim edildi",
-    gun:"Aralık 1883 (gün bilinmiyor)", yer:"Fâşir", kisiler:"Muhammed Ahmed el-Mehdî",
-    d:"Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü; Dârfûr Aralık 1883'te Avrupalı valisince Mehdî kuvvetlerine teslim edildi. Keira soyundan Dûd Bence taht iddiasıyla Mehdî'nin yanına gitti.",
-    kaynak:"F. R. Wingate, Mahdiism and the Egyptian Sudan (London 1891), s. 99: Dara Aralık 1883'te Zogal'a teslim oldu (OKUNDU); ay düzeyi · önceki: TDV: muhammed-ahmed-el-mehdi — 'Dârfûr ve Bahrülgazâl de Aralık 1883 ve Nisan 1884'te Avrupalı valilerce Mehdî kuvvetlerine teslim edildi.' · TDV: darfur",
-    ic_not_t:"Ay düzeyi (Aralık 1883).",
+  { kimlik:"m-016263", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  sonra:["m-016275"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü»", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1883-12-23", kesinlik:"gun", yer_id:"Darfur", k:"siyasi",tur:"siyasi", b:"Dârfûr valisi Slatin Mehdî kuvvetlerine teslim oldu",
+    gun:"23 Aralık 1883", yer:"Dara", kisiler:"Muhammed Ahmed el-Mehdî",
+    d:"Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü; Dârfûr'un Avusturyalı valisi Rudolf Slatin 23 Aralık 1883'te Mehdî'nin emîri Zogal'a teslim oldu. Fâşir garnizonu ocak ortasına kadar direndi. Keira soyundan Dûd Bence taht iddiasıyla Mehdî'nin yanına gitti.",
+    kaynak:"F. R. Wingate, Mahdiism and the Egyptian Sudan (London 1891), s. 99: Dara Aralık 1883'te Zogal'a teslim oldu (OKUNDU); ay düzeyi · önceki: TDV: muhammed-ahmed-el-mehdi — 'Dârfûr ve Bahrülgazâl de Aralık 1883 ve Nisan 1884'te Avrupalı valilerce Mehdî kuvvetlerine teslim edildi.' · TDV: darfur · R. Slatin, Fire and Sword in the Sudan (Londra 1896; Gutenberg 41035, okundu 02.01.2027): «agreeing to meet him at Hilla Shieria on the 23rd of December»",
+    ic_not_t:"TOPRAK3-0201: ay → gün, Slatin'in kendi anlatısı.",
     taraflar:["darfur","mehdi"], etiket:["konu-siyasi"] },
 
   // ── MEHDÎ DEVLETİ (Sudan) ──
