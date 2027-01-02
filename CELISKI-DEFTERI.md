@@ -3912,3 +3912,20 @@ TDV «Preveze Deniz Muharebesi»: Andros ve Serifos 1538'de ele geçirildi; İst
 
 ## Ç-BORC2-0201-1 (Zutphen’in İspanya’ya geçtiği gün, 2 Ocak 2027)
 Van den Broek (yay.), Voor God en mijn koning 2009: s. 16 dipnot 52, s. 20 ve bölüm başlığı 21 Eylül 1583 · aynı yayın dipnot 69: 22 Eylül 1583. KARAR: AÇIK; atlas m-939013 21 Eylül’de, ikinci bağımsız kaynak okunmadı.
+## Ç-TOPRAK2-0201-1 (Berka'nın Osmanlı idaresine geçişi, 2 Ocak 2027)
+TDV «Berka»: Mısır'ın fethinden sonra (1517) · TDV «Bingazi»: 1551 Trablusgarp seferi sırasında. TDV «Derne»: 1551'de Osmanlı idaresine geçti. KARAR: yere özgü madde bölge cümlesini ezer: Bingazi ve Derne 1551 (1517-1551 beyanlı boşluk); kendi maddesi bulunmayan öteki beş yer «Berka»yı izler, 1517 (beyanlı). AÇIK: TDV dışı kaynak okunmadı.
+
+## Ç-TOPRAK2-0201-2 (Tanca Antlaşması'nın günü, 2 Ocak 2027)
+TDV «abdurrahman-b-hisam» 26 Ekim 1844, TDV «abdulkadir-el-cezairi» Ekim 1844 · TDV «cezayir» 10 Eylül 1844; 18 Mart 1845 Lalla Mağnîye Antlaşması metni «Traité du 10 septembre de l'an de grâce 1844» (de Clercq V, s. 271). KARAR: 10 Eylül 1844. KAPANDI. 26 Ekim'in onay günü olup olmadığı okunmadı.
+
+## Ç-TOPRAK2-0201-3 (Uman-Zengibar ayrılığını tanıyanlar, 2 Ocak 2027)
+TDV «Uman»: İngiltere, Fransa ve Almanya, 1862 · Bildiri metni (Paris, 10 Mart 1862; RGDIP VI, 1899, s. 313): yalnız İngiltere ve Fransa. KARAR: belge metni. KAPANDI.
+
+## Ç-TOPRAK2-0201-4 (Seyûn 1700-1848, 2 Ocak 2027)
+Western Arabia and the Red Sea (1946), s. 277: Yâfiîler yerleşti, Kesîrîler 1848'de geri aldı · TDV «Hadramut»: 19. yüzyıla gelindiğinde Seyûn Kesîrîlerin. KARAR: TDV kalır (harita kesiri-sultanligi). AÇIK.
+
+## Ç-TOPRAK2-0201-5 (Kiev'in alınışı 1920, 2 Ocak 2027)
+Encyclopedia of Ukraine: 6 Mayıs · IPN: 7 Mayıs. KARAR: AÇIK, veri 6 Mayıs'ta kaldı.
+
+## Ç-KURAL2-0201-1 (Mısır'a bırakılan yerlerin günü 1833, 2 Ocak 2027) — KAPALI
+TDV «İbrâhim Paşa, Kavalalı» 6 Mayıs 1833 (fermanla bildirildi); TDV «Kavalalı Mehmed Ali Paşa» 5-6 Mayıs; Gencer (2016) 5 Mayıs; bazı makaleler 14 Mayıs. Ç-K6-T2M-13 ve Ç-PAY5-1216-9 hükmü sürer: 6 Mayıs 1833. Yerleşimlerdeki v: başlangıcı bu güne bağlandı.

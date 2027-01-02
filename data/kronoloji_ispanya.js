@@ -644,10 +644,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Fas'taki Rif Savaşı için asker sevkine tepki gösteren Barselona işçi sınıfı, kilise ve manastırları hedef alan şiddetli bir ayaklanma başlattı; hükümetin sert bastırması ve anarşist eğitimci Francisco Ferrer'in idamı Avrupa kamuoyunda büyük tepki yarattı.",
   kaynak:"standart akademik kaynak (Payne)" },
 
-{ kimlik:"m-016884","toprak":true,  t:"1912-11-27", gun:"27 Kasım 1912 Fransız-İspanyol Madrid antlaşması (30 Mart 1912 Fas-Fransa Fes antlaşmasıdır)", b:"Fas Protektorası'nın kurulması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", 
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Fransa ile imzalanan antlaşmayla İspanya, Fas'ın kuzey (Rif) ve güney (Tarfaya, yani Cabo Juby) bölgelerinde bir himaye yönetimi kurdu; Cabo Juby'ye asker ancak 1916'da çıktı. Bu, İspanya'nın 1898 sonrası tek ciddi sömürge genişlemesiydi ve on yıl içinde ağır bir askerî bataklığa (Rif Savaşı) dönüşecekti.",
-  kaynak:"27 Kasım 1912 Fransız-İspanyol sözleşmesi md. 2, güney sınırı Dra yatağı, 11. boylam ve 27°40' paraleli (metin: Universidad de Zaragoza, TAZ-TFG-2016-3207 ek s. 2, https://zaguan.unizar.es/record/56942/files/TAZ-TFG-2016-3207_ANE.pdf, okundu 02.01.2027) · imza günü: J. Martínez Milán, Estudios de Asia y África (Redalyc 58644847004, okundu) · S. G. Payne, Politics and the Military in Modern Spain (1967)", yer_id:"Fas (Fez)", odak_yer:["Fas (Fez)","Cabo Juby (Tarfaya)"], ic_not:"B-AFRIKA1912D-0101-1 (02.01.2027): Cabo Juby dilimi bu güne bağlandı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür." },
 
 { kimlik:"m-017648","toprak":false,  t:"1921-07-22", b:"Annual Felaketi — Rif Savaşı'nda ağır bozgun", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],

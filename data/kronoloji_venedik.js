@@ -243,10 +243,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)",
   ic_not:"DOĞRULANDI (V9a, Treccani Storia di Venezia): 29 Mart 1516 (Venedik takvimi more veneto'da 1515 yazılabilir; kaynak Gregoryen yıl 1516 veriyor). | [01.01.2027: kaynak alanından taşınan çalışma notu] KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle; V9a ajan özeti tek başına sayılmadı): Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)" },
 
-{ kimlik:"m-010623","gun":"26 Mayıs 1516", "ic_not": "Gün 1516-10-01 (doğrulanmamıştı) → 26 Mayıs 1516: Treccani, Dizionario Biografico, «Gritti, Andrea»: «è alla riconquista di Brescia del 26 maggio». Brescia'nın 1509-1516 el değiştirmeleri haritada yok (borç). Kaynak alanındaki eski «gün doğrulanmadı» notu 01.01.2027'de buraya alındı.","toprak":true,  t:"1516-05-26", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
-  etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
-  d:"Marignano zaferinin ardından Venedik Brescia'yı geri aldı ve kara toprakları büyük ölçüde yeniden kuruldu. Cumhuriyet bundan sonra İtalya'da yayılmacı değil, elindekini koruyan bir güç olarak davranacaktı.",
-  kaynak:"Treccani, Dizionario Biografico degli Italiani, «Gritti, Andrea»: «è alla riconquista di Brescia del 26 maggio» · Treccani, «Cambrai, lega di»: «nel 1516 Venezia riprese Brescia»" },
 
 { kimlik:"m-010770","toprak":false,  t:"1523-05-20", b:"Andrea Gritti'nin doge seçilmesi ve \"renovatio urbis\"", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","kultur","konu-hanedan","konu-kultur","konu-islahat","konu-hukuk"],

@@ -254,12 +254,6 @@ window.KRONOLOJI_COK_CEZAYIR = [
   gun:"1842 (TDV gün vermez)",
   ic_not_d:"Haritadaki kırılma (emirlikten Fransa’ya) bu maddedir (HAVVA1850-0101)." },
 
-{ kimlik:"m-015384","toprak":false,  t:"1844-09-10", b:"Tanca Antlaşması: Fas Abdülkādir'e desteği kesti", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","konu-diplomasi"], yer_id:"Tanca", taraflar:["abdulkadir","cezayir-fransiz"],
-  d:"İssi (Isly) yenilgisinden sonra Fas sultanı Fransa ile antlaşma imzalayıp Emîr Abdülkādir'e yardım etmemeyi ve onu topraklarında barındırmamayı kabul etti. Abdülkādir'in son dış dayanağı böylece çöktü; emîr gerilla savaşına döndü.",
-  kaynak:"TDV `cezayir`: \"Tanca Antlaşması’yla (10 Eylül 1844)\"",
-  ic_not_ham_gun:"10 Eylül 1844 (TDV `cezayir`)", gun:"10 Eylül 1844",
-  celiski:"TDV `abdulkadir-el-cezairi`: \"1844 Ekiminde imzalanan Tanca Antlaşması’yla\" || `cezayir` 10 Eylül, `abdulkadir-el-cezairi` Ekim 1844 der." },
 
 { kimlik:"m-015389","toprak":false,  t:"1845-10-01", b:"Abdülkādir Sîdî İbrâhîm'de bir Fransız birliğini bozguna uğrattı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Nedrûme","Tilimsan"], taraflar:["abdulkadir","cezayir-fransiz"],

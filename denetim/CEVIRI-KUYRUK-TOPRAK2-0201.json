@@ -1,0 +1,165 @@
+{
+ "not": "toprak2-0201: yeni ya da metni/günü değişen maddeler (75bff81d05 tabanına göre); silinen: m-015384, m-015867, m-039704, m-024982, m-023670",
+ "maddeler": [
+  {
+   "kimlik": "m-025215",
+   "dosya": "devletler.js",
+   "t": "1549-01-31"
+  },
+  {
+   "kimlik": "m-026746",
+   "dosya": "devletler.js",
+   "t": "1803-04-30"
+  },
+  {
+   "kimlik": "m-011530",
+   "dosya": "kronoloji_arabistan.js",
+   "t": "1571-03-01"
+  },
+  {
+   "kimlik": "m-012347",
+   "dosya": "kronoloji_arabistan.js",
+   "t": "1635-10-22"
+  },
+  {
+   "kimlik": "m-015754",
+   "dosya": "kronoloji_arabistan.js",
+   "t": "1862-03-10"
+  },
+  {
+   "kimlik": "m-014819",
+   "dosya": "kronoloji_arabistan.js",
+   "t": "1818-09-09"
+  },
+  {
+   "kimlik": "m-012398",
+   "dosya": "kronoloji_cok_fas.js",
+   "t": "1640-04-23"
+  },
+  {
+   "kimlik": "m-012840",
+   "dosya": "kronoloji_cok_fas.js",
+   "t": "1684-02-15"
+  },
+  {
+   "kimlik": "m-015386",
+   "dosya": "kronoloji_cok_fas.js",
+   "t": "1844-09-10"
+  },
+  {
+   "kimlik": "m-012796",
+   "dosya": "kronoloji_cok_guney_amerika.js",
+   "t": "1680-01-20"
+  },
+  {
+   "kimlik": "m-998206",
+   "dosya": "kronoloji_cok_guney_amerika.js",
+   "t": "1680-08-07"
+  },
+  {
+   "kimlik": "m-998207",
+   "dosya": "kronoloji_cok_guney_amerika.js",
+   "t": "1682-01-01"
+  },
+  {
+   "kimlik": "m-013015",
+   "dosya": "kronoloji_cok_guney_amerika.js",
+   "t": "1695-11-20"
+  },
+  {
+   "kimlik": "m-014609",
+   "dosya": "kronoloji_cok_ince_dg_afrika.js",
+   "t": "1810-01-01"
+  },
+  {
+   "kimlik": "m-010636",
+   "dosya": "kronoloji_cok_memluk.js",
+   "t": "1517-01-01"
+  },
+  {
+   "kimlik": "m-003549",
+   "dosya": "kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0928-01-01"
+  },
+  {
+   "kimlik": "m-998202",
+   "dosya": "kronoloji_cok_tunus.js",
+   "t": "1480-01-01"
+  },
+  {
+   "kimlik": "m-015111",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1831-01-01"
+  },
+  {
+   "kimlik": "m-015797",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1864-06-16"
+  },
+  {
+   "kimlik": "m-955011",
+   "dosya": "kronoloji_sinir_asya.js",
+   "t": "1758-12-18"
+  },
+  {
+   "kimlik": "m-017180",
+   "dosya": "kronoloji_sinir_once1281_geriye.js",
+   "t": "1917-11-15"
+  },
+  {
+   "kimlik": "m-943815",
+   "dosya": "kronoloji_sinir_ortadogu.js",
+   "t": "1700-01-01"
+  },
+  {
+   "kimlik": "m-015334",
+   "dosya": "olaylar_ek4.js",
+   "t": "1841-02-19"
+  },
+  {
+   "kimlik": "m-008361",
+   "dosya": "olaylar_ek5.js",
+   "t": "1345-01-01"
+  },
+  {
+   "kimlik": "m-998201",
+   "dosya": "olaylar_ek5.js",
+   "t": "1517-04-13"
+  },
+  {
+   "kimlik": "m-998208",
+   "dosya": "olaylar_ek5.js",
+   "t": "1567-10-05"
+  },
+  {
+   "kimlik": "m-998205",
+   "dosya": "olaylar_ek5.js",
+   "t": "1569-01-01"
+  },
+  {
+   "kimlik": "m-011018",
+   "dosya": "olaylar_ek5.js",
+   "t": "1538-08-01"
+  },
+  {
+   "kimlik": "m-998204",
+   "dosya": "olaylar_ek5.js",
+   "t": "1538-06-07"
+  },
+  {
+   "kimlik": "m-998203",
+   "dosya": "olaylar_ek5.js",
+   "t": "1538-07-13"
+  },
+  {
+   "kimlik": "m-011003",
+   "dosya": "olaylar_ek5.js",
+   "t": "1537-10-01"
+  },
+  {
+   "kimlik": "m-011194",
+   "dosya": "olaylar_lab19_bos_1119.js",
+   "t": "1551-08-15"
+  }
+ ]
+}
