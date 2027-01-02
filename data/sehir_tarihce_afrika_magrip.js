@@ -1565,11 +1565,11 @@ window.SEHIR_TARIHCE_AFRIKA_MAGRIP = [
     "kaynak": "G. Benzoni, «Galeni, Gian Dionigi», DBI 51 (1998) (gün) · E. Naki, OTAM 40 (2016), s. 133 (Ocak 1570) · TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
    },
    {
-    "t": "1573-10-10",
-    "gun": "10 Ekim 1573",
+    "t": "1573-10-11",
+    "gun": "11 Ekim 1573",
     "k": "isgal",
     "b": "İspanyollar şehri yeniden ele geçirdi.",
-    "kaynak": "TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
+    "kaynak": "E. Naki, OTAM 40 (2016), s. 129-144 (gün) · TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
    },
    {
     "t": "1574-09-12",
