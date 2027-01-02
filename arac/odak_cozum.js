@@ -186,6 +186,7 @@ const KESIMLER = [
   ["function _khGunStr(i)", "function _khKirpikPencere("],
   ["var EPOK_DAMGASI =", "// Karar ④/6"],                   // ISARET_KAYNAK + AD_KONUM + adKonumBul
   ["function olayKonumu(o)", "// 🔴 `yakinlikKm`"],
+  ["function odakBoylamUclari(b)", "function maddeOdakKutusu(o)"],   // maddeOdakKutusu bunu çağırır (#687)
   ["function maddeOdakKutusu(o)", "function haritayiOlayaGotur("],
   ["var KRONOLOJI_ID_OZEL", "(function odakKur()"],          // derinKronolojiBindir + cokTarafliKronolojiEkle
   ["var BASLANGIC = gunIdx(", "// ═══"],                    // atlas penceresi (tarihAyarla kıstırır)
@@ -197,7 +198,7 @@ for (const [bas, son, ek] of KESIMLER) {
   try { geval(kes(bas, son) + (ek || "")); } catch (e) { olculemedi("app.js parçası koşmadı (" + bas + "): " + e.message); }
 }
 ["gunIdx", "_khGunStr", "_cDevletIx", "adKonumBul", "olayKonumu", "maddeOdakKutusu",
- "aktifAralik"].forEach(function (f) {
+ "aktifAralik", "odakBoylamUclari"].forEach(function (f) {
   if (typeof W[f] !== "function") olculemedi("app.js'ten kesilen `" + f + "` işlev değil");
 });
 if (!Array.isArray(W.AD_KONUM)) olculemedi("app.js'ten kesilen AD_KONUM dizi değil");
@@ -385,12 +386,22 @@ function devletiYaySessiz(id, t) {
   }
   return "sahnede_degil";
 }
+// 02.01.2027 — `maddeOdakKutusu` app.js'te yeni bir yardımcı çağırır da yardımcı KESIMLER'de
+// yoksa ReferenceError atar. Yutulursa bütün odaklar "OKUNMAYAN" görünür (12.528 sahte çift,
+// `odakBoylamUclari`): aletin eksiği veri kusuru sayılmaz ⇒ ÖLÇÜLEMEDİ.
+function kutuDene(m) {
+  try { return maddeOdakKutusu(m); }
+  catch (e) {
+    if (e instanceof ReferenceError) olculemedi("app.js `maddeOdakKutusu` kesilmemiş bir ad çağırıyor (KESIMLER'e ekle): " + e.message);
+    return null;
+  }
+}
 function govdeSonucu(m, d) {
   if (!DH_VAR) return { dal: "SEKME_OLCULEMEDI" };
   const neden = devletiYaySessiz(d.harita || d.id, m.t);
   if (!neden) return { dal: "SEKME_GOVDE" };
   let k = null;
-  try { k = maddeOdakKutusu({ t: m.t, gi: W.gunIdx(m.t), odak_kimlik: [d.id] }); } catch (e) { k = null; }
+  k = kutuDene({ t: m.t, gi: W.gunIdx(m.t), odak_kimlik: [d.id] });
   return { dal: (k && k.kutu) ? "SEKME_TABI_KUTU" : "SEKME_SESSIZ", neden: neden };
 }
 // 🔴 ZAMAN-GENİŞ-1008 — VERİ PENCERESİ DIŞI kovası (koordinatör hükmü). DÖRT ŞART:
@@ -440,14 +451,14 @@ function sekmeDali(m, d) {
     // 14 Ekim 2026 (KARARLAR-1014 #40) — app.js `maddeAc` bu dalda da `maddeOdakKutusu(m)`
     // çağırıyor (ucusAcik iken); odak yazılı ve kutu kuruluyorsa kamera ORAYA gider.
     let k0 = null;
-    try { k0 = maddeOdakKutusu(m); } catch (e) { k0 = null; }
+    k0 = kutuDene(m);
     if (k0 && k0.kutu) return { dal: "SEKME_KUTU" };
     if (odakYazili(m)) return { dal: "SEKME_OKUNMAYAN", alt: "kipirdamaz_odak" };
     if (yerKonYazili(m)) return { dal: "SEKME_OKUNMAYAN", alt: "kipirdamaz_yer_kon" };
     return { dal: "SEKME_KIPIRDAMAZ" };
   }
   let k = null;
-  try { k = maddeOdakKutusu(m); } catch (e) { k = null; }
+  k = kutuDene(m);
   if (k && k.kutu) return { dal: "SEKME_KUTU" };
   const g = d ? govdeSonucu(m, d) : { dal: "SEKME_GOVDE" };
   if (odakYazili(m)) return { dal: "SEKME_OKUNMAYAN", alt: "govde_odak_kurulmadi", govde: g.dal };
