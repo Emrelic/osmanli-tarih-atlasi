@@ -1260,12 +1260,11 @@ window.DEVLETLER = [
   ]
 },
 { id:"karadag", ad:"Karadağ (Montenegro)", tur:"prenslik", bolge:"balkanlar",
-  f:"1516-01-01", t:"1918-11-26",  baskent:"Cetinje", harita:"karadag",
-  tabi:[{f:"1516-01-01", t:"1852-01-01", ust:"osmanli"}],
+  f:"1697-01-01", t:"1918-11-26",   baskent:"Cetinje", harita:"karadag",
+  tabi:[{f:"1697-01-01", t:"1852-01-01", ust:"osmanli"}],
   ozet:"Dağlık coğrafyası sayesinde fiilen hiç tam boyun eğmeyen küçük prenslik; 1878'de bağımsızlığı tanındı, 1910'da krallığa dönüştü, I. Dünya Savaşı sonunda Sırbistan'la birleşerek ortadan kalktı. `tabi:` 20 Eylül 2026'da eklendi (ENKLAV-0072'nin ölçümü, paket 0072 H-0005a): atlas 1697'den itibaren tam bağımsız yabancı devlet çiziyordu, oysa TDV `karadag` tâbilik bağının II. Danilo döneminde (1852-1860) koptuğunu, bağımsızlığın 1878 Berlin'e kadar tanınmadığını söylüyor — 155 yıllık ayrışma. Biçim `erdel`/`eflak`/`bogdan` emsali: kendi rengi + tâbi kaydı bir arada. Bitiş 1852-01-01 tâbiliğin koptuğu ARALIĞIN başıdır, gün değil eşik işaretidir.",
   kaynak:"karadag",
   kronoloji:[
-    { kimlik:"m-024973",  odak_yer:["Cetinje"], t:"1516-01-01", tur:"kurulus", b:"Piskopos-prenslik (vladika) olarak örgütlendi, dağlık özerkliğini kurumsallaştırdı", kaynak:"Encyclopaedia Britannica, 11. baskı (1911), madde: Montenegro, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1516 (teokratik piskopos-prenslik sistemi 1516'dan 1851'e) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Crna Gora» (gün bulunamadı) arandı, gün bulunamadı · (kaynak-temizlik 30.12.2026): 1516 yılı için dayanak sayılan akademik kaynak bulunamadı; EB1911 ve encyclopedia.com dayanak sayılmaz, Treccani «Montenegro» 1516’yı anmıyor" },
     { kimlik:"m-025947", odak_yer:["Cetinje"], t:"1696-01-01", tur:"hukumdar", b:"Petrović-Njegoš hanedanı piskopos-prensliği kalıtsal hâle getirdi", kaynak:"bulunamadı (19.12.2026: EB1911, Hrvatska enciklopedija ve W. Miller'ın kitaplarında arandı)" },
     { kimlik:"m-028825", odak_yer:["Cetinje"], t:"1912-10-08", tur:"savas", b:"Osmanlı'ya savaş ilan eden ilk Balkan devleti oldu — I. Balkan Savaşı başladı", kaynak:"W. Miller, The Ottoman Empire and its Successors 1801-1922 (1923), https://archive.org/stream/ottomanempireitsmill/ottomanempireitsmill_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: 8 Ekim (1912; Karadağ savaş ilan etti)" }
   ]
@@ -1317,12 +1316,12 @@ window.DEVLETLER = [
   ]
 },
 { id:"fransiz-misir-seferi", ad:"Napolyon'un Mısır Seferi", tur:"gecici-isgal", bolge:"misir-sudan",
-  f:"1798-07-01", t:"1801-10-02", baskent:"Kahire",
+  f:"1798-07-01", t:"1801-10-01", baskent:"Kahire",
   ozet:"Fransız Devrim ordusunun kısa süreli Mısır işgali (geçici, hanedansız dönem); TDV'nin misir maddesinde yalnız başlık düzeyinde geçiyor (detay yok), standart akademik kaynağa göre 1798 Temmuz'unda başladı, İngiliz-Osmanlı ortak harekâtıyla 1801'de sona erdi.",
   kaynak:"Hilal Görgün, MISIR maddesi, 'Fransız İşgali ve Sonrası' bölümü, TDV İslâm Ansiklopedisi, 2004, https://islamansiklopedisi.org.tr/misir; Seyyid Muhammed es-Seyyid, İSKENDERİYE maddesi, Osmanlı Dönemi, TDV İslâm Ansiklopedisi, 2000, https://islamansiklopedisi.org.tr/iskenderiye",
   
   kronoloji:[
-    { kimlik:"m-026711", odak_yer:["Amiens"], t:"1801-10-02", tur:"son", b:"Fransızlar tahliye oldu, Amiens Antlaşması ile sefer resmen sona erdi" }
+    { kimlik:"m-026711", odak_yer:["Londra"], t:"1801-10-01", tur:"son", b:"Londra ön barışı: Fransa Mısır üzerindeki iddialarından vazgeçti", kaynak:"Fondation Napoléon, «La paix d'Amiens (de janvier 1801 à juin 1802)», https://www.napoleon.org/histoire-des-2-empires/chronologies/la-paix-damiens-de-janvier-1801-a-juin-1802/ (okundu 02.01.2027): «La France abandonne toutes ses prétentions en Égypte»",  }
   ]
 },
 { id:"kibris-ingiliz", ad:"Kıbrıs'ın İngiliz İdaresi", tur:"gecici-isgal", bolge:"anadolu",
