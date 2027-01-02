@@ -103,7 +103,7 @@ for (let i = 0; i < L.length; i++) {
     if(typeof ANIM!=='undefined'&&ANIM&&typeof ANIM.bitince==='function')await Promise.race([new Promise(r=>{try{ANIM.bitince(r)}catch(e){r()}}),new Promise(r=>setTimeout(r,20000))]);await new Promise(r=>setTimeout(r,600));
     // ÖRTÜ (02.01.2027): ANIM.bitince, vuruşlar sürerken de dönebiliyor (faz tavanı 2,4 sn; Midilli 1462'de bitti 5,3 sn, son vuruş 7,2 sn).
     // Kalan zamanlayıcılar silinir, örtü kaldırılır: kare haritanın kendi çizimini gösterir.
-    const ortuKaldir=()=>{try{ANT_FARK.zaman.forEach(clearTimeout);ANT_FARK.zaman=[];_antlasmaHal('yok')}catch(e){}};
+    const ortuKaldir=()=>{try{ANT_FARK.zaman.forEach(clearTimeout);ANT_FARK.zaman=[];_antlasmaHal('yok')}catch(e){}for(const k of ['antlasma-fark-dolgu','antlasma-fark-cizgi','kardes-maske-dolgu','kardes-maske-cizgi'])if(harita.getLayer(k))harita.setLayoutProperty(k,'visibility','none')};/* kardes-maske: site, aynı gün BAŞKA maddenin değiştirdiği yeri eski renginde maskeler (Kars 1467'de Çaldıran); kare haritanın kendisini göstersin diye gizli */
     ortuKaldir();await new Promise(r=>setTimeout(r,500));
     let bosta=false;for(let k=0;k<3&&!bosta;k++){bosta=await new Promise(r=>{let b=false;const t=setTimeout(()=>{if(!b){b=true;r(false)}},15000);harita.once('idle',()=>{if(!b){b=true;clearTimeout(t);r(true)}});harita.triggerRepaint();});}
     let durdu=false;{const yer=()=>{const c=harita.getCenter();return c.lng.toFixed(4)+','+c.lat.toFixed(4)+','+harita.getZoom().toFixed(3)};for(let k=0;k<10&&!durdu;k++){const y=yer();await new Promise(r=>setTimeout(r,1200));durdu=y===yer()&&!harita.isMoving()&&harita.areTilesLoaded();}}
