@@ -2919,3 +2919,9 @@ Atlas: 1619-05-09, dayanak yalnız Britannica · A. D. Pont, Die Groot Sinode va
 
 ## Ç-HAVVA-0201-14 — Senghor istifa etti; Abdou Diouf cumhurbaşkanı oldu. (m-031213, 2 Ocak 2027, HAVVA)
 Atlas: 1980-12-31, dayanak yalnız Britannica · M. Leyendecker & S. Mişcoiu, PUR 2020 bölümü, https://books.openedition.org/pur/262686 ; A. Saal, Chronologie 1981, AFDI 27, https://www.persee.fr/doc/afdi_0066-3085_1981_num_27_1_2476 · ÇELİŞEN: 31 Aralık'ta Diouf cumhurbaşkanı oldu → devir 1 Ocak 1981 | KAYNAKTA YOK: 31 Aralık istifası. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-15 — Bundestag başkent ve hükûmet merkezini Berlin'e taşıma kararı aldı. (m-031543, 2 Ocak 2027, HAVVA)
+Atlas: 1991-06-20, dayanak yalnız Britannica · Deutscher Bundestag, Historische Debatten (12); https://www.bundestag.de/dokumente/textarchiv/34518922_debatten12-205422 | bpb Deutschland-Chronik, 20. Juni 1991; https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132389/20-juni-1991/ · ÇELİŞEN: 'başkent ... Berlin'e taşıma kararı' → Berlin'in başkent oluşu Birleşme Antlaşması'nda belirlenmişti; 20 Haziran oylaması yalnız parlamento ve hükûmet merkeziyle ilgili. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-16 — Çok partili düzeni getiren yeni anayasa referandumla kabul edildi. (m-031550, 2 Ocak 2027, HAVVA)
+Atlas: 1991-07-20, dayanak yalnız Britannica · Digithèque MJP (Perpignan), Constitution de 1991; https://mjp.univ-perp.fr/constit/mr1991.htm | aynı metin WIPO Lex; https://www.wipo.int/wipolex/es/text/480884 | Human Rights Watch World Report 1992; https://www.hrw.org/reports/1992/WR92/AFW-05.htm · Referandum 12 Temmuz; 20 Temmuz yayımlama kararnamesinin günü. Bağımsız ikinci kaynak HRW: 'The constitutional referendum took place on July 12.' Düzeltme: gün 1991-07-12 ya da başlık 'yayımlandı'.. Veriye yazılmadı. AÇIK.
