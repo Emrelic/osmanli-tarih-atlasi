@@ -274,10 +274,10 @@ window.OLAYLAR_P0057 = [
   kaynak:"Digithèque MJP (d1793nice, traites/1814paris)" },
 
 { taraflar: ["osmanli"], kimlik:"m-017693","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1922-04-29", k:"kazanc", etiket:["kurtulus","isgal","konu-askeri"],
-  b:"İtalyan birliklerinin Marmaris ve Kuşadası'ndan çekilişi",
-  gun:"24-29 Nisan 1922",
+  b:"İtalyan birliklerinin Marmaris, Kuşadası ve Söke'den çekilişi",
+  gun:"20-29 Nisan 1922",
   ic_not_gun:"ATAM Dergisi (atamdergi.gov.tr tam-metin/41): Kuşadası'ndaki İtalyan askerleri 24 Nisan'da, Marmaris'tekiler 27 Nisan'da çekilmeye başladı; çekilme 29 Nisan 1922'de tamamlandı. Başlangıçlar Mevlüt Çelebi, Belleten 233 (1998). Kuşadası'na ardından giren Yunan kuvvetlerinin bitiş günü bulunamadı — yazılmadı. KUTU-C-1014.",
-  yer:"Marmaris, Kuşadası", yer_id:"Marmaris", kisiler:"",
+  yer:"Marmaris, Kuşadası, Söke", yer_id:"Marmaris", kisiler:"",
   d:"Mayıs 1919'dan beri güneybatı Anadolu kıyılarında bulunan İtalyanlar, Ankara Hükümeti ile yakınlaşmanın ardından işgal bölgesini adım adım boşalttı. Antalya ve Bodrum 1921 yazında boşaltılmıştı; son İtalyan birlikleri Nisan 1922'nin sonunda Kuşadası ve Marmaris'ten de ayrıldı.",
   kaynak:"Çelebi, Belleten 233 (1998) · ATAM Dergisi" },
 

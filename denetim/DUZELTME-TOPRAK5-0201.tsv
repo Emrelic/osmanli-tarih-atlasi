@@ -22,7 +22,7 @@ E7	m-028150	1881-01-17	uygulandı	Memoria Chilena w3-article-693: «17 de enero:
 E8	Paraguay vurgu çizgisi		motor listesi 2	veride karşılığı yok, çizim	ADAY	-
 E9	Cebel-i Lübnan	1864	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
 E10	Filistin 1988	1988	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
-E11	Merciuyun, Bint Cübeyl; m-939060	1982-06-06..2000-05-24	uygulandı (2 yeni nokta)	BM S/17557 par. 14-15, 31; HRW 1999 (Persona Non Grata)	KESIN HATA	4/4
+E11	Merciuyun, Bint Cübeyl; m-939060	1982-06-06..2000-05-24	uygulandı (2 yeni nokta)	BM S/17557 (geçici klasördeki kopya, depoda yok; B-TOPRAK5-0201-21) par. 14-15, 31; HRW 1999 (Persona Non Grata)	KESIN HATA	4/4
 E12	m-029960	1947-10-22	uygulandı (kamera, yazım); kaynak B-TOPRAK5-0201-9	konum GeoNames #1169607	KAMERA	kaynak alanı denetlenemedi
 E13	Çu-Talas	1465	borç B-TOPRAK5-0201-5	nokta zinciri kaynak ister	EKSIK NOKTA	-
 E14	Pasni, Ormara	1778 / 1742	uygulandı (2 yeni nokta)	IGI XVII s. 47-50; XVI «Las Bela»; zincir Turbat ve Bela	EKSIK NOKTA	-
@@ -95,8 +95,12 @@ HS26	m-028891	1915	borç B-TOPRAK5-0201-18	kaynak «1915 güz sonu» der, gün v
 HS27	m-029432	1927-01-29	uygulandı	Aitchison, Cidde Antlaşması: «King of the Hejaz and of Nejd and its Dependencies»	KESIN HATA	1/2 (29 Ocak günü yeniden açılmadı)
 HS28	m-031470	1990	uygulandı	iç not çıkarıldı	KESIN HATA	kaynak yeniden açılmadı
 HS29	m-029736	1944-03-01	gerekçeli ret	Vinnitsa 19 gün sonra, 30 gün içinde	ADAY	-
-HS30	Triyeste 1945-1954		borç B-TOPRAK5-0201-19	Serbest Bölge dilimi ve künyesi yok	ADAY	-
+HS30	Trieste; m-018540, m-018610	1947-09-15..1954-10-05	uygulandı; 1945-1947 borç B-TOPRAK5-0201-19	Koper kaydının günleri	ADAY	metin değişmedi
 HS31	İtalyan kolonileri	1947-09-15	gerekçeli ret	antlaşmanın yürürlük günü; imza maddesi ayrı	ADAY	-
 HS32	Gazze	1956-11-02	gerekçeli ret	maddeden 4-7 gün sonra, veri gün taşıyor	ADAY	-
 HS33	Akmola	1998-05-06	uygulandı (tarihli ad)	yer_ad_donem.js: 1998-05-06’dan «Astana»; gün m-031932	ADAY	-
 HS8, HS13, HS20, HS21	eski koşu satırları		tabanda düzelmiş, yeni harita düzeltir		ESKI KOSU	-
+D1	m-939064..067 (Laçın, Kelbecer, Füzuli, Cebrayıl)	1992-05-17..1993-08-31	uygulandı (4 yeni madde)	HRW/Helsinki 1994	denetim şartı	7/7
+D2	m-939068 Söke, m-939069 Milas	1919-05-17, 1919-06-02	uygulandı (2 yeni madde)	Belleten 233; ATAM	denetim şartı	3/3
+D3	m-017693, m-032030		uygulandı (yer adları eklendi)	ATAM: Söke 20 Nisan 1922	denetim şartı	m-032030 kaynak alanı eski
+D4	Milas bitişi; m-016057; m-026264		uygulandı	CHI IV s. 438: «entered the fort of Delhi on 28 January 1757» görüldü, kaynağa eklendi	denetim şartı	-

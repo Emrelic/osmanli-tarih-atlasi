@@ -6860,5 +6860,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK5-0201-16 (denenmedi): Güney Lübnan 1978-1982 sınır şeridi haritada yok; Merciuyun ve Bint Cübeyl'e 1982'de girildiği gün okunmadı (Sûr'un günü kullanıldı).
 - [ ] B-TOPRAK5-0201-17 (denenmedi): Güney Rusya Beyaz idaresi 1919-1920: Novoçerkask, Rostov, Yekaterinodar, Orel ve Kursk'ta dilim yok; alınma ve kaybedilme günleri okunmadı (m-029077, m-029153).
 - [ ] B-TOPRAK5-0201-18 (denenmedi): m-028891 Sırp ordusunun çekilmesi: metin Ekim 1915 taarruzunu anar, t 1915-01-01 (yıl). Kaynağı «1915 güz sonu» der; gün için kaynak aranmadı.
-- [ ] B-TOPRAK5-0201-19 (denenmedi): Triyeste 1945-1954: Müttefik askerî idaresi ve Serbest Bölge (A ve B bölgeleri) haritada yok; künye ve boya da gerekir.
+- [ ] B-TOPRAK5-0201-19 (denenmedi): Triyeste'de 12 Haziran 1945 - 15 Eylül 1947 İngiliz-Amerikan askerî idaresi haritada yok. 1947-1954 Serbest Toprak dilimi yazıldı.
+- [ ] B-TOPRAK5-0201-20 (bulunamadı): Söke ve Kuşadası'na 29 Nisan 1922'den sonra giren Yunan kuvvetleri: giriş ve çıkış günü Belleten 233'te yok; işgal dilimi yazılmadı.
+- [ ] B-TOPRAK5-0201-21 (karar): BM S/17557'nin okunan kopyası yalnız geçici çalışma klasöründe (s17557.pdf); depoda yok, indirme adresi ve aslıyla aynılığı sınanmadı, un.org kapalı. Dayanan işler: m-939060, Merciuyun ve Bint Cübeyl işgal dilimleri (ikinci kaynak: Human Rights Watch 1999).
 - Kaynak notu: is.muni.cz robot doğrulaması istedi, okunmadı ve yeniden denenmedi.
