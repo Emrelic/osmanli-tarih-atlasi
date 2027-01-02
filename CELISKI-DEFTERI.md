@@ -2931,3 +2931,6 @@ Atlas: 1998-03-31, dayanak yalnız Britannica · Roberto Ortiz de Zárate (ed.),
 
 ## Ç-HAVVA-0201-18 — Askerler Vieira'yı devirdi. (m-031975, 2 Ocak 2027, HAVVA)
 Atlas: 1999-05-07, dayanak yalnız Britannica · Cadernos de Estudos Africanos (journals.openedition.org/cea/5200); Security Council Report, Guinea-Bissau Chronology (securitycouncilreport.org/chronology/guinea-bissau.php) · ÇELİŞEN: 7 Mayıs → makale 6 Mayıs; kronoloji 6-7 Mayıs. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-19 — Kotte kralı Portekiz'e haraç ödemeyi kabul etti; bir Avrupa kralının üstünlüğünü kabul eden ilk Sinhala kralı. (m-024897, 2 Ocak 2027, HAVVA)
+Atlas: 1505-01-01, dayanak yalnız Britannica · Angelo Ribeiro, "Soares de Albergaria, Lopo", Enciclopedia Italiana; https://www.treccani.it/enciclopedia/soares-de-albergaria-lopo_(Enciclopedia-Italiana)/ · ÇELİŞEN: 1505'te haraç → 1518'de vassallık ve yıllık haraç | KAYNAKTA YOK: Avrupa üstünlüğünü kabul eden ilk Sinhala kralı. Veriye yazılmadı. AÇIK.
