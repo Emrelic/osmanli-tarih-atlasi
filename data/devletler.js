@@ -6335,7 +6335,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"gucerat-sultanligi", ad:"Gucerât Sultanlığı", tur:"sultanlik", bolge:"guney-asya",
-  f:"1407-01-01", t:"1573-01-01", baskent:"Ahmedâbâd", harita:"gucerat-sultanligi",
+  f:"1407-01-01", t:"1573-02-26", ic_not_t:"BORC2-0201 (LAB2-207): 1573-01-01 yapay yıl ucuydu; son elde kalan liman Sûrat’ın haritadaki geçiş gününe çekildi (yerleşim kaydının kaynağı)", baskent:"Ahmedâbâd", harita:"gucerat-sultanligi",
   ozet:"Delhi'den kopan Zafer Han'ın (Muzaffer Şah) kurduğu, Hint Okyanusu ticaretiyle zenginleşen ve Portekiz'e karşı Osmanlı'dan yardım isteyen batı Hindistan sultanlığı (kaynak: TDV, madde: gucerat).",
   kaynak:"gucerat",
   kronoloji:[

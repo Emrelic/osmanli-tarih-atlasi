@@ -318,7 +318,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Papa XIII. Gregorius'un fermanıyla Valletta'da Cizvit koleji açıldı ve adada ilk yüksek öğretim kurumu doğdu. Kurum felsefe ve ilâhiyat okuttu, sonradan tıp ve hukuk eklendi. 1769'da Cizvitler kovulunca aynı kurum Malta Üniversitesi'ne dönüşecektir.",
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · gün bilinmiyor" },
 
-{ kimlik:"m-012062","toprak":false,  t:"1607-07-14", b:"Caravaggio'nun tarikata şövalye olarak kabulü", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Malta",
+{ kimlik:"m-012062","toprak":false,  t:"1608-07-14", b:"Caravaggio'nun tarikata şövalye olarak kabulü", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Malta",
   etiket:["kultur","kultur","konu-din","konu-kultur"],
   d:"Roma'da işlediği cinayetten kaçan ressam Caravaggio Malta'ya sığındı ve Büyük Üstat Alof de Wignacourt tarafından itaat şövalyesi yapıldı. Adada kaldığı bir yılda tarikat için birkaç eser üretti. Bir suçlunun sanatı sayesinde şövalye yapılması, tarikatın 17. yüzyıldaki değişen önceliklerini de gösterir.",
   kaynak:"Keith Sciberras, Caravaggio to Mattia Preti: Baroque Painting in Malta (Midsea, 2015) · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798" },
