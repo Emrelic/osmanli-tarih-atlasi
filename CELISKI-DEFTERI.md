@@ -3027,3 +3027,6 @@ Atlas: 0651-01-01, dayanak yalnız Britannica · F. Dalbon, 'Olimpio', DBI 79 (2
 
 ## Ç-HAVVA-0201-50 — Kral Harald Blåtand vaftiz edildi; Danimarka'nın fiilî Hristiyanlaşması (m-003782, 2 Ocak 2027, HAVVA)
 Atlas: 0960-01-01, dayanak yalnız Britannica · I. Skovgaard-Petersen ve S. Pajung, 'Harald Blåtand', https://lex.dk/Harald_Bl%C3%A5tand + I. Skovgaard-Petersen, Dansk Biografisk Leksikon, https://biografiskleksikon.lex.dk/Harald_Bl%C3%A5tand · ÇELİŞEN: 960'taki vaftiz → yaklaşık 965 | KAYNAKTA YOK: Eider güneyindeki Alman topraklarını boyunduruk altına aldı | KAYNAKTA YOK: Julin askerî kolonisini kurdu. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-51 — Pompeius'un Filistin'e girişi (MÖ 63) sonrası Aretas III Roma'nın tâbii kralı oldu, Şam'ı elinde tuttu. (m-019837, 2 Ocak 2027, HAVVA)
+Atlas: -0062-01-01, dayanak yalnız Britannica · Jeffrey Eli Pearson, Contextualizing the Nabataeans (doktora tezi, UC Berkeley, 2011); https://escholarship.org/content/qt4dx9g1rj/qt4dx9g1rj.pdf ; Treccani, "Areta"; https://www.treccani.it/enciclopedia/areta/ · ÇELİŞEN: Şam'ı elinde tuttu → Şam MÖ 72'de Tigranes'çe alındı, MÖ 63 Pompeius düzenlemesiyle Roma denetimine girdi. Veriye yazılmadı. AÇIK.
