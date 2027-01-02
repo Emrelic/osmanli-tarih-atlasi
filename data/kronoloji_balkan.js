@@ -549,7 +549,7 @@ window.KRONOLOJI_BALKAN = [
 
 
 { kimlik:"m-015010","toprak":false,  odak_yer:["Anabolu (Nauplion)","Atina"], taraflar:["yunanistan"], t:"1827-07-06", b:"Londra Protokolü imzalandı", tur:"diplomasi",
-  onem:4, dunya:4, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
+  onem:4, dunya:4, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"İngiltere, Fransa ve Rusya, bir yıl önceki St. Petersburg Protokolü'nün (4 Nisan 1826) devamında Londra'da yeni bir protokol imzalayarak Osmanlı Devleti'ne yıllık vergi veren özerk bir Yunan beyliğinin kurulmasını kararlaştırdı.",
   kaynak:"TDV `yunanistan`: '...İngiltere ve Rusya önce Saint Petersburg Protokolü'nü (4 Nisan 1826), ardından İngiltere, Fransa ve Rusya 6 Temmuz 1827'de Londra Protokolü'nü imzalayıp Osmanlı Devleti'ne yıllık vergi veren bir Yunan beyliğinin kurulmasını kararlaştırdı.'" },
 
