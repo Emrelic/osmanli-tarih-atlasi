@@ -1,0 +1,10 @@
+durum	madde	oran	aciklama
+payda	21434	%100,0	yayındaki haritada 1281-2000 arası, sitede gizli olmayan madde; kimlikle tekil (901 gizli hariç)
+kareyle bakılan	16965	%79,1	herhangi bir makinenin bakılan-madde defterinde kaydı olan
+yalnız betikle sınanan	3519	%16,4	toprak değişimi beklenmeyen ya da veriyle uyuştuğu betikle görülen; kareye bakılmadı
+bekleyen	248	%1,2	191 koşu farkı + 30 metni ya da günü değişmiş + 27 HAVVA listesi
+yeni veride silinmiş	679	%3,2	339 kalan eşine bakılmış + 38 eşine bakılmamış + 302 eşi yazılı değil
+hiç bakılmayan	23	%0,1	denetim/GEZI-HIC-BAKILMAYAN-0201.tsv
+payda dışı: yeni veri	1059	-	yayında henüz olmayan madde
+payda dışı: sitede gizli	131	-	yeni listede olup sitede gösterilmeyen
+not	-	-	1 Ocak'taki %87-88 devlet başına sayılmıştı (aynı madde birden çok devlette) ve MAC'in defteri olmayan döküm sayılarını içeriyordu; bu sayım kimlikle tekil ve yalnız madde defterine dayanıyor
