@@ -4946,3 +4946,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-747 (01.01.2027, HAVVA, harita gezisi): m-952018 (Aragon, 1285): İbiza'nın alınışı 1286 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-748 (01.01.2027, HAVVA, harita gezisi): m-027259 ve m-039014 (Yeni Granada, 1831): kuruluş 1 Ocak mı, 21 Kasım mı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-749 (01.01.2027, HAVVA, harita gezisi): m-028187, m-014975, m-027701, m-027703, m-039014, m-039136 (Peru/Şili 1883, Chiloé 1826, Eflak 1859, Kolombiya 1831 ve 1886): tek dayanak Britannica; akademik kaynakla teyit gerekli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-750 (01.01.2027, HAVVA, harita gezisi): m-018582 (Çin, 1949): Pekin, Nanking ve Şanghay 1 Ekim'den aylar önce alınmıştı, veride işgal dönemi yok; Pekin'in alınış günü kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-751 (01.01.2027, HAVVA, harita gezisi): m-018467 (Český Těšín, 1945): dönüş 9 Mayıs yazılı, komşu Karviná veride 3 Mayıs; doğru gün kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-752 (01.01.2027, HAVVA, harita gezisi): m-015718 (Orta İtalya plebisitleri, 1860): madde 4 Kasım'da, yerler veride Mart ile Ekim arasında geçiyor; maddenin kendi notu da günü doğrulanmamış sayıyor. Dış kaynak denenmedi.
