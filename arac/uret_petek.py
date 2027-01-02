@@ -555,6 +555,10 @@ KOMSU_KUR_BOL = os.environ.get("MOTOR_KOMSU_KUR_BOL") == "1"
 # nokta bir yüzü ancak KENDİ ham hücresi o yüzün kayda değer bir sahibiyse "kendi yüzü"
 # sayar (ayrıntı: örtü boru hattı, `_yaka_suz`). Kapalıyken ⇒ çıktı BİT BİT aynı.
 YAKA_KILIDI = os.environ.get("MOTOR_YAKA_KILIDI") == "1"
+# 🆕 MOTOR-NOKTA-YAKASI-0201: örtü kurulduktan sonra KENDİ hücresinin dışında kalan nokta, kendi ham
+# hücresinden kendisini taşıyan dar parçayı geri alır (ayrıntı: örtü boru hattı, `_yaka_kur`).
+# Kapalıyken ⇒ çıktı BİT BİT aynı.
+NOKTA_YAKASI = os.environ.get("MOTOR_NOKTA_YAKASI") == "1"
 YAKA_ORAN = 0.25          # ham hücre payı, yüzün en büyük ham payına oranla bu eşiğin altındaysa düşer
 SINIR_KISIT =os.environ.get("MOTOR_SINIR_KISIT") == "1"
 SINIR_KISIT_KM = float(os.environ.get("MOTOR_SINIR_KISIT_KM", "80") or "80")
@@ -4205,6 +4209,131 @@ for f in _yetim:
         _en = min((i for i in range(len(noktalar)) if i not in _ENKLAV),
                   key=lambda i: f.distance(noktalar[i]))
     _kume[_en].append(f)
+
+# ═══ 🆕 MOTOR-NOKTA-YAKASI-0201 — NOKTA KENDİ HÜCRESİNİN DIŞINDA KALMASIN ════════
+# KUSUR (ölçüldü, Koşu 1231b `petek_govde.js`): 6.977 noktanın 161'i kendi peteğinin
+#   dışında (110'u 1 km'den çok: Tahran 8,8 · Herat 6,9 · Lagodehi 11,3 · Hopa 2,6 km),
+#   41'inin peteği hiç yok (Sero, Culfa, Oran…). Kaybın TAMAMI bu aşamada doğuyor: ham hücre
+#   noktayı taşıyor, kıyı kesimi ve sonrası mesafeyi değiştirmiyor (Kafkasya kutusu, 8 basamak).
+# İKİ KÖK: ① `dogal_hatta_yasla` ortak kenarı sırta/nehre çekerken kenar noktanın ÜSTÜNDEN
+#   geçiyor (koruma payı yalnız hedef KÖŞEYE bakar, süpürülen alana bakmaz); yüz iki noktalı
+#   olunca YAKA KİLİDİ noktayı düşürüyor. ② Aynı 0,05° hücresini paylaşan noktanın ham hücresi
+#   BOŞ ⇒ kilitteki payı 0 ⇒ mini-Voronoi'ye hiç giremiyor ("örtüde mini-Voronoi böler" sözü
+#   kilit açıkken geçersiz).
+# ÇARE (dar): yaslama ve kilit AYNEN kalır; yalnız dışarıda kalan nokta için bir YAKA kesilir:
+#   ① ham hücresi noktayı taşıyorsa: ham hücre ∩ (uzaklık + YAKA_PAY_KM) yarıçaplı daire —
+#      toprak ızgaranın zaten ona verdiği topraktır; daire kendi yüzüne yetişir.
+#   ② taşımıyorsa (ortak ızgara hücresi · yakası taşınmış tohum): küçük daire, komşu noktalara
+#      göre ORTA DİKMEYLE kesik; hiçbir komşu noktayı içine alamaz.
+#   Yaka sınırı ağa eklenip HER ŞEY yeniden polygonize edilir (ULP kuralı), yüz yüz devredilir;
+#   öteki yüzler eski sahibinde kalır. YAKA_ASGARI altındaki yaka çizilmez (`mp_koord` ~2 km²'den
+#   küçük parçayı zaten yazmıyor): Kalemegdan/Belgrad gibi bitişik ikizler petek almaz, ADIYLA basılır.
+YAKA_PAY_KM = 2.0          # yakanın noktadan asgarî yarıçapı / kendi yüzüne bindirme payı
+YAKA_TAVAN_KM = 25.0       # noktanın kendi yüzüne uzaklığı bundan çoksa da yaka bundan büyük olmaz
+YAKA_IKIZ_KM = 5.0         # ham hücresi olmayan noktada yakanın azamî yarıçapı
+YAKA_ASGARI = 0.0003       # derece² (~3 km²)
+YAKA_BITISIK_KM = 1.0      # bundan yakın iki nokta aynı yerdir (Aigion/Vostitsa): yaka kesilmez
+
+
+def _yaka_daire(i, r_km):
+    """i noktasının çevresinde r_km yarıçaplı daire (enlem düzeltmeli elips)."""
+    _p = noktalar[i]
+    return _scale(_p.buffer(r_km / 111.32, 16), xfact=1.0 / math.cos(math.radians(_p.y)), yfact=1.0)
+
+
+def _yaka_dik(i, j, r_km):
+    """i ile j'nin orta dikmesinin i TARAFINDAKİ yarım düzlem (r_km'yi aşan dikdörtgen)."""
+    a, b = noktalar[i], noktalar[j]
+    k = math.cos(math.radians(a.y))
+    dx, dy = (b.x - a.x) * k, b.y - a.y
+    u = math.hypot(dx, dy)
+    if u <= 1e-9:
+        return Polygon()                       # aynı nokta: ikiz, yaka yok
+    ux, uy, L = dx / u, dy / u, 4.0 * r_km / 111.32 + u
+    mx, my = dx / 2.0, dy / 2.0
+    ks = [(mx - uy * L, my + ux * L), (mx + uy * L, my - ux * L),
+          (mx + uy * L - ux * L, my - ux * L - uy * L), (mx - uy * L - ux * L, my + ux * L - uy * L)]
+    return Polygon([(a.x + x / k, a.y + y) for x, y in ks])
+
+
+def _yaka_kur(kume):
+    """Kendi yüzlerinin dışında kalan noktalar için {nokta: yaka} ve çizilemeyenler."""
+    yaka, ikiz, dolu = {}, [], []
+    for i, fs in enumerate(kume):
+        p = noktalar[i]
+        if any(f.covers(p) for f in fs):
+            continue
+        ham = PETEK[i]
+        if not ham.is_empty and ham.contains(p):
+            k = math.cos(math.radians(p.y))
+            if fs:
+                q = nearest_points(unary_union(fs), p)[0]
+                d = math.hypot((q.x - p.x) * k, q.y - p.y) * 111.32
+            else:
+                d = 0.0
+            r_km = min(d + YAKA_PAY_KM, YAKA_TAVAN_KM)
+            g = ham.intersection(_yaka_daire(i, r_km))
+            # ham hücrenin İÇİNDEKİ yabancı nokta (ortak hücre / taşınmış tohum) dışarıda kalır
+            rakip = [int(j) for j in _nokta_agaci.query(g) if int(j) != i and ham.covers(noktalar[int(j)])]
+        else:
+            kom = [int(j) for j in _nokta_agaci.query(_yaka_daire(i, 2 * YAKA_IKIZ_KM)) if int(j) != i]
+            nn = min([girdi.km(p.y, p.x, noktalar[j].y, noktalar[j].x) for j in kom] or [YAKA_IKIZ_KM])
+            if nn < YAKA_BITISIK_KM:
+                ikiz.append(i)
+                continue
+            r_km = min(nn, YAKA_IKIZ_KM) if ham.is_empty else YAKA_PAY_KM
+            g, rakip = _yaka_daire(i, r_km), kom
+        for j in rakip:
+            g = g.intersection(_yaka_dik(i, j, r_km))
+        for h in dolu:
+            if g.intersects(h):
+                g = g.difference(h)
+        g = next((x for x in _poligonlar(g) if x.covers(p)), None) if not g.is_empty else None
+        if g is None or g.area < YAKA_ASGARI:
+            ikiz.append(i)
+            continue
+        yaka[i] = g
+        dolu.append(g)
+    return yaka, ikiz
+
+
+if NOKTA_YAKASI:
+    _ny, _ny_ikiz = _yaka_kur(_kume)
+    if _ny:
+        _ny_sahip = [(f, i) for i, fs in enumerate(_kume) for f in fs]
+        _ny_yagac = STRtree([f for f, _ in _ny_sahip])
+        _ny_ix = list(_ny)
+        _ny_agac = STRtree([_ny[i] for i in _ny_ix])
+        _ny_yuz = _yuzler_kur(_puruzsuz + _ek_hat + [g.exterior for g in _ny.values()])
+        _ny_kume, _ny_km2, _ny_kayip = [[] for _ in YERLER], 0.0, 0
+        for f in _ny_yuz:
+            q = f.representative_point()
+            eski = [int(k) for k in _ny_yagac.query(q, predicate="within")]
+            icte = [int(k) for k in _ny_agac.query(q, predicate="within")]
+            if not eski:
+                # yaka hattının düğümü ortak kenarı son bitte oynatıp ~1e-18 derece² kırıntı
+                # yüz doğurabiliyor (Kafkasya kutusunda 2): örtüde kalır, değen yüzün sahibine
+                # gider. Daha büyüğü gerçek deliktir ⇒ koşu durur.
+                if f.area > 1e-10:
+                    _ny_kayip += 1
+                    continue
+                eski = [int(k) for k in _ny_yagac.query_nearest(q)]
+            s = _ny_sahip[eski[0]][1]
+            if icte and _ny_ix[icte[0]] != s:
+                s = _ny_ix[icte[0]]
+                _ny_km2 += f.area * 111.32 ** 2 * math.cos(math.radians(f.centroid.y))
+            _ny_kume[s].append(f)
+        _ny_silinen = [YERLER[i]["ad"] for i in range(len(YERLER)) if _kume[i] and not _ny_kume[i]]
+        if _ny_silinen or _ny_kayip:
+            raise SystemExit(f"NOKTA YAKASI: {len(_ny_silinen)} hücre boşaldı {_ny_silinen[:5]}, "
+                             f"{_ny_kayip} yüz sahipsiz kaldı. Koşu durduruldu.")
+        _kume = _ny_kume
+        del _ny_sahip, _ny_yagac, _ny_agac, _ny_yuz, _ny_kume
+        print(f"  📍 NOKTA YAKASI (MOTOR_NOKTA_YAKASI=1): {len(_ny)} nokta kendi yakasını geri aldı, "
+              f"el değiştiren {_ny_km2:,.0f} km²: "
+              + ", ".join(YERLER[i]["ad"] for i in _ny_ix[:12]) + (" …" if len(_ny_ix) > 12 else ""))
+    print(f"  📍 yaka çizilemeyen (bitişik ikiz ya da <~3 km²): {len(_ny_ikiz)}"
+          + (": " + ", ".join(YERLER[i]["ad"] for i in _ny_ikiz) if _ny_ikiz else ""))
 
 PETEK_TAM = []
 for i, fs in enumerate(_kume):
@@ -11186,13 +11315,19 @@ if _uv:
 print(f"Dosya boyutu: {os.path.getsize(CIKTI)//1024} KB")
 
 # ---------------- Doğrulama ----------------
-hata = 0
+# MOTOR-NOKTA-YAKASI-0201: eski sınama yalnız Osmanlı dönemi olan noktayı ve 0,08° (~9 km) payla
+# sayıyordu ⇒ Koşu 1231b'de 202 vakanın 16'sını gördü (Hopa 2,6 km ve Zugdidi 0,1 km görünmedi).
+# Artık her nokta sayılır, pay yoktur; uzaklık km ile basılır (büyükten küçüğe).
+hata, _nd_dis = 0, []
 for j, y in enumerate(YERLER):
-    if not (y["d"] or y["v"]): continue
     if PETEK_D[j].is_empty:
         print(f"  BOŞ PETEK: {y['ad']}"); hata += 1; continue
-    if not PETEK_D[j].buffer(0.08).contains(Point(y["lon"], y["lat"])):
-        print(f"  NOKTA PETEK DIŞINDA: {y['ad']}"); hata += 1
+    _p = Point(y["lon"], y["lat"])
+    if not PETEK_D[j].covers(_p):
+        _q = nearest_points(PETEK_D[j], _p)[0]
+        _nd_dis.append((girdi.km(_p.y, _p.x, _q.y, _q.x), y["ad"]))
+for _km, _ad in sorted(_nd_dis, reverse=True):
+    print(f"  NOKTA PETEK DIŞINDA: {_ad} ({_km:.1f} km)"); hata += 1
 print("Doğrulama:", "tüm yerleşimlerin peteği geçerli ✓" if not hata else f"{hata} uyumsuzluk")
 for d in donemler[:3] + donemler[-3:]:
     print(f"  {d['f']} → {d['t']}  {d['ao']/1e6:5.2f} mn km²  {d['ad'][:44]}")
