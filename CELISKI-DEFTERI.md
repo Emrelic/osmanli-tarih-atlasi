@@ -3974,3 +3974,9 @@ Humphrey 2022 ve BSE: 22 Ekim 1920 · Rabinoviç kronolojisi: 21 Ekim · Norton 
 
 ## Ç-BORC4-0201-3 (Kuzey Kafkasya 1920 günleri, 2 Ocak 2027)
 Stavropol: Rabinoviç 2 Mart · bir arama özeti 29 Şubat (okunmadı, sayılmaz). Maykop: Rabinoviç 25 Mart · başka özet 22 Mart (okunmadı). Vladikavkaz: aynı kaynakta 30-31 Mart. KARAR: okunan kaynağın günü; ikinci bağımsız kaynak aranmadı, günler tek kaynaklıdır.
+
+## Ç-BORC4-0201-4 (Voronej'in beyazlarca alınışı 1919, 2 Ocak 2027)
+Rabinoviç kronolojisi (militera.lib.ru, okundu) ve BSE: 6 Ekim 1919 · karşı gün: 17 (30) Eylül 1919 (denetçi aktardı; bu oturumda okunmadı). KARAR: harita 6 Ekim'de kalır; iki Sovyet kaynağı birbirinden bağımsız sayılamayabilir, karşı günün kaynağı okununca yeniden bakılır. Durum: AÇIK.
+
+## Ç-BORC4-0201-5 (Kursk 1919 ve Rostov 1920, 2 Ocak 2027)
+BSE: Kursk 20 Eylül 1919, Rostov 10 Ocak 1920 · Rabinoviç kronolojisi: Kursk 21 Eylül, Rostov 8 Ocak. KARAR: harita şimdilik BSE gününde; üçüncü kaynak gerekir (B-BORC4-0201-12). Durum: AÇIK.
