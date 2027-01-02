@@ -2937,3 +2937,6 @@ Atlas: 1505-01-01, dayanak yalnız Britannica · Angelo Ribeiro, "Soares de Albe
 
 ## Ç-HAVVA-0201-20 — Trent Savaşı: Aethelred Northumbria'yı yendi, Lindsey Mercia'da kaldı (m-002310, 2 Ocak 2027, HAVVA)
 Atlas: 0678-01-01, dayanak yalnız Britannica · Anglo-Saxon Chronicle (Ingram çevirisi), Avalon Project, https://avalon.law.yale.edu/medieval/ang07.asp + Bede, HE IV.21, https://sourcebooks.fordham.edu/basis/bede-book4.asp · ÇELİŞEN: 678 → 679 | KAYNAKTA YOK: Lindsey'in bu savaşta alınması (IV.21'de). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-21 — Athelstan'ın birleştirmesiyle Doğu Anglia İngiltere krallığına katıldı (m-003539, 2 Ocak 2027, HAVVA)
+Atlas: 0927-01-01, dayanak yalnız Britannica · Anglo-Saxon Chronicle, Avalon Project, https://avalon.law.yale.edu/medieval/ang10.asp · ÇELİŞEN: Athelstan'ın 927 birleştirmesiyle katıldı → Doğu Anglia ordusu 921 yıllığında Edward'a bağlılık yemini etti. Veriye yazılmadı. AÇIK.
