@@ -4941,3 +4941,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-742 (01.01.2027, HAVVA, harita gezisi): Cetinje (1916): Avusturya işgali veride 13 Ocak, 14 Ocak olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-743 (01.01.2027, HAVVA, harita gezisi): m-016716 (Dansai ve Trat, 1907) ve Chanthaburi (1893-1905): Dansai noktası görülmedi, Chanthaburi'deki Fransız işgali veride yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-744 (01.01.2027, HAVVA, harita gezisi): m-012779 (Yarkent, 1678): hanlığın Cungar'a bağlanışı 1705 yerine 1680 dolayında olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-745 (01.01.2027, HAVVA, harita gezisi): m-026235 (Herat, 1750): madde Herat'ın da Şâhruh'a bırakıldığını söylüyor, veride Herat Dürrânî; hangisi doğru. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-746 (01.01.2027, HAVVA, harita gezisi): m-026388 (Ahmed Şah'ın ölümü, 1773): ölüm yılı 1772 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-747 (01.01.2027, HAVVA, harita gezisi): m-952018 (Aragon, 1285): İbiza'nın alınışı 1286 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-748 (01.01.2027, HAVVA, harita gezisi): m-027259 ve m-039014 (Yeni Granada, 1831): kuruluş 1 Ocak mı, 21 Kasım mı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-749 (01.01.2027, HAVVA, harita gezisi): m-028187, m-014975, m-027701, m-027703, m-039014, m-039136 (Peru/Şili 1883, Chiloé 1826, Eflak 1859, Kolombiya 1831 ve 1886): tek dayanak Britannica; akademik kaynakla teyit gerekli. Dış kaynak denenmedi.
