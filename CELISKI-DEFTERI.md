@@ -2934,3 +2934,6 @@ Atlas: 1999-05-07, dayanak yalnız Britannica · Cadernos de Estudos Africanos (
 
 ## Ç-HAVVA-0201-19 — Kotte kralı Portekiz'e haraç ödemeyi kabul etti; bir Avrupa kralının üstünlüğünü kabul eden ilk Sinhala kralı. (m-024897, 2 Ocak 2027, HAVVA)
 Atlas: 1505-01-01, dayanak yalnız Britannica · Angelo Ribeiro, "Soares de Albergaria, Lopo", Enciclopedia Italiana; https://www.treccani.it/enciclopedia/soares-de-albergaria-lopo_(Enciclopedia-Italiana)/ · ÇELİŞEN: 1505'te haraç → 1518'de vassallık ve yıllık haraç | KAYNAKTA YOK: Avrupa üstünlüğünü kabul eden ilk Sinhala kralı. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-20 — Trent Savaşı: Aethelred Northumbria'yı yendi, Lindsey Mercia'da kaldı (m-002310, 2 Ocak 2027, HAVVA)
+Atlas: 0678-01-01, dayanak yalnız Britannica · Anglo-Saxon Chronicle (Ingram çevirisi), Avalon Project, https://avalon.law.yale.edu/medieval/ang07.asp + Bede, HE IV.21, https://sourcebooks.fordham.edu/basis/bede-book4.asp · ÇELİŞEN: 678 → 679 | KAYNAKTA YOK: Lindsey'in bu savaşta alınması (IV.21'de). Veriye yazılmadı. AÇIK.
