@@ -1193,9 +1193,9 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   onem:3,
   dunya:1,
   kapsam:"ic",
-  kaynak:"Britannica 'Theodore I Lascaris'",
+  kaynak:"'Enrico di Hainaut, imperatore latino di Costantinopoli', Federiciana, Treccani, 2005 (imzasız); https://www.treccani.it/enciclopedia/enrico-di-hainaut-imperatore-latino-di-costantinopoli_(Federiciana)/",
   alinti:"After Henry’s death (1216), Theodore strengthened his ties to the Latin empire by taking as his third wife Maria, daughter of the empress Yolande",
-  ic_not:"'Edirne yenilgisinden sonra toparlayan' ifadesi kaynakta yok — d'den çıkarılabilir." },
+  ic_not:"'Edirne yenilgisinden sonra toparlayan' ifadesi kaynakta yok — d'den çıkarılabilir. | Teyit 02.01.2027: yıl ve olgu bu kaynakta okundu («morì avvelenato dalla seconda moglie, una principessa bulgara, l'11 giugno 1216 a Tessalonica»); önceki dayanak yalnız Britannica'ydı. Kaynağın verdiği gün: 11 Haziran 1216 (Enciclopedia Italiana 1932 maddesi de aynı günü veriyor). YER HATASI ŞÜPHESİ: kayıtta yer İstanbul, Henri Selanik'te öldü. Madde imzasız. Kaynakta doğrulanmayan ayrıntı: Edirne yenilgisinden sonra toparlama, tahtın Yolande ailesine geçmesi, Laskaris'in Yolande'nin kızı Maria ile evlenmesi" },
 
 { kimlik:"m-006600","toprak":false,  odak_yer:["Sis"], t:"1216-01-01",
   tur:"savas",
@@ -1325,7 +1325,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   onem:3,
   dunya:1,
   kapsam:"ic",
-  kaynak:"Britannica 'Despotate of Epirus' (britannica.com/place/Despotate-of-Epirus)",
+  kaynak:"'Michele II Angelo Comneno despota di Epiro', Enciclopedia on line, Treccani (imzasız); https://www.treccani.it/enciclopedia/michele-ii-angelo-comneno-despota-di-epiro/", ic_not:"Teyit 02.01.2027: yıl ve olgu bu kaynakta okundu («dallo zio Teodoro, ma riuscì a recuperare il trono nel 1236»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: despotluğun küçülmesi, VIII. Mihail'in üstünlüğünü tanıma (kaynak 1259 Pelagonia yenilgisini veriyor)",
   alinti:"Under Michael II (reigned 1236–71), Epirus was greatly reduced" },
 
 
