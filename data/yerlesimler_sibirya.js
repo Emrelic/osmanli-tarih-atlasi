@@ -55,8 +55,11 @@ window.YERLESIMLER_SIBIRYA = [
   ic_not:"aşiret penceresi: kaynak yılı 1632 (TDV yakutlar: Ruslar 25 Eylül 1632'de Orta Lena'da Lena Kalesi'ni kurdu; Yakut uruğları o sırada Lena havzası boyunca), −25/+50 ⇒ 1607-01-01 … 1682-01-01. kur:/bit: KURULUŞ/YOK OLUŞ DEĞİL, aşiret tanıklığının geçerlik penceresidir (Emre, 18 Kasım 2026, 5 gün + B dolgusu kuralı). Başka tarihli kaynak bulunursa pencere genişler. ASIRET-DEVLETSIZ-DERLEME-1118.",
   s:[] },
 { ad:"Koryak toprakları", tur:"bolge", lat:62.00, lon:166.00, g:0, k:0,
-  kasitli_bosluk:true,bos:"veri-yok", neden:"veri-yok — kaynak Koryakların Rusya'ya tâbilik/haraç ilişkisini netleştirmiyor; yalnız 1769-70 kıtlık/çatışma kaybı ve 1931 Sovyet idaresi kuruluşu biliniyor",
-  s:[] },
+  kasitli_bosluk:true,bos:"veri-yok", neden:"veri-yok — kaynak Koryakların Rusya'ya tâbilik/haraç ilişkisini netleştirmiyor; yalnız 1769-70 kıtlık/çatışma kaybı ve 1931 Sovyet idaresi kuruluşu biliniyor · KUTUP-0201: boşluk yalnız 30 Mart 1867 öncesi içindir",
+  s:[{"f": "1867-03-30", "t": "1917-03-15", "d": "rusya", "kaynak": "Alaska satış antlaşması, Washington 30 Mart 1867, md. I (https://avalon.law.yale.edu/19th_century/treatywi.asp; Anadır kaydında okundu 02.01.2027): hattın batısı Rusya'nın tarafında kaldı. BEYANLI YAKLAŞIKLIK: Anadır ve Çukotka merkezi ile aynı ölçüt; çevredeki Rus kaleleri (Penjinsk, Olyutorsk, Gijiga) daha eskidir, yerli toplulukların ne zaman fiilen bağlandığı okunmadı · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-03-15", "t": "1917-11-07", "d": "rusya-gecici-hukumet", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-11-07", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "Koryak Ulusal Okrugu 10 Aralık 1930'da kuruldu (M. İ. Popov, Koryak şenlikleri derlemesi, 2004, dh-north.org/siberian_studies/publications/pnpopov1.pdf, s. 4, okundu) · günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}] },
 
 // ---------- ③ UZAK DOĞU — Kamçatka (fetih) · Çukotka (devletsiz) ----------
 { ad:"Petropavlovsk-Kamçatskiy", tur:"liman", lat:53.0113, lon:158.6514, g:1, k:3,

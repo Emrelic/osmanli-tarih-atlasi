@@ -144,20 +144,29 @@ window.YERLESIMLER_EK31 = [
 // kaynak: bulunamadı — İtelmen için TDV ARANDI (16 Ağu, iki arama), madde YOK;
 //   yalnız `asya` ve `samanizm` içinde geçiyor. Akademik literatür aranmadı.
 { ad:"Kamçatka (İtelmen toprakları)", tur:"bolge", lat:55.000, lon:158.500, g:0, k:0,
-  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 1281'de yarımadada sahnede nokta YOK (Petropavlovsk kur:1740) ve §2 gereği 642-751 km öteden emiliyordu. İtelmen için TDV ARANDI (16 Ağu): madde YOK, yalnız Asya ve samanizm içinde geçiyor. Akademik literatür aranmadı.",
-  s:[], d:[], v:[] },
+  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 1281'de yarımadada sahnede nokta YOK (Petropavlovsk kur:1740) ve §2 gereği 642-751 km öteden emiliyordu. İtelmen için TDV ARANDI (16 Ağu): madde YOK, yalnız Asya ve samanizm içinde geçiyor. Akademik literatür aranmadı. · KUTUP-0201: boşluk yalnız 30 Mart 1867 öncesi içindir",
+  s:[{"f": "1867-03-30", "t": "1917-03-15", "d": "rusya", "kaynak": "Alaska satış antlaşması, Washington 30 Mart 1867, md. I (https://avalon.law.yale.edu/19th_century/treatywi.asp; Anadır kaydında okundu 02.01.2027): hattın batısı Rusya'nın tarafında kaldı. BEYANLI YAKLAŞIKLIK: Anadır ve Çukotka merkezi ile aynı ölçüt; çevredeki Rus kaleleri (Verhnekamçatsk, Bolşeretsk, Petropavlovsk) daha eskidir, yerli toplulukların ne zaman fiilen bağlandığı okunmadı · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-03-15", "t": "1917-11-07", "d": "rusya-gecici-hukumet", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-11-07", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}], d:[], v:[] },
 
 // kaynak: bulunamadı — Yukagir için TDV ARANDI (16 Ağu), madde YOK.
 //   Akademik literatür aranmadı.
 { ad:"Kolıma havzası (Yukagir toprakları)", tur:"bolge", lat:66.000, lon:152.000, g:0, k:0,
-  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 64°K/152°D hücresi en yakın 1281 noktasına 555 km. Yukagir için TDV ARANDI (16 Ağu): madde YOK. Akademik literatür aranmadı.",
-  s:[], d:[], v:[] },
+  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 64°K/152°D hücresi en yakın 1281 noktasına 555 km. Yukagir için TDV ARANDI (16 Ağu): madde YOK. Akademik literatür aranmadı. · KUTUP-0201: boşluk yalnız 30 Mart 1867 öncesi içindir",
+  s:[{"f": "1867-03-30", "t": "1917-03-15", "d": "rusya", "kaynak": "Alaska satış antlaşması, Washington 30 Mart 1867, md. I (https://avalon.law.yale.edu/19th_century/treatywi.asp; Anadır kaydında okundu 02.01.2027): hattın batısı Rusya'nın tarafında kaldı. BEYANLI YAKLAŞIKLIK: Anadır ve Çukotka merkezi ile aynı ölçüt; çevredeki Rus kaleleri (Nijnekolımsk, Zaşiversk) daha eskidir, yerli toplulukların ne zaman fiilen bağlandığı okunmadı · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-03-15", "t": "1917-11-07", "d": "rusya-gecici-hukumet", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-11-07", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}], d:[], v:[] },
 
 // kaynak: bulunamadı — Çuvan ve Yukagir için TDV ARANDI (16 Ağu), madde YOK.
 //   Akademik literatür aranmadı.
 { ad:"Doğu Sibirya kıyısı (Çuvan-Yukagir)", tur:"bolge", lat:69.6462, lon:160.9149, g:0, k:0,
-  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 68-72°K / 152-168°D hücreleri 507-709 km uzakta; kuzey kıyı şeridi 1281'de noktasızdı. Çuvan/Yukagir için TDV ARANDI: madde YOK.",
-  s:[], d:[], v:[] },
+  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 68-72°K / 152-168°D hücreleri 507-709 km uzakta; kuzey kıyı şeridi 1281'de noktasızdı. Çuvan/Yukagir için TDV ARANDI: madde YOK. · KUTUP-0201: boşluk yalnız 30 Mart 1867 öncesi içindir",
+  s:[{"f": "1867-03-30", "t": "1917-03-15", "d": "rusya", "kaynak": "Alaska satış antlaşması, Washington 30 Mart 1867, md. I (https://avalon.law.yale.edu/19th_century/treatywi.asp; Anadır kaydında okundu 02.01.2027): hattın batısı Rusya'nın tarafında kaldı. BEYANLI YAKLAŞIKLIK: Anadır ve Çukotka merkezi ile aynı ölçüt; çevredeki Rus kaleleri (Nijnekolımsk, Ostrovnoye) daha eskidir, yerli toplulukların ne zaman fiilen bağlandığı okunmadı · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-03-15", "t": "1917-11-07", "d": "rusya-gecici-hukumet", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-11-07", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}], d:[], v:[] },
 
 // ───── İNCE TARAMANIN KALAN TEK GERÇEK KARA BOŞLUĞU ─────
 //
@@ -177,8 +186,11 @@ window.YERLESIMLER_EK31 = [
 //   akademik literatür ARANMADI (İtelmen/Yukagir kayıtlarıyla aynı gerekçe)
 
 { ad:"Penjina havzası (kuzey Koryak)", tur:"bolge", lat:61.1723, lon:156.4398, g:0, k:0,
-  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 60°K/156°D hücresi en yakın 1281 noktasına 576 km. Kamçatka boynu ile Koryak yaylası arasındaki şerit noktasızdı. Koryak için TDV ARANDI: madde YOK.",
-  s:[], d:[], v:[] },
+  kasitli_bosluk:true, bos:"veri-yok", neden:"veri-yok — 60°K/156°D hücresi en yakın 1281 noktasına 576 km. Kamçatka boynu ile Koryak yaylası arasındaki şerit noktasızdı. Koryak için TDV ARANDI: madde YOK. · KUTUP-0201: boşluk yalnız 30 Mart 1867 öncesi içindir",
+  s:[{"f": "1867-03-30", "t": "1917-03-15", "d": "rusya", "kaynak": "Alaska satış antlaşması, Washington 30 Mart 1867, md. I (https://avalon.law.yale.edu/19th_century/treatywi.asp; Anadır kaydında okundu 02.01.2027): hattın batısı Rusya'nın tarafında kaldı. BEYANLI YAKLAŞIKLIK: Anadır ve Çukotka merkezi ile aynı ölçüt; çevredeki Rus kaleleri (Gijiga, Yama) daha eskidir, yerli toplulukların ne zaman fiilen bağlandığı okunmadı · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-03-15", "t": "1917-11-07", "d": "rusya-gecici-hukumet", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1917-11-07", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "günler komşudan: Markovo (Anadır havzası) kaydının zinciri · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}], d:[], v:[] },
 
 ];
 

@@ -305,17 +305,20 @@ window.YERLESIMLER_EK8 = [
 //    idarenin BAŞLADIĞI gündür, ilân edildiği değil.
 //    🔴 TDV'YE BASMIYOR — §4 gereği işaretli, itiraza açık.
 { ad:"Svalbard", tur:"bolge", lat:78.2300, lon:15.7348, g:0, k:0, d:[], kaynak:"Store norske leksikon, «Svalbards historie» (snl.no)", s:[{"f":"1925-08-14","t":"2000-12-31","d":"norvec","kaynak":"Store norske leksikon, «Svalbards historie» (snl.no): takımadalar 14 Ağustos 1925'te resmen Norveç'in parçası oldu; öncesi sahipsiz topraktı (terra nullius)."}],
-  kasitli_bosluk:true,bos:"insansiz", neden:"Terra nullius. Svalbard antlaşması 1920-02-09'da imzalandı ama 1925-08-14'te yürürlüğe girdi — Norveç hükümranlığı atlasın penceresi bittikten SONRA başlıyor. Pencerenin tamamında sahipsiz olması DOĞRUDUR." },
+  kasitli_bosluk:true,bos:"insansiz", neden:"Terra nullius. Svalbard antlaşması 1920-02-09'da imzalandı ama 1925-08-14'te yürürlüğe girdi; boşluk yalnız 14 Ağustos 1925 öncesi içindir." },
   // ⚠️ maske: Longyearbyen (78,2200/15,6500) fiyortta, 2,2 km içeri alındı.
 
-{ ad:"Franz Josef Toprağı", tur:"bolge", lat:80.3300, lon:52.8000, g:0, k:0, d:[], s:[],
-  kasitli_bosluk:true,bos:"insansiz", neden:"1873'te keşfedildi; 1281-1923 penceresinde hiçbir devletin idaresi altında değil." },
+{ ad:"Franz Josef Toprağı", tur:"bolge", lat:80.3300, lon:52.8000, g:0, k:0, d:[], s:[{"f": "1926-04-15", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "SSCB Merkez Yürütme Kurulu kararnamesi, 15 Nisan 1926 (Sobranie Zakonov SSSR 1926, md. 203): 32°04'35\" D ile 168°49'30\" B arasında, SSCB kıyısının kuzeyindeki bütün kara ve adalar SSCB toprağıdır · metni aktaran: L. Timtchenko, «The Russian Arctic Sectoral Concept: Past and Present», Arctic 50/1 (1997), s. 30 (okundu 02.01.2027); BM Uluslararası Hukuk Komisyonu, A/CN.4/38 (1950), s. 5-6 (okundu) · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "gün komşudan: Novaya Zemlya kuzeyi kaydının zinciri (SSCB'nin sonu) · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}],
+  kasitli_bosluk:true,bos:"insansiz", neden:"1873'te keşfedildi; 15 Nisan 1926 kararnamesinden önce hiçbir devletin idaresi altında değildi. Boşluk yalnız 1926 öncesi içindir." },
 
-{ ad:"Severnaya Zemlya", tur:"bolge", lat:79.5000, lon:96.0000, g:0, k:0, d:[], s:[],
-  kasitli_bosluk:true,bos:"insansiz", neden:"1913'te keşfedildi, 1926'da adlandırıldı. Pencerenin tamamında varlığı BİLİNMİYORDU — dosyadaki en sağlam kasıtlı boşluk." },
+{ ad:"Severnaya Zemlya", tur:"bolge", lat:79.5000, lon:96.0000, g:0, k:0, d:[], s:[{"f": "1926-04-15", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "SSCB Merkez Yürütme Kurulu kararnamesi, 15 Nisan 1926 (Sobranie Zakonov SSSR 1926, md. 203): 32°04'35\" D ile 168°49'30\" B arasında, SSCB kıyısının kuzeyindeki bütün kara ve adalar SSCB toprağıdır · metni aktaran: L. Timtchenko, «The Russian Arctic Sectoral Concept: Past and Present», Arctic 50/1 (1997), s. 30 (okundu 02.01.2027); BM Uluslararası Hukuk Komisyonu, A/CN.4/38 (1950), s. 5-6 (okundu) · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "gün komşudan: Novaya Zemlya kuzeyi kaydının zinciri (SSCB'nin sonu) · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}],
+  kasitli_bosluk:true,bos:"insansiz", neden:"1913'te keşfedildi, 1926'da adlandırıldı. Boşluk yalnız 15 Nisan 1926 kararnamesinden öncesi içindir." },
 
-{ ad:"Yeni Sibirya Adaları", tur:"bolge", lat:75.2000, lon:140.5000, g:0, k:0, d:[], s:[],
-  kasitli_bosluk:true,bos:"insansiz", neden:"XVIII. yy'da keşfedildi, mamut dişi için Rus ruhsatıyla işletildi ama idarî kademesi olmadı. ⚠️ Bu dosyadaki dört boşluğun EN ZAYIFI — kaynak çıkarsa rusya dönemi açılmalı." },
+{ ad:"Yeni Sibirya Adaları", tur:"bolge", lat:75.2000, lon:140.5000, g:0, k:0, d:[], s:[{"f": "1926-04-15", "t": "1991-12-26", "d": "sovyet-rusya", "kaynak": "SSCB Merkez Yürütme Kurulu kararnamesi, 15 Nisan 1926 (Sobranie Zakonov SSSR 1926, md. 203): 32°04'35\" D ile 168°49'30\" B arasında, SSCB kıyısının kuzeyindeki bütün kara ve adalar SSCB toprağıdır · metni aktaran: L. Timtchenko, «The Russian Arctic Sectoral Concept: Past and Present», Arctic 50/1 (1997), s. 30 (okundu 02.01.2027); BM Uluslararası Hukuk Komisyonu, A/CN.4/38 (1950), s. 5-6 (okundu) · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."},
+  {"f": "1991-12-26", "t": "2000-12-31", "d": "rusya-federasyonu", "kaynak": "gün komşudan: Ust-Yansk kaydının zinciri (SSCB'nin sonu) · Süren koşu kosu-0102'ye yetişmedi; kosu-0102'den sonraki ilk tam koşuda görünür."}],
+  kasitli_bosluk:true,bos:"insansiz", neden:"XVIII. yy'da keşfedildi, mamut dişi için Rus ruhsatıyla işletildi ama idarî kademesi olmadı. Boşluk yalnız 15 Nisan 1926 kararnamesinden öncesi içindir; Rusya'nın 1916 notası asıl metninden okunmadı, okunursa başlangıç öne alınmalı." },
 
 { ad:"Novaya Zemlya kuzeyi", tur:"bolge", lat:74.5000, lon:57.0000, g:0, k:0, d:[],
   kasitli_bosluk:true,bos:"insansiz", neden:"1877 öncesi kalıcı yerleşim ve fiilî idare yok (Pomor avcılığı idare değildir). 🔴 1877-01-01 TDV'ye BASMIYOR.",
