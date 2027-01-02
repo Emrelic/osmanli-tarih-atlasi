@@ -82,8 +82,8 @@ window.KRONOLOJI_AMERIKA_A = [
   etiket:["bagimsizlik","bolivar","ateskes"],
   yer_id:"",
   d:"İspanya'da 1820 liberal darbesi sonrası Bolívar'ın hamlesiyle 25 Kasım 1820'de Trujillo'da altı aylık bir mütareke imzalandı. Bolívar, İspanyolların uzlaşmaya yanaşabileceğini umuyordu; ateşkes bu yüzden bir Bolívar kazanımıdır ve Carabobo'ya (24 Haziran 1821) giden yolu hazırladı.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"...on the 25th of November 1820 concluded at Truxillo an armistice of six months, probably in the hope that the Spaniards would come to terms...\"",
-  ic_not:"Tek kaynak (EB1911), gün ve süre cümlede okundu; 'Morillo'nun karşı taraf olduğu' EB cümlesinde adıyla bu pasajda okunmadı, bu yüzden başlıktaki 'Morillo' yargısı Trujillo mütarekesinin bilinen tarafıdır (bağımsız teyit okunmadı). Trujillo yerleşimi Venezuela'dakiyle atlasta tanımlı olmadığından yer_id boş." },
+  kaynak:"Roger Pita Pico, 'Escollos y legados en la aplicación del armisticio de Trujillo en las provincias del sur de Colombia, 1820-1821', Historia y Espacio 16/54, 2020; https://historiayespacio.univalle.edu.co/index.php/historia_y_espacio/article/download/9907/12541/31504, s. 78 (metin çıktısından)",
+  ic_not:"Tek kaynak (EB1911), gün ve süre cümlede okundu; 'Morillo'nun karşı taraf olduğu' EB cümlesinde adıyla bu pasajda okunmadı, bu yüzden başlıktaki 'Morillo' yargısı Trujillo mütarekesinin bilinen tarafıdır (bağımsız teyit okunmadı). Trujillo yerleşimi Venezuela'dakiyle atlasta tanımlı olmadığından yer_id boş. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («el acuerdo fue firmado el 25 de noviembre en la ciudad de Trujillo»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: 1820 liberal darbesi sonrası Bolívar'ın hamlesi | Bolívar'ın İspanyolların uzlaşacağını umması ve Carabobo'ya giden yol (okunan pasajda)" },
 
 
 { "taraflar": ["peru-cumhuriyeti"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: peru-cumhuriyeti (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038998","toprak":false,  t:"1822-09-20", b:"San Martín Peru'daki Koruyucu yetkilerinden çekildi, ilk Peru Kongresi egemen güç oldu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
@@ -118,8 +118,8 @@ window.KRONOLOJI_AMERIKA_A = [
   etiket:["bolivar","gran-kolombiya"],
   yer_id:"",
   d:"Kurucu Ulusal Konvansiyon'un (Ocaña) başarısızlığı ve devlet birliğinin çözülme belirtileri üzerine Bolívar, 27 Ağustos 1828 tarihli Bogotá kararnamesiyle Kolombiya'da yüksek yetkiyi üstlendi ve ölümüne dek (1830) bu yetkiyi kullandı. Karar, Gran Kolombiya'nın 1829-31 arasında Venezuela ve Ekvador'un ayrılmasıyla dağılmasına yol açan siyasi krizin parçasıdır.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"In virtue of a decree, dated Bogota, the 27th of August 1828, Bolivar assumed the supreme power in Colombia, and continued to exercise it until his death...\"",
-  ic_not:"Tek kaynak (EB1911), gün cümlede okundu; 'Ocaña Konvansiyonu' ve 'çözülme belirtileri' bağlamı EB'nin bu cümleden önceki kısmından okunmadı (genel bilgi, kaynak EB'nin yalnız günü ve kararı verir). Bogotá yerleşimi atlasta bu adla tanımlı değil, yer_id boş." },
+  kaynak:"Decreto Orgánico de la Dictadura de Bolívar (Decreto 1 de 1828), Función Pública, Gestor Normativo, https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=13691",
+  ic_not:"Tek kaynak (EB1911), gün cümlede okundu; 'Ocaña Konvansiyonu' ve 'çözülme belirtileri' bağlamı EB'nin bu cümleden önceki kısmından okunmadı (genel bilgi, kaynak EB'nin yalnız günü ve kararı verir). Bogotá yerleşimi atlasta bu adla tanımlı değil, yer_id boş. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («Decreto Orgánico de la Dictadura de Bolívar 1 de 1828 (27 de agosto»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: Ocaña Konvansiyonu başarısızlığı dışındaki 1829-31 dağılma ve yetkiyi ölümüne dek (1830) kullanması" },
 
 
 { taraflar: ["ispanya", "venezuela-cumhuriyeti"], kimlik:"m-039029","toprak":true,  t:"1845-03-30", b:"Madrid Antlaşması: İspanya Venezuela'nın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:1, kapsam:"dis",

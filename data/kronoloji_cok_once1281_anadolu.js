@@ -1163,7 +1163,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   onem:3,
   dunya:1,
   kapsam:"dis",
-  kaynak:"Britannica 'Ionian Islands' (britannica.com/place/Ionian-Islands)",
+  kaynak:"Enciclopedia Italiana, 'Corfù' (ortak yazarlı: R. Almagià, D. Levi, V. Costanzi, R. Cessi, F. Tommasini, O. Randi); https://www.treccani.it/enciclopedia/corfu_(Enciclopedia-Italiana)/", ic_not:"Teyit 02.01.2027: yıl ve olgu bu kaynakta okundu («Corfù fu incorporata nel despotato d'Epiro (1214).»); önceki dayanak yalnız Britannica'ydı.",
   alinti:"in 1214 the Greek despotate of Epirus annexed the first Venetian colony" },
 
 

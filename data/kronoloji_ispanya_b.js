@@ -32,8 +32,8 @@ window.KRONOLOJI_ISPANYA_B = [
   etiket:["askeri","fetih","peru","iç-savaş"],
   yer_id:"Lima (Ciudad de los Reyes)",
   d:"Şarlken'in gönderdiği vali Vaca de Castro, Guamanga yakınındaki Chupas'ta Genç Almagro'nun ordusunu yendi. Böylece kralın otoritesi Peru'da yeniden tesis edildi; bu, aynı yıl çıkarılan Yeni Yasalar ve Peru Genel Valiliği'nin kuruluşunun hemen öncesine rastlar.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Peru': \"On the 16th of September 1542 he defeated the army of Almagro the Lad in the battle of Chupas near Guamanga\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
+  kaynak:"Jorge Wiesse Rebagliati, 'Retórica de los testimonios', Hipogrifo 7/2, 2019; https://www.redalyc.org/journal/5175/517561582023/517561582023.pdf, s. 301-320 (giriş)",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («la batalla de Chupas (el 16 de setiembre de 1542)»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: Guamanga yakını | Yeni Yasalar ve Genel Valilik bağlantısı" },
 
 // === B) PORTEKİZ: VARİS KRİZİ ve YENİDEN BAĞIMSIZLIK SAVAŞI (1580-1715) ===========
 { taraflar: ["portekiz", "ispanya"], kimlik:"m-038824","toprak":false,  t:"1659-01-14", b:"Elvas Savaşı: Portekiz ordusu İspanyol kuşatmasını yendi", tur:"savas", onem:3, dunya:2, kapsam:"ic",
@@ -74,14 +74,14 @@ window.KRONOLOJI_ISPANYA_B = [
   etiket:["askeri","napolyon","yarimada-savasi","britanya"],
   yer_id:"Madrid",
   d:"Sir John Moore komutasındaki İngiliz ordusu geri çekilirken La Coruña'da Soult'un Fransız ordusunun saldırısına uğradı; savaşta Moore öldü ancak İngiliz ordusu gemilere binerek tahliye edildi. Savaş Yarımada Savaşı'nın ilk İngiliz kampanyasını kapattı.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Peninsular War': \"on the 16th Soult attacked. Battle of Corunna, January 16, 1809\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. Moore'un ölümü bu EB1911 cümlesinde okunmadı (savaş günü okundu); d: alanındaki ölüm cümlesi ikinci kaynakla teyit bekler. yer_id olarak yakın bir atlas yerleşimi bulunamadığından Madrid yazıldı." },
+  kaynak:"William Napier, English Battles and Sieges in the Peninsula (1855), https://www.gutenberg.org/files/63210/63210-h/63210-h.htm",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. Moore'un ölümü bu EB1911 cümlesinde okunmadı (savaş günü okundu); d: alanındaki ölüm cümlesi ikinci kaynakla teyit bekler. yer_id olarak yakın bir atlas yerleşimi bulunamadığından Madrid yazıldı. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («On the 16th of January, 1809, at two o'clock in the afternoon»); önceki dayanak yalnız Britannica'ydı." },
 { taraflar: ["ispanya", "fransa-cumhuriyet"], kimlik:"m-038969","toprak":false,  t:"1809-03-28", b:"Medellín Savaşı: Victor, Cuesta'nın İspanyol ordusunu yendi", tur:"savas", onem:2, dunya:2, kapsam:"ic",
   etiket:["askeri","napolyon","yarimada-savasi"],
   yer_id:"Badajoz",
   d:"Fransız Mareşal Victor, Extremadura'da Medellín'de General Cuesta'nın İspanyol ordusunu yendi. Savaş, 1808 Bailén zaferinin ardından İspanyol düzenli ordusunun yaşadığı bozgunların başında gelir.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Peninsular War': \"Victor had crossed the Tagus, and defeated Cuesta at Medellin (March 28, 1809)\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
+  kaynak:"J. M. Gallardo Durán, La batalla de Medellín en la versión de Robert Southey, Revista de Historia de las Vegas Altas 17 (2023), https://dehesa.unex.es/bitstream/10662/21716/1/2253-7287_17_93.pdf, s. 93, 99",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («La batalla de Medellín tuvo lugar el 28 de marzo de 1809»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: 1808 Bailén zaferinin ardından yaşanan bozgunların başında gelir" },
 { taraflar: ["ingiltere", "portekiz", "fransa-cumhuriyet"], kimlik:"m-038972","toprak":false,  t:"1810-09-27", b:"Bussaco Savaşı: Wellington Masséna'yı durdurdu", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","napolyon","portekiz","yarimada-savasi"],
   yer_id:"Lizbon",
@@ -92,8 +92,8 @@ window.KRONOLOJI_ISPANYA_B = [
   etiket:["askeri","napolyon","yarimada-savasi","extremadura"],
   yer_id:"Badajoz",
   d:"Marshal Soult, Badajoz kuşatmasını kaldırmaya çalışırken Albuera'da Beresford komutasındaki İngiliz-İspanyol-Portekiz kuvvetlerine saldırdı; çok kanlı geçen savaşta Fransız çabalarının çoğu müttefik sağ kanadına yöneldi. Savaş Badajoz'un geri alınmasını 1812'ye bıraktı.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Peninsular War': \"Albuhera (or Albuera). Here Soult attacked him on the 16th of May. An unusually Battle of Albuera, May 16, 1811. bloody battle ensued, in which the French efforts were chiefly directed against the allied right\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. 'Badajoz'u 1812'ye bıraktı' çıkarımı EB1911'in 'Siege of Badajoz, March 17 to April 17, 1812' kaydından gelir. İkinci akademik teyit bekler." },
+  kaynak:"Bernhard von Poten, \"Halkett, Hugh Freiherr von\", ADB 10 (1879), https://www.deutsche-biographie.de/pnd116405473.html ; William Napier, English Battles and Sieges in the Peninsula (1855), https://www.gutenberg.org/files/63210/63210-h/63210-h.htm, ADB 10, s. 412-415 (madde aralığı)",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. 'Badajoz'u 1812'ye bıraktı' çıkarımı EB1911'in 'Siege of Badajoz, March 17 to April 17, 1812' kaydından gelir. İkinci akademik teyit bekler. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («Der hartbestrittene Sieg Beresford's über Soult bei Albuera am 16. Mai 1811»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: savaşın Badajoz'un geri alınmasını 1812'ye bıraktığı" },
 { taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-038976","toprak":false,  t:"1812-07-22", b:"Salamanca Savaşı: Wellington Marmont'u yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","napolyon","yarimada-savasi"],
   yer_id:"Salamanca",
@@ -104,8 +104,8 @@ window.KRONOLOJI_ISPANYA_B = [
   etiket:["askeri","napolyon","yarimada-savasi","pirene"],
   yer_id:"Bayonne",
   d:"Wellington, yedi sütunla Bidasoa nehrini geçerek Fransız mevzilerine saldırdı ve savaşı İspanya topraklarından Fransa'ya taşıdı. Vitoria Savaşı'ndan (21 Haziran 1813) sonra gelen bu hareket, Yarımada Savaşı'nın İber topraklarındaki safhasının sonunu işaretler.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Peninsular War': \"At daylight on the 7th of October 1813 he crossed the Bidassoa in seven columns, and attacked the entire French position... Passage of the Bidassoa, October 7, 1813\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
+  kaynak:"William Napier, English Battles and Sieges in the Peninsula (1855), https://www.gutenberg.org/files/63210/63210-h/63210-h.htm",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («was of necessity deferred to the 7th of October.»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: yedi sütun" },
 
 // === E) AMERİKA BAĞIMSIZLIK DÖNEMİ ve ARDILLARI (1821-1822) =========================
 { taraflar: ["ispanya", "yeni-ispanya"], kimlik:"m-038994", odak_yer:["Puebla de los Ángeles"],"toprak":true,  t:"1821-08-24", b:"Córdoba Antlaşmaları: İspanya Yeni İspanya'nın bağımsızlığını fiilen kabul etti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
@@ -157,8 +157,8 @@ window.KRONOLOJI_ISPANYA_B = [
   etiket:["siyaset","ispanya","restorasyon","hukumdar"],
   yer_id:"Madrid",
   d:"XII. Alfonso'nun ölümünden altı ay sonra, 17 Mayıs 1886'da Madrid sarayında oğlu XIII. Alfonso doğdu ve doğumundan itibaren kral sayıldı. Annesi Maria Cristina naiplik yaptı; bu naiplik 1898 faciasını yaşayan İspanya'yı yönetti.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Spain': \"On the 17th of May 1886, six months after the death of Alphonso XII., his posthumous son, Alphonso XIII., was born at the palace of Madrid.\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. 'Naiplik 1898'i yönetti' yargısı EB1911 'Spain' 1897-98 anlatısıyla uyumlu (queen-regent), ancak doğum cümlesinde okunmadı. İkinci akademik teyit bekler." },
+  kaynak:"Gaceta de Madrid n.138, 18 Mayıs 1886 (resmî doğum bildirisi, 17 Mayıs), https://boe.es/gazeta/dias/1886/05/18/pdfs/GMD-1886-138.pdf, n.138",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. 'Naiplik 1898'i yönetti' yargısı EB1911 'Spain' 1897-98 anlatısıyla uyumlu (queen-regent), ancak doğum cümlesinde okunmadı. İkinci akademik teyit bekler. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («dando á luz S. M. un robusto Rey [Palacio 17 de Mayo de 1886]»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: XII. Alfonso'nun ölümünden altı ay sonra | Naiplik 1898 faciasını yaşayan İspanya'yı yönetti" },
 { taraflar:["abd", "ispanya", "ispanyol-kuba"], kimlik:"m-039156", toprak:false, t:"1898-02-15", b:"USS Maine Havana limanında patladı", tur:"savas", onem:5, dunya:4, kapsam:"dis", etiket:["askeri", "kuba", "abd", "1898", "tetikleyici", "felaket", "konu-askeri", "ispanya-amerika-savasi"], yer_id:"Havana (La Habana)", d:"ABD zırhlısı Maine, Havana limanındaki patlamayla battı; yaklaşık 260 denizci öldü. Olay Amerikan kamuoyunda savaş çığlığını yükseltti ve 25 Nisan 1898'de ABD'nin İspanya'ya savaş ilanına giden süreci hızlandırdı; Paris Antlaşması (10 Aralık 1898) İspanya'nın Küba, Porto Riko, Filipinler ve Guam üzerindeki egemenliğini sona erdirdi.", kaynak:"Library of Congress, 'Hispanic World of 1898' Introduction (loc.gov/rr/hispanic/1898/chronology.html): \"On April 25, 1898 the United States declared war on Spain following the sinking of the Battleship Maine in Havana harbor on February 15, 1898\"; EB1911 'Philippine Islands': \"On the 15th of February 1898 in Havana harbour, the U.S.S. 'Maine' was blown up.\" · US Office of the Historian, 'The Spanish-American War, 1898' (history.state.gov/milestones/1866-1898/spanish-american-war): 'February 15, 1898' — açılıp okundu; LoC Cuba kronolojisi de aynı günü verir; sebep (mayın/iç patlama) tartışmalıdır, yazılmadı", ic_not:"ÇİFT TEYİT: LoC Hispanic Division ve EB1911 'Philippine Islands' aynı günü verir (15 Şubat 1898). Bağımsız kaynaklar. Patlamanın nedeni (mayın/iç kaza) kaynaklarda tartışmalı olup bu maddede hüküm verilmedi.", ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «ABD zırhlısı Maine, Havana limanında battı. Olay Amerikan kamuoyunda savaş çığlığını yükseltti ve 25 Nisan 1898'de ABD'nin İspanya'ya savaş ilanına giden süreci hızlandırdı; Paris Antlaşması (10 Aralık 1898) İspanya'nın Küba, Porto Riko, Filipinler ve Guam üzerindeki egemenliğini sona erdirdi.» ‖ «USS Maine Havana limanında battı» (m-016550, kronoloji_cok_orta_amerika_2.js, 1898-02-15) metni: «ABD zırhlısı Maine Havana limanındaki patlamayla battı, yaklaşık 260 denizci öldü; olay Amerikan kamuoyunda İspanya'ya karşı savaş yönündeki baskıyı artırdı.»" },
 { kimlik:"m-200191", taraflar: ["abd", "ispanya"], "toprak":true, t:"1898-10-18", b:"İspanyol kuvvetleri Porto Riko'yu boşalttı, ABD askerî yönetimi başladı", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["toprak","porto-riko","abd","1898","son"],
@@ -185,8 +185,8 @@ window.KRONOLOJI_ISPANYA_B = [
 { taraflar: ["yeni-ispanya"], kimlik:"m-038725","toprak":false,  t:"1551-09-21", b:"Mexico Üniversitesi (Real y Pontificia) kuruldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
   etiket:["kültür","yeni-ispanya","eğitim","universite"],
   d:"Yeni İspanya Genel Valisi Mendoza'nın tasarladığı Meksiko Üniversitesi 21 Eylül 1551'de kuruldu ve 25 Ocak 1553'te hukuk, felsefe ve teoloji fakülteleriyle resmen açıldı. Amerika'nın ilk üniversitelerinden biri olan kurum, İspanyol sömürge yönetiminin eğitim ve din politikasının merkezi oldu.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Mexico': \"The university of Mexico, planned by Mendoza and founded on the 21st of September 1551, was formally opened on the 25th of January 1553, with faculties of law, philosophy and theology.\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. 'Amerika'nın ilk üniversitelerinden biri' yargısı genel bilgi, cümlede okunmadı. yer_id yazılmadı (Mexico City atlas yerleşim adı doğrulanmadı); koordinatör ekler." }
+  kaynak:"UNAM Instituto de Investigaciones Históricas yayını, Cédula de fundación (ferman metni neşri); https://historicas.unam.mx/publicaciones/publicadigital/libros/469/469_04_08_CedulaFundacion.pdf",
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. 'Amerika'nın ilk üniversitelerinden biri' yargısı genel bilgi, cümlede okunmadı. yer_id yazılmadı (Mexico City atlas yerleşim adı doğrulanmadı); koordinatör ekler. | Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («DADA EN EL TORO A 21 DE SEPTIEMBRE DE 1551»); önceki dayanak yalnız Britannica'ydı. Kaynakta doğrulanmayan ayrıntı: Mendoza tasarladı | 25 Ocak 1553'te açıldı | hukuk, felsefe ve teoloji fakülteleri | Amerika'nın ilk üniversitelerinden biri" }
 
 ];
 

@@ -180,7 +180,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012084","toprak":false,  t:"1609-07-09", b:"Majestätsbrief — Bohemya'ya mezhep özgürlüğü beratı", tur:"antlasma", onem:3, dunya:1, kapsam:"ic", yer_id:"Prag",
   etiket:["din","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"II. Rudolf, Bohemya meclisinin baskısıyla Protestanlara ibadet ve kilise inşa hakkı tanıyan bir berat verdi. Beratın sonraki yıllarda çiğnendiği iddiası, 1618 isyanının doğrudan gerekçesi oldu.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Bohemia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bohemia (19.12.2026 okundu). Kaynağın verdiği: 9 Temmuz 1609 (Rudolf Majestätsbrief'i imzaladı; EB Gregoryen tarih)" },
+  kaynak:"German History in Documents and Images, 'The Bohemian Religious Peace (July 1609)', çev. C. A. Macartney, özgün metin A. Gindely 1858; https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-bohemian-religious-peace-july-1609.pdf", ic_not:"Teyit 02.01.2027: gün ve olgu bu kaynakta okundu («Thursday after St. Procopius's Day [9 July 1609].»); önceki dayanak yalnız Britannica'ydı." },
 
 { kimlik:"m-012168","toprak":false,  t:"1618-05-23", b:"Prag Pencereden Atılma Vakası", tur:"isyan", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Otuz Yıl Savaşları'nın başlangıcı — Avrupa çapında savaş, Vestfalya düzenine giden yol", kapsam:"ic", yer_id:"Prag",
   etiket:["isyan","din","konu-isyan","konu-din"],
