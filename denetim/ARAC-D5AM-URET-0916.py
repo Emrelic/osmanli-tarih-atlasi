@@ -522,7 +522,7 @@ ekle("d1923-br-pe-tabatinga-apaporis", BR, PE, "1852-10-18", "D", parcala(bc, la
      1.5, KES_NE + " · kuzey ucu GeoNames 'Río Apaporis' ağız noktasının enleminde kesildi",
      "1923'te Brezilya–Peru hattı; Kolombiya haklarını saklı tutuyordu · f Brezilya Cumhuriyeti künyesine çekilir",
      sol_iso=dict(ISO, **{PE: ["COL"]}))
-yok("d1923-co-pe", CO, PE, "1831-01-01", bbox(cizgi("COL-PER"), 0.10),
+yok("d1923-co-pe", CO, PE, "1831-11-21", bbox(cizgi("COL-PER"), 0.10),
     {"deger": True, "kaynak": "LNTS 74 · Ireland 1938", "not": "Salomón–Lozano yürürlük 19 Mar 1928; Leticia teslimi 17 Ağu 1930"},
     [{"ad": "Bogotá statüko sözleşmesi", "tarih": "1911-07-19", "tur": "sözleşme"},
      {"ad": "Salomón–Lozano Antlaşması (1923'te YÜRÜRLÜKTE DEĞİL)", "tarih": "1922-03-24", "tur": "antlaşma",
@@ -598,7 +598,7 @@ yok("d1923-bo-br", BO, BR, "1904-03-10", bbox(cizgi("BOL-BRA"), 0.05),
     "PARÇALI: 1914 haritalı kesimler E; Rapirran–Bahia · Cuatro Hermanos–Verde · Madeira adaları C ve 1928'de değişti. Kesim koordinatları elde yok ⇒ bütün çift YOK",
     hukuki="parçalı E / C")
 bp = cizgi("BOL-PER")
-ekle("d1923-bo-pe", BO, PE, "1909-11-09", "C", parcala(bp, lambda c: c[1] >= TOLACOLLO[1]),
+ekle("d1923-bo-pe", BO, PE, "1909-09-17", "C", parcala(bp, lambda c: c[1] >= TOLACOLLO[1]),
      [{"ad": "Tahkim antlaşmaları", "tarih": "1902-12-30", "tur": "antlaşma"},
       {"ad": "Arjantin Devlet Başkanı hakem kararı", "tarih": "1909-07-09", "tur": "hakem kararı"},
       {"ad": "Polo–Bustamante protokolleri (onay 9 Kas 1909)", "tarih": "1909-09-17", "tur": "protokol"},
