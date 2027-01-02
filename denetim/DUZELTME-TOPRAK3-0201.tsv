@@ -42,13 +42,13 @@ g14b/007	m-016200 · Pisagua	1879-11-02	uygulandı	yeni nokta: isg sili 1879-11-
 g14b/007b	Pisagua dışı eski koşu	1879-11-02	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
 g14b/010	m-039125 · Lima	1881-01-13	ret	kırılma 17 Ocak, metin teslim gününü zaten verir	ADAY	-
 g14b/011	Peru künyesi maddeleri	1883-10-20	kamera düzeltildi	13 maddede odak Tonua yerine Lima ya da Ayacucho; Ancón maddesi Tacna, Arica, Putre, Iquique, Pisagua	KESIN HATA	metin değişmedi
-g14b/012	m-016272 · Ancón	1883-10-20	uygulandı	Tacna, Arica, Putre s: sili 1884-10-31 → 1883-10-20 (FRUS 1925 I d204, md. 3); m-016309 ve m-016310 idarî madde oldu	KESIN HATA	1/1
+g14b/012	m-016272 · Ancón	1883-10-20	uygulandı	Tacna, Arica, Putre s: sili 1884-10-31 → 1883-10-20 (FRUS 1925 I d204, md. 3); m-016309 idarî madde oldu, ikizi m-016310 ona birleştirildi	KESIN HATA	1/1
 g14b/009	Putre	1880-06-07	uygulandı	isg sili 1880-06-07 (Arica'dan, beyanlı)	ADAY	metin değişmedi
 g15/001	m-200194 · Bolivya-Peru	1909-11-09	borç	B-TOPRAK3-0201-4; motor listesi 3	ADAY	-
 g15/011	m-016263 · Dârfûr	1883-12-23	uygulandı	gün ve yer kırılmayla birleşti; Slatin 1896	ADAY	2/2: teslim Slatin; Fâşir m-016290
-g15/008-023	Mehdî s: mi isg: mi	1882-09-07	borç	B-TOPRAK3-0201-7 (karar)	ADAY	-
+g15/008-023	Mehdî s: mi isg: mi	1882-09-07	borç	karar verildi: s: mehdi kalır, gerekçe künyede; B-TOPRAK3-0201-7 kapandı	ADAY	-
 g15/008b	erken Mehdî boyası	1885-01-26	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
-g15/024	m · Ömdürman	1898-09-02	tabanda düzelmiş, yeni harita düzeltir	künye 1898-09-02'de biter; koşudan sonra bakılır	ADAY	-
+g15/024	mehdi künyesi · Ömdürman	1898-09-02	tabanda düzelmiş, yeni harita düzeltir	Ömdürman 2 Eylül 1898'de düştü, mehdi künyesi 24 Kasım 1899'da biter (Um Debreikat); arada kalan boya veriyle uyumlu, koşudan sonra bakılır	ADAY	-
 g15/012	Kızıldeniz tepeleri	1884-02-09	borç	B-TOPRAK2-0201-21 açık	ADAY	-
 U-1544a	Fort Ross	1841-12-01	tabanda düzelmiş, yeni harita düzeltir	veri doğru	eski koşu	-
 U-1544b	Salt Lake City, Fort Bridger · m-015420, m-027515	1848-02-02	uygulandı	iki nokta 1848-02-02'ye dek meksika (Avalon, antlaşma md. V)	şüpheli	metin değişmedi
@@ -57,7 +57,9 @@ U-1644	Monemvasia	1460-09-01	tabanda düzelmiş, yeni harita düzeltir	veri doğ
 U-1654	m-009039 · Vorskla	1399-01-01	kamera düzeltildi	odak Poltava	kamera	metin değişmedi
 K-43	m-017467 · Don, Kuban, Kuzey Kafkasya	1919-06-25	borç	B-TOPRAK3-0201-2	şüpheli	-
 K-44	m-940617 · Polonya-Sovyet	1919-01-01	tabanda düzelmiş, yeni harita düzeltir	KURAL2-0201 işledi	kesin	-
-K-45	m-939041 yeni, m-017540, m-017601, m-017720 · Uzak Doğu Cumhuriyeti	1920-11-10	uygulandı	22 nokta: Batı Transbaykal 1920-04-06, Amur oblastı 1920-08 (ay), Doğu Transbaykal, Primorye ve Aşağı Amur 1920-11-10; bitiş 1922-11-14. Norton 1923; Bakşeev 2020; Sergeyev	şüpheli	5/5: oblast listesi Bakşeev s. 211; Batı Transbaykal ve Ağustos 1920 Sergeyev; Japon birlikleri Vladivostok kaydı
+K-45	m-939041 yeni, m-017540, m-017601, m-017720 · Uzak Doğu Cumhuriyeti	1920-11-10	uygulandı	22 nokta: Batı Transbaykal 1920-04-06, Amur oblastı 1920-08 (ay), Doğu Transbaykal, Primorye ve Aşağı Amur 1920-11-10; 24 noktada bitiş 1922-11-15 (Moskova kararnamesi). Norton 1923; Bakşeev 2020; Sergeyev	şüpheli	5/5: oblast listesi Bakşeev s. 211; Batı Transbaykal ve Ağustos 1920 Sergeyev; Japon birlikleri Vladivostok kaydı
 K-46	m-029277 · Riga	1921-03-18	tabanda düzelmiş, yeni harita düzeltir	madde tabanda yok	şüpheli	-
 K-47	lejant altında kalan şehirler	-	borç	B-TOPRAK2-0201-25 açık	şüpheli	-
 K-48..52	Üstyurt boşluğu, eski veri görünümü, Orenburg adı, Mısır işgal taraması	-	tabanda düzelmiş, yeni harita düzeltir	veri doğru ya da B-TOPRAK2-0201-25, -28 kapsamında	eski koşu	-
+Denetim 1	m-017838 · Tacna	1929-06-03	uygulandı	s: peru 1929-06-03 (Lima Antlaşması, IBS 65), isg sili 1929-06-03..1929-08-28	DENETİM ŞARTI	metin değişmedi
+Denetim 2	m-011056 · Anafi	1540-10-02	uygulandı	d: 1540-10-02, beyanlı: antlaşma yalnız Tinos'u Venedik'e bıraktı; kendi kaynağında sonrası için Latin idaresi yok	DENETİM ŞARTI	metin değişmedi

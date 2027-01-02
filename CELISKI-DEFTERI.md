@@ -3932,3 +3932,6 @@ TDV «İbrâhim Paşa, Kavalalı» 6 Mayıs 1833 (fermanla bildirildi); TDV «Ka
 
 ## Ç-TOPRAK3-0201-1 (Uzak Doğu Cumhuriyeti’nin birleşmesi, 2 Ocak 2027)
 Norton (1923) s. 147-148: 10 Kasım 1920 · Sergeyev s. 81: hükûmet birleşmeyi 12 Kasım’da duyurdu · Bakşeev s. 211-214: Çita konferansı 28 Ekim-11 Kasım. KARAR: 10 Kasım (birleşmenin tamamlandığı gün, Çita kaydıyla aynı); 12 Kasım duyuru günü olarak m-017601 kaynağında.
+
+## Ç-TOPRAK3-0201-2 (Uzak Doğu Cumhuriyeti’nin sonu, 2 Ocak 2027)
+FRUS 1922 II d766 (cumhuriyet heyetinin mektubu): 12 Kasım 1922 · FRUS 1922 II d764 (konsolosluk telgrafı): 14 Kasım, hükûmet çekildi · Bakşeev (2020): 14 Kasım meclis ilanı, 15 Kasım Moskova kararnamesi. KARAR: 15 Kasım (toprağı Sovyet Rusya’ya katan işlem); 14 Kasım m-017720 metninde anlatılır.
