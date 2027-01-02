@@ -6917,3 +6917,6 @@ Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı
 - [ ] B-TREN-0201-19 (denenmedi): Przasnysz'in Temmuz 1915'te düştüğü gün için akademik kaynak okunmadı, Varşova günü (5 Ağustos) yazıldı.
 - [ ] B-TREN-0201-20 (bulunamadı): Magosa ve Güzelyurt'a Ağustos 1974'te girilen gün için akademik kaynak bulunmadı; FRUS XXX belge 138 iki şehri adıyla anmıyor, cia.gov bağlantısı belgeyi açmadı. En geç sınır 16 Ağustos (ateşkes) yazıldı. Girne'ye giriş günü de ayrıca okunmadı.
 - [ ] B-TREN-0201-21 (denenmedi): Samogitya'nın 1281-1398 ve 1411 sonrası günleri Šiauliai'den alındı; bölgenin kendi kaynağı okunmadı.
+- [ ] B-AFRIKA-0201-1 (yapılmadı, koordinatörde): Emre notları 771-782 için K1-K5 kod önerileri, `denetim/EMRE-NOT-AFRIKA-0201.md`; süren koşuda yok.
+- [ ] B-AFRIKA-0201-2 (yapılmadı): ters yazılmış üç hat (`d1950-kosta-rika-c-panama-cumhu-1`, `d1965-abd-kanada-2`, `d1965-abd-kanada-9`) ve bakılacak üç hat (`d1965-abd-kanada-11`, `d2000-uz-tj-2`, `d2000-md-ro-2`); 2000 öncesinde biten hatların yönü ölçülmedi.
+- [ ] B-AFRIKA-0201-3 (karar): Fas-Batı Sahra arasında 27°40' hattı yok; gösterim kararına girdiği için eklenmedi.
