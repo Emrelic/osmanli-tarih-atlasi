@@ -17,11 +17,11 @@
 window.KRONOLOJI_COK_MEMLUK = [
 
 
-{ kimlik:"m-010636","toprak":true,  t:"1517-01-01", b:"Yemen'de Memlük idaresi sona erdi — Zebîd'e Osmanlı desteğiyle Emîr İskender hâkim oldu", ic_not_ham_gun:"923 / 1517 — yıl hassasiyeti · TDV `zebid` \"ertesi yıl\" diyor, gün/ay vermiyor", gun:"923 / 1517 (yalnız yıl biliniyor)",
+{ kimlik:"m-010636", ic_not:"TOPRAK2-0201: yemen-zeydi künyesindeki m-024982 aynı olaydı, bu maddeyle birleşti.", taraflar:["memluk", "osmanli"],"toprak":true,  t:"1517-01-01", b:"Yemen'de Memlük idaresi sona erdi — Zebîd'e Osmanlı desteğiyle Emîr İskender hâkim oldu", ic_not_ham_gun:"923 / 1517 — yıl hassasiyeti · TDV `zebid` \"ertesi yıl\" diyor, gün/ay vermiyor", gun:"923 / 1517 (yalnız yıl biliniyor)",
   devlet:"memluk", devletler:["memluk"], tur:"son", onem:2, dunya:1, kapsam:"dis",
   etiket:["son","siyaset","konu-siyasi"], yer_id:"Zebîd",
-  d:"Zebîd'in Memlük valisi Barsbay'ın bir saldırıda ölmesi üzerine Osmanlıların desteğiyle Emîr İskender şehre hâkim oldu. Mısır'da Memlük Sultanlığı'nın yıkılmasıyla Yemen'deki Memlük idaresi de fiilen ortadan kalktı ve İskender bölgenin ilk Osmanlı yöneticisi durumuna geldi. Yemen'deki eski Memlük beyleri bundan sonra hutbede Osmanlı sultanının adını okutarak fiilî hâkimiyetlerini sürdürdü.",
+  d:"Zebîd'in Memlük valisi Barsbay'ın bir saldırıda ölmesi üzerine Osmanlıların desteğiyle Emîr İskender şehre hâkim oldu. Mısır'da Memlük Sultanlığı'nın yıkılmasıyla Yemen'deki Memlük idaresi de fiilen ortadan kalktı ve Mısır'daki Osmanlı valisi Hayır Bey, İskender'i Yemen hâkimi tayin etti. Yemen'de bu sırada ilk kez Yavuz Sultan Selim adına hutbe okundu. Yemen'deki eski Memlük beyleri bundan sonra hutbede Osmanlı sultanının adını okutarak fiilî hâkimiyetlerini sürdürdü.",
   ic_not_d:"SENKRON-DEFTER grup #35: Zebîd memluk→\"tabi:eski Memlûk beyleri\" 1517-07-06 (Hicaz'ın katılış günü). TDV günü vermiyor; kırılmanın 07-06'sı Hicaz olayından taşınmış görünüyor (bkz. -YERLESIM-ONERI.md).",
-  kaynak:"TDV `zebid` (\"Ertesi yıl bir saldırıda ölen Barsbay'ın yerine Osmanlılar'ın desteğiyle Emîr İskender Zebîd'e hâkim oldu\"; Emîr İskender'in bölgenin ilk Osmanlı yöneticisi olduğu)" }
+  kaynak:"TDV `zebid` (\"Ertesi yıl bir saldırıda ölen Barsbay'ın yerine Osmanlılar'ın desteğiyle Emîr İskender Zebîd'e hâkim oldu\"; Emîr İskender'in bölgenin ilk Osmanlı yöneticisi olduğu) · TDV `yemen`: «Emîr İskender, Mısır’daki Osmanlı valisi Hayır Bey tarafından Yemen hâkimi tayin edildi ve üç yıl görevde kaldı. Bu sırada ilk defa Yavuz Sultan Selim adına hutbe okundu»"}
 
 ];

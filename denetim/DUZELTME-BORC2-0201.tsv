@@ -7,7 +7,7 @@ B-K2-KURULUS-0101-3	6669	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-	
 B-YUNANISYAN-0101-3	6596	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-SD-HAVVA-1223-1	2347	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-DUZELT-TOPRAKSIZ-0101-15	5553	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
-B-DOGU-0101-11	5737	kaynakla çözüldü	Tarnów, Bochnia, Nowy Sącz, Wadowice eklendi (Avusturya 1772-1918), zincir Krakov’dan beyanlı	veri; Birinci Paylaşım (kayıtta)	m-013858	1/0	ana
+B-DOGU-0101-11	5737	kaynakla çözüldü	Tarnów, Bochnia, Nowy Sącz, Wadowice eklendi (Avusturya 1772-1918); üçü Krakov’dan, Wadowice Żywiec’ten beyanlı, Polonya 29.07.1494	veri; Birinci Paylaşım (kayıtta)	m-013858,m-939029	4/0	ana
 B-TOPLA-3112-62	4511	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-OSMANLI-3112-85	4673	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 LAB2-135	4895	veriyle çözüldü	m-015342: Mayıs 1840 çekilişini sonraki Suriye yenilgisine bağlayan cümle çıktı	veri (takvim çelişkisi)	m-015342	0/1	ana
@@ -25,7 +25,7 @@ BIRLESIK-T2-2	3457	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-KAYNAK374-1	3470	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-GEZI-AFRIKA-3012-D5	3519	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-GEZI-ORTAASYA-3012-7	3604	kısmen çözüldü	Kandehar 1839-42 ve 1879-81, Kâbil 1979-89 işgalleri yazıldı. Açık: Bâmiyan, Turbet-i Câm, öteki Afgan kentleri	Forbes (Gutenberg 8428); Kaye III (Gutenberg 50342); history.state.gov	m-939020..m-939023	8/0	ana
-B-OSMANLI-3112-90	4678	veriyle çözüldü	Cebel Merre: m-016277’nin haritayla çelişen cümlesi düzeldi, Eylül 1884 maddesi m-939025 yazıldı	Wingate 1891 s. 133 (30.12.2026’da okunmuş)	m-016277,m-939025	3/1	ana
+B-OSMANLI-3112-90	4678	veriyle çözüldü	Cebel Merre: m-016277’nin haritayla çelişen cümlesi düzeldi, Eylül 1884 maddesi zaten vardı (m-943709; odak eklendi)	Wingate 1891 s. 133 (30.12.2026’da okunmuş)	m-016277,m-943709	1/1	ana
 LAB2-6	4744	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-BALKAN-HARITA2-0101-3	5259	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-FRANSA-0101-08	5482	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
@@ -85,7 +85,7 @@ B-AMERIKA-0101-06	5755	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		a
 B-AMERIKA-0101-13	5762	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-ITALYA-0101-06	5852	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-ITALYA-0101-16	5862	bulunamadı	17 Aralık 1860 kararnamesinin metni aramada çıkmadı	-	-		ana
-B-ITALYA-0101-20	5866	kaynakla çözüldü	Nice, Chambéry, Thonon: isg 30.09.1792 (Savoya beyanlı ay), sahiplik 15.05.1796 Paris Antlaşması	Hildesheimer (openedition enc/324); Larousse «traités de Paris»	m-939017,m-939018	4/0	ana
+B-ITALYA-0101-20	5866	kaynakla çözüldü	Nice, Chambéry, Thonon, Annemasse, Bourg-Saint-Maurice: isg 30.09.1792 (Savoya beyanlı ay), sahiplik 15.05.1796 Paris Antlaşması	Hildesheimer (openedition enc/324); Larousse «traités de Paris»	m-939017,m-939018	4/0	ana
 B-ITALYA-0101-21	5867	zaten yapılmış	Nice ve Savoya 24.03.1860, m-972812	veri	-		ana
 B-ITALYA-0101-27	5873	denenmedi	bu turda sıra gelmedi; kaynak istenmedi	-	-		ana
 B-ITALYA-0101-28	5874	kuralla kapandı	1768’den önceki savaşlarda ele geçirme günü s: olarak yazılır	VERI-YAPISI 1768 kuralı	-		ana

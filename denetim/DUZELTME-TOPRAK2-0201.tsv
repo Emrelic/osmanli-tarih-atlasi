@@ -1,0 +1,177 @@
+satir	kimlik/madde	gun	karar	dayanak	gezi hukmu	metin denetimi
+H229	fas 1549-01-31#1 · Sâdî hanedanı Fas ve Marakeş'i aldı (kare c-toprak-g13/006)	1549-01-31	uygulandı	m-025215: «ve Marakeş» çıktı. TDV «Fas» (yerel önbellek): «Sa‘dîler 1524’te Merakeş’i ele geçirerek»	KESIN HATA	yalnız başlık: 1/1
+H230	fas 1549-01-31#1 · fas / sadi künye çakışması (kare c-toprak-g13/006-009)	1549-01-31	borç	B-TOPRAK2-0201-1	ADAY	-
+H231	fas 1591-03-13#1 · Tondibi; Cenne boşluğu (kare c-toprak-g13/007)	1591-03-13	borç	B-TOPRAK2-0201-1	ADAY	-
+H232	fas 1591-03-13#1 / 1640-01-01#1 / 1641-01-01#1 · Nijer kıvrımı boyası (kare c-toprak-g13/007-009)	1591-03-13	borç	Timbuktu ve Gao sadi, çevresi fas; Cenne ve kıvrım künyesi B-TOPRAK2-0201-1	ESKI KOSU	-
+H233	fas 1640-01-01#1 · Sicilmâse alındı / fas 1641-01-01#1 · Tâfilelt emirliği (kare c-toprak-g13/008-009)	1640-01-01	uygulandı	kırılma ve m-012398 1640-04-23; TDV «Sicilmâse» ve «Filâlîler»: 1050 (1640); beş yer	ADAY	yalnız gün ve kaynak
+H234	fas 1664-08-02#1 · Mevlây Reşîd başa geçti (kamera, kare c-toprak-g13/011)	1664-08-02	tabanda düzelmiş	m-025793 odak_yer Sicilmâse ve Fas	KESIN HATA	-
+H235	fas 1666-06-06#1 … 1668-06-18#1 · Filâlî ilerleyişi (kare c-toprak-g13/012-014)	1666-06-06	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+H236	fas 1684-01-01#1 · İngilizlerin Tanca'yı tahliyesi (kare c-toprak-g13/018)	1684-01-01	uygulandı	m-012840 ve Tanca kırılması 1684-02-15; m-039704 katıldı. Routh 1912, s. 267-268: «It was not till 5th February that all the mines were sprung» (Jülyen; +10 gün)	KESIN HATA	yeni cümle 1 doğrulandı; 2 cümle/kısım çıktı; eski 2 cümle yeniden okunmadı
+H237	fas 1691-01-01#1 · Asîlâ yabancılardan geri alındı (kare c-toprak-g13/019)	1691-01-01	borç	CELISKI-DEFTERI.md 2285 satırı açık (TDV 1691 ↔ Cour/Mercier); B-TOPRAK2-0201-2	KESIN HATA	-
+H238	portekiz-brezilyasi 1680-01-01#1 · Colonia do Sacramento kuruldu (kare c-toprak-g13/002)	1680-01-01	uygulandı	1680-08-07 ispanya, 1682 iade; m-998206, m-998207. Possamai, Mneme 5/12 (2004), s. 53: «Na madrugada de 7 de agosto iniciou-se o ataque espanhol»; s. 55: «restabelecimento dos portugueses em Colônia em 1682»	KESIN HATA	3 madde, 7 cümle doğrulandı
+H239	portekiz-brezilyasi 1695-11-20#1 · Zumbi öldürüldü, Palmares'in sonu (kare c-toprak-g13/003)	1695-11-20	uygulandı	m-013015 başlığı; krallığın sonu m-012993	ADAY	yeni cümle 1; 1 iddia çıktı; gerisi yeniden okunmadı
+H240	fas 1844-10-26#1 · Tanca Antlaşması (kare c-toprak-g13/022)	1844-10-26	uygulandı	tek madde, 1844-09-10 (Ç-TOPRAK2-0201-2); 1845 sınır antlaşması metni: «Traité du 10 septembre de l’an de grâce 1844»	ADAY	yeni cümle 1 (dış dayanak) kayıttaki kaynaktan; gün 2 kaynakta
+H241	toplu sınıf (2): 1768 sonrası işgal gününde sahip değişimi · Vecde, Montevideo, Colonia, Minas (kare c-toprak-g13/004, 020, 021)	1792-01-01	borç	B-TOPRAK2-0201-3	ADAY	-
+H242	ukrayna-halk-cumhuriyeti 1919-02-11#1 · Vınnıçenko ayrıldı, Petlyura geçti (kare m10/003); ayrıca 1918-04-29#1 Skoropadski maddesi (karesi bu öbekte yok)	1919-02-11	uygulandı	m-029089 ve m-029031 odak_yer Kiev; Poti-Batum-Kutaisi odaklı madde tabanda yok	KESIN HATA	-
+H243	ukrayna-halk-cumhuriyeti 1920-05-06#1 · UNR-Polonya Bolşevikleri Kiev'den çıkardı (kare m10/008)	1920-05-06	borç	Ç-TOPRAK2-0201-5; B-TOPRAK2-0201-4	ADAY	-
+H244	ukrayna-halk-cumhuriyeti 1919-1920 · Rivne ve Tarnopol eski boya (kare m10/001, 002, 004, 006, 008)	1919-05-16	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+H245	israil-devleti 1948-05-14#1 · İsrail'in ilanı günü Akkâ ve Nâsıra (kare m10/010; m-018560)	1948-05-14	borç	B-TOPRAK2-0201-5	ADAY	-
+H246	libya-fransiz-fizan 1943-01-01#1 · Fransız kuvvetleri Fizan'ı denetime aldı (kare m10b/004)	1943-01-01	gerekçeli ret	m-029705 ay düzeyi beyanlı (ic_not: kaynak Ocak 1943), 22 gün ±30 içinde	ADAY	-
+H247	libya-fransiz-fizan 1947-02-10#1 · Paris Barış Antlaşması, Fizan noktaları (kare m10b/005)	1947-02-10	tabanda düzelmiş	Murzuk 1947-02-10	KESIN HATA	-
+E65	turkmen 1639-01-01#2 · Mangışlak Türkmenleri Kalmuklara tâbi oldu (kare c-toprak-g25/001; aynı boya 019 = kalmuk-hanligi 1771-01-05)	1639-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E66	turkmen 1824-01-02#1 · Teke ve Salurlar Hîve hanlarından yeni Merv'i aldı (kare c-toprak-g25/002, tek çekim)	1824-01-02	borç	B-TOPRAK2-0201-6	ADAY	-
+E67	demak 1522-01-01#1 · Sunan Gunung Jati Bentem'i Pajajaran'dan alarak Demak'a bağladı (kare c-toprak-g25/007, tek çekim)	1522-01-01	borç	Ç-KASA-1223-8 açık; B-TOPRAK2-0201-7	KESIN HATA	-
+E68	demak 1578-01-01#1 · Parçalanan Demak, bölgedeki yeni güçlerin hâkimiyetine girdi (kare c-toprak-g25/008, tek çekim)	1578-01-01	borç	B-TOPRAK2-0201-7	KESIN HATA	-
+E69	alman-kamerun 1884-07-12#2 · Duala kralları Almanya ile antlaşma imzaladı (kare c-toprak-g25/011, tek çekimde de aynı)	1884-07-12	koşu bekliyor	Duala 1884 öncesi beyanlı boşluk; hollanda boyası eski koşudan. Kribi: B-TOPRAK2-0201-8	ADAY	-
+E70	orta-amerika-federasyonu 1838-01-01#1 · Los Altos devleti kuruldu (kare c-toprak-g25/013; 014 de aynı)	1838-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E71	ebulhayr-ozbek-ulusu 1429-01-01#1 · Ebü'l-Hayr Han Sibirya'da (Tura) han ilan edilir (kare c-toprak-g25/015; 016, 017 de aynı)	1429-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E72	ebulhayr-ozbek-ulusu 1429-01-01#1 · Ebü'l-Hayr Han Sibirya'da (Tura) han ilan edilir (kare c-toprak-g25/015)	1429-01-01	borç	B-TOPRAK2-0201-9	ADAY	-
+E73	kalmuk-hanligi 1632-01-01#1 · İdil Kalmukları Hanlığı kuruldu (kare c-toprak-g25/018)	1632-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E74	sammar 1902-01-15#1 · İbn Suûd Riyad'ı geri aldı (kare c-toprak-g25/021)	1902-01-15	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E75	merina 1810-01-01#1 · I. Radama tahta çıktı; adanın üçte ikisine hâkim oldu (kare c-toprak-g25/024)	1810-01-01	uygulandı	m-014609 başlığı ve metni	KESIN HATA	1 cümle yeniden kuruldu, kayıttaki kaynak
+E76	merina 1817-01-01#1 · İngiltere ile antlaşma (kare c-toprak-g25/025)	1817-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E77	bosna-kralligi 1428-01-01#1 · Haracın pekiştirilmesi — Osmanlı garnizonlarının şehirlere yerleşmesi (kare c-toprak-g24/001)	1428-01-01	borç	B-TOPRAK2-0201-10	ADAY	-
+E78	bosna-kralligi 1435-01-01#1 · Stjepan Vukčić Kosača'nın fiilî özerkliği — krallığın parçalanması hızlanıyor (kare c-toprak-g24/002)	1435-01-01	uygulandı	m-009516 dayanağı Hrvatska enciklopedija (kayıtta okunmuş)	ADAY	-
+E79	bosna-kralligi 1448-01-01#1 · Stjepan Vukčić Kosača'nın 'Herceg' unvanı — Hersek Dukalığı'nın doğuşu (kare c-toprak-g24/003)	1448-01-01	tabanda düzelmiş	1448 maddesi tek (m-009649), unvanın iki anlatımı metinde; imparatorluk unvanının yılı B-TOPRAK2-0201-11	ADAY	-
+E80	bosna-kralligi 1463-06-01#1 · Bosna Krallığı'nın yıkılışı — Bobovac, Ključ ve Kral Tomašević'in idamı (kare c-toprak-g24/004)	1463-06-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E81	bosna-kralligi 1463-06-01#1 · Bosna Krallığı'nın yıkılışı — Bobovac, Ključ ve Kral Tomašević'in idamı (kare c-toprak-g24/004)	1463-06-01	borç	B-TOPRAK2-0201-12	ADAY	-
+E82	hive 1538-01-01#1 · Buhara Özbek hanı Ubeydullah Hârizm'i (Hîve Hanlığı'nı) istila etti (kare c-toprak-g24/007)	1538-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E83	hive 1593-01-01#1 · Buhara hanı II. Abdullah Han Hârizm'e girdi (kare c-toprak-g24/008)	1593-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E84	hive 1873-08-24#1 · Hîve Hanlığı Rus himayesine girdi (kare c-toprak-g24/013)	1873-08-24	borç	B-TOPRAK2-0201-13	EKSIK NOKTA	-
+E85	suud-ikinci 1824-06-01#1 · Türkî bin Abdullah Riyad'ı geri aldı (kare c-toprak-g24/014)	1824-06-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E86	suud-ikinci 1837-01-01#1 · Mısır kuvvetleri Faysal b. Türkî'yi yakalayıp Mısır'a gönderdi, Necid'de yerine Hâlid b. Suûd'u emir yaptı. (kare c-toprak-g24/016)	1837-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E87	suud-ikinci 1837-01-01#1 · Mısır kuvvetleri Faysal b. Türkî'yi yakalayıp Mısır'a gönderdi, Necid'de yerine Hâlid b. Suûd'u emir yaptı. (kare c-toprak-g24/016)	1837-01-01	tabanda düzelmiş	m-027352 tabanda yok; m-943303 TDV «Suûdîler» 1837 ile uyumlu, Aralık 1838 çelişkisi B-TOPRAK2-0201-14	KESIN HATA	-
+E88	suud-ikinci 1839-01-01#1 · Hurşid Paşa Lahsâ ve Katîf'i işgal etti (kare c-toprak-g24/018)	1839-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E89	suud-ikinci 1840-05-01#1 · Mısır kuvvetleri Necid ve Lahsâ'dan çekildi (kare c-toprak-g24/019)	1840-05-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E90	suud-ikinci 1845-01-01#1 · Suûdîler Buraymî'ye geri döndü (kare c-toprak-g24/021)	1845-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E91	yemen-zeydi 1635-10-22#1 · Osmanlı çekilişi tamamlandı — imamet bağımsızlığını kazandı (kare c-toprak-g23/001)	1635-10-22	uygulandı	m-012347 son cümlesi; TDV «Yemen»: 1833 Türkçe Bilmez, 1835 Mısır	KESIN HATA	1/1 doğrulandı; 1 cümle çıktı
+E92	yemen-zeydi 1659-01-01#1 · Zeydî İmamı Mütevekkil-Alellah Hadramut'u istila etti — Kesîrî Sultanlığı Yemen imametine bağlandı (kare c-toprak-g23/002)	1659-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E93	yemen-zeydi 1700-01-01#1 · Zeydîler Hadramut'tan çıkarıldı (kare c-toprak-g23/003)	1700-01-01	uygulandı	m-943815 metni iki anlatımı verir; harita TDV «Hadramut»: «Sayvan Kesîrîler’in … kontrolündeydi» (Ç-TOPRAK2-0201-4)	KESIN HATA	3 cümle: 2 kayıttaki alıntıdan, 1 TDV
+E94	yemen-zeydi 1832-09-25#1 · Türkçe Bilmez Mehmed Ağa Hudeyde'yi aldı (kare c-toprak-g23/004)	1832-09-25	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E95	yemen-zeydi 1832-10-21#1 · Türkçe Bilmez Zebîd'i, ardından Moha'yı aldı (kare c-toprak-g23/005)	1832-10-21	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E96	yemen-zeydi 1833-12-31#1 · Mısır kuvvetleri Hudeyde, Zebîd ve Moha'yı aldı (kare c-toprak-g23/006)	1833-12-31	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E97	yemen-zeydi 1849-01-01#1 · İkinci Osmanlı dönemi başladı — Tihâme kıyısı yeniden alındı (kare c-toprak-g23/007)	1849-01-01	tabanda düzelmiş	Ebhâ 1871 öncesi beyanlı borç, kayıt içinde	ADAY	-
+E98	yemen-zeydi 1872-04-25#1 · Ahmed Muhtar Paşa San'a'yı aldı — Yemen vilâyeti kuruldu (kare c-toprak-g23/008)	1872-04-25	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E99	yemen-zeydi 1905-04-01#1 · İmam Yahyâ San'a'yı kuşatıp ele geçirdi (kare c-toprak-g23/009)	1905-04-01	koşu bekliyor	boyasız kare	BOYASIZ	-
+E100	umman-zengibar 1814-01-01#1 · Mombasa'nın Mezrûî valisi Umman'dan ayrıldı (kare c-toprak-g23/012)	1814-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E101	umman-zengibar 1840-01-01#1 · Zengibarlı tüccar Sâlim b. Abdullah Nkhotakota'da kendini 'jumbe' ilân etti — Malavi gölünde Zengibar bağlantılı ticaret idaresi (kare c-toprak-g23/014)	1840-01-01	borç	B-TOPRAK2-0201-15	KESIN HATA	-
+E102	umman-zengibar 1840-01-01#1 · Zengibarlı tüccar Sâlim b. Abdullah Nkhotakota'da kendini 'jumbe' ilân etti — Malavi gölünde Zengibar bağlantılı ticaret idaresi (kare c-toprak-g23/014)	1840-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E103	nogay 1634-01-11#1 · Kalmuklar Büyük Nogayları Volga’nın doğusundan çıkardı (kare c-toprak-g23/023)	1634-01-11	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E104	nogay 1634-01-11#1 · Kalmuklar Büyük Nogayları Volga’nın doğusundan çıkardı (kare c-toprak-g23/023)	1634-01-11	gerekçeli ret	Saraycık 1620’ler: Trepavlov 2016, s. 371, 441 (kayıtta okunmuş); 1634 maddesi Volga’nın doğusundaki ordayı anlatır	ADAY	-
+E105	nguyen-beyligi 1611-01-01#1 · Nguyễn Hoàng Phú Yên'i aldı — Champa'nın kuzey yakası Vietnam'a geçti (kare c-toprak-g23/020)	1611-01-01	borç	B-TOPRAK2-0201-13	EKSIK NOKTA	-
+E106	sirbistan-prensligi 1867-01-01#1 · Osmanlı garnizonları Sırp kalelerinden çekildi (kare c-toprak-g22/001, tek çekim g22-r0)	1867-01-01	uygulandı	m-015867 m-015873’e (18 Nisan 1867) katıldı	KESIN HATA	yalnız birleştirme
+E107	gran-kolombiya 1819-09-01#1 · Chocó alındı, 1819-09-29#1 · San Juanito, Cauca vadisi (kare c-toprak-g22/006, 007; tek çekim g22-r5, g22-r6)	1819-09-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E108	gran-kolombiya 1820-06-20#1 · Cumhuriyetçiler Mompox'a girdi (kare c-toprak-g22/010; öncesi 008, 009)	1820-06-20	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E109	gran-kolombiya 1820-11-11#1 · Santa Marta Büyük Kolombiya'ya geçti (kare c-toprak-g22/011; 013'te de)	1820-11-11	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E110	yemen-zeydi 1517-01-01#1 · Mısır'ın fethi sonrası Osmanlı nüfuzuna girdi (kare c-toprak-g22/018)	1517-01-01	uygulandı	m-024982, aynı olayı anlatan m-010636 ile birleşti; TDV «Yemen»: «Bu sırada ilk defa Yavuz Sultan Selim adına hutbe okundu»	KESIN HATA	2 yeni cümle doğrulandı
+E111	yemen-zeydi 1567-01-01#1 · Mutahhar isyanı, Yemen ikiye bölündü (kare c-toprak-g22/021)	1567-01-01	uygulandı	Taiz 1567-10-05..1569-01-01 yemen-zeydi, m-998208 ve m-998205; TDV «Taiz»: «Rebîülâhir 975’te (Ekim 1567) İmam Mutahhar b. Şerefeddin’in eline geçti». Aden: B-TOPRAK2-0201-16	ADAY	m-998208 2/2, m-998205 1/1
+E112	yemen-zeydi 1567-08-07#1 · San'a Zeydîlerin eline geçti (kare c-toprak-g22/022, tek çekim g22-r21)	1567-08-07	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E113	yemen-zeydi 1571-03-01#1 · Sinan Paşa Yemen'den ayrıldı (kare c-toprak-g22/024)	1571-03-01	uygulandı	m-011530 metni TDV «Yemen»e göre	ADAY	4 cümle doğrulandı; eski metin çıktı
+E114	yemen-zeydi 1629-01-01#1 · Taiz imametin eline geçti (kare c-toprak-g22/025, tek çekim g22-r24)	1629-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E115	yemen-zeydi 1629-01-01#1 · Taiz imametin eline geçti (kare c-toprak-g22/025)	1629-01-01	uygulandı	dayanak eklendi: TDV «Taiz»: «1038’de (1629) … Taiz’i de terkettiler»; gün değişmedi	ADAY	-
+E116	hokand 1862-01-01#1 · Kırgız kumandanı Sâdık Bey Kâşgar'a girdi (kare c-toprak-g21/001)	1862-01-01	gerekçeli ret	TDV «Kırgızlar»: «1862’de Kırgız kumandanı Sâdık Bey, Kâşgar’a girdiyse de»; akın, sahiplik değişmez	ADAY	-
+E117	hokand 1864-01-01#1 · Rus ilerleyişi — Evliyaata ve Çimkent'in kaybı (kare c-toprak-g21/002)	1864-01-01	uygulandı	m-015797 1864-06-16; iki kaybın günü metinde	ADAY	1/1 (m-039405 ve m-015816 kaynakları)
+E118	suud-ucuncu 1902-01-15#1 · Abdülazîz Riyad'ı geri aldı (kare c-toprak-g21/006, 007)	1902-01-15	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E119	suud-ucuncu 1903-01-01#1 · İbn Suûd Veşm ve Südeyr'i aldı (kare c-toprak-g21/008)	1903-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E120	suud-ucuncu 1904-03-01#1 · İbn Suûd Uneyze'yi aldı (kare c-toprak-g21/009)	1904-03-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E121	suud-ucuncu 1904-06-01#1 · Büreyde kalesi teslim oldu (kare c-toprak-g21/010)	1904-06-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E122	venezuela-cumhuriyeti 1830-01-13#1 · Venezuela egemen devlet (kare c-toprak-g21/011)	1830-01-13	borç	B-TOPRAK2-0201-13	EKSIK NOKTA	-
+E123	suud-birinci 1744-01-01#1 · Muhammed bin Suûd - Abdülvehhâb ittifakı (kare c-toprak-g21/012)	1744-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E124	suud-birinci 1755-01-01#1 · Şakrâ Dir'iye'ye bağlandı (kare c-toprak-g21/013)	1755-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E125	suud-birinci 1773-01-01#1 · Riyad Suûdîlerin eline geçti (kare c-toprak-g21/015 ve g21-r15/001)	1773-01-01	koşu bekliyor	Riyad ve Menfûha verisi doğru, boyasız kare	BOYASIZ	-
+E126	suud-birinci 1803-04-27#1 · Mekke ele geçirildi (kare c-toprak-g21/016)	1803-04-27	tabanda düzelmiş	27 Nisan maddesi tabanda yok; m-014449 30 Nisan. Ek: m-026746 1803-04-30 (TDV «Mekke»)	ADAY	başlık 1/1
+E127	kanem-bornu 1350-01-01#1 · Kanem'in Fizan denetimine son tanıklık (kare c-toprak-g21/020)	1350-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E128	sirbistan-prensligi 1807-01-01#1 · Belgrad isyancılarca alındı (kare c-toprak-g21/022 ve g21-r22/001)	1807-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E129	sirbistan-prensligi 1813-01-01#1 · Ayaklanma bastırıldı, Belgrad geri alındı (kare c-toprak-g21/023)	1813-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E130	sirbistan-prensligi 1833-01-01#1 · Altı nahiye Sırbistan'a katıldı (kare c-toprak-g21/025)	1833-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E131	hokand 1831-01-01#1 · Çin (Qing) ile antlaşma — Doğu Türkistan'dan çekiliş (kare c-toprak-g20/023)	1831-01-01	uygulandı	m-015111 başlığı ve metni; Schuyler I, s. 337-345 (kayıttaki alıntı)	KESIN HATA	2 cümle kayıttaki Schuyler alıntısından; 2 iddia çıktı
+E132	umman 1862-01-01#1 · Zengibar ve Uman ayrı devletler olarak tanındı (kare c-toprak-g20/015)	1862-01-01	uygulandı	m-015754 1862-03-10, «Almanya» çıktı; bildiri metni (RGDIP VI, 1899, s. 313): «s’engager réciproquement à respecter l’indépendance de ces deux princes» (Ç-TOPRAK2-0201-3)	ADAY	2/2 doğrulandı; 1 ad çıktı
+E133	umman 1650-01-23#1 · Maskat, Portekiz'den alındı (kare c-toprak-g20/007)	1650-01-23	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E134	umman 1800-01-01#1 · Umman hâkimi Seyyid Sultan Bahreyn'i işgal etti (kare c-toprak-g20/008)	1800-01-01	koşu bekliyor	boyasız kare	BOYASIZ	-
+E135	umman 1800-01-01#2 · Vehhâbîler Buraymî vahasına yerleşti (kare c-toprak-g20/009, 010, 012)	1800-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E136	umman 1804-01-01#2 · Seyyid Muhammed b. Akîl Zufâr'a hâkim oldu (kare c-toprak-g20/011)	1804-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E137	umman 1875-08-01#1 · Seyyid Fazl Zufâr'a hâkim oldu (kare c-toprak-g20/018)	1875-08-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E138	umman 1864-02-21#1 · Maskat sultanı Müsendem yarımadasının kendi toprağı olduğunu bildirdi (kare c-toprak-g20/016)	1864-02-21	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E139	umman 1811-01-01#1 · Vehhâbîler Bahreyn ve Katar'dan çıkarıldı (kare c-toprak-g20/012)	1811-01-01	borç	B-TOPRAK2-0201-13	EKSIK NOKTA	-
+E140	hokand 1808-01-01#1 ve #2 · Âlim Han Taşkent'i aldı / fethetti (kare c-toprak-g20/020, 021)	1808-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E141	hokand 1825-01-01#1 · Hokand Issık Göl ve Narın Kırgızlarını kendine bağladı (kare c-toprak-g20/022)	1825-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E142	hokand 1839-01-01#1 · Hokand ordusu Darvaz'a yürüdü (kare c-toprak-g20/024)	1839-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+E143	hokand 1845-01-01#1 · İsmail Şah Darvaz'ı yeniden güçlendirdi (kare c-toprak-g20/025)	1845-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	ESKI KOSU	-
+K2	osmanli 042;043;045;046;047 m-948013;m-948015;m-957009;m-957010;m-012964	1689-10-21	gerekçeli ret	gezi bulguyu geri almış: kurala uygun	doğru	-
+K3	osmanli 040;041 m-012893;m-012901	1687-07-24	gerekçeli ret	gezi bulguyu geri almış: kurala uygun	doğru	-
+K4	osmanli 033;038;049 m-930105;m-930106;m-930108	1620-01-01	borç	B-TOPRAK2-0201-13	kesin	-
+K5	osmanli 039 m-930107	1681-01-01	borç	B-TOPRAK2-0201-17	şüpheli	-
+K6	osmanli 049 m-930108	1705-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K7	osmanli 030;031 m-990004;m-990006	1584-05-20	uygulandı	odak_yer Brugge, Anvers	kesin	-
+K8	osmanli 018 m-010969	1535-10-01	uygulandı	yer_ad_donem: 1281-1918 «Van» (TDV «Van», yerel önbellek)	kesin	-
+K9	osmanli 017 m-010711	1521-07-27	borç	B-TOPRAK2-0201-13	şüpheli	-
+K10	osmanli 044 m-948016	1690-01-02	borç	B-TOPRAK2-0201-13	kesin	-
+K11	osmanli 002 m-008421	1348-09-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K12	osmanli 003;004;007;013;020;022;026;033;039 m-008781;m-008843;m-009302;m-009848;m-011058;m-011223;m-990002;m-930105;m-930107	1381-02-09	gerekçeli ret	sahne tasarımı, veri doğru	yeniden bak	-
+K13	osmanli 064;065 m-948003;m-948004	1805-12-01	tabanda düzelmiş	Kragujevac ve kır 1804-04-30’dan isg sirbistan-prensligi (Yakschitch)	kesin	-
+K14	osmanli 092 m-015153;m-015170	1832-11-18	borç	B-TOPRAK2-0201-28 (karar verildi, uygulanmadı)	şüpheli	-
+K15	osmanli 072;073;075;077;078;082;083;085;088 m-948005;m-948007;m-948019;m-930200;m-948006	1821-04-30	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K16	osmanli 071;077 m-957004;m-930200	1821-04-13	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K17	osmanli 071;074;075;077;078 m-957004;m-957005;m-948019	1821-04-13	koşu bekliyor	veri doğru	yeniden bak	-
+K18	osmanli 068;069 m-930205;m-014745	1814-05-04	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K19	osmanli 084 m-980342	1824-08-15	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K20	osmanli 099 m-950104	1871-06-07	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K21	osmanli 052 m-013236	1715-07-03	borç	B-TOPRAK2-0201-19	şüpheli	-
+K22	osmanli 079;081 m-014870;m-957002	1821-10-23	borç	B-TOPRAK2-0201-20	şüpheli	-
+K23	osmanli 096 m-015334	1841-02-19	uygulandı	m-015334 harita cümlesi olay cümlesi oldu	şüpheli	1 cümlenin kipi değişti
+K24	osmanli 054;055;065;070;074;085;096 m-970108;m-013337;m-948004;m-930204;m-957005;m-957007;m-015334	-	gerekçeli ret	veri doğru, sahne	yeniden bak	-
+K25	osmanli 116 m-016296	1884-05-20	borç	B-TOPRAK2-0201-21	şüpheli	-
+K26	osmanli 129 m-965003	1913-10-02	borç	B-TOPRAK2-0201-22	kesin	-
+K27	osmanli 101;102;103 m-015965;m-016011;m-957014	1872-04-25	borç	B-TOPRAK2-0201-23	şüpheli	-
+K28	osmanli 106;110 m-958003;m-958004	1877-07-18	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K29	osmanli 102;103 m-016011;m-957014	1872-04-25	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K30	osmanli 109 m-958001	1878-01-11	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K31	osmanli 126;127;128;129 m-961013;m-016918;m-961016;m-965003	1913-07-14	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K32	osmanli 128 m-961016	1913-07-22	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K33	osmanli 130 m-345122	1914-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K34	osmanli 131 m-961015	1914-03-31	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K35	osmanli 134 m-017164	1916-09-22	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+K36	sovyet-rusya 005,011,013,018,022,030,031,033 m-017245	1917-11-20	tabanda düzelmiş	Herson, Mariupol, Vinnitsa 1917-20 zinciri tabanda yazılı	kesin	-
+K37	sovyet-rusya 011,021 m-017260	1918-01-30	tabanda düzelmiş	Akyar ve Akmescid 1919-20 guney-rusya-beyaz tabanda	kesin	-
+K38	sovyet-rusya 029 m-017431	1919-01-01	borç	B-TOPRAK2-0201-24	kesin	-
+K39	sovyet-rusya 027,028,030,031,033 m-940605	1918-12-09	borç	B-TOPRAK2-0201-18 (karar)	şüpheli	-
+K40	sovyet-rusya 005,031 m-940622	1918-03-12	tabanda düzelmiş	Çernigov UNR 1917-11-20..1918-01-27 tabanda	şüpheli	-
+K41	sovyet-rusya 001,002,005,006,010,012,013,018,022,023,024,026,027,028,030,031,032,033 m-017266	1918-02-08	gerekçeli ret	araç etkisi şüphesi, veri değil; site görünümü B-TOPRAK2-0201-25	şüpheli	-
+K42	osmanli p2-007,p2-012,p2-014 m-943294	1920-09-26	gerekçeli ret	odak_yer doğru; site görünümü B-TOPRAK2-0201-25	şüpheli	-
+U2	misir-kavalali 253 m-943818	1833-05-27	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U3	misir-kavalali 254 m-943306	1833-12-31	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U4	misir-kavalali 255 m-943303	1837-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U5	misir-kavalali 256 m-943304	1839-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U6	misir-kavalali 259 m-943307	1840-04-22	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U7	misir-kavalali 261 m-943814	1840-09-26	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U8	misir-kavalali 263 m-943803	1840-11-08	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U9	misir-kavalali 264 m-943802	1840-11-08	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U10	misir-kavalali 265 m-943820	1840-11-19	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U11	misir-kavalali 266 m-943804	1840-12-08	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U12	misir-kavalali 267;268 m-943805;m-015335	1840-12-29;1841-02-19	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U13	misir-kavalali 270;271;272;273 m-943364;m-943365;m-943366;m-943367	1874-12-31;1878-09-01;1878-12-05;1879-05-04	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U14	misir-kavalali 275 m-943324	1884-04-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U15	misir-kavalali 276 m-943368	1884-04-21	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U16	qing-hanedani 295 m-944526	1732-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U17	qing-hanedani 298 m-946016	1758-01-01	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U18	qing-hanedani 299 m-955010	1758-10-28	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U19	qing-hanedani 300 m-955011	1758-12-18	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U20	qing-hanedani 300 m-955011	1758-12-18	uygulandı	m-955011 odak_yer yalnız Keriya; üç yer adı yer alanında	şüpheli	-
+U21	qing-hanedani 316 m-015809	1864-06-04	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U22	ingiltere 326 m-943336	1915-04-30	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U23	ingiltere 337 m-017180	1917-01-01	uygulandı	m-017180 1917-11-15 (Allenby raporu, kırılmanın kayıtlı kaynağı; bu oturumda yeniden açılmadı)	kesin	1 cümlecik, kayıttaki rapor özetinden
+U24	ingiltere 341 m-017361	1918-10-30	tabanda düzelmiş	m-017361 odak_yer Ebha	şüpheli	-
+U25	ingiltere 344 m-943315	1921-01-31	koşu bekliyor	gezi: veri doğru, boya önceki koşudan (tek tek yeniden ölçülmedi)	eski koşu	-
+U26	ingiltere 349 m-030322	1956-11-05	borç	B-TOPRAK2-0201-13	şüpheli	-
+T1	Berka 1517-1551 (7 yer, m-998201, m-011194)		uygulandı	5 yer 1517 (TDV «Berka»); Bingazi ve Derne 1551’de kaldı (yere özgü TDV maddeleri); Ç-TOPRAK2-0201-1	DÜZELT (TDV-EMRE-0201)	m-998201 2/2, m-011194 2/2
+T2	Cerbe 1480-1560 (m-998202)		uygulandı	TDV «Cerbe»: «1480 yılına kadar Hafsîler’in idaresinde kalan Cerbe bu tarihte istiklâline kavuşmuş»; beyanlı boşluk, künye önerisi MOTOR-LISTE-TOPRAK2-0201.md	DÜZELT (TDV-EMRE-0201)	2/2
+T3	Cerbe 1550 (m-011178)		uygulandı	dayanak bulundu: TDV «Tunus»: «Cerbe adasını da işgal etti»; işgalin bitişi B-TOPRAK2-0201-26	DÜZELT (TDV-EMRE-0201)	yalnız kaynak
+T4	m-008361 Demirhan Bey		uygulandı	TDV «Karesioğulları»: «Bursa’ya gönderildi; iki yıl sonra da orada öldü»; Biga ve Erdek B-TOPRAK2-0201-27	DÜZELT (TDV-EMRE-0201)	4 cümle doğrulandı
+T5	m-014819, m-015075		uygulandı	TDV «Hâlid» (denetim/TDV-EMRE-0201.md)	DÜZELT (TDV-EMRE-0201)	kaynak; metin TDV ile karşılaştırıldı
+T6	Karpatos, Kaşot, Astipalya (m-998203, m-011003)		uygulandı	1538-07-13, beyanlı; TDV «Preveze Deniz Muharebesi»	DÜZELT (TDV-EMRE-0201)	m-998203 2/2; m-011003’ten 1 cümlecik çıktı
+T7	İskiathos (m-998204, m-011018)		uygulandı	1538-06-07, beyanlı; aynı kaynak	DÜZELT (TDV-EMRE-0201)	m-998204 2/2; m-011018’den 1 ad çıktı
+L1	m-023670 → m-007904		uygulandı	LAB dalından elle (origin/duzelt-lab4-0101): aynı olay; kalan Treccani’ye dayanıyor	LAB4	-
+L2	m-018512		uygulandı	LAB dalından elle (origin/duzelt-lab4-0101): taraflar fransa-cumhuriyet	LAB4	-
+L3	m-008398		uygulandı	LAB dalından elle (origin/duzelt-lab4-0101): Britannica çıktı, Chronos kaldı	LAB4	-
+L4	m-016186		uygulandı	LAB dalından elle (origin/duzelt-lab4-0101): Library of Congress alıntısı; gün teyitsiz, B-LAB4-0101-3	LAB4	-
+L5	m-003549		uygulandı	LAB dalından elle (origin/duzelt-lab4-0101): Britannica ve ona dayanan cümlecik çıktı	LAB4	1 cümlecik çıktı
