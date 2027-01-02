@@ -1,3 +1,3 @@
 // Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
 window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_2_-10"]={sha:"d0787ba68af3a355bf8440238a215a15438d8ad6d006f3382ca956c1f7143221",b64:"AtoYAgrws6UByPzLA/62AuJ4veYCp9oBx0GDBohxymcA",kayit:{"s":["-0613-01-01","-0579-01-01","himera","bosluk"],"r":[[1892,0,1,2,3,1581,[1581]]]}};
+window.__DILIM["dg_2_-10"]={sha:"4b87c5c324caf2e1580035eed4ca07dfb293d0bd3a745717f27229abd2cc2dcd",b64:"DKQcBJABAgICDAru6qcBqvXMA/vvA4OuAvka8Qz40wGUwgH+tgLieAigraIBlKzSA+YMq0LlDIeXAwC02QMMxJ2oA8yJ/gK8SYySAgCnwwGPTp+cAfUv+RfKNLZlCoSmrAPa/4YD8hL4FaVL8eEBuaoB0XHu4gHMvQIKkKauA7D29ALq3wEAjYsCtUWHH/UErEqsSgig9K4DvvGGA77oAZshvegBpgEA9h8A",kayit:{"s":["-0613-01-01","-0579-01-01","himera","bosluk","-0574-01-01","selinous","-0608-01-01","yahuda"],"r":[[2067,0,1,2,3,1810,[1810]],[2,0,4,5,3,1812,[1812]],[73,6,1,7,3,1884,[1884]],[1,6,1,7,3,1885,[1885]],[1,6,1,7,3,1886,[1886]],[1,6,1,7,3,1887,[1887]]]}};

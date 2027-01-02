@@ -1,0 +1,6 @@
+/* ÇEVİRİ de · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
+   Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
+Ceviri.ekle("de","olay",{
+"OLAYLAR_UMIT19_ASIRET_1119:1879-08-02:0":{"b": ["Gerhard Rohlfs' Expedition erreichte Taiserbo, das Nordende des Kufra-Oasenarchipels", "577b4205"], "d": ["Gerhard Rohlfs' Expedition für die Deutsche Afrikanische Gesellschaft, die Tripolis verlassen hatte, zog nach der im Juli 1879 mit Suya getroffenen Vereinbarung nach Süden und erreichte um 2 Uhr nachts die Oase Taiserbo, die nördlichste Insel von Kufra. Rohlfs beschreibt dies als das endliche Erreichen der «geheimnisvollen Oase Kufra»; den Brunnen Djrängedi erreichte man erst am nächsten Morgen um 11 Uhr.", "ca155f46"]},
+"OLAYLAR_UMIT19_ASIRET_1119:1896-12-04:0":{"b": ["David Carnegies Kamelexpedition erreichte Halls Creek in den Kimberleys; er traf den ersten Weißen seit dem 21. Juli", "55b94bf8"], "d": ["David Carnegies Kamelexpedition, die am 9. Juli 1896 von Coolgardie aufgebrochen war, erreichte am 4. Dezember Halls Creek. Carnegie schreibt, der erste Mensch, dem sie begegneten, sei Polizeisergeant Brophy gewesen und sie hätten seit dem 21. Juli kein weißes Gesicht gesehen; die Reise hatte, Umwege eingerechnet, 1413 Meilen betragen.", "82b25b9d"]}
+});
