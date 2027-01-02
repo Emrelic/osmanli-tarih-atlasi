@@ -3018,3 +3018,12 @@ Atlas: 1204-01-01, dayanak yalnız Britannica · Gaël Carré, Bulletin Monument
 
 ## Ç-HAVVA-0201-47 — Carcassonne ve Béziers vikontlukları kraliyet tarafından müsadere edilir (m-007100, 2 Ocak 2027, HAVVA)
 Atlas: 1247-01-01, dayanak yalnız Britannica · Laurent Macé, 'Par le tranchant, la rave et l'hermine', Cahiers de civilisation médiévale 202, 2008; https://journals.openedition.org/ccm/32904 ; Marie-Geneviève Colin, Domestiquer l'histoire, MSH; https://books.openedition.org/editionsmsh/2880 · ÇELİŞEN: 1247'de müsadere → müsadere/ilhak 1226-1229, 1247 feragat | ÇELİŞEN: Raymond Roger yüzünden 1247'de → 1247'de devreden oğlu Raimond Trencavel. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-48 — Ravenna'da eksarh makamına karşı isyan (619) (m-001973, 2 Ocak 2027, HAVVA)
+Atlas: 0619-01-01, dayanak yalnız Britannica · T. S. Brown, 'Eleuterio', DBI 42 (1993), https://www.treccani.it/enciclopedia/eleuterio_(Dizionario-Biografico)/ + P. Bertolini, 'Bonifacio V', Enciclopedia dei Papi (2000), https://www.treccani.it/enciclopedia/bonifacio-v_(Enciclopedia-dei-Papi)/ · ÇELİŞEN: eksarh makamına karşı isyan (619) → eksarh Eleuterius'un imparatora karşı isyanı | KAYNAKTA YOK: Britannica 619 ve 651'i anar. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-49 — Ravenna'da eksarha karşı ikinci isyan (651) (m-002219, 2 Ocak 2027, HAVVA)
+Atlas: 0651-01-01, dayanak yalnız Britannica · F. Dalbon, 'Olimpio', DBI 79 (2013), https://www.treccani.it/enciclopedia/olimpio_(Dizionario-Biografico)/ + G. Jenal, 'Martino I', DBI 71 (2008), https://www.treccani.it/enciclopedia/martino-i-papa-santo_(Dizionario-Biografico)/ · ÇELİŞEN: eksarha karşı isyan → eksarh Olimpius'un II. Constans'a karşı isyanı | ÇELİŞEN: 651 başlangıç → ayaklanma daha önce başlamış, 651-52 sikkeleriyle sürüyor. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-50 — Kral Harald Blåtand vaftiz edildi; Danimarka'nın fiilî Hristiyanlaşması (m-003782, 2 Ocak 2027, HAVVA)
+Atlas: 0960-01-01, dayanak yalnız Britannica · I. Skovgaard-Petersen ve S. Pajung, 'Harald Blåtand', https://lex.dk/Harald_Bl%C3%A5tand + I. Skovgaard-Petersen, Dansk Biografisk Leksikon, https://biografiskleksikon.lex.dk/Harald_Bl%C3%A5tand · ÇELİŞEN: 960'taki vaftiz → yaklaşık 965 | KAYNAKTA YOK: Eider güneyindeki Alman topraklarını boyunduruk altına aldı | KAYNAKTA YOK: Julin askerî kolonisini kurdu. Veriye yazılmadı. AÇIK.
