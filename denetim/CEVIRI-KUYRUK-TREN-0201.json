@@ -1,0 +1,49 @@
+{
+ "aciklama": "TREN-0201: çevirisi eksik ya da bayatlayan maddeler; yeni künyeler ayrıca",
+ "yeni": [
+  "m-961101",
+  "m-961102",
+  "m-961103",
+  "m-961104",
+  "m-961105",
+  "m-961106",
+  "m-961107",
+  "m-961108",
+  "m-961109",
+  "m-961110",
+  "m-961111",
+  "m-961112",
+  "m-961113",
+  "m-961114",
+  "m-961115",
+  "m-961116",
+  "m-961117",
+  "m-961118",
+  "m-961119"
+ ],
+ "metni_degisen": [
+  "m-000558",
+  "m-000550",
+  "m-000529",
+  "m-000500",
+  "m-000483",
+  "m-000477",
+  "m-000443",
+  "m-011577",
+  "m-013363",
+  "m-015736"
+ ],
+ "silinen": [],
+ "yeni_kunye": [
+  "kasgar-duglat",
+  "chiang-mai-beyligi",
+  "gela-polis",
+  "rhegion-polis",
+  "lokroi-epizephyrioi",
+  "olbia-polis",
+  "khersonesos-tiranligi",
+  "khalkis-polis",
+  "eretria-polis",
+  "delphi-amfiktyonia"
+ ]
+}

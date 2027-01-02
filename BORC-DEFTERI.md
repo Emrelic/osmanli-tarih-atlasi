@@ -6891,3 +6891,16 @@ Hüküm listesi: `denetim/DUZELTME-BORC5-0201.tsv`
 Hüküm listesi: `denetim/DUZELTME-SON6-0201.tsv`. B-KASA-KAPSAM-0201-1 kapanır: Hokand m-013167, Ariosto m-010602 olarak duruyor.
 - [ ] B-SON6-0201-1 (denenmedi): Orocué çevresi (doğu Casanare) 1895 öncesinde yine boyasız kalabilir; kaydın kuruluşu 1895 gümrüğüdür, köy 1850'dir. Pore'nin etkisi koşudan sonra haritada ölçülmeli. Pore'nin 1810-1819 arasında kimin elinde olduğu okunmadı.
 - [ ] B-SON6-0201-2 (bulunamadı): Karadağ vladikalığının 1516 başlangıcı için akademik kaynak yok (B-KAYNAK-TEMIZLIK-3012-1 ile aynı); m-024973 kaldırıldı, künye 1697'den başlıyor. Kaynak bulunursa madde geçmişten geri alınır. 1696/1697 ayrımı (m-025947 ile m-013027) açık.
+
+## TREN-0201 (koşu öncesi kayıp iş taraması, 2 Ocak 2027, dal tren-0201)
+Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı; kapalı siteler açılmadı.
+- [ ] B-TREN-0201-1 (denenmedi): Chemnitz 1953-1990 arasında Karl-Marx-Stadt adını taşır; ad değişikliği günlerinin akademik kaynağı okunmadı, etiket eklenmedi.
+- [ ] B-TREN-0201-2 (karar, denenmedi): Ambrosian Cumhuriyeti (Milano 1447-1450) için künye ve toprak günleri kaynaklanmadı.
+- [ ] B-TREN-0201-3 (denenmedi): Dien Bien Phu'nun sahip değişim günü için kaynak okunmadı.
+- [ ] B-TREN-0201-4 (karar): Filistin özerk şehirlerinden 1994-1997 İsrail çekilmeleri (Eriha, Gazze, Ramallah, Nablus, el-Halil…) yalnız haber kaynaklı; işgal katmanı 2000'e dek kesintisiz duruyor.
+- [ ] B-TREN-0201-5 (kaynak zayıf): sekiz Güney Amerika noktası (Caarapó, Candelaria, Cantagalo, Bodoquena, Ituzaingó, Clorinda, Villa Hayes, Lima) `claude/charming-matsumoto-9a1687` dalında bekliyor; yerlerin 1900-1914'te varlığı teyit edilmedi.
+- [ ] B-TREN-0201-6 (kaynak zayıf): Naksos (Sicilya) ve Velia şehir devletleri yalnız 1911 Britannica'ya dayanıyor; binmedi. Oçamçıra ve Gal (Abhazya) yalnız haber ajansına dayanıyor; binmedi.
+- [ ] B-TREN-0201-7 (çelişki): m-004803 Zvonimir'in taç giymesi 1075 mi 1076 mı; aynı kaynaktan iki ayrı okuma var, madde değişmedi.
+- [ ] B-TREN-0201-8 (bulunamadı/denenmedi): Calama'nın Şili'ye geçiş günü kendi kaynağıyla okunmadı, gün San Pedro de Atacama'dan; 1879 öncesi yazılmadı. Sibiu'nun 1536 dışındaki dönemleri Segesvár zincirinden. Bolayır (Kardia) MÖ 492 - 1281 ve Gela MÖ 404 - 1281 beyanlı boşluk. Gagra, Gudauta ve Tkvarçeli 1991-04-09'dan önce yazılmadı.
+- [ ] B-TREN-0201-9 (denenmedi): Yâkub Beg maddelerinin metninde geçen «5 Haziran 1867» (Kuça) ve «1868 Turfan, Kumul» haritaya işlenmedi; Kaşgar'ın dönüşü maddede 16, haritada 17 Aralık 1877.
+- [ ] B-TREN-0201-10 (çeviri): yeni ve değişen maddeler ile on yeni künye `denetim/CEVIRI-KUYRUK-TREN-0201.json`dadır.
