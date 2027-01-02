@@ -4956,3 +4956,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-757 (01.01.2027, HAVVA, harita gezisi): m-025876 (Turfan): Cungar'a geçiş 1679'da mı, 1680'de mi; şehir o sırada Moğul kolunda mıydı, Yarkent'te mi. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-758 (01.01.2027, HAVVA, harita gezisi): m-025590 (Kalmuk Hanlığı): Aşağı Volga'ya yerleşme 1630'da mı, 1632'de mi; dayanak arasında Britannica var. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-759 (01.01.2027, HAVVA, harita gezisi): m-025607 (Omsk, 1634-1716): veride Cungar yazılı, sahiplik şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-760 (01.01.2027, HAVVA, harita gezisi): m-028630 ve m-028627 (Aşanti): Kumasi veride 1896-01-20'de İngiliz oluyor, ilhak maddeleri 1901-01-01 ve 1901-09-26, künye 1902-01-01'de bitiyor. Hangisi toprak günü olmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-761 (01.01.2027, HAVVA, harita gezisi): m-026368 (Func, 1770): Şâyikıyye'nin bağımsızlığı veriye ayrı sahip olarak yazılmalı mı (Merevî, Kortî 1820'ye dek Func). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-762 (01.01.2027, HAVVA, harita gezisi): m-039708, m-039740, m-039743 (Barbados 1710, 1876, 1898), m-027116 (Sudan 1821) ve m-027908 (Brezilya 1868): dayanak yalnız ya da esas olarak Britannica görünüyor; akademik teyit gerekiyor. Dış kaynak denenmedi.
