@@ -2883,3 +2883,15 @@ Atlas: 4 Ekim 1679, dayanak yalnız Britannica 1911 · FriVer+ (TU Darmstadt, an
 
 ## Ç-HAVVA-0201-2 — Frank-Bizans antlaşması ve Venedik: 812 mi, 814 mü; bağlılık var mı (2 Ocak 2027, HAVVA, m-002885)
 Atlas: 814, «Bizans'a fiilî bağlılık getirmedi», dayanak yalnız Britannica · G. Ortalli, Storia di Venezia (Treccani, 1992): 812'de Aachen'de onaylandı, Venedik Bizans egemenliğinde kaldı · Dizionario di Storia (Treccani), «Venezia»: 811-814. Yıl çelişkisi zayıf (814 aralığın içinde), bağlılık cümlesi çelişiyor; iki madde de Treccani'de. Dış kaynak aranacak. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-3 — 6 Şubat 1715 İspanya-Portekiz barışı: Madrid mi, Utrecht mi (2 Ocak 2027, HAVVA, m-038882)
+Atlas: «Madrid Barışı», dayanak yalnız Britannica · D. Martín Marcos, Cuadernos de Historia Moderna 37 (2012): «ajustado en Utrecht a 6 de febrero de 1715». Gün aynı, yer farklı. İkinci kaynak yok. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-4 — Makalle'nin boşaltılması: 23 mü, 21 Ocak 1896 mı (2 Ocak 2027, HAVVA, m-039152)
+Atlas: 23 Ocak 1896, dayanak yalnız Britannica · A. Mori, A. Gaibi, «Macallè», Enciclopedia Italiana (1934): ayın 21'i. İkinci kaynak yok. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-5 — Cleveland'ın Venezuela mesajı: 18 mi, 17 Aralık 1895 mi (2 Ocak 2027, HAVVA, m-039151)
+Atlas: 18 Aralık 1895, dayanak yalnız Britannica · FRUS 1895, Part 1, belge 526: «Executive Mansion, December 17, 1895» (birincil belge). Öneri: 17 Aralık 1895. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-6 — I. Henry'nin Macarlarla dokuz yıllık ateşkesi: 924 mü, 926 mı (2 Ocak 2027, HAVVA, m-003501)
+Atlas: 924, dayanak yalnız Britannica · H. Beumann, «Heinrich I.», Neue Deutsche Biographie 8 (1969): 926. İkinci kaynak yok. Veriye yazılmadı. AÇIK.
