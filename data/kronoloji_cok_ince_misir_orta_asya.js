@@ -96,10 +96,10 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     ic_not_t:"TDV yalnız yıl verir.",
     taraflar:["hive"], etiket:["konu-siyasi"] },
   {"kimlik":"m-013609","toprak":true,"onem":3,"dunya":1,"bolge_onem":2,"puan_s":"v2","t":"1747-06-20","yer_id":"Hîve","k":"siyasi","tur":"siyasi","b":"Nâdir Şah'ın ölümüyle Gāib Han Hîve'nin istiklâlini ilan etti","gun":"(kaynak yıl verir)","yer":"Hîve","kisiler":"Gāib Han","d":"Nâdir Şah'ın öldürülmesinden sonra Kazak liderlerinden Gāib (1747-1757) hanlığını ve Hîve'nin istiklâlini ilan etti.","kaynak":"TDV: hive-hanligi — 'Nâdir Şah'ın öldürülmesinden sonra eski Kazak liderlerinden Gāib (1747-1757) kendisinin hanlığını ve Hîve'nin istiklâlini ilân etti.'","ic_not_t":"TDV yalnız yıl verir; gün Nâdir Şah’ın öldürülüşünün atlastaki günü (Hîve’nin harita dönemi o gün başlar), Gāib Han’ın ilan günü değil. · GEZI-ORTAASYA2-3012","taraflar":["hive"],"etiket":["konu-siyasi"]},
-  { kimlik:"m-015295","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"1839-12-05", yer_id:"Üstyurt kuzeyi", k:"askeri",tur:"askeri", b:"Perovsky'nin Hîve seferi Üstyurt'ta başarısız oldu",
+  { ic_not:"BORC5-0201: mevcut sayısı kaynaklarda ayrışır (TDV 13.000, UNESCO 5.000), metinden çıkarıldı.",  kimlik:"m-015295","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"1839-12-05", yer_id:"Üstyurt kuzeyi", k:"askeri",tur:"askeri", b:"Perovsky'nin Hîve seferi Üstyurt'ta başarısız oldu",
     gun:"5 Aralık 1839", yer:"Beş-Tumak (Üstyurt, Mangışlak)", kisiler:"General Perovsky · Allahkulı Han",
-    d:"Ruslar General Perovsky kumandasında 13.000 kişilik bir kuvveti Hîve üzerine gönderdi (14 Kasım 1839); ordu Mangışlak'ın Üstyurt bölgesindeki Beş-Tumak vahasındaki savaşı kaybedip Orenburg'a çekildi.",
-    kaynak:"TDV: hive-hanligi — 'Fakat 5 Aralık 1839'da Mangışlak'ın Üstyurt bölgesindeki Beş-Tumak vahasında yapılan savaşı kaybettiler ve Orenburg'a çekildiler.'",
+    d:"Orenburg askerî valisi Perovsky 1839-1840 kışında Hîve üzerine yürüdü. TDV'ye göre Ruslar 5 Aralık 1839'da Üstyurt'taki Beş-Tumak vahasında savaşı kaybetti. Ordu ağır soğukta ve derin karda ilerleyemedi; askerlerin beşte biri ve çok sayıda deve yitirilince Perovsky geri çekildi.",
+    kaynak:"TDV: hive-hanligi — 'Fakat 5 Aralık 1839'da Mangışlak'ın Üstyurt bölgesindeki Beş-Tumak vahasında yapılan savaşı kaybettiler ve Orenburg'a çekildiler.' · History of Civilizations of Central Asia V (UNESCO 2003), s. 71-72: 5.000 asker ve 10.000 deve; «Perovsky was obliged to withdraw. He lost a fifth of his men and many camels»",
     taraflar:["hive","rusya"], etiket:["konu-siyasi"] },
 
   // ── KAZAN HANLIĞI ──

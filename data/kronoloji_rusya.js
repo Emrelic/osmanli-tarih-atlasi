@@ -294,11 +294,11 @@ window.KRONOLOJI_RUSYA = [
   kapsam_genis:true,
   d:"Rusya, Fransa ve Avusturya ile ittifak kurarak Prusya'ya karşı savaşa girdi; 1760'ta Rus kuvvetleri kısa süreliğine Berlin'i işgal etti. Rusya'nın Avrupa güç dengesindeki artan ağırlığının erken bir göstergesiydi.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{ kimlik:"m-013732","toprak":false,  t:"1762-01-05", b:"III. Petro, Prusya ile ayrı barış yaptı", tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
+{ ic_not:"BORC5-0201: barış günü Bain'den (Gregoryen). Riasanovsky & Steinberg okunmadığı için kaynaktan çıkarıldı.",  kesinlik:"gun",  kimlik:"m-013732","toprak":false,  t:"1762-05-05", b:"III. Petro, Prusya ile ayrı barış yaptı", tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"],
   yer_id:"St. Petersburg",
-  d:"Prusya hayranı yeni çar III. Petro, müttefiklerini terk edip savaş halindeki Prusya kralı II. Friedrich'e bütün kazanımları iade etti; bu \"Brandenburg Mucizesi\" Prusya'yı kesin yenilgiden kurtardı ama Rus soyluları arasında III. Petro'ya duyulan güveni derinden sarstı.",
-  kaynak:"Riasanovsky & Steinberg, A History of Russia" },
+  d:"Çariçe Elizaveta'nın yerine geçen III. Petro, II. Friedrich'in hayranıydı ve selefinin siyasetini tersine çevirdi. 5 Mayıs 1762'de Prusya kralına onun şartlarıyla barış verdi, ardından onunla savunma ittifakı yaptı.",
+  kaynak:"R. Nisbet Bain, Slavonic Europe (1908), s. 378-379: «to grant the King of Prussia peace on his own terms (May 5, 1762)»" },
 
 // === G) II. KATERİNA (1762-1796) =============================================
 { kimlik:"m-013800","toprak":false,  t:"1768-10-06", b:"Osmanlı-Rus Savaşı başladı (1774'e dek)", tur:"savas", onem:3, dunya:3, kapsam:"dis",
