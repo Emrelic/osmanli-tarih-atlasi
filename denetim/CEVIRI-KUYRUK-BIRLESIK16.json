@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 5284,
+  "madde": 5285,
   "silinen": 4364,
   "kunye": 129
  },
@@ -35360,6 +35360,22 @@
     "HAVVA1850-0101"
    ],
    "d": "İngiltere, Kali ile Gorakhpur arasında, 1816’da aldığı ovaları Nepal’e geri verdi; Nepalganj ve Dhangarhi çevresi Nepal’e döndü. Antlaşmanın 3. maddesi yeni sınırın kâgir direklerle işaretlendiğini söyler; Genel Vali 15 Kasım 1860’ta onayladı."
+  },
+  {
+   "kimlik": "m-015718",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1860-12-17",
+   "eski_t": "1860-11-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16-0201"
+   ],
+   "eski_b": "Orta İtalya plebisitlerinin sonuçlanması",
+   "b": "Umbria ve Marche halkoylamanın ardından Sardinya-Piyemonte'ye bağlandı",
+   "d": "Sardinya-Piyemonte birlikleri Papalık'ın Umbria ve Marche eyaletlerini Eylül 1860'ta ele geçirdi. Halkoylamasının ardından 17 Aralık 1860 kararnamesi iki eyaleti krallığa bağladı. Toskana, Parma, Modena ve Romagna aynı yılın mart ayında halkoylamasıyla katılmıştı."
   },
   {
    "kimlik": "m-015726",

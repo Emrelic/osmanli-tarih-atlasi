@@ -319,8 +319,8 @@
     },
     {
      "yol": "data/kronoloji_italya.js",
-     "sha": "9785f816334aa207",
-     "bayt": 184352
+     "sha": "a777a99c9f357000",
+     "bayt": 184842
     },
     {
      "yol": "data/kronoloji_ispanya.js",
@@ -498,7 +498,7 @@
      "bayt": 29135
     }
    ],
-   "bayt": 4919416
+   "bayt": 4919437
   },
   {
    "paket": "data/paket_10.js",
