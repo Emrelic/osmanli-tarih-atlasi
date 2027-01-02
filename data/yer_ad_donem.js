@@ -99,6 +99,8 @@ window.YER_AD_DONEM = {
   // KASA-SON-0101: Hollanda kaleleri 1 Şubat 1662 tesliminden sonra bu adla yaşamaz; harabe Anping köyündedir, liman
   // Keelung'dur (J. W. Davidson, The Island of Formosa, 1903; archive.org islandofformosap00davi, okundu).
   "Zeelandia Kalesi (Anping, Tainan)": [["1624-08-26", "Zeelandia Kalesi"], ["1662-02-01", "Anping"]],
+  // TDV «Kazakistan» ve kronoloji m-031932: şehrin adı 6 Mayıs 1998'de Astana oldu. TOPRAK5-0201.
+  "Akmola (Akmolinsk)": [["1830-01-01", "Akmola"], ["1998-05-06", "Astana"]],
   "San Salvador Kalesi, Heping Adasi (Keelung)": [["1626-01-01", "San Salvador Kalesi"], ["1662-02-01", "Keelung"]],
   // Ryukyu krallığı 27 Mart 1879'da sona erdi; «gusuku» (kale) eki o günden sonra yazılmaz, yer adı aynıdır.
   "Nakijin Gusuku (Hokuzan merkezi)": [["1322-01-01", "Nakijin Gusuku"], ["1879-03-27", "Nakijin"]]

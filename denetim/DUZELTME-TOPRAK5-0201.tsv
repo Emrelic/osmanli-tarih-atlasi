@@ -80,3 +80,23 @@ H332	Çamdo	1951	tabanda düzelmiş		ADAY	-
 K1	Çita	1920-10-22	borç B-TOPRAK5-0201-11	m-029236 şehrin alınışını 22 Ekim’de anlatıyor; Semyonov dönemi ve Norton’un «tarafsız bölge» haftaları için gün okunmadı	KESIN HATA	-
 K2	Keelung	1662	tabanda düzelmiş	data/yer_ad_donem.js:102 1662’den beri «Keelung»	KESIN HATA	-
 K3	m-028998	1918-07-12	tabanda düzelmiş	odak Kızılarvat	KESIN HATA	-
+HS2-12	havvasin satırlarıyla aynı		S2-S12 satırlarına bakınız			
+HS14	m-028630	1901	uygulandı (silindi, m-028627 ile ikiz)	London Gazette 27360 (kaydın kaynağı): 26 Eylül 1901	KESIN HATA	-
+HS15	m-028033	1874	gerekçeli ret	TDV yıl verir; koloni günü m-028043 (24.07.1874) ayrı madde	ADAY	-
+HS16	m-028035	1874	uygulandı (silindi, m-016057 ile ikiz)	gün 1874-11-02 tabandaki kayıttan	KESIN HATA	-
+HS17	m-027116	1821-06-14	uygulandı	m-014887 ve Sennar dilimiyle aynı gün; Hartum cümlesi çıkarıldı	KESIN HATA	TDV kapalı, yeniden okunmadı
+HS18	m-026368	1770	uygulandı (kamera)	odak Merevî, Kortî	ADAY	metin değişmedi
+HS19	m-027128	1821-06-14	uygulandı	özne eklendi; olay m-014887 ile aynı	ADAY	TDV kapalı, yeniden okunmadı
+HS22	m-039708, m-039740, m-039743		uygulandı (kamera)	yer_id Bridgetown	KESIN HATA	metin değişmedi
+HS23	m-027908	1868	tabanda düzelmiş	Türkçe harfler yerinde	KESIN HATA	-
+HS24	m-030527	1962	uygulandı (silindi, m-030526 ile ikiz)	ay Temmuz, iki kayıtta aynı kaynak	KESIN HATA	-
+HS25	Kırım; Don, Kuban, Orel	1919-1920	Kırım tabanda düzelmiş; kalanı borç B-TOPRAK5-0201-17	Akmescid, Akyar, Yalta, Kefe, Kerç guney-rusya-beyaz dilimi taşıyor	KESIN HATA	-
+HS26	m-028891	1915	borç B-TOPRAK5-0201-18	kaynak «1915 güz sonu» der, gün vermez	KESIN HATA	-
+HS27	m-029432	1927-01-29	uygulandı	Aitchison, Cidde Antlaşması: «King of the Hejaz and of Nejd and its Dependencies»	KESIN HATA	1/2 (29 Ocak günü yeniden açılmadı)
+HS28	m-031470	1990	uygulandı	iç not çıkarıldı	KESIN HATA	kaynak yeniden açılmadı
+HS29	m-029736	1944-03-01	gerekçeli ret	Vinnitsa 19 gün sonra, 30 gün içinde	ADAY	-
+HS30	Triyeste 1945-1954		borç B-TOPRAK5-0201-19	Serbest Bölge dilimi ve künyesi yok	ADAY	-
+HS31	İtalyan kolonileri	1947-09-15	gerekçeli ret	antlaşmanın yürürlük günü; imza maddesi ayrı	ADAY	-
+HS32	Gazze	1956-11-02	gerekçeli ret	maddeden 4-7 gün sonra, veri gün taşıyor	ADAY	-
+HS33	Akmola	1998-05-06	uygulandı (tarihli ad)	yer_ad_donem.js: 1998-05-06’dan «Astana»; gün m-031932	ADAY	-
+HS8, HS13, HS20, HS21	eski koşu satırları		tabanda düzelmiş, yeni harita düzeltir		ESKI KOSU	-

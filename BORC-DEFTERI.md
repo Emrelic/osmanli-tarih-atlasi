@@ -6858,4 +6858,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK5-0201-14 (açılamadı): Corpus Christi Temmuz 1845 ABD ordugâhı: corpuschristitx.gov sayfası 404 verdi; işgal dilimi yazılmadı.
 - [ ] B-TOPRAK5-0201-15 (bulunamadı): Kelbecer (27 Mart - 5 Nisan 1993) ve Cebrayıl (Ağustos 1993 sonu) kasabalarının düştüğü gün; HRW yalnız aralık verir.
 - [ ] B-TOPRAK5-0201-16 (denenmedi): Güney Lübnan 1978-1982 sınır şeridi haritada yok; Merciuyun ve Bint Cübeyl'e 1982'de girildiği gün okunmadı (Sûr'un günü kullanıldı).
+- [ ] B-TOPRAK5-0201-17 (denenmedi): Güney Rusya Beyaz idaresi 1919-1920: Novoçerkask, Rostov, Yekaterinodar, Orel ve Kursk'ta dilim yok; alınma ve kaybedilme günleri okunmadı (m-029077, m-029153).
+- [ ] B-TOPRAK5-0201-18 (denenmedi): m-028891 Sırp ordusunun çekilmesi: metin Ekim 1915 taarruzunu anar, t 1915-01-01 (yıl). Kaynağı «1915 güz sonu» der; gün için kaynak aranmadı.
+- [ ] B-TOPRAK5-0201-19 (denenmedi): Triyeste 1945-1954: Müttefik askerî idaresi ve Serbest Bölge (A ve B bölgeleri) haritada yok; künye ve boya da gerekir.
 - Kaynak notu: is.muni.cz robot doğrulaması istedi, okunmadı ve yeniden denenmedi.
