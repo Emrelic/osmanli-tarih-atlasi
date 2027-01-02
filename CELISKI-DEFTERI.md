@@ -2940,3 +2940,18 @@ Atlas: 0678-01-01, dayanak yalnız Britannica · Anglo-Saxon Chronicle (Ingram �
 
 ## Ç-HAVVA-0201-21 — Athelstan'ın birleştirmesiyle Doğu Anglia İngiltere krallığına katıldı (m-003539, 2 Ocak 2027, HAVVA)
 Atlas: 0927-01-01, dayanak yalnız Britannica · Anglo-Saxon Chronicle, Avalon Project, https://avalon.law.yale.edu/medieval/ang10.asp · ÇELİŞEN: Athelstan'ın 927 birleştirmesiyle katıldı → Doğu Anglia ordusu 921 yıllığında Edward'a bağlılık yemini etti. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-22 — Konstanz Barışı: Como Lombard Birliği'nin müttefikleri arasına döndü (m-006073, 2 Ocak 2027, HAVVA)
+Atlas: 1183-06-25, dayanak yalnız Britannica · I capitoli della pace di Costanza (İtalyanca çeviri; MGH Constitutiones I, n. 293), Università di Verona ders belgesi; https://docs.univr.it/documenti/OccorrenzaIns/matdid/matdid813350.doc · ÇELİŞEN: Como Birliğin müttefikleri arasına döndü → Como barışı İmparatorla birlikte alan şehirler arasında (madde 41). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-23 — Ptolemaios Caligula'nın emriyle öldürüldü; Mauretania'da yeni isyan çıktı (m-001086, 2 Ocak 2027, HAVVA)
+Atlas: 0040-01-01, dayanak yalnız Britannica · M. Coltelloni-Trannoy, "Maurétanie (Royaumes)", Encyclopédie berbère 31, 2010; https://journals.openedition.org/encyclopedieberbere/521 | Christine Hamdoune, Antiquités africaines; https://journals.openedition.org/antafr/2997 · ÇELİŞEN: 40'ta öldürüldü → 39 sonunda. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-24 — Nedao Irmağı'nda Gepidler ve müttefikleri Hunlar'ı kesin olarak yendi (m-001506, 2 Ocak 2027, HAVVA)
+Atlas: 0454-01-01, dayanak yalnız Britannica · István Bóna, "The Kingdom of the Gepids", History of Transylvania; https://www.mek.oszk.hu/03400/03407/html/33.html · ÇELİŞEN: 454 → 455. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-25 — Whitby Sinodu: Oswiu Roma usulünü seçti (m-002267, 2 Ocak 2027, HAVVA)
+Atlas: 0663-01-01, dayanak yalnız Britannica · Beda, Ecclesiastical History III.25-26 (İngilizce çeviri), Internet Medieval Sourcebook; https://sourcebooks.fordham.edu/basis/bede-book3.asp · ÇELİŞEN: 663 → 664. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-26 — Orso, Bizans karşıtı askerî ilanla ilk seçilmiş dogu oldu (m-002511, 2 Ocak 2027, HAVVA)
+Atlas: 0727-01-01, dayanak yalnız Britannica · "Orso", Enciclopedia on line, Treccani; https://www.treccani.it/enciclopedia/orso_res-90929651-477e-11dd-a3be-0016357f4ed7/ · ÇELİŞEN: 727 → 726 | Bizans karşıtı ilan → Orso Bizans yanlısı kanatta. Veriye yazılmadı. AÇIK.
