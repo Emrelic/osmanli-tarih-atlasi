@@ -94,6 +94,8 @@ for (let i = 0; i < L.length; i++) {
     const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`);
   const ifade = `(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
+    // GÜN TAZELEME (02.01.2027): odak o gün kurulamayınca araç başka günlere uğrar ve kare o günün boyasında kalabiliyordu (Hanoi 1427): gün yeniden kurulur.
+    if(topraksiz){const G=gunIdx(${JSON.stringify(m.t)});tarihAyarla(gunIdx('1700-01-01'));await new Promise(r=>setTimeout(r,3500));tarihAyarla(G);await new Promise(r=>setTimeout(r,2500));}
     // YASLAMA (31.12.2026): renkler belgeli sınır hattına oturana dek ekranda HAM gövde durur (sahte dilim, kama). Hesap 1,2 sn
     // boyunca boşta görülene kadar beklenir, en çok 90 sn; dolarsa kare HAM sayılır ve sınır biçimi bulgusuna dayanak olamaz.
     const surer=()=>(typeof _atlama!=='undefined'&&!!_atlama)||(typeof _dYaslaIsi!=='undefined'&&!!_dYaslaIsi);
