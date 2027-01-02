@@ -1,3 +1,22 @@
+# GENEL — 02.01.2027 05:40 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+Bugünün kullanım tavanı %78; 05:35'te %71. %76-77'de makinelere DUR yazılır.
+
+## Yapılan
+- KOŞU 1231 bitti (02.01 04:15, hata 0). İniş ~/atlas-inis-1231b @ 4fed763e3a (yedek-mac-0201/inis1231b). Kapı --kuru TEMİZ (denetle 0, denetle_yayin 0), tarayıcıda bakıldı. YAYIN ONAYI EMRE'DE.
+  Onay gelince: cd ~/atlas-inis-1231b; push_kapisi.py --kim "MACAIR 27-B" --uretilen-onay "KOSU 1231" --tuz-onay "MAC koşusu 04:15 bitti; HAVVA 04:26'da ölçtü, koşu yok".
+- birlesik16 @ 160cca0813 (yedek-mac-0101/birlesik16): iniş alındı; BORC1-3 (~370 borç kapandı), KURAL2, TOPRAK3-4, IKIZ8 (605 tekrar silindi) içinde. denetle 0; denetle_yayin'de yalnız çeviri tavanı (dil başına ~1.800 madde, 22 dil).
+- Romanya 1877-05-21'de kaldı (Emre'nin 13.10.2026 kararı); 1878 seçeneği Emre'ye sorulacak (B-TOPRAK4-0201-15).
+
+## Yapılmakta
+- MAC ajanı: ~/atlas-motor-0201 (dal motor-0201, taban 160cca0813): sonraki koşunun motor düzeltmeleri; teslim denetim/MOTOR-HAZIRLIK-0201.md. Sonra bağımsız kod denetimi.
+- KASA: GEZI-KALAN-SON 1-186, 149 uyuşmayan, sonra 667'de sondan 201'inciden geriye. EMRELIC: 667'nin 1-234'ü. HAVVA: 235'ten ileri (08:25'te durur). UMIT: son 200 (08:25'te durur). LAB: iş yok.
+
+## Sıradaki
+1. Emre onaylarsa yayın -> canlı özet karşılaştırması -> 22+2 not, cevaplar (NOT-CEVAP-1231b.tsv), arşiv.
+2. Yayından SONRA sonraki tam koşu (birlesik16 + motor-0201); koşu sürerken motor dosyası main'e girmez.
+3. Çeviri: bedel ölçülmeden başlamaz; ikinci koşunun yayınıyla birlikte tek seferde olabilir.
+4. Yayından sonra: 214 + ~1.059 madde, 213 HAM + 42 + 16 kare.
 # GENEL — 02.01.2027 03:15 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 Bugünün kullanım tavanı %78 (Emre, 02.01 gece); 03:12'de %70. %78'de bütün makineler durur, dünya bitmese de.
