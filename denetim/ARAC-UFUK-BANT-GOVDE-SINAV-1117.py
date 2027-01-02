@@ -65,7 +65,8 @@ if src.count(_ic2) != 1:
 src = src.replace(_ic2, _ic2 + "            _BANT_GEO[(_bs, _did, _f)] = (_u, _t)\n", 1)
 
 # taban gövde alanı seyreltmeden ÖNCE de ölçülür (tabana giden hattın hangi aşaması alan kaybettiriyor?)
-_ic3 = "DEV_HALKA = seyrelt(DEV_HALKA, DEV_PARCA, DEVLET_KAYIT, _don, SEYRELT_TOL, _SEYRELT_SAYAC)\n"
+_ic3 = ("DEV_HALKA = seyrelt(DEV_HALKA, DEV_PARCA, DEVLET_KAYIT, _don, SEYRELT_TOL, _SEYRELT_SAYAC,\n"
+        "                    noktalar if KIYI_NOKTA else None)\n")
 if src.count(_ic3) != 1:
     raise SystemExit("seyrelt çapası %d kez geçti — alet güncellenmeli" % src.count(_ic3))
 src = src.replace(_ic3, (

@@ -559,6 +559,10 @@ YAKA_KILIDI = os.environ.get("MOTOR_YAKA_KILIDI") == "1"
 # hücresinden kendisini taşıyan dar parçayı geri alır (ayrıntı: örtü boru hattı, `_yaka_kur`).
 # Kapalıyken ⇒ çıktı BİT BİT aynı.
 NOKTA_YAKASI = os.environ.get("MOTOR_NOKTA_YAKASI") == "1"
+# 🆕 MOTOR-KIYI-NOKTA-0201: kıyı ve ada yerleşimi kendi gövdesinin dışında kalmasın — seyreltme
+# noktayı halkanın öte yanına geçiremez (`seyrelt`), üstünde yerleşim duran ada ~2 km²'den küçük
+# diye atılmaz (`mp_koord`). Kapalıyken ⇒ çıktı BİT BİT aynı.
+KIYI_NOKTA = os.environ.get("MOTOR_KIYI_NOKTA") == "1"
 YAKA_ORAN = 0.25          # ham hücre payı, yüzün en büyük ham payına oranla bu eşiğin altındaysa düşer
 SINIR_KISIT =os.environ.get("MOTOR_SINIR_KISIT") == "1"
 SINIR_KISIT_KM = float(os.environ.get("MOTOR_SINIR_KISIT_KM", "80") or "80")
@@ -7286,7 +7290,7 @@ if KOMSU_KUR_BOL:
 # Parçalar dosya başına TEK havuza yazılır, dönem kayıtları havuz indeksi taşır.
 # js/app.js yüklerken indeksleri geometriye çevirir (aynı parça bellekte de
 # tek nesne olur). Kazanç: kıyı 0.004 çözünürlükte kalırken dosya ~%60 küçülür.
-def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None):
+def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None, nokta=None):
     """B · UZAK COĞRAFYA SEYRELTME — YUK-SARTNAME.md.
 
     Halka halka Douglas-Peucker, AMA `don_kose` kümesindeki köşeler SABİT.
@@ -7326,14 +7330,31 @@ def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None):
     Sonra ÇOK HALKALI parçada delik/dış halka kesişmesi sorulur; geçersizse
     ve aslı geçerliyse o parçanın halkaları aslına döner (döngü, en çok 4 tur).
     `sayac` verilirse dört sayı yazılır — SIFIR da basılır (çağrı yerinde).
+
+    🆕 MOTOR-KIYI-NOKTA-0201 — `nokta`: yerleşim noktaları (Point listesi). Verilirse halka
+    sadeleşirken hiçbir yerleşim halkanın ÖTE YANINA geçemez. Kusur (ölçüldü, 5 kıyı kutusu):
+    Mombasa · Port Royal · Umm al-Quwain… peteğin ve seyreltme ÖNCESİ gövdenin içinde, sonrasında
+    0,7-2,7 km dışında: düz Douglas-Peucker burnu/adayı ≤3,3 km içeri çekiyor. Çare: yan değiştiren
+    yerleşimin `2·tol` çevresindeki köşeler o halkada dondurulup halka yeniden sadeleşir; yine
+    olmazsa halka ASLINA döner. Ortak sınır köşeleri zaten donmuş olduğundan boşluk doğmaz.
     """
     from shapely.geometry import LineString as _LS, LinearRing as _LR, Polygon as _PG
+    _kn_agac = STRtree(nokta) if nokta else None
+    _kn = {"kiyi_nokta": 0, "kiyi_halka": 0, "kiyi_asli": 0}
 
-    def _halka_sade(r, koru):
+    def _kn_yan(h, ix):
+        """`ix` noktalarından h halkasının içinde (ya da üstünde) olanlar."""
+        g = _PG(h)
+        if not g.is_valid:
+            g = g.buffer(0)
+        return {i for i in ix if g.intersects(nokta[i])}
+
+    def _halka_sade(r, koru, ek=()):
         cs, run = [], []
         for q in r:
             # R1 — uretecle AYNI kuanta (don_kose_kur, yukarida).
-            if (round(q[0], 6), round(q[1], 6)) in don_kose:
+            _k6 = (round(q[0], 6), round(q[1], 6))
+            if _k6 in don_kose or _k6 in ek:
                 # 🔴 UFUK-BANT-1117 (seyrelt kök neden, Zeyyani 1281 −20.135 km²): koşu
                 #    [önceki_donmuş, a1..ak] — burada SON köşe (ak) eskiden `[:-1]` ile
                 #    SESSİZCE atılıyordu (DP yalnız ara köşeleri atar, uçları korur).
@@ -7386,6 +7407,23 @@ def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None):
             else:
                 t2 = []                                # ③ aslına dön
                 _say["halka_asli"] += 1
+        if _kn_agac is not None and len(t2) >= 4 and len(r) >= 4:
+            _kn_ix = [int(i) for i in _kn_agac.query(_LS(r), predicate="dwithin", distance=tol * 1.1)]
+            if _kn_ix:
+                _kn_ilk = _kn_yan(r, _kn_ix)
+                _kn_kayan = _kn_ilk ^ _kn_yan(t2, _kn_ix)
+                if _kn_kayan:
+                    _kn["kiyi_nokta"] += len(_kn_kayan)
+                    _kn["kiyi_halka"] += 1
+                    _ek = {(round(q[0], 6), round(q[1], 6)) for q in r
+                           if any(math.hypot(q[0] - nokta[i].x, q[1] - nokta[i].y) <= 2 * tol
+                                  for i in _kn_kayan)}
+                    t3 = _halka_sade(r, True, _ek)
+                    if len(t3) >= 4 and _basit(t3) and _kn_yan(t3, _kn_ix) == _kn_ilk:
+                        t2 = t3
+                    else:
+                        t2 = []                        # aslına dön
+                        _kn["kiyi_asli"] += 1
         esle[_hi] = len(yeni_halka)
         yeni_halka.append(t2 if len(t2) >= 4 else r)   # bozulduysa aslını koru
     # ── çok halkalı parça: delik ↔ dış halka kesişmesi (halka tek tek basit olsa bile)
@@ -7421,6 +7459,7 @@ def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None):
             _say["parca_kalan_gecersiz"] += 1
     if sayac is not None:
         sayac.update(_say)
+        sayac.update(_kn)
     for ks in parca_hav:
         for i2 in range(len(ks)):
             ks[i2] = esle[ks[i2]]
@@ -7512,7 +7551,10 @@ def mp_koord(g):
         # eklenen ada noktalarının peteği üretiliyor ama çıktıya yazılmıyordu:
         # veri doğru, harita boş. Filtrenin amacı buffer(0)/intersection'dan
         # kalan sayısal kırıntıları atmak; onlar 1e-5 mertebesindedir.
-        if p.area < 0.0002: continue      # ~2 km²
+        # MOTOR-KIYI-NOKTA-0201: Kavaratti'nin adası (~1 km²) bu eşikte düşüyordu; kendi peteği
+        # noktayı örttüğü hâlde en yakın boyalı parça 57,7 km ötedeydi (Lakshadweep kutusu).
+        if p.area < 0.0002 and not (KIYI_NOKTA and len(_nokta_agaci.query(p, predicate="covers"))):
+            continue      # ~2 km²
         halkalar = []
         for ring in [p.exterior] + list(p.interiors):
             # 🔴 ARDIŞIK AYNI NOKTA ELENİYOR — YUK-SARTNAME.md · D.
@@ -10541,7 +10583,12 @@ _don = don_kose_kur(
                             for r in donemler]))
 _k0 = sum(len(h) for h in DEV_HALKA)
 _SEYRELT_SAYAC = {}
-DEV_HALKA = seyrelt(DEV_HALKA, DEV_PARCA, DEVLET_KAYIT, _don, SEYRELT_TOL, _SEYRELT_SAYAC)
+DEV_HALKA = seyrelt(DEV_HALKA, DEV_PARCA, DEVLET_KAYIT, _don, SEYRELT_TOL, _SEYRELT_SAYAC,
+                    noktalar if KIYI_NOKTA else None)
+if KIYI_NOKTA:
+    print(f"  ⚓ KIYI NOKTASI (MOTOR_KIYI_NOKTA=1): {_SEYRELT_SAYAC['kiyi_halka']:,} halkada "
+          f"{_SEYRELT_SAYAC['kiyi_nokta']:,} nokta-halka yan değiştiriyordu, korundu · "
+          f"aslına dönen halka {_SEYRELT_SAYAC['kiyi_asli']:,}")
 _k1 = sum(len(h) for h in DEV_HALKA)
 print(f"  dondurulan köşe {len(_don):,} · yabancı havuz köşe "
       f"{_k0:,} → {_k1:,} (%{_k1/_k0*100:.0f}) · boşluk 0 (yapısal)")
