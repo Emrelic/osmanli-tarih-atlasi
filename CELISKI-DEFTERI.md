@@ -3935,3 +3935,21 @@ Norton (1923) s. 147-148: 10 Kasım 1920 · Sergeyev s. 81: hükûmet birleşmey
 
 ## Ç-TOPRAK3-0201-2 (Uzak Doğu Cumhuriyeti’nin sonu, 2 Ocak 2027)
 FRUS 1922 II d766 (cumhuriyet heyetinin mektubu): 12 Kasım 1922 · FRUS 1922 II d764 (konsolosluk telgrafı): 14 Kasım, hükûmet çekildi · Bakşeev (2020): 14 Kasım meclis ilanı, 15 Kasım Moskova kararnamesi. KARAR: 15 Kasım (toprağı Sovyet Rusya’ya katan işlem); 14 Kasım m-017720 metninde anlatılır.
+
+## Ç-IKIZ8-0201-1 (Andrey Bogolyubskiy'nin öldürüldüğü gün, 2 Ocak 2027)
+m-005955: kaynaklar 28 ve 29 Haziran 1174 arasında ayrılır (Encyclopedia of Ukraine atfı) · m-005957: 29 Nisan 1174, aynı ansiklopediye atıfla; alıntısında gün yok. Hakemli araştırma yapılmadı. KARAR: AÇIK; maddeler ayrı duruyor.
+
+## Ç-IKIZ8-0201-2 (Kalavun'un Haçlılarla ateşkesi, 2 Ocak 2027)
+TDV «Kalavun» (m-007658): 679 (1281) sonu, on bir yıl; Merkab, Trablus, Tapınakçılar ve Akkâ birlikte · Lane-Poole s. 278-279 (m-038512): Trablus ile 16 Temmuz 1281, Tapınakçılarla 15 Nisan 1282, Akkâ ile 3 Haziran 1283. Süre m-038512'de on yıl. Hakemli araştırma yapılmadı. KARAR: AÇIK; maddeler ayrı duruyor.
+
+## Ç-IKIZ8-0201-3 (Muvahhid Takıyyüddin'in Hısnıkeyfâ'da başa geçişi, 2 Ocak 2027)
+m-007131: 23 Nisan 1249 (647 yılının ilk bölümü; TDV hükümdar listesi yalnız yıl verir) · m-007121: el-Melikü's-Sâlih'in 23 Kasım 1249'daki ölümünden sonra (TDV «Eyyûbîler»). Hakemli araştırma yapılmadı. KARAR: AÇIK; maddeler ayrı duruyor.
+
+## Ç-IKIZ8-0201-4 (Herakleopolis krallığının sonu ve Mısır'ın birleşmesi, 2 Ocak 2027)
+m-019030 ve m-019031: MÖ 2055 (Orta Krallık'ın başlangıcı, Shaw 2000) · m-000208: aynı yıl II. Mentuhotep'in tahta çıkışı, savaş sürüyor; birleşme saltanatın ilerleyen yıllarında. Hakemli araştırma yapılmadı. KARAR: AÇIK; maddeler ayrı duruyor.
+
+## Ç-IKIZ8-0201-5 (Dînever Savaşı'nı kim kazandı (25 Mayıs 1132), 2 Ocak 2027)
+m-005492: TDV «Selçuklular» alıntısı, Sencer yeğenlerini bozguna uğrattı · m-022487: aynı maddeye atıfla Mesud Sencer'i yener. Alıntı m-005492'yi destekliyor; m-022487 büyük olasılıkla yanlış okuma. TDV metni yeniden açılmadı. KARAR: AÇIK; maddeler ayrı duruyor.
+
+## Ç-IKIZ8-0201-6 (Krum'un öldüğü gün, 2 Ocak 2027)
+m-002888: 13 Nisan 814 (yalnız Britannica, kaynak sayılmaz) · m-002889: 14 Nisan 814 (Cambridge Medieval History IV/1, böl. III). Geçerli kaynak 14 Nisan'ı veriyor; ikinci bağımsız kaynak aranmadı. KARAR: AÇIK; maddeler ayrı duruyor.
