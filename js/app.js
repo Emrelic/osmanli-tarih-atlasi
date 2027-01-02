@@ -17160,7 +17160,7 @@ function tamEkranSor() {
 })();
 
 document.addEventListener("fullscreenchange", function () {
-  document.getElementById("btn-tamekran").textContent = document.fullscreenElement ? "⤢ Küçült" : "⛶ Tam ekran";
+  document.getElementById("btn-tamekran").textContent = document.fullscreenElement ? "⤢ Tam ekranı kaldır" : "⛶ Tam ekran";
   setTimeout(function () { harita.resize(); }, 120);
 });
 
@@ -17218,7 +17218,7 @@ var PANEL_BASLIK = {
 var btnPanel = document.getElementById("btn-panel");
 // 31 Aralık 2026 — Emre (telefon): düğme, harita ile kronoloji arasındaki sürüklenen çizginin TUTAMAĞI oldu
 // (js/telefon_duzen.js; üç durak orada). Yazısı yok; adı ekran okuyucuya aria-label ile söylenir.
-var PANEL_DOKUNMATIK = !!window.ATLAS_TELEFON;   // görünüm ayarı (index.html başı): telefon görünümü
+var PANEL_DOKUNMATIK = true;   // 2 Ocak 2027: masaüstünde de sürgü var (js/masaustu_duzen.js); düğmenin yazısı yok
 if (PANEL_DOKUNMATIK) {
   PANEL_ETIKET = { genis: "", dar: "", kapali: "" };
   PANEL_BASLIK = { genis: "Kronolojiyi gizle (haritayı büyüt)", dar: "Kronolojiyi gizle (haritayı büyüt)", kapali: "Kronolojiyi göster" };
@@ -17350,7 +17350,7 @@ var duyguAcEl = document.getElementById("duygu-ac");
 (function () {
   var kayit = null;
   try { kayit = localStorage.getItem("duyguAc"); } catch (e) { /* özel pencere */ }
-  duyguAcEl.checked = kayit === "1";
+  duyguAcEl.checked = false;   // Emre, 2 Ocak 2027: emojiler kalktı (kayıtlı tercih okunmaz)
   document.documentElement.classList.toggle("duygu-kapali", !duyguAcEl.checked);
   duyguAcEl.addEventListener("change", function () {
     try { localStorage.setItem("duyguAc", duyguAcEl.checked ? "1" : "0"); } catch (e) { /* özel pencere */ }
@@ -20553,20 +20553,6 @@ function enYakinOlayBul(gi) {
     var s = document.getElementById("devlet-secici"), satir = document.getElementById("kr-arama-satir");
     if (s && satir) satir.insertBefore(s, satir.firstChild);
   } catch (e) { /* taşınamadı: seçici üst satırda kalır */ }
-})();
-
-// 22 Kasım 2026 — Emre (telefon): "olay olay ve oynatma hızı butonlar bölümüne." Dokunmatik cihazda
-// akış kipi + hız seçicileri ☰ Butonlar penceresine taşınır (id'ler aynı: app.js id ile buluyor).
-(function telefonAkisMenuye() {
-  try {
-    if (!window.ATLAS_TELEFON) return;
-    var menu = document.getElementById("mg-gezinti") || document.getElementById("menu-butonlar");
-    if (!menu) return;
-    ["akis-modu", "hiz", "olay-hiz"].forEach(function (id) {
-      var e = document.getElementById(id);
-      if (e) menu.appendChild(e);
-    });
-  } catch (e) { /* taşınamadı: seçiciler oynatma şeridinde kalır */ }
 })();
 
 // Klavye: ←→ gün (Shift: yıl), boşluk oynat/durdur

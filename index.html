@@ -753,18 +753,17 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     <!-- MENÜ DÜZENİ (Emre, 22 Kasım 2026): dört grup — Keşfet · Harita gösterimi · Gezinti ·
          Topluluk ve bilgi. Düğme/denetim id'leri DEĞİŞMEDİ (js/app.js id ile buluyor); yalnız
          gruplandı. Forum/Lejant/Kaynaklar aşağıda kendi gruplarına taşındı. -->
+    <div class="menu-grup" id="mg-dil"></div>
     <div class="menu-grup" id="mg-kesfet"><div class="menu-grup-baslik">Keşfet</div>
     <button id="btn-tanitim" title="Bu site nasıl gezilir — tanıtım turu">ℹ Siteyi tanı</button>
-    <button id="btn-dizin" title="Kişi, savaş ve antlaşma dizinleri">📚 Dizin</button>
-    <button id="btn-kaynakca" title="Kaynakça indeksi: bütün kaynaklar ve hangi maddelerin onlara dayandığı">📖 Kaynakça</button>
+    <button id="btn-dizin" title="Kişi, savaş, antlaşma, yüzyıl ve kaynak dizinleri">📚 Dizin ve kaynakça</button>
     <!-- SEO-STATIK-1117 (Emre, 18 Kasım 2026): statik yüzyıl dizinine GERÇEK <a href> — arama
          motoru da bu bağlantıyı izler. İngilizce arayüzde js/app.js en/history/'ye çevirir. -->
-    <a id="btn-yuzyillar" href="tarih/" title="Bütün kronoloji maddeleri yüzyıllara göre, okunur sayfalar halinde">📜 Yüzyıllar</a>
     </div>
     <!-- FORUM F1 (17 Kasım 2026): Kahvehane — ayrı sayfa forum/ (Supabase). 18 Kasım 2026
          (Emre): herkese açık. Ardına js/marka.js "✉ İletişim" düğmesini ekler. -->
     <!-- 💬 Forum → "Topluluk ve bilgi" grubuna taşındı (aşağıda, #mg-topluluk). -->
-    <div class="menu-grup" id="mg-harita"><div class="menu-grup-baslik">Harita gösterimi</div>
+    <div class="menu-grup" id="mg-harita"><div class="menu-grup-baslik">Katmanlar</div>
     <!-- 🆕 ARAYUZ-0082 / H-0087 (30 Eylül 2026), Emre: "harita simgeleri ve
          gösterimleri ile ilgili olan butonu butonlar içine koysak haritada
          gözümüzün önünde olmasın" · "i harfi ilk gösterimde orada görünse ama
@@ -810,11 +809,11 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
            harekât okları ayrı kutu, tek-denetim kuralı: kutusu VARSA düğmesi OLMAZ) git geçmişindedir.
            ⚠️ data-katman / id değerleri DEĞİŞMEDİ — js/app.js KATMAN_KUMESI bunlarla çalışır. -->
       <label><input type="checkbox" data-katman="kure" checked> <span>Küre görünüm (dünya yuvarlak)</span><em id="kat-sayi-kure"></em></label>
-      <label class="secici-satir"><span>Altlık</span>
+      <label class="secici-satir"><span>Zemin</span>
         <select id="altlik-sec" title="Siyasî katmanların ALTINDA ne görünsün">
-          <option value="esri" selected>🖼 Esri fotoğrafı</option>
-          <option value="bizim">🗺 Bizim coğrafyamız</option>
-          <option value="yok">⬜ Yok (düz zemin)</option>
+          <option value="esri" selected>⛰ Kabartma harita</option>
+          <option value="bizim">🗺 Sade coğrafya</option>
+          <option value="yok">⬜ Boş (düz renk)</option>
         </select><em id="kat-sayi-altlik"></em></label>
       <label><input type="checkbox" data-katman="yerlesim" checked> <span>Yerleşim yerleri</span><em id="kat-sayi-yerlesim"></em></label>
       <label><input type="checkbox" data-katman="siyasi" checked> <span>Siyasî yapılar</span><em id="kat-sayi-siyasi"></em></label>
@@ -834,7 +833,8 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     </div>
     <button id="btn-lejant" title="Harita işaretleri (lejant) — göster / gizle">🗺 Harita işaretleri</button>
     </div>
-    <div class="menu-grup" id="mg-gezinti"><div class="menu-grup-baslik">Gezinti</div>
+    <div class="menu-grup" id="mg-gezinti"><div class="menu-grup-baslik">Ayarlar ve gezinti</div>
+    <button id="btn-genel-ayar" title="Görünüm, emojiler, dünya ve bölgesel olaylar">⚙ Ayarlar</button>
     <!-- 🔴 DALGA-0074/H-0001 (21 Eylül 2026) — zaman barından BURAYA taşındı.
          Emre'nin tarifi: "otomatik odaklama olay play olay hızı ayarı
          yanındaki ayar butonu oto butonu".
@@ -880,7 +880,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     <div class="menu-grup" id="mg-topluluk"><div class="menu-grup-baslik">Topluluk ve bilgi</div>
     <button id="btn-forum" title="Kahvehane — tarih forumu" onclick="location.href='forum/'">💬 Forum</button>
     <button id="btn-atif" title="Altlık, veri ve lisans atfı — göster / gizle">ⓘ Atıf ve lisans</button>
-    <button id="btn-genel-ayar" title="Görünüm, emojiler, dünya ve bölgesel olaylar">⚙ Ayarlar</button>
     </div>
     <!-- ⚙ Ayarlar düğmesi §⑧②'de kronoloji başlığına taşındı — burada
          DUPLICATE id AÇMAMAK için tekrar edilmedi (bkz. #olay-akisi h2). -->
@@ -1016,21 +1015,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     <button id="btn-geri" title="Önceki olaya git" aria-label="Önceki olaya git"><span class="dg-simge" aria-hidden="true">⏮</span><span class="dg-ad">Geri</span></button>
     <button id="btn-oynat" class="ilk" title="Oynat / Duraklat" aria-label="Oynat / Duraklat"><span class="dg-simge" aria-hidden="true">▶</span><span class="dg-ad">Oynat</span></button>
     <button id="btn-ileri" title="Sonraki olaya git" aria-label="Sonraki olaya git"><span class="dg-ad">İleri</span><span class="dg-simge" aria-hidden="true">⏭</span></button>
-    <select id="akis-modu" title="Akış tipi: doğrusal zaman veya olay olay">
-      <!-- 🔴 23 Ağustos, 0029/H-0001 — Emre: "sayfa açılışında varsayılan
-           olarak olay ilerlemesi seçili olmalı. yani zaman süre şeklinde
-           değil olay olay gösterim varsayılan olsun."
-           Gerekçe açık: atlas bir kronoloji aracıdır; kullanıcı olayları
-           okumaya gelir, takvimi izlemeye değil. -->
-      <option value="zaman">⏱ Zaman akışı</option>
-      <option value="olay" selected>📜 Olay olay</option>
-    </select>
-    <select id="hiz" title="Oynatma hızı (gün/saniye)">
-      <option value="30">Yavaş (ay/sn)</option>
-      <option value="180" selected>Normal (6 ay/sn)</option>
-      <option value="730">Hızlı (2 yıl/sn)</option>
-      <option value="3650">Çok hızlı (10 yıl/sn)</option>
-    </select>
     <!-- 23 Agustos, PAKET 0027/H-0001 — Emre dokuz hizi TEK TEK saydi:
          1·2·3·5·7·10·20·30·60 sn. Eski dortlu (3·5·8·12) korunmadi:
          3 ve 5 zaten listede, 8 ve 12 ise Emre'nin saydigi 7 ve 10/20
@@ -1038,17 +1022,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          genisledi: en hizli 3 sn iken 1 sn oldu, en yavas 12 sn iken
          60 sn oldu. 60 sn'lik kademe uzun metinli maddeleri okumaya
          yeten tek kademedir. Varsayilan 5 sn KORUNDU. -->
-    <select id="olay-hiz" title="Her olayda bekleme süresi" style="display:none">
-      <option value="1000">1 sn/olay</option>
-      <option value="2000">2 sn/olay</option>
-      <option value="3000">3 sn/olay</option>
-      <option value="5000" selected>5 sn/olay</option>
-      <option value="7000">7 sn/olay</option>
-      <option value="10000">10 sn/olay</option>
-      <option value="20000">20 sn/olay</option>
-      <option value="30000">30 sn/olay</option>
-      <option value="60000">60 sn/olay</option>
-    </select>
     <!-- 🔴 21 Eylül 2026 — DALGA-0074/H-0001, Emre: "otomatik odaklama olay
          play olay hızı ayarı yanındaki oto butonu. bu butonu butonlar alanına
          taşıyalım." `#btn-zoom` BURADAN `#menu-butonlar` içine TAŞINDI (id
@@ -1480,8 +1453,38 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <div id="ucus-pencere" class="gizli" role="dialog" aria-modal="true" aria-labelledby="ucus-baslik">
   <div id="ucus-kutu">
     <button id="ucus-kapat" title="Kapat" aria-label="Kapat">✕</button>
-    <h3 id="ucus-baslik">✈ Uçuş ayarları</h3>
+    <h3 id="ucus-baslik">⚙ Oynatma ve uçuş ayarları</h3>
     <div id="ucus-govde">
+    <!-- Emre, 2 Ocak 2027: akış tipi ve hız alt çubuktan buraya taşındı (id'ler aynı). -->
+    <fieldset class="ucus-kip-grup" id="oynatma-grup">
+      <legend>Oynatma nasıl ilerlesin?</legend>
+    <select id="akis-modu" title="Akış tipi: doğrusal zaman veya olay olay">
+      <!-- 🔴 23 Ağustos, 0029/H-0001 — Emre: "sayfa açılışında varsayılan
+           olarak olay ilerlemesi seçili olmalı. yani zaman süre şeklinde
+           değil olay olay gösterim varsayılan olsun."
+           Gerekçe açık: atlas bir kronoloji aracıdır; kullanıcı olayları
+           okumaya gelir, takvimi izlemeye değil. -->
+      <option value="zaman">⏱ Zaman akışı</option>
+      <option value="olay" selected>📜 Olay olay</option>
+    </select>
+    <select id="hiz" title="Oynatma hızı (gün/saniye)">
+      <option value="30">Yavaş (ay/sn)</option>
+      <option value="180" selected>Normal (6 ay/sn)</option>
+      <option value="730">Hızlı (2 yıl/sn)</option>
+      <option value="3650">Çok hızlı (10 yıl/sn)</option>
+    </select>
+    <select id="olay-hiz" title="Her olayda bekleme süresi" style="display:none">
+      <option value="1000">1 sn/olay</option>
+      <option value="2000">2 sn/olay</option>
+      <option value="3000">3 sn/olay</option>
+      <option value="5000" selected>5 sn/olay</option>
+      <option value="7000">7 sn/olay</option>
+      <option value="10000">10 sn/olay</option>
+      <option value="20000">20 sn/olay</option>
+      <option value="30000">30 sn/olay</option>
+      <option value="60000">60 sn/olay</option>
+    </select>
+    </fieldset>
     <fieldset class="ucus-kip-grup">
       <legend>Harita olaya nasıl gitsin?</legend>
       <label class="ucus-kip-sec"><input type="radio" name="ucus-kip-r" value="pasif"><span class="uks-ad">Pasif</span><span class="uks-acik">Harita yerinden kıpırdamaz, siz nerede bıraktıysanız orada kalır.</span></label>
@@ -1804,10 +1807,8 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          (Emre 14 Eki 2026: "varsayılan olarak bu ayar pasif olmalı") —
          checked ATRIBUTU YOK, kasıtlı. Kronolojideki emojilerin tamamı bu
          ayara bağlı (başlıklarda emoji yok, ölçüldü). -->
-    <div class="ayar-satir ayar-satir-anahtar">
-      <label for="duygu-ac">😊 Kronolojide emojiler <span class="ayar-ipucu">(okuyanın tepkisi — kaynağın hükmü değil, TDV'ye basmaz)</span></label>
-      <input type="checkbox" id="duygu-ac">
-    </div>
+    <!-- Emre, 2 Ocak 2027: emojiler kalktı; kutu app.js için gizli durur (hep kapalı). -->
+    <input type="checkbox" id="duygu-ac" hidden aria-hidden="true" tabindex="-1">
     <!-- 🔴 8. BOYUT — Emre'nin 29 Ağustos kararı (EMRE-KARARLARI-29AGU.md §②):
          CLAUDE.md §1.6 sekizinci boyutu (siyaset dışı/dünya konuları) KASTEN
          kapalı tutuyordu; kapı şimdi AÇILIYOR ama ANAHTARLA — varsayılan
@@ -1919,6 +1920,10 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
       <button data-s="kartvizitler">🎖 Kartvizitler</button>
       <button data-s="yuzyillar">📜 Yüzyıllar</button>
       <button data-s="kaynaklar">📖 Kaynaklar</button>
+    </div>
+    <div id="dizin-baglar">
+    <button id="btn-kaynakca" title="Kaynakça indeksi: bütün kaynaklar ve hangi maddelerin onlara dayandığı">📖 Ayrıntılı kaynakça</button>
+    <a id="btn-yuzyillar" href="tarih/" title="Bütün kronoloji maddeleri yüzyıllara göre, okunur sayfalar halinde">📜 Yüzyılları sayfa sayfa oku</a>
     </div>
     <div id="dizin-icerik"></div>
   </div>
@@ -3385,6 +3390,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/yer_ad_donem.js?v=r220774851"></script>  <!-- TARİHLİ YER ADI (post-it #486) — app.js okur -->
 <script src="js/app.js?v=r169992150"></script>
 <script src="js/telefon_duzen.js?v=r216593071"></script>  <!-- TELEFON DÜZENİ (31 Aralık 2026): tek alt satır + sürüklenen çizgi; masaüstünde hiçbir şey yapmaz; app.js SONRASI -->
+<script src="js/masaustu_duzen.js?v=r1"></script>  <!-- MASAÜSTÜ DÜZENİ (2 Ocak 2027): üst çubuk yok, tek alt satır, sürgü; telefonda hiçbir şey yapmaz; app.js SONRASI -->
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).

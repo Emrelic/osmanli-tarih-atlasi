@@ -25,16 +25,17 @@
   // bozuk çeviri üretir. Bu yüzden: `p` = bütün cümleli paragraflar, `m` =
   // [kalın terim, tam cümle açıklama] maddeleri. Metne etiket YAZMA.
   var ADIMLAR_HAM = [
-    { baslik: "KRONOATLAS'a hoş geldiniz",
+    { baslik: "KRONOATLAS'a hoş geldiniz", tam: true,
       p: ["Bu atlas, zaman ilerledikçe devlet sınırlarının nasıl değiştiğini gösterir. Haritanın yanında o günün kronolojisi ve hükümdarı akar: bir madde okuduğunuzda haritada tam o değişimi görürsünüz.",
-          "Kısa bir turla ekrandaki her parçayı tanıtalım. İleri düğmesiyle (ya da sağ ok tuşuyla) ilerleyin; istediğiniz an Geç diyebilirsiniz."],
+          "Kısa bir turla ekrandaki her parçayı tanıtalım. İleri düğmesiyle (ya da sağ ok tuşuyla) ilerleyin; istediğiniz an Geç diyebilirsiniz.",
+          "Atlas deneme (beta) sürümündedir; eksikler ve hatalar olabilir."],
       tel: { p: ["Bu atlas, zaman ilerledikçe devlet sınırlarının nasıl değiştiğini gösterir. Haritanın yanında o günün kronolojisi ve hükümdarı akar: bir madde okuduğunuzda haritada tam o değişimi görürsünüz.",
-                 "Kısa bir turla ekrandaki her parçayı tanıtalım. İleri düğmesine dokunarak ilerleyin; istediğiniz an Geç diyebilirsiniz."] } },
+                 "Kısa bir turla ekrandaki her parçayı tanıtalım. İleri düğmesine dokunarak ilerleyin; istediğiniz an Geç diyebilirsiniz.",
+                 "Atlas deneme (beta) sürümündedir; eksikler ve hatalar olabilir."] } },
     { baslik: "Sayfanın düzeni",
-      p: ["Ekran dört parçadır:"],
-      m: [["Ortada harita", "Seçili günün siyasî haritası."],
-          ["Üstte çubuk", "O anki tarih, yakınlaştırma, Butonlar menüsü ve panel düğmesi."],
-          ["Altta zaman çubuğu", "Oynat, ileri/geri, akış ayarı, sene ve şehir kutuları, zaman kaydırıcısı."],
+      p: ["Ekran üç parçadır:"],
+      m: [["Harita", "Seçili günün siyasî haritası. Sol üstünde Butonlar menüsü, ortasında tarih, sağ üstünde yakınlaştırma düğmeleri durur."],
+          ["Alt satır", "Geri, oynat, ileri, oynatma ayarları, tarih ve şehir kutuları, yıl."],
           ["Sağda kronoloji sütunu", "Devlet seçici, hükümdar kartı ve olay maddeleri."]],
       tel: { p: ["Telefonda ekran üç parçadır:"],
              m: [["Harita", "Seçili günün siyasî haritası."],
@@ -46,36 +47,30 @@
       tel: { p: ["Parmağınızla sürükleyerek kaydırın, iki parmağınızla yakınlaşın.",
                  "Renkli alanlar o gündeki devletlerdir; bir yere dokununca orası hakkında bilgi açılır. Tarih değiştikçe sınırlar kendiliğinden yeniden çizilir."] } },
     { sadece: "masa", hedef: ["#ustbar-orta"], baslik: "O anki tarih",
-      p: ["Haritanın şu an gösterdiği gün, dönemin adı ve o gün olan değişim burada yazar. Sağ yanında o günkü toprak alanı ve tarihteki zirveye oranı görünür."] },
+      p: ["Haritanın şu an gösterdiği gün burada yazar. Kronoloji sütunu kapalıyken o anki olayın başlığı da görünür."] },
     { sadece: "masa", hedef: ["#yakin-grup"], baslik: "+ / − Yakınlaş, uzaklaş",
       p: ["Haritayı bir kademe yakınlaştırır ya da uzaklaştırır (fare tekerleğinin düğme hâli)."] },
     { hedef: ["#btn-menu"], baslik: "☰ Butonlar",
-      p: ["Bu düğme araç menüsünü açar. Menü dört gruptur; şimdi menüyü açıp her grubu tek tek tanıyalım."] },
+      p: ["Bu düğme araç menüsünü açar. Giriş ve dil seçimi en üsttedir; şimdi menüyü açıp her grubu tek tek tanıyalım."] },
     { hedef: ["#mg-kesfet"], ac: true, baslik: "Butonlar: Keşfet",
       m: [["ℹ Siteyi tanı", "Bu turu yeniden açar."],
-          ["📚 Dizin", "Kişi, savaş, antlaşma, devlet, şehir, yüzyıl ve kaynak dizinleri; birine tıklayınca o güne ve yere gidilir."],
-          ["📜 Yüzyıllar", "Bütün kronoloji maddelerini yüzyıllara göre, okunur sayfalarda açar."]] },
-    { hedef: ["#mg-harita"], ac: true, baslik: "Butonlar: Harita gösterimi",
+          ["📚 Dizin ve kaynakça", "Kişi, savaş, antlaşma, devlet, şehir, yüzyıl ve kaynak dizinleri; birine tıklayınca o güne ve yere gidilir."]] },
+    { hedef: ["#mg-harita"], ac: true, baslik: "Butonlar: Katmanlar",
       p: ["Haritada neyin görüneceğini buradan seçersiniz. Kutucuklarla açılıp kapatılır, birden çoğu seçilebilir."],
       m: [["Küre görünüm", "Dünyayı yuvarlak gösterir."],
-          ["Altlık", "Devlet renklerinin altındaki zemini seçer."],
+          ["Zemin", "Devlet renklerinin altındaki zemini seçer."],
           ["Sınır çizgileri", "Sınırların antlaşmaya göre mi (Hukukî), fiilî duruma göre mi (Hukukî + fiilî) çizileceğini seçer."],
           ["Harekât okları", "Seferleri ok olarak gösterir."],
           ["🗺 Harita işaretleri", "Haritadaki renk ve simgelerin ne anlama geldiğini açıklar."]] },
-    { hedef: ["#mg-gezinti"], ac: true, baslik: "Butonlar: Gezinti",
-      m: [["🔍 Oto", "Toprak büyüdükçe haritayı kendiliğinden uzaklaştırır."],
-          ["⛶ Tam ekran", "Tarayıcıyı tam ekran yapar (Esc ile çıkılır)."],
-          ["Bölge seçici", "Anadolu, Rumeli, Kafkasya… Seçilen bölgeye yakınlaşır."]],
-      tel: { m: [["Olay olay / Zaman akışı", "Oynatmanın olaydan olaya mı, sene sene mi akacağını ve hızını seçer."],
-                 ["🔍 Oto", "Toprak büyüdükçe haritayı kendiliğinden uzaklaştırır."],
-                 ["⛶ Tam ekran", "Ekranı tam ekran yapar."],
-                 ["Bölge seçici", "Anadolu, Rumeli, Kafkasya… Seçilen bölgeye yakınlaşır."]] } },
+    { hedef: ["#mg-gezinti"], ac: true, baslik: "Butonlar: Ayarlar ve gezinti",
+      m: [["⛶ Tam ekran", "Tam ekran yapar; aynı düğme tam ekranı kaldırır."],
+          ["Bölge seçici", "Anadolu, Rumeli, Kafkasya… Seçilen bölgeye yakınlaşır."]] },
     { hedef: ["#mg-topluluk"], ac: true, baslik: "Butonlar: Topluluk ve bilgi",
       m: [["💬 Forum", "Kahvehane: tarih forumu."],
-          ["ⓘ Atıf ve lisans", "Altlık harita, veri ve lisans atıfları. Maddelerin kaynakları 📖 Kaynakça düğmesinde ve Dizin içindeki Kaynaklar sekmesindedir."]] },
-    { hedef: ["#btn-panel"], baslik: "⇥ Daralt / Kapat / Genişlet",
-      p: ["Sağdaki kronoloji sütununun genişliğini ayarlar. Her basışta sırayla: geniş, dar, kapalı, yeniden geniş.",
-          "Düğmenin üstünde, basınca gideceği hâl yazar: Daralt, Kapat ya da Genişlet. Haritayı büyütmek için sütunu kapatın; aynı düğmeyle geri açılır."],
+          ["ℹ Hakkında", "Atlasın ne olduğunu, hata bildirme ve iletişim yolunu gösterir."],
+          ["ⓘ Atıf ve lisans", "Altlık harita, veri ve lisans atıfları. Maddelerin kaynakları Dizin ve kaynakça penceresindedir."]] },
+    { hedef: ["#panel-ayirac"], baslik: "Aradaki sürgü",
+      p: ["Sürgüyü fareyle tutup çekin: harita ya da kronoloji genişler. Sürgüye tıklayınca kronoloji kapanır, yeniden tıklayınca açılır."],
       tel: { hedef: ["#panel-ayirac"], baslik: "Aradaki çizgi",
              p: ["Çizgiyi parmağınızla sürükleyin: harita ya da kronoloji büyür. Çizgiye dokununca kronoloji gizlenir, yeniden dokununca açılır."] } },
     { hedef: ["#btn-oynat"], baslik: "▶ Oynat / ⏸ Duraklat",
@@ -83,9 +78,6 @@
     { hedef: ["#btn-geri", "#btn-ileri"], baslik: "⏮ Geri · ⏭ İleri",
       p: ["İleri düğmesi kronolojideki bir sonraki olaya, Geri düğmesi bir öncekine atlar.",
           "Harita o olayın gününe geçer, kronolojide madde vurgulanır. Oynatmadan, adım adım okumak için en rahat yoldur."] },
-    { sadece: "masa", hedef: ["#akis-modu", "#hiz", "#olay-hiz"], baslik: "Oynatma ayarı: olay olay ya da sene sene",
-      m: [["📜 Olay olay", "Varsayılan. Oynatınca olaydan olaya geçer; yanındaki kutu her olayda kaç saniye bekleneceğini seçer. Okumak için uygundur."],
-          ["⏱ Zaman akışı", "Takvim düzgün akar (sene sene); yanındaki kutu hızı seçer: saniyede bir aydan saniyede on yıla kadar. Sınırların değişimini film gibi izlemek için uygundur."]] },
     { sadece: "masa", hedef: ["#tarihe-git-giris"], baslik: "Sene yaz git",
       p: ["Bu kutuya bir tarih yazıp Enter tuşuna basın; harita ve kronoloji o güne atlar.",
           "Yazım örnekleri: 1453 · 1453-05-29 · 29.05.1453 · 29 Mayıs 1453 · Mayıs 1453",
@@ -94,12 +86,12 @@
       p: ["Bu kutuya bir yer adı yazın: şehir, kale, liman, bölge ya da ülke.",
           "Açılan listeden tıklayın (ya da ok tuşları ve Enter ile seçin); harita oraya uçar, tarih değişmez. Listede yalnız o gün haritada olan yerler çıkar."],
       tel: { hedef: ["#btn-yil", "#btn-ara"] } },
-    { sadece: "masa", hedef: ["#zaman-sarmal"], baslik: "Zaman kaydırıcısı",
-      p: ["Sürükleyerek zamanda serbestçe gezin; harita bıraktığınız günü gösterir."] },
     // KONTROL-YERLESIMI-1110: uçuş grubu footer'a indi — tur sırası da yerleşimi izler.
-    { hedef: ["#ucus-grup"], baslik: "✈ Uçuş ayarları",
-      p: ["Sıradaki olaya geçilince haritanın ne yapacağını burada seçersiniz; uçuşun ince ayarları da aynı pencerededir."],
-      m: [["Pasif", "Harita yerinden kıpırdamaz, siz nerede bıraktıysanız orada kalır."],
+    { hedef: ["#ucus-grup"], baslik: "⚙ Oynatma ve uçuş ayarları",
+      p: ["Oynatmanın olay olay mı, düzgün zaman akışıyla mı ilerleyeceğini, hızını ve haritanın olaya nasıl gideceğini burada seçersiniz."],
+      m: [["Olay olay", "Olaydan olaya geçer; her olayda kaç saniye bekleneceğini seçersiniz."],
+          ["Zaman akışı", "Takvim düzgün akar; sınırların değişimini film gibi izlersiniz."],
+          ["Pasif", "Harita yerinden kıpırdamaz, siz nerede bıraktıysanız orada kalır."],
           ["Ani geçiş", "Olay yerine bir anda atlar."],
           ["Uçuş", "Olay yerine süzülerek uçar."]],
       tel: { ac: true } },
@@ -189,6 +181,7 @@
         '<label class="tanitim-gosterme"><input type="checkbox"> Bu bilgisayarda bir daha gösterme</label>' +
         '<div class="tanitim-dugmeler">' +
           '<button type="button" class="tanitim-gec">Geç</button>' +
+          '<button type="button" class="tanitim-tam">⛶ Tam ekran gez</button>' +
           '<span class="tanitim-bosluk"></span>' +
           '<button type="button" class="tanitim-geri">◀ Geri</button>' +
           '<button type="button" class="tanitim-ileri">İleri ▶</button>' +
@@ -207,6 +200,10 @@
     });
     ort.querySelector(".tanitim-kapat").addEventListener("click", kapat);
     ort.querySelector(".tanitim-gec").addEventListener("click", kapat);
+    ort.querySelector(".tanitim-tam").addEventListener("click", function () {
+      try { var s = document.documentElement.requestFullscreen(); if (s && s.catch) s.catch(function () { /* reddedildi */ }); } catch (e) { /* destek yok */ }
+      this.style.display = "none";
+    });
     ort.querySelector(".tanitim-geri").addEventListener("click", function () { git(sira - 1); });
     ort.querySelector(".tanitim-ileri").addEventListener("click", function () {
       if (sira >= ADIMLAR.length - 1) kapat(); else git(sira + 1);
@@ -244,6 +241,8 @@
     ort.querySelector(".tanitim-geri").disabled = sira === 0;
     ort.querySelector(".tanitim-ileri").textContent = sira === ADIMLAR.length - 1 ? "Bitir ✓" : "İleri ▶";
     ort.querySelector(".tanitim-gec").style.visibility = sira === ADIMLAR.length - 1 ? "hidden" : "";
+    // Tam ekran sorusu ilk kartta (Emre, 2 Ocak 2027); telefonda ilk dokunuş zaten tam ekran yapar.
+    ort.querySelector(".tanitim-tam").style.display = a.tam && !window.ATLAS_TELEFON && document.fullscreenEnabled && !document.fullscreenElement ? "" : "none";
     yerlestir();
     if (a.ac) setTimeout(yerlestir, 80);   // menü açılışı bir an sürer
     ort.querySelector(".tanitim-ileri").focus();
@@ -333,10 +332,12 @@
   var dugme = document.getElementById("btn-tanitim");
   if (dugme) dugme.addEventListener("click", function () { setTimeout(ac, 0); });
 
-  // Güven paketi (9 Aralık 2026, LAB eleştirisi §5-3): tur açılışta KENDİLİĞİNDEN AÇILMAZ;
-  // ilk 10 saniyede harita görünsün. Yalnız ☰ Butonlar → "ℹ Siteyi tanı" ya da
-  // `?tur=1` adresi açar. ANAHTAR (tanitimGosterme) eski kayıtlar için okunmaya devam eder.
-  if (/[?&]tur=1/.test(location.search)) {
+  // Emre, 2 Ocak 2027: tur siteyi ilk açana kendiliğinden gösterilir; "bir daha gösterme" işaretlenince susar
+  // (9 Aralık'taki "kendiliğinden açılmaz" kararının yerine). Geliştirici kipinde çıkmaz; ?tur=1 her zaman, ?tur=0 hiç.
+  var gorme = false;
+  try { gorme = localStorage.getItem(ANAHTAR) === "1"; } catch (e) { /* özel pencere */ }
+  if (/[?&](gelistirici=1|tani=|tur=0)/.test(location.search) || (document.body && document.body.classList.contains("gelistirici"))) gorme = true;
+  if (/[?&]tur=1/.test(location.search) || !gorme) {
     var bas = Date.now();
     (function bekle() {
       var hazir = document.documentElement.classList.contains("atlas-hazir") || Date.now() - bas > 15000;

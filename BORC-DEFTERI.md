@@ -30,6 +30,10 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
+- [ ] BUTON-0201-1 (02.01.2027, oturum buton-istisare): düz harita görünümü (küre kapalı) baştan gezilmedi; bir kez 1453'te dünya ölçeğinde açıldı, çizildi. Ayrıntılı gezi yapılacak (Emre istedi).
+- [ ] BUTON-0201-2 (02.01.2027): yeni masaüstü düzeninin Türkçe metinleri (menü, zemin adları, tanıtım turu, oynatma penceresi) öteki dillere ÇEVRİLMEDİ; o dillerde Türkçe görünür.
+- [ ] BUTON-0201-3 (02.01.2027): "Harita işaretleri" listesinin güncelliği ve Dizin'in on sekmesinin içeriği taranmadı (Emre güncellensin dedi).
+- [ ] BUTON-0201-4 (02.01.2027, Emre kararı bekliyor): bölge listesi · Kronoloji/Detay/Ek okuma/Forum dördüncü sekmesi · bölgesel ve dünya olayları ile toprak alanının kronoloji sütununa taşınması · telefon/masaüstü görünüm seçicisi · sahiplik halkaları. Varsayılan: halkalar yalnız geliştirici kipinde, ötekiler yerinde.
 - [ ] YONETIM-CIHAZ-3112-1 (31.12.2026): cihaz adı verme yayında (`b6a8c674f`), `gunluk_g2_cihaz.sql` Supabase'te koştu. Kalan (Emre): her cihazda yönetim sayfasını açıp ad vermek. Giriş yapılmış gerçek sayfada ad kaydetme daha DENENMEDİ.
 - [x] YONETIM-CIHAZ-3112-2 (31.12.2026): yeni veri toplansın mı? Emre: yaklaşık şehir eklensin (koordinatör aktardı). Devamı 3112-3.
 - [ ] YONETIM-CIHAZ-3112-3 (31.12.2026, Mac, dal `claude/ziyaret-sehir-3112`): yaklaşık İL. Supabase hazır: yeni `gunluk_g1.sql` koştu, `ip_il` 38.174 satır yüklü (ekranda ölçüldü); SQL önce PGlite'ta sınandı, hepsi geçti. Kalan: dal itme onayı (Emre), yayın + `paketle yenile` + `surum_damgala` (yayın yapan). İstanbul dışında isabet ÖLÇÜLMEDİ; canlıda gerçek bir ziyaretle il yazılması yayından sonra görülecek; DB-IP listesi ara sıra yenilenmeli.

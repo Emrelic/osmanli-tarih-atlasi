@@ -186,15 +186,18 @@
     var menu = document.getElementById("btn-menu");
     if (!menu || document.getElementById("btn-beta")) return;
     var b = document.createElement("button");
-    b.id = "btn-beta"; b.type = "button"; b.className = "beta-ibare";
-    b.textContent = T.beta.toUpperCase();
+    b.id = "btn-beta"; b.type = "button";
+    b.textContent = "ℹ Hakkında";
     b.title = T.hakkinda;
     // 22 Kasım 2026 (Emre, telefon): BETA üst çubukta durmasın; ☰ Butonlar penceresine girer
     // (Hakkında penceresi oradan açılmaya devam eder). Masaüstünde yeri aynı.
     var _menuKutu = document.getElementById("menu-butonlar");
     var _dokunmatik = false;
     _dokunmatik = !!window.ATLAS_TELEFON;   // görünüm ayarı (index.html başı)
-    if (_dokunmatik && _menuKutu) _menuKutu.appendChild(b);
+    // 2 Ocak 2027 (Emre): BETA yazısı kalktı; aynı pencere her cihazda menüdeki "Hakkında" düğmesiyle açılır.
+    var _bilgi = document.getElementById("mg-topluluk");
+    if (_bilgi) _bilgi.insertBefore(b, document.getElementById("btn-atif"));
+    else if (_dokunmatik && _menuKutu) _menuKutu.appendChild(b);
     else menu.parentNode.insertBefore(b, menu.nextSibling);
 
     var pen = document.createElement("div");
