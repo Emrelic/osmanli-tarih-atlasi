@@ -1,3 +1,27 @@
+# GENEL raporu — 02.01.2027 16:35 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+## Yapılan
+- Koşu 1231 haritası YAYINDA: main 38a235bca7 (02.01 09:57 kapı, 10:07 canlıda doğrulandı).
+- Boyama kuralı (dolgu.py): alıcı karadan sürtünmeli yürüyüşle en yakın devlet; deniz aşılmaz, 180° sarılır. MOTOR_DOLGU_KBK=1 + MOTOR_DOLGU_KARA_YAKIN=1. Bağımsız denetim: şartlı girer, şartları yapıldı.
+- TREN-0201: unutulmuş dallar + KASA 22 + EMRELIC 2 kesin + Çukotka 1867'den Rusya (Emre, 02.01). Uç c01cf5dccb, yedek origin/yedek-mac-0201/tren, denetle 0. Hüküm tablosu denetim/TREN-0201.tsv.
+
+## Yapılmakta
+- KOŞU kosu-0102-162541 (Mac, ~/atlas-kosu-0102.noindex, taban c01cf5dccb): 02.01 16:25'te Emre'nin sözüyle başladı; tahmini ~36 saat (3-4 Ocak gecesi). Motor dosyası içeren commit main'e GİRMEZ.
+- KASA: geziyi sürdürüyor (392 kare, sonra EMRELIC'in kalan ~55 karesi + 98 yeni madde). Yeni bulgular sonraki koşuya.
+- EMRELIC durdu (bellek); HAVVA, UMIT, LAB: iş yok.
+
+## Yapılacak
+- Koşu bitince (motor 0, dolgu 0) hemen iniş zinciri, kapı --kuru, Emre'den yayın onayı.
+- İkinci yayının çevirisi: denetim/CEVIRI-KUYRUK-*.json (22 dil); bedel ölçülüp Emre'ye sorulacak.
+- Koşudan sonra bakılacak: Çukotka, Şili 1900, Orinoco 1900, Kazakistan 1992, Bab-ül Mendeb 1588/1840, Orta Yunanistan, Gela, Ormara, Orocué, Zugdidi 1555, 8k körlük defteri.
+- Koşu dolgusunda sorun olursa dolgu, KBK ve KARA_YAKIN=0 ile yeniden koşabilir (motor tekrarlanmaz; denenmedi).
+- Arşive aday 11 + çizim payı kapanan 22 not yeni haritada bakılarak kapatılır. /devir tam Emre'ye hatırlatılacak.
+
+## Emre'den beklenen
+- Keşmir'in Pakistan'daki kısmı (acelesiz, B-TOPRAK5-0201-6) · Baltık 1940-91 (koşuyu bekletmez) · koşu bitince yayın onayı.
+
+## Ölçülemeyen
+- LAB itilmemiş iş sorusuna cevap vermedi. Yeni dolgu kuralı 5 işçiyle ve tam veriyle henüz sonuna dek koşmadı.
 # GENEL — 02.01.2027 — MACAIR 27 ARALIK-B (genel koordinatör), 05:40 notunun yerine
 
 Bugünün kullanım tavanı %78; son ölçüm %72.
