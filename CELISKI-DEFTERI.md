@@ -3965,3 +3965,12 @@ m-013430: TDV «Kazakistan» şûranın himayeyi değil barışı seçtiğini, b
 
 ## Ç-TOPRAK5-0201-1 (Berâr'ın bağımsızlığı, 2 Ocak 2027)
 m-024780: TDV «İmâdşâhîler» 1484 · The Cambridge History of India III (1928), s. 425 çevresi: 1490 · Imperial Gazetteer of India VII (1908), s. 368: 1490. KARAR: harita 1490'da kalır; 1484 maddesi Fethullah'ın Berâr'a çekilmesini anlatır. İki kaynağın birbirinden bağımsızlığı sınanmadı (ikisi de Britanya Hindistanı yayınıdır); ayrı bir üçüncü kaynak aranmadı.
+
+## Ç-BORC4-0201-1 (Söke ve Kuşadası’ndan İtalyan çekilişi, 2 Ocak 2027)
+ATAM Dergisi (tam-metin/41): Söke’de çekilme 20 Nisan 1922’de başladı, Kuşadası’nda 24 Nisan’da; bölge 29 Nisan’da boşaldı · TÜBA (Turan-Uzman): Söke 21 Nisan’da boşaltıldı ve aynı gün Yunan işgaline girdi, Kuşadası 25 Nisan’da. KARAR: kentin kendi gününü veren TÜBA seçildi; 29 Nisan bütün bölgenin tamamlanma günüdür, Marmaris’te kalır. Çelişki değil, kapsam farkı.
+
+## Ç-BORC4-0201-2 (Çita’nın alınışı 1920, 2 Ocak 2027)
+Humphrey 2022 ve BSE: 22 Ekim 1920 · Rabinoviç kronolojisi: 21 Ekim · Norton 1923: cumhuriyet birlikleri erken Kasım’da. KARAR: 22 Ekim (iki kaynak); 10 Kasım birleşme günü olarak ayrı maddede kalır.
+
+## Ç-BORC4-0201-3 (Kuzey Kafkasya 1920 günleri, 2 Ocak 2027)
+Stavropol: Rabinoviç 2 Mart · bir arama özeti 29 Şubat (okunmadı, sayılmaz). Maykop: Rabinoviç 25 Mart · başka özet 22 Mart (okunmadı). Vladikavkaz: aynı kaynakta 30-31 Mart. KARAR: okunan kaynağın günü; ikinci bağımsız kaynak aranmadı, günler tek kaynaklıdır.
