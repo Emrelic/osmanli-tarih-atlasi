@@ -7335,8 +7335,8 @@ def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None, nokta=Non
     sadeleşirken hiçbir yerleşim halkanın ÖTE YANINA geçemez. Kusur (ölçüldü, 5 kıyı kutusu):
     Mombasa · Port Royal · Umm al-Quwain… peteğin ve seyreltme ÖNCESİ gövdenin içinde, sonrasında
     0,7-2,7 km dışında: düz Douglas-Peucker burnu/adayı ≤3,3 km içeri çekiyor. Çare: yan değiştiren
-    yerleşimin `2·tol` çevresindeki köşeler o halkada dondurulup halka yeniden sadeleşir; yine
-    olmazsa halka ASLINA döner. Ortak sınır köşeleri zaten donmuş olduğundan boşluk doğmaz.
+    yerleşimin `2·tol` çevresindeki köşeler o halkada dondurulup halka yeniden sadeleşir (en çok
+    6 tur, yarıçap büyüyerek); yine olmazsa halka ASLINA döner. Ortak sınır köşeleri zaten donmuş olduğundan boşluk doğmaz.
     """
     from shapely.geometry import LineString as _LS, LinearRing as _LR, Polygon as _PG
     _kn_agac = STRtree(nokta) if nokta else None
@@ -7415,11 +7415,25 @@ def seyrelt(halka_hav, parca_hav, kayitlar, don_kose, tol, sayac=None, nokta=Non
                 if _kn_kayan:
                     _kn["kiyi_nokta"] += len(_kn_kayan)
                     _kn["kiyi_halka"] += 1
-                    _ek = {(round(q[0], 6), round(q[1], 6)) for q in r
-                           if any(math.hypot(q[0] - nokta[i].x, q[1] - nokta[i].y) <= 2 * tol
-                                  for i in _kn_kayan)}
-                    t3 = _halka_sade(r, True, _ek)
-                    if len(t3) >= 4 and _basit(t3) and _kn_yan(t3, _kn_ix) == _kn_ilk:
+                    # Donan köşe öteki kirişleri değiştirir ⇒ başka yerleşim kayabilir ya da halka
+                    # kendini kesebilir: kayanlar eklenip, sonra yarıçap büyütülüp yeniden denenir.
+                    # Aslına dönmek son çare (Borneo kıyısında tek halka 2.400 köşe ekliyordu).
+                    _kn_top, _kn_r, t3, _kn_ok = set(_kn_kayan), 2 * tol, t2, False
+                    for _kn_tur in range(6):
+                        _ek = {(round(q[0], 6), round(q[1], 6)) for q in r
+                               if any(math.hypot(q[0] - nokta[i].x, q[1] - nokta[i].y) <= _kn_r
+                                      for i in _kn_top)}
+                        t3 = _halka_sade(r, True, _ek)
+                        _kn_bas = len(t3) >= 4 and _basit(t3)
+                        _kn_yeni = (_kn_ilk ^ _kn_yan(t3, _kn_ix)) if _kn_bas else set()
+                        if _kn_bas and not _kn_yeni:
+                            _kn_ok = True
+                            break
+                        if _kn_yeni - _kn_top:
+                            _kn_top |= _kn_yeni
+                        else:
+                            _kn_r *= 2
+                    if _kn_ok:
                         t2 = t3
                     else:
                         t2 = []                        # aslına dön
