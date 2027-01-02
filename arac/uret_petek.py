@@ -4308,7 +4308,11 @@ if NOKTA_YAKASI:
         _ny_yagac = STRtree([f for f, _ in _ny_sahip])
         _ny_ix = list(_ny)
         _ny_agac = STRtree([_ny[i] for i in _ny_ix])
-        _ny_yuz = _yuzler_kur(_puruzsuz + _ek_hat + [g.exterior for g in _ny.values()])
+        # Girdi ham hat DEĞİL, örtünün kurulmuş yüzleridir: ham hat yaka kenarlarıyla yeniden
+        # düğümlenince Cape York'ta iki kırıntı halka doğuyor, polygonize hücreyi düşürüyordu
+        # (bütün dünya denemesi, 2 Ocak 2027). Yüz halkaları zaten düğümlenmiş ve bit bit ortak.
+        _ny_yuz = _yuzler_kur([h for f, _ in _ny_sahip for h in (f.exterior, *f.interiors)]
+                              + [g.exterior for g in _ny.values()])
         _ny_kume, _ny_km2, _ny_kayip = [[] for _ in YERLER], 0.0, 0
         for f in _ny_yuz:
             q = f.representative_point()
@@ -4317,12 +4321,24 @@ if NOKTA_YAKASI:
             if not eski:
                 # yaka hattının düğümü ortak kenarı son bitte oynatıp ~1e-18 derece² kırıntı
                 # yüz doğurabiliyor (Kafkasya kutusunda 2): örtüde kalır, değen yüzün sahibine
-                # gider. Daha büyüğü gerçek deliktir ⇒ koşu durur.
-                if f.area > 1e-10:
-                    _ny_kayip += 1
-                    continue
-                eski = [int(k) for k in _ny_yagac.query_nearest(q)]
-            s = _ny_sahip[eski[0]][1]
+                # gider.
+                if f.area <= 1e-10:
+                    s = _ny_sahip[int(_ny_yagac.query_nearest(q)[0])][1]
+                else:
+                    # Örtünün KENDİ deliği (ilk polygonize yüzü hiç vermemiş: Cape York, 74.500 km²;
+                    # bu blok kapalıyken deliği sonraki adımlar dolduruyor): yakanın içiyse yakanın, değilse ızgaranın o yeri
+                    # verdiği ham hücrenin. ADIYLA basılır; ikisi de yoksa koşu durur.
+                    _ny_ham = [int(k) for k in _PETEK_AGACI.query(q, predicate="within")]
+                    if not icte and not _ny_ham:
+                        _ny_kayip += 1
+                        print(f"  ✗ sahipsiz yüz: ({q.x:.3f}, {q.y:.3f}) {f.area:.6f} derece²")
+                        continue
+                    s = _ny_ix[icte[0]] if icte else _ny_ham[0]
+                    print(f"  📍 örtü deliği kapandı: {YERLER[s]['ad']} ({q.x:.3f}, {q.y:.3f}) "
+                          f"{f.area * 111.32 ** 2 * math.cos(math.radians(q.y)):,.0f} km² "
+                          f"({'yaka' if icte else 'ham hücre'})")
+            else:
+                s = _ny_sahip[eski[0]][1]
             if icte and _ny_ix[icte[0]] != s:
                 s = _ny_ix[icte[0]]
                 _ny_km2 += f.area * 111.32 ** 2 * math.cos(math.radians(f.centroid.y))
@@ -7594,12 +7610,13 @@ def mp_koord(g):
 
 
 def v_parcalar(g):
-    """`mp_koord`un parça SÜZGECİYLE aynı (area ≥ 0.0002): `kayit["v"]`nin parçalarıyla BİRE BİR hizalı
-    shapely poligon listesi. (`vk` yaması: parça başına kimlik emitmek için geometri gerekir; mp_koord
+    """`mp_koord`un yazdığı parçalar: `kayit["v"]`nin parçalarıyla BİRE BİR hizalı shapely poligon
+    listesi. Süzgeç KOPYALANMAZ, `mp_koord`un kendisine sorulur (MOTOR-KIYI-NOKTA-0201: küçük ada
+    istisnası yalnız orada yazılıyken koşu saatler sonra "vk uzunluğu" ile duruyordu). (`vk` yaması: parça başına kimlik emitmek için geometri gerekir; mp_koord
     yalnız koordinat döndürür.)"""
     if g.is_empty: return []
     if isinstance(g, Polygon): g = MultiPolygon([g])
-    return [p for p in g.geoms if p.area >= 0.0002]
+    return [p for p in g.geoms if mp_koord(p)]
 
 
 def v_kid_ata(parcalar, tabi_kid):
