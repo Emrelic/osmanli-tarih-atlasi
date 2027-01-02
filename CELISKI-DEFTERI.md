@@ -2982,3 +2982,21 @@ Atlas: 0808-01-01, dayanak yalnız Britannica · C. Agabi, 'Fès', Encyclopédie
 
 ## Ç-HAVVA-0201-35 — Zenon, Odoacer'a karşı Theodoric'i İtalya Kralı atadı (m-001578, 2 Ocak 2027, HAVVA)
 Atlas: 0488-01-01, dayanak yalnız Britannica · Giovanni Battista Picotti, 'Teodorico, re degli Ostrogoti', Enciclopedia Italiana, 1937; https://www.treccani.it/enciclopedia/re-degli-ostrogoti-teodorico_(Enciclopedia-Italiana)/ · ÇELİŞEN: Zenon onu İtalya kralı atadı → Theodoric'in isteğine onay/teşvik; patricius sıfatıyla gitti | ÇELİŞEN: Ağustos 490'a dek neredeyse tüm yarımada → 11 Ağustos 490 Adda zaferi; Ravenna daha sonra. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-36 — Gepid-Lombard savaşları başladı (536 - yaklaşık 567) (m-001697, 2 Ocak 2027, HAVVA)
+Atlas: 0536-01-01, dayanak yalnız Britannica · Hrvoje Gračanin, 'Gepidi, Heruli i Langobardi...', Scrinia Slavonica 7/1, 2007; https://hrcak.srce.hr/file/41123 + G. B. Picotti, 'Gepidi', Enciclopedia Italiana; https://www.treccani.it/enciclopedia/gepidi_(Enciclopedia-Italiana)/ · ÇELİŞEN: savaşlar 536'da başladı → 547 ya da 549. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-37 — Degsastan: Aethelfrith Dalriada kralı Aidan'ı yendi (m-001898, 2 Ocak 2027, HAVVA)
+Atlas: 0604-01-01, dayanak yalnız Britannica · Bede, Historia ecclesiastica I.34, Fordham Sourcebook; https://sourcebooks.fordham.edu/basis/bede-book1.asp + Anglo-Saxon Chronicle, A.D. 603; https://avalon.law.yale.edu/medieval/ang07.asp · ÇELİŞEN: 604 → 603. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-38 — Fruela Asturias kralı oldu; Oviedo manastır olarak kuruldu (757) (m-002685, 2 Ocak 2027, HAVVA)
+Atlas: 0757-01-01, dayanak yalnız Britannica · César García de Castro Valdés, Sergio Ríos González, 'El origen de Oviedo', Anejos de Nailos 3, 2016; https://nailos.org/index.php/nailos/article/download/95/102 · ÇELİŞEN: Oviedo 757'de Fruela'nın kurduğu manastır → manastır 761, kurucusu keşişler; Fruela'nınki bazilika | KAYNAKTA YOK: 810'da başkent. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-39 — Pius Louis Bernard'ın yerine Lothar'ı İtalya kralı yaptı (m-002896, 2 Ocak 2027, HAVVA)
+Atlas: 0817-01-01, dayanak yalnız Britannica · Theodor Schieffer, 'Lothar I.', NDB 15, 1987; https://www.deutsche-biographie.de/pnd118780514.html + Peter R. McKeon, '817: A Disastrous and Almost Fatal Year', Le Moyen Age 84, 1978 (İng. çev.); https://hist.cms.arts.ubc.ca/wp-content/uploads/sites/23/2019/06/Peter_R._McKeon_817_Une_annee_desastreus.pdf · ÇELİŞEN: 817'de Bernard azledilip yerine Lothar getirildi → 817'de isyan; İtalya 822'de Lothar'a | KAYNAKTA YOK: kör edilme ve 818'de ölüm (okunan cümlelerde). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-40 — Son kende öldü; Árpád iki makamı birleştirip dük/prens oldu (m-003339, 2 Ocak 2027, HAVVA)
+Atlas: 0904-01-01, dayanak yalnız Britannica · Sándor László Tóth, 'Princes and dignitaries...', Chronica (Szeged); https://ojs.bibl.u-szeged.hu/index.php/chronica/article/download/10651/10542/11011 · ÇELİŞEN: son kende 904'te öldü, Árpád makamları birleştirdi → Árpád kende seçilmişti; 904'teki ölüm Kusan'ın. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-41 — Berengar Verona'da III. Louis'i yakalatıp kör ettirdi (m-003352, 2 Ocak 2027, HAVVA)
+Atlas: 0905-07-21, dayanak yalnız Britannica · Erika Cinello, Il patrimonio del fisco regio nell'area nordorientale del Regno Italico (secoli VIII-XI), doktora tezi, Bologna, 2024; https://amsdottorato.unibo.it/id/eprint/11465/4/Cinello_Erika_Tesi.pdf + Augusto Lizier, 'Berengario I', Enciclopedia Italiana, 1930; https://www.treccani.it/enciclopedia/berengario-i-re-d-italia- · ÇELİŞEN: 21 Temmuz'da yakalandı → 21 Temmuz Louis'in şehre girişi | KAYNAKTA YOK: 15 yıl rakipsiz hüküm. Veriye yazılmadı. AÇIK.
