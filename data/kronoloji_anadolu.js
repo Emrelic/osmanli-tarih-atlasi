@@ -1568,7 +1568,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["aydin", "osmanli"], kimlik:"m-008912","toprak":true,  t:"1390-01-01", b:"İsa Bey'in Yıldırım Bayezid'e tabi olması, ilk ilhak", tur:"vassal",
   onem:5, dunya:2, kapsam:"ic", etiket:["Bayezid", "tabiiyet", "ilhak", "İsa Bey", "konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
+  yer_id:"", odak_yer:["Birgi","Tire","Ayasuluk (Selçuk)"], kapsam_genis:true,
   d:"Yıldırım Bayezid'in Batı Anadolu beyliklerine yönelik seferi sonrasında İsa Bey Osmanlı tabiiyetini kabul etti; beylik toprakları fiilen Osmanlı idaresine geçti. İsa Bey'e yalnız Tire çevresinin idaresi bırakıldı.",
   kaynak:"aydinogullari" },
 
