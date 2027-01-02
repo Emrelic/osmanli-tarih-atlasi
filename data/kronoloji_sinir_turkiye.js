@@ -60,6 +60,6 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   b:"Lozan Antlaşması — Türk-Bulgar sınırının teyidi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Rezve (Rezovo)",
   etiket:["antlasma","sinir","konu-siyasi"],
   d:"Lozan'ın 2. maddesi Rezve ağzından Meriç'teki üçlü noktaya kadar Bulgaristan'ın o gün tahdit edilmiş güney sınırını Türkiye sınırı olarak kabul etti. Hat 1921'de işaretlenmişti; üçlü nokta 1926'da sabitlendi.",
-  kaynak:"Lozan Antlaşması md. 2/1 (TTK tam metin): 'Bulgaristanın elyevm tahdit edilmiş olduğu şekilde cenup hududu' · IBS No. 49 s.10-12" }
-
+  kaynak:"Lozan Antlaşması md. 2/1 (TTK tam metin): 'Bulgaristanın elyevm tahdit edilmiş olduğu şekilde cenup hududu' · IBS No. 49 s.10-12" },
+{"kimlik":"m-939033","toprak":false,"t":"1923-09-15","kesinlik":"gun","devlet":"tbmm-turkiye","taraflar":["tbmm-turkiye","yunanistan"],"b":"Karaağaç Türk idaresine teslim edildi","tur":"toprak-kazanc","onem":3,"dunya":1,"puan_s":"v2","kapsam":"ic","etiket":["sinir","konu-siyasi"],"yer":"Karaağaç","yer_id":"Edirne","odak_yer":["Edirne"],"d":"Lozan Antlaşması'nın Türkiye'ye bıraktığı Karaağaç'ın devir protokolünü 15 Eylül 1923'te Karaağaç'ta vali vekili Abdullah Naci Bey ile Yunan valisi Mavridis imzaladı.","kaynak":"TÜBA, Millî Mücadele'nin Yerel Tarihi 1918-1923, c. 10: Edirne, s. 87 (tuba.gov.tr, okundu 02.01.2027)","ic_not":"BORC3-0201, B-HAVVABOSLUK-0101-18. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}
 ];

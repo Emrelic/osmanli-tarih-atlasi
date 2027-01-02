@@ -122,5 +122,5 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
   etiket:["din","kultur","konu-din","konu-kultur"],
   d:"Karşı Reform çerçevesinde adaya Cizvitler yerleşti ve Latin cemaat için okul açtı. Okul, Osmanlı hâkimiyeti altında da varlığını sürdürdü ve Kikladlar'daki Katolik kültürünün taşıyıcısı oldu. Dukalık siyasî olarak biterken kültürel kurumları kalmıştır.",
   kaynak:"Slot, Archipelagus Turbatus · yıl yaklaşıktır" },
-
+{"kimlik":"m-939032","toprak":true,"t":"1538-08-01","kesinlik":"ay","devlet":"osmanli","taraflar":["osmanli","naksa-dukaligi"],"b":"Andros ve Gozzadini adaları Osmanlı'ya haraç ödemeyi kabul etti","tur":"toprak-kazanc","onem":2,"dunya":1,"puan_s":"v2","kapsam":"dis","etiket":["sinir","konu-askeri"],"yer":"Andros","yer_id":"Andros","odak_yer":["Andros","Sifnos (Yavuzca)","Termiye (Kythnos)","Folegandros"],"d":"Barbaros Hayreddin Paşa'nın 1538 yazındaki seferinde Andros beyi Sommaripa ile Sifnos ve Termiye'yi elinde tutan Niccolò III Gozzadini haraçgüzar oldu. 1540 Osmanlı-Venedik antlaşması adaları sultana bıraktı.","kaynak":"C. A. Veloudaki, doktora tezi, University of Edinburgh 2020 (era.ed.ac.uk, okundu 02.01.2027) (Slot 1978, s. 78'e dayanarak)","ic_not":"BORC3-0201, B-BALKAN-HARITA2-0101-3. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","gun":"1538 yazı"}
 ];

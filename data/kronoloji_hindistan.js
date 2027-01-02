@@ -515,7 +515,7 @@ window.KRONOLOJI_HINDISTAN = [
   etiket:["askeri","konu-askeri"],
   yer_id:"Pûne (Poona)",
   d:"Peşva veraset krizine müdahale eden Doğu Hindistan Şirketi ile Maratha Konfederasyonu arasındaki ilk büyük savaş 1782'de Salbai Antlaşması'yla sonuçsuz bir statükoyla bitti; bu, üç Anglo-Maratha savaşından ilkiydi.", ic_not_d:"LAB-3112 düzeltme: «Selbai» → «Salbai»; dayanak: bulgu: başlıkta ve satır 54'te 'Salbai' … [Maratha]",
-  kaynak:"Dodwell (ed.), The Cambridge History of India, Vol. V: British India 1497-1858, Cambridge UP 1929, https://archive.org/details/in.ernet.dli.2015.242788 — Raghunath Rao ile Surat Antlasmasi 7 Mart 1775, Birinci Anglo-Maratha Savasi'nin baslangici; yil teyit" },
+  kaynak:"Dodwell (ed.), The Cambridge History of India, Vol. V: British India 1497-1858, Cambridge UP 1929, https://archive.org/details/in.ernet.dli.2015.242788 — Raghunath Rao ile Surat Antlaşması, yıl teyidi · J. Grant Duff, A History of the Mahrattas II, böl. 9 (ibiblio.org/britishraj/Duff2/chapter09.html, okundu 02.01.2027): antlaşma 6 Mart 1775'te imzalandı", ic_not:"BORC3-0201, LAB2-53: Surat Antlaşması'nın günü 6 Mart (Grant Duff: «when finally concluded, on the 6th March»); Dodwell'in 7 Mart'ı tek kaldı." },
 
 // === G) SİH İMPARATORLUĞU (1799-1849) ========================================
 { kimlik:"m-014360","toprak":true,  taraflar:["sih-konfederasyonu"], t:"1799-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] J. D. Cunningham, A History of the Sikhs: Lahor'un alınışı 1799; eski gün 7 Temmuz desteksiz. (KASA SALI kuyruğu L2-83; KASA PAZAR 4 Kasım 2026)", b:"Rançit Singh Lahor'u ele geçirdi", tur:"kurulus", onem:4, dunya:2, kapsam:"ic",
