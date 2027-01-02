@@ -6911,3 +6911,9 @@ Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı
 - [ ] B-TREN-0201-14 (okunmadı): Kazakistan-Çin hattının 1991-1994 dilimi bugünkü çizgiyle yazıldı; 1994, 1997, 1998 anlaşmalarının metni ve değiştirdiği kesimler okunmadı. Kırgızistan-Çin hattı 1996'da başlıyor, 1991-1996 dilimi yok (denenmedi).
 - Orinoco (DOLGU-YURUYUS-0201): Venezuela-İngiliz Guyanası hattı 1899-10-03'ten zaten var (`d1923-gy-ve`, sınıf C); eksik olan Tucupita'ydı, 1848'e çekildi.
 - [ ] B-TREN-0201-15 (denenmedi): Ratmanov (Büyük Diomede, ~50 km²) Wales'e yakın olduğu için ABD renginde kalır; antlaşmaya göre Rusya'nındır. Nokta eklenirse Küçük Diomede (ABD) Rusya'ya döner; iki ada birlikte yazılmalı.
+- [ ] B-TREN-0201-16 (denenmedi): m-025950 «Taşkent'e kadar genişledi» 1697 diyor, Taşkent haritada 1723'te Cungar'a geçiyor; maddenin kaynağı yok, akademik kaynak okunmadı (KASA gezisi).
+- [ ] B-TREN-0201-17 (denenmedi): m-027931 Hakodate Körfezi savaşı yalnız yıl (1869-01-01) olduğu için Ezo Cumhuriyeti'nin başlangıcından önceye düşüyor; olay Haziran 1869 adayı, akademik gün okunmadı.
+- [ ] B-TREN-0201-18 (denenmedi): Cumaná, Barcelona ve Maturín günleri Caracas'tan alındı; Mariño'nun 1813 seferinin, 1814 kaybının ve 1821 tesliminin kendi günleri ile şehirlerin kuruluşu okunmadı. gumilla.org PDF'i 404 verdi.
+- [ ] B-TREN-0201-19 (denenmedi): Przasnysz'in Temmuz 1915'te düştüğü gün için akademik kaynak okunmadı, Varşova günü (5 Ağustos) yazıldı.
+- [ ] B-TREN-0201-20 (bulunamadı): Magosa ve Güzelyurt'a Ağustos 1974'te girilen gün için akademik kaynak bulunmadı; FRUS XXX belge 138 iki şehri adıyla anmıyor, cia.gov bağlantısı belgeyi açmadı. En geç sınır 16 Ağustos (ateşkes) yazıldı. Girne'ye giriş günü de ayrıca okunmadı.
+- [ ] B-TREN-0201-21 (denenmedi): Samogitya'nın 1281-1398 ve 1411 sonrası günleri Šiauliai'den alındı; bölgenin kendi kaynağı okunmadı.

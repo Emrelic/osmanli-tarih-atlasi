@@ -247,3 +247,15 @@ son-veri			Çukotka: Uelen, Providence Körfezi, Gambell; m-961121	BİNDİ	1867 
 son-veri			Orinoco: Tucupita 1848	BİNDİ	hat 1899’dan zaten vardı
 son-veri			Kazakistan-Çin hattı 1991-1994	BİNDİ	devralınan hat, beyanlı; B-TREN-0201-14
 son-veri			Yeni Gine 141° D hattı 1923-1975	BİNDİ	IBS 160; körlük defterine 3 (hat, gün) girdi
+KASA-0201	f0a3d8201d		Gazze taraması: Kuseyme, Orta Necef noktaları	BİNDİ	gün komşudan, beyanlı
+KASA-0201	f0a3d8201d		Bosra taşması: İrbid 1923'e çekildi, Mafrak eklendi	BİNDİ	gün Amman'dan
+KASA-0201	f0a3d8201d		Kassel 1806-11-01/1807-08-18 Fransız işgali	BİNDİ	ADB okundu
+KASA-0201	f0a3d8201d		Kuzey Mazovya: Przasnysz	BİNDİ	gün Varşova'dan; B-TREN-0201-19
+KASA-0201	f0a3d8201d		Doğu Venezuela: Cumaná, Barcelona, Maturín	BİNDİ	DHV okundu, günler Caracas'tan; B-TREN-0201-18
+KASA-0201	f0a3d8201d		Taşkent 1697	KARAR BEKLER	kaynak okunmadı; B-TREN-0201-16
+KASA-0201	f0a3d8201d		Hakodate 1869	KARAR BEKLER	kaynak okunmadı; B-TREN-0201-17
+EMRELIC-0201	b8e2c79ffd		Bar 1918-11-04 İtalyan işgali	GÜNCEL HÂLİ VAR	isg italya 1918-11-04/11-26 girdide var
+EMRELIC-0201	b8e2c79ffd		Üsküp 1912	GÜNCEL HÂLİ VAR	m-016860 girdide 26 Ekim; TDV'nin 23-24 Ekim'i Kumanova savaşının günü
+KASA-0201	00219483d3		Samogitya 1281-2000 zinciri	BİNDİ	günler Šiauliai'den; B-TREN-0201-21
+KASA-0201	00219483d3		Kıbrıs 1974: Girne, Magosa, Güzelyurt isg	BİNDİ	1974-07-20 / 08-16 - 1975-02-13; B-TREN-0201-20
+KASA-0201	00219483d3		Skukuza (Kruger)	BİNDİ	günler Tjate'den
