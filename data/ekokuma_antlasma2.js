@@ -286,7 +286,6 @@ window.EKOKUMA_ANTLASMA2 = [
   "id": "antlasma-istanbul-1700", "baslik": "İstanbul Antlaşması (1700) — Rusya ile kalıcı barış",
   "tur": "antlasma",
   "olay": [
-    "1700-07-03|İstanbul Antlaşması",
     "1700-07-14"
   ],
   "metin": "Karlofça'da Rusya ile kalıcı barış yapılamamış, yalnız iki yıllık, beş maddelik bir mütareke imzalanabilmişti (24 Ocak 1699): Râmi Mehmed Efendi Azak'ı bırakmaya razıydı ama Dinyeper ağzındaki kalelerin boşaltılmasını istiyordu, Rus elçisi ise tam yetkili olmadığını söylüyordu. Görüşmeler birkaç ay sonra İstanbul'da aynı Osmanlı heyeti ile Rus elçisi Ukrayntsev arasında sürdü; TDV karlofca maddesine göre on dört maddelik antlaşma 27 Muharrem 1112 / 14 Temmuz 1700'de imzalandı. TDV maddeleri tek tek saymaz; bildirdiği esaslar: ① Azak Kalesi Rusya'ya bırakıldı. ② Toprak meselelerinde genellikle Osmanlı istekleri kabul edildi. ③ Kırımlıların Rusya'ya akın yapmaması ve vergi talepleri konusunda Rus istekleri kabul edildi. ④ Rusya İstanbul'da elçi seviyesinde bir sefir bulundurma hakkı elde etti. ⑤ Rus elçisinin, ticaret gemilerinin Karadeniz'de serbestçe dolaşması talebi reddedildi. Osmanlı hükümeti antlaşmadan sonra, Rusya'ya bırakılan Azak'a karşı Karadeniz'in güvenliği için Kerç Boğazı'nda Yenikale'yi inşa ettirdi; bu bir antlaşma hükmü değil, sonrasında alınmış bir tedbirdir. TDV rusya maddesi imza gününü 13 Temmuz 1700 olarak verir; karlofca maddesinin hicrî tarihli kaydı 14 Temmuz'dur.",

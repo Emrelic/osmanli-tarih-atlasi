@@ -88,7 +88,7 @@ window.EKOKUMA_MACARISTAN = [
 
 { id:"macaristan-rakoczi-bagimsizlik-savasi-1703-1711", tur:"sebep-sonuc",
   baslik:"II. Rákóczi'nin bağımsızlık savaşı (1703-1711): Macar ayaklanması neden Szatmár'da bitti?",
-  olay:["1703-06-07|Brezán","1704-07-06|Rákóczi","1707-06-13|Ónod","1708-08-03|Trencsén","1711-04-29|Szatmár"],
+  olay:["1703-05-06|Brezán","1704-07-06|Rákóczi","1707-06-13|Ónod","1708-08-03|Trencsén","1711-04-29|Szatmár"],
   kisa:"Fransa'nın Blenheim sonrası desteği yitirmesi, soyluların uzak durması ve 1707'de Habsburg'un tahttan indirildiğinin ilanı Rákóczi'nin ayaklanmasını çıkmaza soktu; 1708 Trencsén bozgunundan sonra ordu dağıldı ve 1711'de Szatmár Barışı yapıldı.",
   metin:"■ Neden ayaklandı?\nEB1911: Viyana Macaristan'ı fethedilmiş bir ülke gibi görüyordu; kardinal Kollonics'in düsturu 'Macarı önce köle, sonra dilenci, sonra Katolik yap' idi. İspanya Veraset Savaşı arifesinde Rákóczi ve birkaç magnat Louis XIV ile yazıştı; aracı Longueval ihanet etti, Rákóczi tutuklandı ve kıyafet değiştirip Polonya'ya kaçtı.\n\n"
     +"■ İlk başarılar ve sınır\nEB1911: 18 Haziran 1703'te imparatora karşı silaha sarıldı; ancak Macar soyluları kenarda kaldı ve Kuruc köylü birlikleri defalarca dağıtıldı. 26 Eylül 1703'te Louis XIV'e Tuna'ya kadar bütün krallığın elinde olduğunu yazabildi. Blenheim savaşı (1704) Fransa'dan doğrudan yardımı imkânsızlaştırdı; 13 Haziran 1704'te 7.000 kişilik ordusu Koronco'da bozuldu. Yine de 1705'te Fransız subaylar ve mühendislerin yardımıyla ordusunu düzene sokmuş, 52 atlı ve 31 piyade alayı kurmuştu. EB1911'e göre Macar zümreleri onu 6 Temmuz 1704'te Erdel prensi seçti (atlasta 8 Temmuz).\n\n"

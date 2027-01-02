@@ -154,7 +154,7 @@ window.KRONOLOJI_MACARISTAN = [
   d:"I. Lajos, Papa V. Urban'ın onayıyla Pécs'te bir stüdyum genel (üniversite) kurdurdu; hukuk ve serbest sanatlar okutulan kurum, malî ve akademik personel sıkıntısı yüzünden 15. yüzyıl başında etkinliğini yitirdi. Yine de Orta Avrupa'nın en erken üniversite girişimlerinden biriydi.",
   kaynak:"akademik: Kontler (2002), s. 91", yer_id:"Peçuy" },
 
-{ kimlik:"m-008672", t:"1370-02-17", devlet:"macaristan", b:"Lajos'un Lehistan tacını da alması — kişisel birlik", tur:"birlesme", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-008672", t:"1370-11-17", ic_not_gun1204:"1370-02-17 yanlıştı: iki Macar yayını 17 Kasım 1370 verir (mek.oszk.hu/09400/09477/html/0008/614.html; lexikon.katolikus.hu); Kazimierz 5 Kasım 1370’te öldü [HAVVA-KRONOLOJI-1204; TREN-0201 ile taşındı]", devlet:"macaristan", b:"Lajos'un Lehistan tacını da alması — kişisel birlik", tur:"birlesme", onem:4, dunya:2, kapsam:"dis",
   etiket:["hanedan","diplomasi","konu-siyasi","konu-diplomasi","konu-hanedan"],
   
   d:"Dayısı Kazimierz Wielki'nin erkek varissiz ölümüyle Lajos, Macaristan-Lehistan kişisel birliğinin başına geçti; iki krallık aynı hükümdarı paylaşmakla birlikte ayrı idarelerini korudu. Birlik Lajos'un 1382'deki ölümüyle sona erdi.",
@@ -372,7 +372,7 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Zrínyi Miklós komutasındaki küçük garnizon, bir ayı aşan kuşatmaya direndikten sonra son bir çıkışla neredeyse tamamen yok oldu; kale düşmeden hemen önce Kanuni Sultan Süleyman ordugâhında yaşlılıktan öldü, ölümü savaş bitene dek gizli tutuldu. Zrínyi'nin direnişi Macar-Hırvat millî hafızasında Eğri'ninkine benzer bir kahramanlık efsanesine dönüştü.",
   kaynak:"TDV `suleyman-i` (sayfa okundu): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK", ic_not_kaynak:"çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
 
-{ kimlik:"m-011539","toprak":false,  t:"1571-08-16", devlet:"erdel", b:"Torda Edikti — Erdel'de din özgürlüğünün yasalaşması", tur:"kanun", onem:4, dunya:1, kapsam:"ic",
+{ kimlik:"m-011539","toprak":false,  t:"1568-01-13", ic_not_gun1204:"1571-08-16 hiçbir kaynakta yok; Torda diyeti 6-13 Ocak 1568 (Magyar Katolikus Lexikon, «erdélyi országgyűlés») [HAVVA-KRONOLOJI-1204; TREN-0201 ile taşındı]", devlet:"erdel", b:"Torda Edikti — Erdel'de din özgürlüğünün yasalaşması", tur:"kanun", onem:4, dunya:1, kapsam:"ic",
   etiket:["din","kanun","konu-din","konu-hukuk"],
   yer_id:"", kapsam_genis:true,
   d:"Erdel Meclisi, Katoliklik, Lutherci ve Kalvinci Protestanlık ile Üniteryenliği eşit ölçüde tanıyan bir yasa kabul etti; bu, Avrupa'da bir devletin dört farklı mezhebi resmen ve eşit biçimde tanıdığı ilk örneklerden biriydi ve Erdel'in çok-mezhepli özgün kimliğinin hukukî temelini oluşturdu.",
@@ -471,7 +471,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 
 
-{ kimlik:"m-013105","toprak":false,  t:"1703-06-07", devlet:"macaristan-habsburg", b:"II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması", tur:"isyan", onem:5, dunya:2, kapsam:"ic",
+{ kimlik:"m-013105","toprak":false,  t:"1703-05-06", ic_not_gun1204:"Brezán bildirisi 6 Mayıs 1703 (mek.oszk.hu/02100/02109/html/282.html); haziran Macaristan’a geçiş ayıdır [HAVVA-KRONOLOJI-1204; TREN-0201 ile taşındı]", devlet:"macaristan-habsburg", b:"II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması", tur:"isyan", onem:5, dunya:2, kapsam:"ic",
   etiket:["isyan","hukumdar","konu-isyan","konu-hanedan"],
   yer_id:"",
   d:"Sürgündeki Rákóczi, Lehistan'dan Macaristan'a geçerek 'Recrudescunt' manifestosuyla Habsburg'a karşı silahlı direnişi ilan etti; ağır vergilere ve dinî baskıya öfkeli hajdú ve köylü kitleleri kısa sürede onun Kuruc ordusuna katıldı. Sekiz yıl sürecek bağımsızlık savaşı böyle başladı.",
@@ -649,17 +649,17 @@ window.KRONOLOJI_MACARISTAN = [
   d:"İçişleri Bakanı Alexander Bach'ın adını taşıyan sistem, Macaristan'ı ayrı bir siyasî varlık olarak tanımayıp doğrudan Viyana'dan yönetilen bir eyalete indirgedi; Alman memurlar ve jandarma ile yürütülen bu idare, Macar toplumunda 'pasif direniş' (Deák Ferenc'in siyasetiyle özdeşleşen) tepkisini doğurdu.",
   kaynak:"akademik: Kontler (2002), s. 233-235" },
 
-{ kimlik:"m-015564","toprak":false,  t:"1854-03-02", devlet:"macaristan-habsburg", b:"Urbéri kárpótlás — serflik tazminatının yasal çerçevesinin tamamlanması", tur:"reform", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-015564","toprak":false,  t:"1853-03-02", ic_not_gun1204:"Pátens 2 Mart 1853 tarihlidir (mek.oszk.hu/00000/00060/html/103/pc010368.html; mek.oszk.hu/02100/02152/html/02/107.html) [HAVVA-KRONOLOJI-1204; TREN-0201 ile taşındı]", devlet:"macaristan-habsburg", b:"Urbéri kárpótlás — serflik tazminatının yasal çerçevesinin tamamlanması", tur:"reform", onem:3, dunya:1, kapsam:"ic",
   etiket:["mali","reform","konu-ekonomi","konu-islahat"],
   yer_id:"", odak_yer:["Aquincum-Óbuda-Pest"], kapsam_genis:true,
   d:"1848 Nisan Yasaları'yla ilke olarak kaldırılan serfliğin toprak beylerine devlet tarafından ödenecek tazminatının usulleri, Bach döneminde tamamlandı; düzenleme köylü mülkiyetini hukuken kesinleştirse de büyük toprak sahiplerini malî olarak kayırdı.",
   kaynak:"akademik: Evans (2006), s. 280-281" },
 
 
-{ kimlik:"m-015736","toprak":false,  t:"1861-04-02", devlet:"macaristan-habsburg", b:"Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-015736","toprak":false,  t:"1865-04-16", ic_not_gun1204:"Paskalya Makalesi 16 Nisan 1865 (mek.oszk.hu/04700/04727/html/379.html) [HAVVA-KRONOLOJI-1204; TREN-0201 ile taşındı]", devlet:"macaristan-habsburg", b:"Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
   
-  d:"Deák, 1848 Nisan Yasaları'nın hukuki sürekliliğini talep ederken tam bağımsızlıktan vazgeçen ve ortak dışişleri-savunma alanlarını kabul eden bir uzlaşma formülü önerdi; bu ılımlı çizgi, altı yıl sonraki Ausgleich'ın fikrî temelini oluşturdu.",
+  d:"Deák, 1848 Nisan Yasaları'nın hukuki sürekliliğini talep ederken tam bağımsızlıktan vazgeçen ve ortak dışişleri-savunma alanlarını kabul eden bir uzlaşma formülü önerdi; bu ılımlı çizgi, iki yıl sonraki Ausgleich'ın fikrî temelini oluşturdu.",
   kaynak:"akademik: Kontler (2002), s. 237-238", yer_kon:[47.4979,19.0402], yer_id:"Peşte" },
 
 { kimlik:"m-015851","toprak":false,  t:"1866-07-03", devlet:"macaristan-habsburg", b:"Königgrätz bozgununun Ausgleich'i kaçınılmaz kılması", tur:"kriz", onem:4, dunya:4, kapsam:"dis",

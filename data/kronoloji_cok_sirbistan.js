@@ -149,7 +149,7 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"1830 fermanının öngördüğü sınır düzenlemesiyle, Birinci İsyan sırasında Sırpların elinde bulunan ama 1813'te geri alınan altı nahiye özerk prensliğe bağlandı. Prensliğin toprağı böylece aşağı yukarı iki katına çıktı ve güneyde Timok ile Drina arasına yayıldı.",
   kaynak:"M. B. Petrovich, A History of Modern Serbia (1976). TDV `sirbistan` bu ilhaka ayrıca değinmiyor. Dikkat: Gün doğrulanmadı." },
 
-{ kimlik:"m-015212","toprak":false,  t:"1835-02-15", b:"Sretenje Anayasası ilan edildi ve birkaç hafta içinde askıya alındı", tur:"anayasa",
+{ kimlik:"m-015212","toprak":false,  t:"1835-02-14", ic_not_gun1204:"Jülyen 2 Şubat 1835 = Gregoryen 14 Şubat 1835 (19. yüzyılda fark 12 gün) [HAVVA-KRONOLOJI-1204; TREN-0201 ile taşındı]", b:"Sretenje Anayasası ilan edildi ve birkaç hafta içinde askıya alındı", tur:"anayasa",
   onem:3, dunya:1, kapsam:"ic", etiket:["anayasa","reform","konu-siyasi","konu-hukuk"],
   yer_id:"Kragujevac", devlet:"sirbistan-prensligi",
   d:"Miloş'un mutlak idaresine karşı çıkan önde gelenlerin baskısıyla Kragujevac'ta liberal bir anayasa ilan edildi. Metin, Osmanlı, Rusya ve Avusturya'nın itirazıyla kısa sürede askıya alındı; ama prensin yetkilerini sınırlama tartışmasını Sırp siyasetinin merkezine taşıdı.",

@@ -975,7 +975,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { kimlik:"m-013363","toprak":true,  taraflar:["cungar"], t:"1724-01-01", b:"İdil Kalmukları Rusya'ya bağlandı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Kalmuk bozkırı",
-  d:"Batıdaki İdil Kalmukları, sırasıyla hüküm süren Horluk, Dayçin, Bunçuk ve Ayuke'nin hanlıkları sırasında bir yandan Kırım Hanlığı bir yandan Rus Çarlığı ile savaşarak bağımsızlıklarını korudularsa da 1724'te Rusya'ya bağlandılar. Doksan iki yıllık bağımsız Kalmuk hanlığı böylece sona erdi.",
+  d:"Batıdaki İdil Kalmukları, sırasıyla hüküm süren Horluk, Dayçin, Bunçuk ve Ayuke'nin hanlıkları sırasında bir yandan Kırım Hanlığı bir yandan Rus Çarlığı ile savaşarak bağımsızlıklarını korudularsa da 1724'te Rusya'ya bağlandılar.", ic_not_d:"TREN-0201: «Doksan iki yıllık bağımsız Kalmuk hanlığı böylece sona erdi» cümlesi çıkarıldı; hanlık Rusya’ya bağlı olarak 1771’e dek sürer (künye kalmuk-hanligi).",
   kaynak:"kalmuklar (TDV)" },
 
 { kimlik:"m-013393","toprak":false,  taraflar:["cungar"], t:"1727-01-01", b:"Galdan Sereng tahta çıktı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
