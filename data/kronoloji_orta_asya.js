@@ -954,7 +954,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Esen Tayşi'den sonra Oyrat-Halha savaşları yeniden başlamış ve Moğol birliği dağılmıştı. 1604'te Horluk adlı bir Torgut beyi önce Hârizm'i istilâ etti; ardından 1618'den 1632'ye kadar süren göç dalgaları hâlinde kendi ulusunu batıya, İdil boylarına taşıdı. Bu, Moğol kökenli bir halkın Avrupa'ya en yakın noktaya yerleşmesiyle sonuçlanan son büyük bozkır göçüdür.",
   kaynak:"kalmuklar (TDV)" },
 
-{ taraflar: ["kalmuk-hanligi"], kimlik:"m-012308","toprak":true,  t:"1632-01-01", b:"İdil Kalmukları Hanlığı kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["kalmuk-hanligi"], kimlik:"m-012308", "ic_not_ikiz": "TOPRAK5-0201: m-025590 (devletler.js kalmuk-hanligi, 1630-01-01, «Torgut Kalmuklarının Kho-Örlük önderliğinde Aşağı Volga'ya gelip yerleşmesiyle Volga Kalmuk Hanlığı'nın çekirdeği oluşur») buraya birleştirildi; 1630 kaynaksızdı. Howorth, History of the Mongols I (1876): Urluk 1632 dolayında Astrahan çevresinde.","toprak":true,  t:"1632-01-01", b:"İdil Kalmukları Hanlığı kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["kurulus","goc","siyaset","konu-siyasi","konu-demografi"],
   yer_id:"Kalmuk bozkırı",
   d:"On dört yıl süren göç dalgalarının sonunda Horluk, İdil (Volga) boylarında İdil Kalmukları Hanlığı'nı kurdu (1632). Yaklaşık aynı yıllarda doğuda, Cungarya'da Hara Hula adlı başka bir bey eski Oyrat Hanlığı'nı yeniden canlandırdı. Böylece tek bir halk, biri Hazar'ın kuzeyinde biri Tanrı dağlarının kuzeyinde iki ayrı devlete bölündü.",
