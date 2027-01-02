@@ -119,6 +119,9 @@
   "d1923-sudan-libya¦1899-03-21",
   "d1923-sy-jo-1920¦1921-02-01",
   "d1923-sy-jo-1920¦1923-07-23",
+  "d1923b-oky-yenigine-guney¦1923-10-29",
+  "d1923b-oky-yenigine-guney¦1949-06-30",
+  "d1923b-oky-yenigine-orta¦1949-06-30",
   "d1938-ingiltere-italyan-dogu-k1¦1936-06-01",
   "d1938-ingiltere-italyan-dogu-k1¦1941-11-29",
   "d1938-ingiltere-italyan-dogu-k2¦1936-06-01",
@@ -368,6 +371,7 @@
   "d1923-oky-yenigine-guney-britanya-koruma",
   "d1923-oky-yenigine-orta-britanya-koruma",
   "d1923-sy-jo-1920",
+  "d1923b-oky-yenigine-guney",
   "d1938-ingiltere-italyan-dogu-k1",
   "d1938-ingiltere-italyan-dogu-k2",
   "d1938-ingiltere-italyan-dogu-k3",
@@ -527,6 +531,7 @@
   "d1923-iq-sy-1920",
   "d1923-oky-yenigine-kuzey-alman",
   "d1923-sudan-libya",
+  "d1923b-oky-yenigine-orta",
   "d1950-ingiliz-guya-oyana-trio-h-k1",
   "d1950-ingiliz-guya-oyana-trio-h-k10",
   "d1950-ingiliz-guya-oyana-trio-h-k11",
@@ -579,6 +584,9 @@
    "av-dubrovnik-1878¦1909-02-25",
    "av-hirvat-bosna-1878¦1909-02-25",
    "d1824-nl-hannover¦1866-10-02",
+   "d1923b-oky-yenigine-guney¦1923-10-29",
+   "d1923b-oky-yenigine-guney¦1949-06-30",
+   "d1923b-oky-yenigine-orta¦1949-06-30",
    "u17-cezayir-tunus-1-1962-07-03¦1962-07-03"
   ],
   "gerekce": {
@@ -590,7 +598,10 @@
    "av-dalmacya-1878¦1909-02-25": "veri değişti, harita eski: Bosna-Hersek 1908-10-05 yerine 1909-02-26'ya dek Osmanlı + işgal oldu (commit f63e34880d, hat ce712e8a35; Osmanlı tanıması 26 Şubat 1909). Koşu 1231 haritasında 1908-10-05'ten sonra hattın iki yakası da Avusturya-Macaristan. Hat günü doğru: dönemin son günüdür.",
    "av-dubrovnik-1878¦1909-02-25": "veri değişti, harita eski: Bosna-Hersek 1908-10-05 yerine 1909-02-26'ya dek Osmanlı + işgal oldu (commit f63e34880d, hat ce712e8a35; Osmanlı tanıması 26 Şubat 1909). Koşu 1231 haritasında 1908-10-05'ten sonra hattın iki yakası da Avusturya-Macaristan. Hat günü doğru: dönemin son günüdür.",
    "av-hirvat-bosna-1878¦1909-02-25": "veri değişti, harita eski: Bosna-Hersek 1908-10-05 yerine 1909-02-26'ya dek Osmanlı + işgal oldu (commit f63e34880d, hat ce712e8a35; Osmanlı tanıması 26 Şubat 1909). Koşu 1231 haritasında 1908-10-05'ten sonra hattın iki yakası da Avusturya-Macaristan. Hat günü doğru: dönemin son günüdür.",
-   "d1824-nl-hannover¦1866-10-02": "veri değişti, harita eski: `hannover` bitişi 1866-10-01 yerine 1866-10-03 oldu (commit adc44ba5e3; el koyma patentleri 3 Ekim 1866). Koşu 1231 gövdesi 1866-10-01'de bitiyor. Hat günü doğru: dönemin son günüdür."
+   "d1824-nl-hannover¦1866-10-02": "veri değişti, harita eski: `hannover` bitişi 1866-10-01 yerine 1866-10-03 oldu (commit adc44ba5e3; el koyma patentleri 3 Ekim 1866). Koşu 1231 gövdesi 1866-10-01'de bitiyor. Hat günü doğru: dönemin son günüdür.",
+   "d1923b-oky-yenigine-guney¦1923-10-29": "TREN-0201 (02.01.2027): hat kaydı yeni (1923-1949 dilimi), harita eski; doğu yakada (Fly havzası) eski gövdede 1949 öncesi sahip yok (kabile boşluğu), karşı gövde bulunamadı. Koşudan sonra yeniden ölçülecek.",
+   "d1923b-oky-yenigine-guney¦1949-06-30": "TREN-0201 (02.01.2027): hat kaydı yeni (1923-1949 dilimi), harita eski; doğu yakada (Fly havzası) eski gövdede 1949 öncesi sahip yok (kabile boşluğu), karşı gövde bulunamadı. Koşudan sonra yeniden ölçülecek.",
+   "d1923b-oky-yenigine-orta¦1949-06-30": "TREN-0201 (02.01.2027): hat kaydı yeni (1923-1949 dilimi), harita eski; doğu yakada (Fly havzası) eski gövdede 1949 öncesi sahip yok (kabile boşluğu), karşı gövde bulunamadı. Koşudan sonra yeniden ölçülecek."
   }
  },
  "yapisal": {

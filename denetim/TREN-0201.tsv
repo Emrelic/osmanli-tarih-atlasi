@@ -243,3 +243,7 @@ yerlesim	e97d10f86d		Naksos, Velia künyeleri	KAYNAK ZAYIF	yalnız EB1911; B-TRE
 yerlesim	0dffeec3b4		Zvonimir 1075/1076 (m-004803)	KARAR BEKLER	aynı kaynaktan iki okuma; B-TREN-0201-7
 yerlesim	4379e7e7d1		Béziers, Carcassonne Roma dönemi	BİNDİ	net kazanç; öteki 11 şehir geri alındı, B-TREN-0201-11
 yerlesim	e97d10f86d		Khalkis (Eğriboz) ve Delphi Roma öncesi dilimleri	KARAR BEKLER	sonrası boş kaldığı için geri alındı; B-TREN-0201-12
+son-veri			Çukotka: Uelen, Providence Körfezi, Gambell; m-961121	BİNDİ	1867 Alaska antlaşması hattı; B-TREN-0201-13
+son-veri			Orinoco: Tucupita 1848	BİNDİ	hat 1899’dan zaten vardı
+son-veri			Kazakistan-Çin hattı 1991-1994	BİNDİ	devralınan hat, beyanlı; B-TREN-0201-14
+son-veri			Yeni Gine 141° D hattı 1923-1975	BİNDİ	IBS 160; körlük defterine 3 (hat, gün) girdi
