@@ -153,13 +153,13 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-8 — Agadir'in düşüşü   🔴 1541 ÇÖKÜŞÜNÜN TETİĞİ, GÜN KESİN
 // ---------------------------------------------------------------------------
-{ kimlik:"m-011070","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1541-03-12", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-011070","toprak":true,  onem:4, dunya:3, bolge_onem:3, puan_s:"v2", bolge:1, t:"1541-03-12", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", b:"Agadir'in düşüşü — Sa'dîler'in Portekiz'i Fas'tan söküşü başlıyor",
   gun:"12 Mart 1541 (kuşatma 16 Şubat 1541'de başladı)",
   yer:"Agadir (Santa Cruz do Cabo de Gué) — Sûs", yer_id:"Agadir",
   kisiler:"Muhammed eş-Şeyh (Sa'dî sultanı), Guterre de Monroy (vali)",
   d:"Sa'dî sultanı Muhammed eş-Şeyh 16 Şubat 1541'de Santa Cruz kalesini kuşattı ve 12 Mart'ta zaptetti; vali Guterre de Monroy dahil altı yüz kadar Portekizli esir düştü.", ic_not_d:"TDV `fas` maddesi olayın siyasî ağırlığını şöyle veriyor: \\\"Muhammed'in 1539-1540'ta kardeşi Ahmed el-A'rec'i saf dışı bırakması ve 1541'de de Agādîr'i ele geçirmesi Fas'taki nüfuzunu bir hayli arttırdı.\\\" Kalenin düşüşü tek bir mevziin kaybı değil, Portekiz'in Fas siyasetinin çöküşüydü: yedi ay içinde Safi ve Azemmûr da boşaltıldı.",
-  kaynak:"fas", duygu:["😔"] },
+  kaynak:"fas", duygu:["😔"], "ic_not_ikiz": "TOPRAK4-0201: «Agadir ele geçirildi, Safî ve Azemmûr Portekiz'ce boşaltıldı» (m-011066, kronoloji_kuzeyafrika.js, 1541-01-01) bu madde ile m-011079'a dağıtıldı; yıl başı günü gerçek günlerle çelişiyordu. Kaynağı: TDV `sadiler`: \"1541'de Agādîr'in ele geçirilmesi\" · \"1541'de Safî Kalesi kuşatılması; Portekizlilerin Safî ve Azemmûr'u terketmesi\"" },
 
 // ---------------------------------------------------------------------------
 // A-9 — Safi ve Azemmûr'un boşaltılması

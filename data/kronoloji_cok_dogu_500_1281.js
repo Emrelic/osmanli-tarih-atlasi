@@ -5798,7 +5798,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pagan-Pegu ilişkisinin kronik anlatımı kısmen efsanevidir (Coedès)."
  },
- { "kimlik":"m-007649","toprak":true,  "odak_yer":["Pagan"], 
+ { "kimlik":"m-007649","toprak":true,  "odak_yer":["Moulmein (Mawlamyine)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -6520,7 +6520,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kronik tarihi, yazıtla doğrulanmadı; Hall yalnız listeyi aktarır. Launggyet künyesi (ms1) f=1237 ile uyumlu."
  },
- { "kimlik":"m-007739","toprak":true,  "odak_yer":["Pagan"], 
+ { "kimlik":"m-007739","toprak":false,  "odak_yer":["Mrauk U (Arakan)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -6540,8 +6540,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «The central authority vanished, northern Arakan proclaimed its independence»",
   "gun": "1285-87 (yıl)",
   "kesinlik": "yil",
-  "ic_not": "Hall bağımsızlığın yılını vermez; Pagan'ın düşüşü (1287) ile birlikte anlatılır. 1287 üst sınır olarak alındı."
- },
+  "ic_not": "Hall bağımsızlığın yılını vermez; Pagan'ın düşüşü (1287) ile birlikte anlatılır. 1287 üst sınır olarak alındı.", "ic_not_t4": "TOPRAK4-0201: kırılma yok: Arakan atlasta 1281'den ayrı krallık; 1287 öncesi Pagan bağlılığı borçta" },
  { "kimlik":"m-001428","toprak":false, 
   "t": "0401-01-01",
   "yer_id": "Kaveripattinam",

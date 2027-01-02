@@ -946,17 +946,17 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Melik Hâfız'ın 731 (1331) yılında ölümüyle Kert tahtına Muizzüddin Hüseyin geçti ve otuz dokuz yıl hüküm sürdü. Kert hânedanının en uzun ve en belirleyici saltanatıdır: İlhanlı'nın dağılışı, Serbedârî savaşları ve Delhi'ye bağlanma hep onun döneminde yaşanmıştır.",
   kaynak:"kert" },
 
-{ kimlik:"m-008239","toprak":true,  taraflar:["kert"], t:"1335-01-01", b:"Muizzüddin Hüseyin, Delhi Sultanı Muhammed b. Tuğluk'a bağlılık bildirdi", gun:"H. 735 / 1335", ic_not_gun:"H. 735 / 1335 — yıl hassasiyeti · eski t 1335-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"diplomasi",
+{ kimlik:"m-008239","toprak":false,  taraflar:["kert"], t:"1335-01-01", b:"Muizzüddin Hüseyin, Delhi Sultanı Muhammed b. Tuğluk'a bağlılık bildirdi", gun:"H. 735 / 1335", ic_not_gun:"H. 735 / 1335 — yıl hassasiyeti · eski t 1335-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"diplomasi",
   onem:5, dunya:3, kapsam:"dis", etiket:["diplomasi","itaat","din","toprak","konu-askeri","konu-siyasi","konu-diplomasi","konu-din"],
   yer_id:"Herat",
   d:"735'te (1335) İlhanlı Devleti'nin dağılmasıyla İran'daki emirlikler bağımsızlık kazandılar ve kendi aralarında hâkimiyet mücadelesine giriştiler. Melik Muizzüddin Hüseyin Kert ise Delhi Sultanı Muhammed b. Tuğluk'a bağlılığını bildirip hutbeleri onun adına okutmaya başladı. İbn Battûta, memnun olan Delhi sultanının ona Sind'deki Bakkar arazisini de verdiğini kaydeder ve Delhi-Herat mektuplaşmaları bunu doğrular.", ic_not_d:"🔴 İran fetretinin en dikkat çekici hamlelerinden biridir: Horasan'ın batıya değil GÜNEYE, Hindistan'a bağlanması.",
-  kaynak:"kert" },
+  kaynak:"kert", "ic_not_t4": "TOPRAK4-0201: bağlılık bildirimi; Herat'ın sahibi 1335-12-01'de Kert olur" },
 
-{ kimlik:"m-008669","toprak":true,  taraflar:["kert"], t:"1370-01-01", b:"Muizzüddin Hüseyin öldü — Kert toprakları iki oğul arasında bölündü", gun:"H. 771 / 1370", ic_not_gun:"H. 771 / 1370 — yıl hassasiyeti · TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"bolunme",
+{ kimlik:"m-008669","toprak":false,  taraflar:["kert"], t:"1370-01-01", b:"Muizzüddin Hüseyin öldü — Kert toprakları iki oğul arasında bölündü", gun:"H. 771 / 1370", ic_not_gun:"H. 771 / 1370 — yıl hassasiyeti · TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"bolunme",
   onem:4, dunya:1, kapsam:"ic", etiket:["bolunme","hukumdar","olum","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Herat",
   d:"Muizzüddin Hüseyin'in ölümünden (771/1370) sonra oğullarından Muhammed Serahs'ta, Gıyâseddin Pîr Ali Herat'ta yönetimi devraldılar. Bölünmüş bir hânedan, on bir yıl sonra Timur'un karşısına tek başına çıkamayacaktır.",
-  kaynak:"kert" },
+  kaynak:"kert", "ic_not_t4": "TOPRAK4-0201: hanedan içi bölüşme; Serahs haritada Serbedârîlerde, B-TOPRAK4-0201 satırında" },
 
 { taraflar: ["kert", "timurlu"], kimlik:"m-008780","toprak":true,  t:"1381-01-01", b:"Timur Herat'ı işgal etti — Kert hânedanı vasal oldu", gun:"H. 783 / 1381", ic_not_gun:"H. 783 / 1381 — yıl hassasiyeti · eski t 1381-04-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"isgal",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","isgal","toprak-kayip","konu-askeri","konu-hanedan"],
@@ -986,11 +986,11 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 
 
 
-{ kimlik:"m-007883","toprak":true,  taraflar:["lur-i-buzurg"], t:"1300-01-01", b:"Lur atabeglikleri zaman zaman İlhanlı vilâyeti statüsüne girdi", gun:"İlhanlı devri", tur:"idari",
+{ kimlik:"m-007883","toprak":false,  taraflar:["lur-i-buzurg"], t:"1300-01-01", b:"Lur atabeglikleri zaman zaman İlhanlı vilâyeti statüsüne girdi", gun:"İlhanlı devri", tur:"idari",
   onem:3, dunya:1, kapsam:"dis", etiket:["idari","itaat","siyaset","konu-siyasi","konu-idari"],
   yer_id:"Luristan",
   ic_not_ham_d:"Lur-ı Büzürg ve Lur-ı Kûçek atabeglikleri zaman zaman birer İlhanlı vilâyeti statüsüne girdilerse de Safevîler dönemine kadar varlıklarını korudular. 📌 Bu, İran'ın dağlık bölgelerinin siyasî tarihinin değişmez kalıbıdır: merkez güçlüyken vilâyet, merkez zayıfken atabeglik.", d:"Lur-ı Büzürg ve Lur-ı Kûçek atabeglikleri zaman zaman birer İlhanlı vilâyeti statüsüne girdilerse de Safevîler dönemine kadar varlıklarını korudular. Bu, İran'ın dağlık bölgelerinin siyasî tarihinin değişmez kalıbıdır: merkez güçlüyken vilâyet, merkez zayıfken atabeglik.", ic_not_d:"TARİH HAKKINDA: kaynak bu statü değişimlerine yıl vermiyor; madde İlhanlı'nın en güçlü olduğu döneme konuldu ve bu bir tercihtir.",
-  kaynak:"luristan" },
+  kaynak:"luristan", "ic_not_t4": "TOPRAK4-0201: statü anlatımı; kırılma yok" },
 
 { taraflar: ["timurlu", "lur-i-buzurg"], kimlik:"m-008956","toprak":true,  t:"1393-01-01", b:"Timur Luristan'a hâkim oldu ve Şûs'ta ikamet etti", gun:"1393", ic_not_gun:"1393 — yıl hassasiyeti · eski t 1393-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","isgal","konu-askeri"],

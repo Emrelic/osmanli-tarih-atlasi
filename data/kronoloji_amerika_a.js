@@ -121,12 +121,6 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"In virtue of a decree, dated Bogota, the 27th of August 1828, Bolivar assumed the supreme power in Colombia, and continued to exercise it until his death...\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu; 'Ocaña Konvansiyonu' ve 'çözülme belirtileri' bağlamı EB'nin bu cümleden önceki kısmından okunmadı (genel bilgi, kaynak EB'nin yalnız günü ve kararı verir). Bogotá yerleşimi atlasta bu adla tanımlı değil, yer_id boş." },
 
-{ taraflar: ["kolombiya-cumhuriyeti"], kimlik:"m-039014","toprak":true,  t:"1831-11-21", b:"Yeni Granada Cumhuriyeti kuruldu: Gran Kolombiya dağıldı", tur:"kurulus", onem:4, dunya:2, kapsam:"ic",
-  etiket:["kolombiya","yeni-granada","cumhuriyet"],
-  yer_id:"",
-  d:"Venezuela (1829) ve Ekvador'un (1830) ayrılmasından sonra Gran Kolombiya'dan geriye kalan topraklar 21 Kasım 1831'de Yeni Granada Cumhuriyeti adıyla kuruldu; 1832'de anayasa ilan edilip ülke on sekiz eyalete bölündü. Bu devlet bugünkü Kolombiya'nın doğrudan atasıdır.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Colombia': \"...in 1829 Venezuela withdrew, and in 1830, the year of Bolivar's death, Quito or Ecuador followed her example. The Republic of New Granada was founded on the 21st of November 1831; and in 1832 a constitution was promulgated, and the territory divided into eighteen provinces...\"",
-  ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Atlasın 'kolombiya-cumhuriyeti' künyesi f='1831-01-01' (yıl düzeyi) tutar, bu madde onun gün-hassas karşılığıdır; künye gününe dokunulmadı (Gran Kolombiya künyesi t='1831-01-01' ile birebir hizalı olduğu için gün farkı önerisi 'künye aşımı' sınıflandırmasıyla ayrıca değerlendirilmeli; bu turda önerilmedi)." },
 
 { taraflar: ["ispanya", "venezuela-cumhuriyeti"], kimlik:"m-039029","toprak":true,  t:"1845-03-30", b:"Madrid Antlaşması: İspanya Venezuela'nın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:1, kapsam:"dis",
   etiket:["venezuela","antlasma","tanima"],

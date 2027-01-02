@@ -4192,7 +4192,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Archivo Nacional de Costa Rica, 'Un momento con la historia — Mayo' https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/317-mayo-2023?Itemid=437 : \"El 01 de mayo de 1941 se firma el Tratado de Límites Echandi Montero-Fernández Jaén\" … \"que establece la frontera definitiva entre Costa Rica y Panamá y pone fin a una prolongada disputa\"", ic_not_kaynak:"(WebFetch çıktısı; özet olarak da okunabilir)",
   ic_not_d:"İmza yeri (San José) ve imzacıların sıfatları yalnız Vikipedi/arama özetinde; Archivo Nacional sayfası yer vermiyor. Sınır hattının adları (Sixaola, Burica) kaynakta yok — genel bilgi; haritaya işlenecekse hat ayrıca kaynaklanmalı. Tür: iki taraf için de 'toprak' kesinleşmesi — 'toprak-kazanc' etiketi yaklaşık." },
 
-{ kimlik:"m-018175","odak_yer":["Battambang","Champasak","Luang Prabang"],"toprak":true,  t:"1941-05-09",
+{ kimlik:"m-018175","odak_yer":["Battambang", "Champasak", "Xaignabouri"],"toprak":true,  t:"1941-05-09",
   b:"Tokyo Barış Sözleşmesi: Fransa Laos ve Kamboçya'dan toprakları Tayland'a bıraktı",
   tur:"toprak-kazanc",
   onem:4,

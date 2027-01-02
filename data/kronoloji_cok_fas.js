@@ -74,7 +74,7 @@ window.KRONOLOJI_COK_FAS = [
 { kimlik:"m-011177","toprak":true,  t:"1550-01-01", b:"Sâdîler Tilimsân'ı alıp Türkleri çıkardı, Cezayir kuvvetleri şehri geri aldı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri","konu-diplomasi"], yer_id:"Tilimsan", taraflar:["sadi"],
   d:"Muhammed eş-Şeyh, Cezayir Beylerbeyi Hasan Paşa'nın Vehrân'la uğraşmasından yararlanıp Fas yolunun anahtarı Tilimsân'ı ele geçirdi. Hasan Paşa'nın gönderdiği ordu şehri geri aldı; Osmanlı-Sâdî düşmanlığı böylece açık savaşa döndü.",
-  kaynak:"TDV `fas`: \"Tilimsân şehrini zaptedip (1550) buradaki Türkler’i Cezayir’e sürdü.\"",
+  kaynak:"TDV `fas`: \"Tilimsân şehrini zaptedip (1550) buradaki Türkler’i Cezayir’e sürdü.\" · UNESCO General History of Africa V (ed. B. A. Ogot, 1992), s. 201-203 (okundu 02.01.2027): Sa'dî sultanının iki büyük oğlu «had taken Tlemcen in 1550»; Cezayir ordusu Fas kuvvetlerini yendi, «Tlemcen was then reoccupied by the Turks (1552)»",
   gun:"1550 (TDV gün vermez)" },
 
 { kimlik:"m-011699", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  odak_yer:["Merakeş","Advâr (Tuvât)"], t: "1581-02-05", b: "Ahmed el-Mansûr Tuvât ve Gûrâre'yi fethetti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",

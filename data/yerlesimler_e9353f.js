@@ -186,7 +186,8 @@ window.YERLESIMLER_E9353F = [
 //   katmani gelmeden yerlesim katmani yazilamiyordu (CLAUDE.md §6).
 { ad:"Cenne (Djenné)", tur:"sehir", lat:13.906, lon:-4.555, g:1, k:1,
   s:[{f:"1473-01-01", t:"1591-03-13", d:"songhay-imparatorlugu", kaynak:"cenne"},
-     {f:"1596-01-01", t:"1700-01-01", d:"fas", kaynak:"cenne"},
+     {f:"1596-01-01", t:"1659-01-01", d:"sadi", kaynak:"cenne · sahip Sa'dî sultanlığıdır: «fas» künyesi Alevîlerdir; Timbuktu ve Gao ile aynı · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
+     {f:"1659-01-01", t:"1700-01-01", d:"fas", kaynak:"cenne · başlangıç Sa'dî künyesinin sonu (Timbuktu ve Gao ile aynı), BEYANLI YAKLAŞIKLIK"},
      {f:"1700-01-01",t:"1766-01-01",d:"fas",kesinlik:"yil",kaynak:"UMIT 19 KASIM · sahipsiz merdiveni (19 Kas 2026, ajan, tarayıcıda gövdeden doğrulandı): TDV cenne: «Şehirde Fas hâkimiyeti XIX. yüzyıla kadar sürmüş…» (tek kaynak; sınırlar yıl hassasiyeti; BEYANLI YAKLAŞIKLIK: kesin 1700 bitişi TDV gao «Askiyalar … Faslı paşalar» ile çelişebilir)"},
      {f:"1766-01-01",t:"1790-01-01",d:"bambara",kesinlik:"yil",kaynak:"UMIT 19 KASIM · sahipsiz merdiveni (19 Kas 2026, ajan, tarayıcıda gövdeden doğrulandı): TDV cenne: «…bir ara N’golo Dyara zamanında (1766-1790) hâkimiyeti ellerine geçirdiler.» (tek kaynak, yıl hassasiyeti)"},
      {f:"1790-01-01",t:"1818-01-01",d:"fas",kesinlik:"yil",kaynak:"UMIT 19 KASIM · sahipsiz merdiveni (19 Kas 2026, ajan, tarayıcıda gövdeden doğrulandı): TDV cenne: «Şehirde Fas hâkimiyeti XIX. yüzyıla kadar sürmüş…» (1790-1818: bitiş tarihi kaynakta kesin değil, BEYANLI YAKLAŞIKLIK: Massina 1818 öncesi)"},

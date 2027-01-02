@@ -88,12 +88,12 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
 { kimlik:"m-007257", toprak:false, t:"1257-01-01", k:"hukumdar", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", b:"Kutluğ Terken Hatun Kirman hükümdarı oldu", gun:"655 (1257)", yer_id:"", odak_yer:"Kirman", ic_not_odak:"hanedanın merkezi — kamera odağı", d:"Kutbüddin'in ölümü üzerine Kirman ileri gelenleri ile bazı Moğol beylerinin katıldığı bir mecliste, oğlu Haccâc küçük olduğu için hanımı Kutluğ Terken Hatun'un hükümdarlığına karar verildi. Kutluğ Hatun'un yirmi beş yıllık saltanatı (1257-1282) Kirman halkı için rahat bir dönem olarak anılır.", kaynak:"TDV: kutlughanlilar ('Kutbüddin ölünce (655/1257) … hanımı İsmetü'd-dünyâ ve'd-dîn Kutluğ Terken Hatun'un hükümdarlığı konusunda karar alındı. Kutluğ Hatun zamanında (1257-1282) Kirman halkı çok rahat bir dönem geçirdi') · TDV İslâm Ansiklopedisi, «KUTLUĞHANLILAR» https://islamansiklopedisi.org.tr/kutlughanlilar — «Kutbüddin ölünce (655/1257) … bir mecliste» … «Kutluğ Terken Hatun’un hükümdarlığı konusunda karar alındı» ; https://kureansiklopedi.com/tr/detay/kutlughanlilar (Kutluğhanlılar maddesi)", taraflar:["kutlughanli"], etiket:["hukumdar", "konu-hanedan"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Kutbüddin ölünce Kirman ileri gelenleri ve Moğol beylerinin meclisi, hanımı Kutluğ Terken Hatun'un yerine geçmesine karar verdi (655 h./1257; hicrî yılın ilk günü alındı).» (m-023295, devletler.js, 1257-01-01) notu: gün yalnız güvensiz kaynakta: 1257-01-19; güvenilir kaynağın tarihi: 1257; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
 // === MAR'AŞÎ SEYYİDLERİ (mazenderan-marasi) ================================
-{ kimlik:"m-008747","toprak":true,  t:"1379-01-01", k:"toprak-kazanc", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008747","toprak":false,  t:"1379-01-01", k:"toprak-kazanc", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   b:"Mar'aşîler Emîr Velî'yi yenip Esterâbâd'ı aldı",
   gun:"781 (1379) — TDV marasiler; gün yok",
   yer_id:"Esterâbâd (Gürgân)", d:"Mâzenderan'daki seyyid hâkimiyeti doğuya yöneldi: Horasan'ın bir kısmına hükmeden Emîr Velî ile yapılan savaşı kazanan Mar'aşîler Esterâbâd'ı ele geçirdi. Beylik böylece Hazar'ın güneydoğu kıyısında en geniş sınırlarına ulaştı.",
   kaynak:"TDV: marasiler ('Doğuda Horasan'ın bir kısmında hüküm süren Emîr Velî ile yaptıkları savaşı kazanan Mar'aşîler Esterâbâd'ı aldılar (781/1379)')",
-  taraflar:["mazenderan-marasi"], etiket:["askeri","toprak-kazanc","konu-askeri"] },
+  taraflar:["mazenderan-marasi"], etiket:["askeri","toprak-kazanc","konu-askeri"], "ic_not_t4": "TOPRAK4-0201: alış kısa sürdü, şehir Emîr Velî'ye bırakıldı (m-024111); Emîr Velî'nin künyesi yok, motor listesinde" },
 
 { kimlik:"m-008763","toprak":false,  t:"1380-04-07", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   b:"Mar'aşîler Mîrândeşt'te Rüstemdâr Meliki Kubâd'ı yendi",

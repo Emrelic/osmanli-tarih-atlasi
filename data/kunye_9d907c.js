@@ -57,7 +57,7 @@ window.KUNYE_YAMA = [
   bolge:"guney-amerika",
   kaynak:"unellez.edu.ve akademik-kurumsal kaynak ('Venezuela se separa definitivamente de la Gran Colombia') + standart kaynaklar — Venezuela 1830 başında Gran Kolombiya'dan ayrıldı. İLK TASLAKTA f: 'gran-kolombiya'nın resmî çözülme tarihine (1831) hizalanmıştı; bağlı veri daha erken bir fiilî ayrılma tarihi (1830-01-13) KULLANDIĞI için künye o tarihe DÜZELTİLDİ." },
 
-{ id:"kolombiya-cumhuriyeti", ad:"Kolombiya Cumhuriyeti (Yeni Granada soyu)", f:"1831-01-01", t:"1923-10-29",
+{ id:"kolombiya-cumhuriyeti", ad:"Kolombiya Cumhuriyeti (Yeni Granada soyu)", f:"1831-11-21", t:"1923-10-29",
   bolge:"guney-amerika",
   kaynak:"Mevcut 'gran-kolombiya' künyesinin t: tarihiyle BİREBİR hizalandı. NOT: bu tek künye 1831-1858 'Yeni Granada', 1863-1886 'Kolombiya Birleşik Devletleri', 1886 sonrası 'Kolombiya Cumhuriyeti' adlarını taşıyan SÜREKLİ siyasî hat — ayrım istenirse söyle." },
 
