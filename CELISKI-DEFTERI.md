@@ -3000,3 +3000,21 @@ Atlas: 0904-01-01, dayanak yalnız Britannica · Sándor László Tóth, 'Prince
 
 ## Ç-HAVVA-0201-41 — Berengar Verona'da III. Louis'i yakalatıp kör ettirdi (m-003352, 2 Ocak 2027, HAVVA)
 Atlas: 0905-07-21, dayanak yalnız Britannica · Erika Cinello, Il patrimonio del fisco regio nell'area nordorientale del Regno Italico (secoli VIII-XI), doktora tezi, Bologna, 2024; https://amsdottorato.unibo.it/id/eprint/11465/4/Cinello_Erika_Tesi.pdf + Augusto Lizier, 'Berengario I', Enciclopedia Italiana, 1930; https://www.treccani.it/enciclopedia/berengario-i-re-d-italia- · ÇELİŞEN: 21 Temmuz'da yakalandı → 21 Temmuz Louis'in şehre girişi | KAYNAKTA YOK: 15 yıl rakipsiz hüküm. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-42 — II. Agrippa öldü (yaklaşık 93); Herodes hanedanı son buldu (m-001129, 2 Ocak 2027, HAVVA)
+Atlas: 0093-01-01, dayanak yalnız Britannica · Nikos Kokkinos, 'Justus, Josephus, Agrippa II and his Coins', Scripta Classica Israelica 22, 2003; https://scriptaclassica.org/index.php/sci/article/download/3711/3171 ; 'Agrippa II', Treccani Enciclopedia on line; https://www.treccani.it/enciclopedia/agrippa-ii/ · ÇELİŞEN: yaklaşık 93'te öldü → MS 100 (Justus/Photios). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-43 — Burgonya prensleri Zürih'te II. Konrad'a biat eder (m-004410, 2 Ocak 2027, HAVVA)
+Atlas: 1034-08-01, dayanak yalnız Britannica · Steindorff, 'Konrad II.', ADB, 1882 ve Heinrich Appelt, 'Konrad II.', NDB, 1980; https://www.deutsche-biographie.de/gnd118565079.html · ÇELİŞEN: 1 Ağustos 1034, Zürih → 1 Ağustos 1034 Cenevre (Zürih biatı 1033) | YER HATASI ŞÜPHESİ: kayıtta Zürih. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-44 — Gruffudd ap Llywelyn ölür; Galler birliği dağılır (m-004669, 2 Ocak 2027, HAVVA)
+Atlas: 1063-01-01, dayanak yalnız Britannica · Benjamin Hudson, 'Gruffudd ap Llywelyn (died 1064)', Dictionary of Welsh Biography, 2018; https://biography.wales/article/s12-GRUF-APL-1063.html · ÇELİŞEN: 1063 → 5 Ağustos 1064, İrlanda'da | YER HATASI ŞÜPHESİ: kayıtta Caernarfon. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-45 — Geoffroi Plantagenet Bretanya dükü olur; düklük Angevin 'imparatorluğuna' katılır (m-005907, 2 Ocak 2027, HAVVA)
+Atlas: 1171-01-01, dayanak yalnız Britannica · Élodie Chaudet, 'La duchesse Constance de Bretagne et le gouvernement en héritage à la fin du XIIe siècle', Annales de Bretagne et des Pays de l'Ouest 126-1, 2019; https://journals.openedition.org/abpo/4349 ; Franck Bouscau, 'Réflexions sur les aspects juridiques de la succession à la couronne ducale de Bretagne', PUR; https://b · ÇELİŞEN: 1171'de dük oldu → 1181 (evlilikle); Bouscau 1182 | ÇELİŞEN: evlenecek olan 1171'de halef oldu → dük unvanı 1181 evliliğiyle. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-46 — Touraine (Tours) Fransa tacına geçer (m-006412, 2 Ocak 2027, HAVVA)
+Atlas: 1204-01-01, dayanak yalnız Britannica · Gaël Carré, Bulletin Monumental 157/1, 1999; https://www.persee.fr/doc/bulmo_0007-473x_1999_num_157_1_2266 ; Les Plantagenêts et leur empire (sayfada ad: Fanny Madeline), PUR, ch. XI; https://books.openedition.org/pur/50788 · ÇELİŞEN: 1204 → tüm Touraine 1205 (ilk fetih 1203) | KAYNAKTA YOK: Maine ve Poitou. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-47 — Carcassonne ve Béziers vikontlukları kraliyet tarafından müsadere edilir (m-007100, 2 Ocak 2027, HAVVA)
+Atlas: 1247-01-01, dayanak yalnız Britannica · Laurent Macé, 'Par le tranchant, la rave et l'hermine', Cahiers de civilisation médiévale 202, 2008; https://journals.openedition.org/ccm/32904 ; Marie-Geneviève Colin, Domestiquer l'histoire, MSH; https://books.openedition.org/editionsmsh/2880 · ÇELİŞEN: 1247'de müsadere → müsadere/ilhak 1226-1229, 1247 feragat | ÇELİŞEN: Raymond Roger yüzünden 1247'de → 1247'de devreden oğlu Raimond Trencavel. Veriye yazılmadı. AÇIK.
