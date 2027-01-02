@@ -108,6 +108,10 @@
     { hedef: ["#olay-listesi"], baslik: "Kronoloji sütunu",
       p: ["Olaylar gün gün sıralanır; o anki madde vurgulanır ve zaman ilerledikçe liste kendiliğinden kayar.",
           "Bir maddeye tıklayınca harita o güne gider, değişen yeri gösterir ve ayrıntı penceresi açılır (açıklama, görsel, kaynak). Böylece kronoloji ile harita birbirini doğrular."] },
+    { hedef: ["#sekme-bar"], baslik: "Detay, Ek okuma ve Forum",
+      m: [["Detay", "Seçili olayın açıklamasını, görselini ve kaynaklarını gösterir."],
+          ["Ek okuma", "Olayla ilgili ek okuma kartlarını açar; kart yoksa soluk görünür."],
+          ["Forum", "O olay hakkında açılmış konuları gösterir; siz de yeni konu açabilirsiniz."]] },
     { baslik: "Hazırsınız",
       p: ["Oynat düğmesiyle zamanı akıtabilir, İleri düğmesiyle olay olay ilerleyebilir ya da kronolojiden bir maddeye tıklayabilirsiniz.",
           "Turu yeniden görmek için Butonlar menüsündeki Siteyi tanı düğmesine basın."] }

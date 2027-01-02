@@ -1318,7 +1318,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
       <button type="button" id="sekme-liste" role="tab" aria-selected="true">📜 Kronoloji</button>
       <button type="button" id="sekme-detay" role="tab" aria-selected="false">📖 Detay</button>
       <button type="button" id="sekme-ek" role="tab" aria-selected="false" aria-disabled="true" class="sekme-gri" title="Bu maddeye bağlı ek okuma kartı yok">📚 Ek okuma</button>
+      <button type="button" id="sekme-forum" role="tab" aria-selected="false" title="Bu olayın forum konuları">💬 Forum</button>
     </div>
+    <div id="forum-sekme"></div>
     <div id="sekme-bos">Kronoloji listesinden bir madde seçin.</div>
     <section id="olay-akisi">
       <!-- ARAYUZ-4-SARTNAME.md §⑧ — Emre: "ayar checkbox'ın yanında olsun,
@@ -3390,6 +3392,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/yer_ad_donem.js?v=r220774851"></script>  <!-- TARİHLİ YER ADI (post-it #486) — app.js okur -->
 <script src="js/app.js?v=r169992150"></script>
 <script src="js/telefon_duzen.js?v=r216593071"></script>  <!-- TELEFON DÜZENİ (31 Aralık 2026): tek alt satır + sürüklenen çizgi; masaüstünde hiçbir şey yapmaz; app.js SONRASI -->
+<script src="js/forum_sekme.js?v=r1"></script>  <!-- FORUM SEKMESİ (3 Ocak 2027): açık maddenin konuları; sekme açılmadan istek atmaz; app.js SONRASI -->
 <script src="js/masaustu_duzen.js?v=r1"></script>  <!-- MASAÜSTÜ DÜZENİ (2 Ocak 2027): üst çubuk yok, tek alt satır, sürgü; telefonda hiçbir şey yapmaz; app.js SONRASI -->
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>

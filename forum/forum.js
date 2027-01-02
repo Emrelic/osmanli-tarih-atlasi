@@ -230,7 +230,7 @@
   function baglamKutusu(k) {
     if (!k.baglam_tarih && k.baglam_lng == null && !k.baglam_madde && !k.baglam_etiket) return null;
     var q = new URLSearchParams();
-    if (k.baglam_tarih) q.set("tarih", k.baglam_tarih);
+    if (k.baglam_tarih) q.set("gun", k.baglam_tarih);   // atlas ?gun= okur (js/app.js derinBaglantiUygula)
     if (k.baglam_lng != null && k.baglam_lat != null) { q.set("lng", k.baglam_lng); q.set("lat", k.baglam_lat); }
     if (k.baglam_zoom != null) q.set("z", k.baglam_zoom);
     if (k.baglam_madde) q.set("madde", k.baglam_madde);
@@ -438,8 +438,16 @@
     }
   }
 
+  // Giriş gerektiren yeni konu adresi saklanır: girişten sonra aynı forma dönülür (olay bağı kaybolmasın).
+  function donusSakla() { try { sessionStorage.setItem("forumDonus", location.hash); } catch (e) { /* özel pencere */ } }
+  function donusAl() {
+    var h = null;
+    try { h = sessionStorage.getItem("forumDonus"); sessionStorage.removeItem("forumDonus"); } catch (e) { /* özel pencere */ }
+    return h && h.indexOf("#/yeni/") === 0 ? h : "#/";
+  }
+
   async function sayfaYeniKonu(bolumId, q) {
-    if (!oturum) return git("#/giris");
+    if (!oturum) { donusSakla(); return git("#/giris"); }
     var b = await sb.from("bolumler").select("*").order("sira");
     if (b.error) return goster(hata(hataMetni(b.error)));
     var secim = el("select", { required: true, "aria-label": "Bölüm" });
@@ -493,7 +501,7 @@
   }
 
   function sayfaGiris() {
-    if (oturum) return git("#/");
+    if (oturum) return git(donusAl());
     var eposta = el("input", { type: "email", required: true, autocomplete: "email" });
     var sifre = el("input", { type: "password", required: true, autocomplete: "current-password" });
     var durum = el("p", { sinif: "durum", "aria-live": "polite" });
@@ -506,7 +514,8 @@
         var r = await sb.auth.signInWithPassword({ email: eposta.value.trim(), password: sifre.value });
         gonder.disabled = false;
         if (r.error) { durum.textContent = hataMetni(r.error); return; }
-        git("#/");
+        oturum = r.data.session;
+        git(donusAl());
       } },
         el("label", null, "E-posta", eposta),
         el("label", null, "Şifre", sifre),

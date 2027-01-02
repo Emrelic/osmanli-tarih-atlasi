@@ -11144,6 +11144,14 @@ function derinBaglantiUygula() {
   var q = new URL(window.location.href).searchParams;
   var mid = q.get("madde"), gun = q.get("gun");
   if (!mid && !gun) return;
+  // Forumdan gelen bağlantı: madde kimliği "t|Türkçe başlık" (js/forum_sekme.js).
+  if (mid && mid.indexOf("|") > 0) {
+    for (var fi = 0; fi < olaylar.length; fi++) {
+      var fo = olaylar[fi];
+      if ((fo.t + "|" + (fo.b_tr || fo.b)).slice(0, 200) === mid) { olayaGit(fo, true, true); return; }
+    }
+    if (!gun) gun = mid.split("|")[0];
+  }
   if (mid) {
     var p = /^([A-Za-z0-9_]+):([+-]?\d+(?:-\d{2}){0,2}):(\d+)$/.exec(mid);
     var dizi = p && Array.isArray(window[p[1]]) ? window[p[1]] : null;
@@ -14575,7 +14583,12 @@ function ayniGunSeridiGuncelle(o) {
   kutu.appendChild(piller);
 }
 
+function _acilanMaddeBildir(m) {   // Forum sekmesi (js/forum_sekme.js) hangi maddenin açık olduğunu buradan öğrenir
+  window._sonAcilanMadde = m;
+  if (window.FORUM_SEKME) window.FORUM_SEKME.maddeAcildi(m);
+}
 function obGoster(o) {
+  _acilanMaddeBildir(o);
   obSonIndeks = olaylar.indexOf(o);   // panelde NE var: obTazele bununla karşılaştırır
   document.getElementById("ob-tarih").textContent = o.gun ? olayTarihYazi(o) : idxYazi(o.gi);
   document.getElementById("ob-baslik").textContent = o.b;
@@ -20458,13 +20471,16 @@ function enYakinOlayBul(gi) {
 // geçince detay o anki maddeyi gösterir. Masaüstü ve telefon AYNI yapıyı kullanır (yerleşim CSS'te ayrı).
 (function sekmeKur() {
   var yp = document.getElementById("yanpanel");
-  var bl = document.getElementById("sekme-liste"), bd = document.getElementById("sekme-detay"), be = document.getElementById("sekme-ek");
+  var bl = document.getElementById("sekme-liste"), bd = document.getElementById("sekme-detay"), be = document.getElementById("sekme-ek"), bf = document.getElementById("sekme-forum");
   if (!yp || !bl || !bd) return;
   var durum = "liste", ekSay = 0;
   function uygula() {
     yp.classList.toggle("sekme-liste", durum === "liste");
     yp.classList.toggle("sekme-detay", durum === "detay");
     yp.classList.toggle("sekme-ek", durum === "ek");
+    yp.classList.toggle("sekme-forum", durum === "forum");
+    if (bf) bf.setAttribute("aria-selected", String(durum === "forum"));
+    if (window.FORUM_SEKME) window.FORUM_SEKME.goster(durum === "forum");
     bl.setAttribute("aria-selected", String(durum === "liste"));
     bd.setAttribute("aria-selected", String(durum === "detay"));
     if (be) be.setAttribute("aria-selected", String(durum === "ek"));
@@ -20474,7 +20490,7 @@ function enYakinOlayBul(gi) {
     if (bs) bs.textContent = "📚 " + (ob ? ob.textContent : "") + " — " + n + " ek okuma";
   }
   // Ek okuma sekmesi Detay'ın kardeşidir: ⏮/⏭/oynat orada da maddeyi ilerletir.
-  window.sekmeDetayMi = function () { return durum === "detay" || durum === "ek"; };
+  window.sekmeDetayMi = function () { return durum !== "liste"; };   // ek okuma ve forum da maddeyi izler
   window.sekmeListeAc = function () {
     durum = "liste"; uygula();
     setTimeout(function () {
@@ -20484,7 +20500,7 @@ function enYakinOlayBul(gi) {
   };
   window.sekmeDetayAc = function (tazelemeGerekmez) {
     // Ek okuma zaten açık maddeyi izler: oradan dönünce tazelenmez (devlet maddesi Osmanlı maddesiyle ezilmesin).
-    if (durum === "ek") tazelemeGerekmez = true;
+    if (durum === "ek" || (durum === "forum" && window._sonAcilanMadde)) tazelemeGerekmez = true;
     durum = "detay"; uygula();
     if (tazelemeGerekmez) return;
     try {
@@ -20521,10 +20537,15 @@ function enYakinOlayBul(gi) {
   bl.addEventListener("click", window.sekmeListeAc);
   bd.addEventListener("click", function () { window.sekmeDetayAc(false); });
   if (be) be.addEventListener("click", window.sekmeEkAc);
+  // Forum sekmesi: henüz madde açılmadıysa o anki Osmanlı maddesi açılır (Detay ile aynı davranış).
+  if (bf) bf.addEventListener("click", function () {
+    if (!window._sonAcilanMadde || durum === "liste") window.sekmeDetayAc(false);
+    durum = "forum"; uygula();
+  });
   // Klavye: ←/→ sekmeler arasında (gri sekme atlanır); Enter/Boşluk düğmenin kendi tıklamasıdır.
   document.getElementById("sekme-bar").addEventListener("keydown", function (e) {
     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
-    var sira = [bl, bd, be].filter(function (b) { return b && b.getAttribute("aria-disabled") !== "true"; });
+    var sira = [bl, bd, be, bf].filter(function (b) { return b && b.getAttribute("aria-disabled") !== "true"; });
     var i = sira.indexOf(document.activeElement);
     if (i < 0) return;
     var h = sira[(i + (e.key === "ArrowRight" ? 1 : sira.length - 1)) % sira.length];
@@ -22355,6 +22376,7 @@ function kronoTemsilEdiliyor(k, derin) {
       obPanel.classList.remove("gizli");
       var bas = document.getElementById("ob-baslik");
       if (bas) bas.textContent = m.b || (d.ad + " — " + (m.tur || "madde"));
+      _acilanMaddeBildir({ t: m.t, b: m.b || d.ad, b_tr: m.b_tr, _devletMaddesi: true });
       // 🔴 Emre (19 Kasım 2026): İngiltere kronolojisinden madde tıklanınca kart
       // "İstanbul'un Fethi"nin tarihini (29 Mayıs 1453), portresini ve rozetini
       // gösteriyordu — yalnız başlık/detay yazılıyor, öteki alanlar `obGoster`in
