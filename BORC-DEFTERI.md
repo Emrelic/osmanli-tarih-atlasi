@@ -6876,3 +6876,5 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-BORC4-0201-6 (bulunamadı): Habeşistan 1941: Debre Tabor, Lalibela, Mekdelâ, Bâtî, Fiçe; Tigre kentlerinin (Aksum, Adua, Şire, Adigrat, Mekelle) ve Galla-Sidamo’daki yedi noktanın kendi günü.
 - [ ] B-BORC4-0201-7 (bulunamadı): Batı Hint Federasyonu’nun 3 Ocak 1958 günü akademik metinde okunmadı (FRUS yalnız yıl verir). Dağılma: harita 31 Mayıs 1962; UWI Today’in iki yazısı 29 ve 31 Mayıs der (yalnız arama özeti).
 - [ ] B-BORC4-0201-8 (KASA’ya): origin/gezi-kafkas-3112’deki Trinidad-Tobago bulgusu BORC4’te düzeltildi (Port of Spain, St. Joseph, Chaguaramas, Jamaika’nın üç noktası); aynı satırlara dokunan dal varsa çatışır.
+- [ ] B-BORC4-0201-9 (karar, motor): Sohum 27 Eylül 1993'ten sonra hâlâ Gürcistan boyasında; `abhazya-cumhuriyeti` rengi yok (denetim/MOTOR-LISTE-BORC4-0201.md, EMRELIC gezi satırı).
+- [ ] B-BORC4-0201-10 (açılamadı): Halkulvâd'ın 14 Temmuz 1535'te düştüğü tek kaynaklıdır (Kavas 2016); makale bu oturumda açılmadı, DergiPark kapalı.

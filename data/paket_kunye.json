@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "d0b6f780bd6afe2e",
-     "bayt": 6324436
+     "sha": "faebcedca9c386aa",
+     "bayt": 6325355
     }
    ],
-   "bayt": 6025521
+   "bayt": 6025806
   },
   {
    "paket": "data/paket_06.js",
@@ -713,8 +713,8 @@
     },
     {
      "yol": "data/yerlesimler_afrika.js",
-     "sha": "765f6d9e1d914e1d",
-     "bayt": 1034802
+     "sha": "c6a595bed2bbb9eb",
+     "bayt": 1035260
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
