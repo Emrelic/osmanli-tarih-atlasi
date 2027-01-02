@@ -2895,3 +2895,12 @@ Atlas: 18 Aralık 1895, dayanak yalnız Britannica · FRUS 1895, Part 1, belge 5
 
 ## Ç-HAVVA-0201-6 — I. Henry'nin Macarlarla dokuz yıllık ateşkesi: 924 mü, 926 mı (2 Ocak 2027, HAVVA, m-003501)
 Atlas: 924, dayanak yalnız Britannica · H. Beumann, «Heinrich I.», Neue Deutsche Biographie 8 (1969): 926. İkinci kaynak yok. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-7 — PKWN Manifestosu ilan edildi (Chełm); Sovyet destekli yönetim başladı, 26 Temmuz'da Lublin'e yerleşti. (m-029741, 2 Ocak 2027, HAVVA)
+Atlas: 1944-07-22, dayanak yalnız Britannica · Robert Jankowski, '22 lipca. Korzenie największego święta PRL', IPN; https://ipn.gov.pl/pl/historia-z-ipn/225819,Robert-Jankowski-22-lipca-Korzenie-najwiekszego-swieta-PRL.pdf + Kay Lundgreen-Nielsen, 'Lublinkomitéen', lex.dk; https://lex.dk/Lublinkomit%C3%A9en · ÇELİŞEN: Manifesto Chełm'de ilan edildi → Moskova'da hazırlandı, 22 Temmuz'da Moskova radyosundan duyuruldu | ÇELİŞEN: 26 Temmuz'da Lublin'e yerleşti → 1 Ağustos 1944. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-8 — Las Salinas Savaşı: Almagro yenildi (m-038715, 2 Ocak 2027, HAVVA)
+Atlas: 1538-04-26, dayanak yalnız Britannica · Bernard Lavallé, Francisco Pizarro, bölüm 11, Institut français d'études andines, 2004; https://books.openedition.org/ifea/941 · ÇELİŞEN: 26 Nisan 1538 → 6 Nisan 1538. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-9 — Orange Prensi Willem kanun dışı ilan edildi, mallarına el konuldu (m-038734, 2 Ocak 2027, HAVVA)
+Atlas: 1568-01-24, dayanak yalnız Britannica · J. L. Motley, The Rise of the Dutch Republic, 1568 bölümü (Gutenberg 4815) + George Edmundson, History of Holland, 1922 (Gutenberg 14971); https://gutenberg.org/cache/epub/4815/pg4815-images.html ; https://www.gutenberg.org/cache/epub/14971/pg14971-images.html · ÇELİŞEN: 24 Ocak'ta kanun dışı ilan edildi, mallarına el konuldu → Ocak'ta yargı önüne çağrıldı; ceza 28 Mayıs'ta fermanla. Veriye yazılmadı. AÇIK.
