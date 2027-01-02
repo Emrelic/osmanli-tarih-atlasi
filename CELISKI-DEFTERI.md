@@ -2955,3 +2955,15 @@ Atlas: 0663-01-01, dayanak yalnız Britannica · Beda, Ecclesiastical History II
 
 ## Ç-HAVVA-0201-26 — Orso, Bizans karşıtı askerî ilanla ilk seçilmiş dogu oldu (m-002511, 2 Ocak 2027, HAVVA)
 Atlas: 0727-01-01, dayanak yalnız Britannica · "Orso", Enciclopedia on line, Treccani; https://www.treccani.it/enciclopedia/orso_res-90929651-477e-11dd-a3be-0016357f4ed7/ · ÇELİŞEN: 727 → 726 | Bizans karşıtı ilan → Orso Bizans yanlısı kanatta. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-27 — II. Louis yalnız İtalya'nın kral-imparatoru olarak tahta çıktı (m-003030, 2 Ocak 2027, HAVVA)
+Atlas: 0844-01-01, dayanak yalnız Britannica · Engelbert Mühlbacher, 'Ludwig II.', ADB 19 (1884); https://www.deutsche-biographie.de/pnd118574906.html · ÇELİŞEN: 844'te 'kral-imparator olarak tahta çıktı' → 844'te Lombard kralı, imparator 850'de. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-28 — III. Sancho Garcés Pamplona kralı oldu (yaklaşık 1000-1035) (m-004110, 2 Ocak 2027, HAVVA)
+Atlas: 1000-01-01, dayanak yalnız Britannica · Mikel Etxegarai Garaikoetxea, 'Dinastía Jimena', Auñamendi Eusko Entziklopedia; https://aunamendi.eusko-ikaskuntza.eus/es/dinastia-jimena/ar-153849/ · ÇELİŞEN: 'yaklaşık 1000'de tahta çıktı' → 1004. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-29 — Iñigo Arista bağımsız hükümdar olarak öne çıktı (m-002817, 2 Ocak 2027, HAVVA)
+Atlas: 0798-01-01, dayanak yalnız Britannica · Mikel Etxegarai Garaikoetxea, Auñamendi Eusko Entziklopedia, Arista/Íñigo hanedanı maddesi; https://aunamendi.eusko-ikaskuntza.eus/en/dinastia-arista-o-inigo/ar-153848/ · ÇELİŞEN: 'yaklaşık 798'de bağımsız hükümdar' → 816 | KAYNAKTA YOK: hanedanın IX. yüzyıl sonunda kral unvanı alması (okunan cümlelerde). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-30 — Gaeta, Britannica'ya göre 915'ten sonra özerk dukalık oldu (m-003440, 2 Ocak 2027, HAVVA)
+Atlas: 0915-01-01, dayanak yalnız Britannica · Ulrich Schwarz, 'Docibile', Dizionario Biografico degli Italiani 40 (1991), https://www.treccani.it/enciclopedia/docibile_(Dizionario-Biografico)/; imzasız 'Gaeta', https://www.treccani.it/enciclopedia/gaeta/ · ÇELİŞEN: '915'ten sonra özerk dukalık' → özerklik 9. yüzyıl sonunda | KAYNAKTA YOK: 8. yüzyılda denizci cumhuriyet. Veriye yazılmadı. AÇIK.
