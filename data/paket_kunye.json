@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "81d5d81aba2c892e",
-     "bayt": 6323353
+     "sha": "da33439c66138dd9",
+     "bayt": 6323491
     }
    ],
-   "bayt": 6025072
+   "bayt": 6025210
   },
   {
    "paket": "data/paket_06.js",
@@ -284,8 +284,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_ortadogu.js",
-     "sha": "7e44275049c97928",
-     "bayt": 165335
+     "sha": "ea6400bfd3a56f4d",
+     "bayt": 166720
     },
     {
      "yol": "data/kronoloji_sinir_afrika.js",
@@ -364,8 +364,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_halef_1923_2000.js",
-     "sha": "96335eab47fa3284",
-     "bayt": 684142
+     "sha": "0107edea3e7e93e5",
+     "bayt": 687974
     },
     {
      "yol": "data/kronoloji_sinir_once1281_geriye.js",
@@ -498,7 +498,7 @@
      "bayt": 29135
     }
    ],
-   "bayt": 4937908
+   "bayt": 4942239
   },
   {
    "paket": "data/paket_10.js",
@@ -541,8 +541,8 @@
     },
     {
      "yol": "data/kronoloji_misir.js",
-     "sha": "e9a6feaa7802dbab",
-     "bayt": 59475
+     "sha": "f909c582490287fc",
+     "bayt": 59511
     },
     {
      "yol": "data/kronoloji_ozbek.js",
@@ -555,7 +555,7 @@
      "bayt": 26680
     }
    ],
-   "bayt": 271581
+   "bayt": 271617
   },
   {
    "paket": "data/paket_12.js",
@@ -708,8 +708,8 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "9ea5212a3129498d",
-     "bayt": 5343687
+     "sha": "101f6dff45a5dcbd",
+     "bayt": 5343724
     },
     {
      "yol": "data/yerlesimler_afrika.js",
@@ -718,8 +718,8 @@
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
-     "sha": "f9aa2de217a460e8",
-     "bayt": 2245399
+     "sha": "7b88bbd9620e68fb",
+     "bayt": 2246028
     },
     {
      "yol": "data/yerlesimler_asya.js",
@@ -772,7 +772,7 @@
      "bayt": 38388
     }
    ],
-   "bayt": 1907298
+   "bayt": 1907457
   },
   {
    "paket": "data/paket_14.js",
@@ -1005,8 +1005,8 @@
     },
     {
      "yol": "data/olaylar_p0057.js",
-     "sha": "5635e7e30a700da8",
-     "bayt": 180226
+     "sha": "204e7562eabcb763",
+     "bayt": 180239
     },
     {
      "yol": "data/olaylar_p0058.js",
@@ -1024,7 +1024,7 @@
      "bayt": 33517
     }
    ],
-   "bayt": 292477
+   "bayt": 292490
   },
   {
    "paket": "data/paket_16.js",
