@@ -2967,3 +2967,18 @@ Atlas: 0798-01-01, dayanak yalnız Britannica · Mikel Etxegarai Garaikoetxea, A
 
 ## Ç-HAVVA-0201-30 — Gaeta, Britannica'ya göre 915'ten sonra özerk dukalık oldu (m-003440, 2 Ocak 2027, HAVVA)
 Atlas: 0915-01-01, dayanak yalnız Britannica · Ulrich Schwarz, 'Docibile', Dizionario Biografico degli Italiani 40 (1991), https://www.treccani.it/enciclopedia/docibile_(Dizionario-Biografico)/; imzasız 'Gaeta', https://www.treccani.it/enciclopedia/gaeta/ · ÇELİŞEN: '915'ten sonra özerk dukalık' → özerklik 9. yüzyıl sonunda | KAYNAKTA YOK: 8. yüzyılda denizci cumhuriyet. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-31 — Kiev Prensi Svyatoslav Balkan Bulgarları'nı Bizans adına yendi (m-003846, 2 Ocak 2027, HAVVA)
+Atlas: 0967-01-01, dayanak yalnız Britannica · Mirosław J. Leszka, Kirił Marinow, 'Last Years of Peter’s Reign (963–969)', Łódź University Press, DOI 10.18778/8142-115-7.09; https://press.uni.lodz.pl/index.php/wul/catalog/download/1057/5313/2998?inline=1 · ÇELİŞEN: 967 → 968 (yaz sonu; tartışmalı) | KAYNAKTA YOK: fethi Bizans'a bırakmayı reddettiği ve Rus-Bulgar imparatorluğu hedefi (okunan bölümde). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-32 — Barbarossa'nın oğlu I. Otto Burgonya Kontu oldu (m-006183, 2 Ocak 2027, HAVVA)
+Atlas: 1190-01-01, dayanak yalnız Britannica · Stephanie Haarländer, 'Otto I.', NDB 19, 1999; Eduard Winkelmann, 'Otto I.', ADB 24, 1887; https://www.deutsche-biographie.de/sfz74124.html · ÇELİŞEN: 1190 → en geç 1188/Nisan 1189 | ÇELİŞEN: Beatrix'in ölümünün ardından 1190'da → anne 1185'ten sonra ölmüş, kontluk 1189 öncesi verilmiş. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-33 — Otto I öldü; kızı II. Beatrix Merano Dükü Otto ile Burgonya Kontluğu'nu aldı (m-006311, 2 Ocak 2027, HAVVA)
+Atlas: 1200-01-01, dayanak yalnız Britannica · Stephanie Haarländer, 'Otto I.', NDB 19, 1999 (ADB: E. Winkelmann, 1887); https://www.deutsche-biographie.de/sfz74124.html · ÇELİŞEN: 1200'de Beatrix'in Merano Dükü Otto ile kontluğu alması → evlilik 1208 | ÇELİŞEN: II. Beatrix'in 'Otto I' kızı olarak adı → NDB soy bölümünde kız Johanna, büyük olasılıkla Beatrix. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-34 — II. İdrîs Fas şehrini başkent olarak kurdu (m-002859, 2 Ocak 2027, HAVVA)
+Atlas: 0808-01-01, dayanak yalnız Britannica · C. Agabi, 'Fès', Encyclopédie berbère 18, 1997; https://journals.openedition.org/encyclopedieberbere/2048 ; Aurélien Montel (CNRS Éditions), https://books.openedition.org/editionscnrs/88363 · ÇELİŞEN: 808'de II. İdris kurdu → 789'da I. İdris kurdu; II. İdris'in sol yakadaki kenti El Aliya | KAYNAKTA YOK: II. İdris'in onu başkent yaptığı (okunan cümlelerde). Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-35 — Zenon, Odoacer'a karşı Theodoric'i İtalya Kralı atadı (m-001578, 2 Ocak 2027, HAVVA)
+Atlas: 0488-01-01, dayanak yalnız Britannica · Giovanni Battista Picotti, 'Teodorico, re degli Ostrogoti', Enciclopedia Italiana, 1937; https://www.treccani.it/enciclopedia/re-degli-ostrogoti-teodorico_(Enciclopedia-Italiana)/ · ÇELİŞEN: Zenon onu İtalya kralı atadı → Theodoric'in isteğine onay/teşvik; patricius sıfatıyla gitti | ÇELİŞEN: Ağustos 490'a dek neredeyse tüm yarımada → 11 Ağustos 490 Adda zaferi; Ravenna daha sonra. Veriye yazılmadı. AÇIK.
