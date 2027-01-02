@@ -2925,3 +2925,9 @@ Atlas: 1991-06-20, dayanak yalnız Britannica · Deutscher Bundestag, Historisch
 
 ## Ç-HAVVA-0201-16 — Çok partili düzeni getiren yeni anayasa referandumla kabul edildi. (m-031550, 2 Ocak 2027, HAVVA)
 Atlas: 1991-07-20, dayanak yalnız Britannica · Digithèque MJP (Perpignan), Constitution de 1991; https://mjp.univ-perp.fr/constit/mr1991.htm | aynı metin WIPO Lex; https://www.wipo.int/wipolex/es/text/480884 | Human Rights Watch World Report 1992; https://www.hrw.org/reports/1992/WR92/AFW-05.htm · Referandum 12 Temmuz; 20 Temmuz yayımlama kararnamesinin günü. Bağımsız ikinci kaynak HRW: 'The constitutional referendum took place on July 12.' Düzeltme: gün 1991-07-12 ya da başlık 'yayımlandı'.. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-17 — Masire istifa eder; Festus Mogae başkan olur. (m-031928, 2 Ocak 2027, HAVVA)
+Atlas: 1998-03-31, dayanak yalnız Britannica · Roberto Ortiz de Zárate (ed.), CIDOB biyografi "Festus Mogae"; https://www.cidob.org/lider-politico/festus-mogae · ÇELİŞEN: Mogae 31 Mart'ta başkan olur → yemin ve resmî devir 1 Nisan 1998. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-18 — Askerler Vieira'yı devirdi. (m-031975, 2 Ocak 2027, HAVVA)
+Atlas: 1999-05-07, dayanak yalnız Britannica · Cadernos de Estudos Africanos (journals.openedition.org/cea/5200); Security Council Report, Guinea-Bissau Chronology (securitycouncilreport.org/chronology/guinea-bissau.php) · ÇELİŞEN: 7 Mayıs → makale 6 Mayıs; kronoloji 6-7 Mayıs. Veriye yazılmadı. AÇIK.
