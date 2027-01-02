@@ -3909,3 +3909,6 @@ Atlas m-011044: 10 Ağustos 1539 · TDV «Preveze Deniz Muharebesi»: 22 Rebîü
 
 ## Ç-TDV-0201-2 (1537-1538'de alınan Ege adalarının statüsü, 2 Ocak 2027)
 TDV «Preveze Deniz Muharebesi»: Andros ve Serifos 1538'de ele geçirildi; İstendil ve İskiros daha önce fethedilmişti, 1538'de vergiye bağlandı · Atlas: Andros, Serifos 1566'ya, İstendil 1715'e dek Venedik; İskiros 1538 yazı. KARAR: AÇIK; 1540 ahidnâmesinin ada listesi okunmadı.
+
+## Ç-BORC2-0201-1 (Zutphen’in İspanya’ya geçtiği gün, 2 Ocak 2027)
+Van den Broek (yay.), Voor God en mijn koning 2009: s. 16 dipnot 52, s. 20 ve bölüm başlığı 21 Eylül 1583 · aynı yayın dipnot 69: 22 Eylül 1583. KARAR: AÇIK; atlas m-939013 21 Eylül’de, ikinci bağımsız kaynak okunmadı.
