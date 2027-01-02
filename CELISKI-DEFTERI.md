@@ -3953,3 +3953,6 @@ m-005492: TDV «Selçuklular» alıntısı, Sencer yeğenlerini bozguna uğratt�
 
 ## Ç-IKIZ8-0201-6 (Krum'un öldüğü gün, 2 Ocak 2027)
 m-002888: 13 Nisan 814 (yalnız Britannica, kaynak sayılmaz) · m-002889: 14 Nisan 814 (Cambridge Medieval History IV/1, böl. III). Geçerli kaynak 14 Nisan'ı veriyor; ikinci bağımsız kaynak aranmadı. KARAR: AÇIK; maddeler ayrı duruyor.
+
+## Ç-IKIZ8-0201-7 (Ali es-Suleyhî'nin öldürüldüğü yıl, 2 Ocak 2027)
+m-004707: TDV «suleyhiler» 459/1067 · TDV «necahiler» «459/1067 veya 473/1081» (tartışma için Umâre el-Yemenî'ye gönderir; ikisi de maddenin önceki iç notundan, sayfalar bu turda yeniden açılmadı). KARAR: AÇIK; 1067 kalıyor. Bağımsız ikinci akademik kaynak aranmadı.
