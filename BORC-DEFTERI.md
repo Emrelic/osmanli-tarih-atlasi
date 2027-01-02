@@ -6818,9 +6818,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK4-0201-12 (denenmedi): Bulgar knezlikleri 1371: Burgaz, Malak Dervent ve Umur Fakih doğrudan Osmanlı; Tırnova’nın tâbiliği v: olarak yok. Yer yer kaynak aranmadı.
 - [ ] B-TOPRAK4-0201-13 (açılamadı): Nusaybin’in alınış günü (1515-09-19 Diyarbekir’in günüdür); TDV kapalı.
 - [ ] B-TOPRAK4-0201-14 (denenmedi): Eflak işgal taramaları: 1789-91 Avusturya (Tırgovişte, Buzău) ve 1829-34 Rus (İbrail, Yergöğü, Kule): yerin adını veren kaynak cümlesi bulunmadı.
-- [ ] B-TOPRAK4-0201-15 (denenmedi): Romanya kararı: 34 yerde bağlılık 1877-05-21 ilanı yerine 1878-07-13 Berlin Antlaşması’nda biter (kural: tek ilan sahiplik değiştirmez). PAKET-0076 kaydı Berlin’i «yalnız tanıma günü» saymıştı. Emre başka karar verirse geri alınır.
-- [ ] B-TOPRAK4-0201-16 (bulunamadı): Arica 1541-01-01 (İspanyol alt sınırı): ±30 günde maddesi yok; eskiden silinen Agadir maddesi (m-011066) sayacı örtüyordu. Şehrin ilk İspanyol günü kaynakla okunmadı.
-- [ ] B-TOPRAK4-0201-17 (denenmedi): Mỹ Tho zinciri Ben Tre’den devralındı (1735, 1777, 1788, 1802 günleri beyanlı); 1802-06-01 kırılmasının kayıtlı maddesi künyededir (m-026733), toprak maddeleri dosyasında yok.
+- [ ] B-TOPRAK4-0201-15 (EMRE KARARI BEKLİYOR): Romanya (34 yer): Osmanlı bağlılığı 1877-05-21 ilanında mı, 1878-07-13 Berlin Antlaşması’nda mı bitsin? İkincisi 31.1.1878-13.7.1878 arasında tâbi tonunu geri getirir (Rus işgal taraması 31 Ocak’ta biter); 13 Ekim 2026 kararı 1877-78’de Eflak-Boğdan’da bu tonun görünmemesini ister. Veri 1877-05-21’de bırakıldı.
+- [ ] B-TOPRAK4-0201-16 (bulunamadı): Arica’nın ilk İspanyol günü (1541) kaynakla okunmadı. Kaynaksız 1541 dilimi kaldırıldı; nokta 1542-11-20’de Peru Genel Valiliği’yle başlar (Tacna emsali, m-011088; beyanlı).
+- [ ] B-TOPRAK4-0201-17 (denenmedi): Mỹ Tho’nun 1862 öncesi zinciri (1281-1862) Ben Tre ve Saygon’dan devralındı; 1735, 1777 ve 1788 günleri şehrin kendi kaynağıyla okunmadı. 1802-06-01 maddesi m-026733 (Hall 1981, bl. 24) yazıldı.
 - [ ] B-TOPRAK4-0201-18 (denenmedi): Xaignabouri 1893-10-03 öncesi sahibi okunmadı, nokta o günden başlar. Kindia ve Forécariah 1889-08-10’dan başlar; Fransız yerleşiminin gerçek günü okunmadı.
 - [ ] B-TOPRAK4-0201-19 (denenmedi): Bata 1936-1939: İspanya iç savaşında şehrin kendi günü okunmadı, zincir Malabo’dan.
 - [ ] B-TOPRAK4-0201-20 (denenmedi): Yeni `tabi:` dilimleri (Vientiane, Luang Prabang, Yarkent, Nguyen) tam koşudan ve denetimden sonra etikette görülmeli; 1778, 1680 yalnız yıl.

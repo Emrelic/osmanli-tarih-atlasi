@@ -96,10 +96,14 @@ H43	afgan-durrani 1747-10-01#1 · Ahmed Şah Kandehar'da hükümdar ilân edildi
 H44	afgan-durrani 1750-01-01#1 · Ahmed Şah Herat ve Meşhed'i aldı, ikisini Şâhruh'a bırakıp döndü (kare g19/001)	1750-01-01	uygulandı	m-026235 başlığı düzeltildi; HCCA V s. 290	ADAY	1/1
 H45	eflak 1791-08-04#1 · Ziştovi — Avusturya Bükreş'ten ve Eflak'tan çekildi (kare g19/003)	1791-08-04	borç	B-TOPRAK4-0201-14	ADAY	metin değişmedi
 H46	eflak 1829-09-14#1 · Edirne Antlaşması — İbrail, Yergöğü ve Turnu Eflak'a geçti (kare g19/004)	1829-09-14	borç	B-TOPRAK4-0201-14	ADAY	metin değişmedi
-H47	eflak 1859-02-05#1 · Boğdan ile kişisel birlik — bağlılığın sonu (kare g19/006)	1859-02-05	uygulandı	34 yerde bağlılık Berlin Antlaşması’na dek; B-TOPRAK4-0201-15	ADAY	çıkarma
+H47	eflak 1859-02-05#1 · Boğdan ile kişisel birlik — bağlılığın sonu (kare g19/006)	1859-02-05	borç	B-TOPRAK4-0201-15: EMRE KARARI BEKLİYOR; 34 yer 1877-05-21’de bırakıldı	ADAY	metin değişmedi
 H48	bulgar-carligi 1371-09-26#1 · Çirmen — Bulgar knezlikleri de Osmanlı vassalı oldu (kare g19/007)	1371-09-26	borç	B-TOPRAK4-0201-12	ADAY	metin değişmedi
 H49	bulgar-carligi 1393-06-17#1 ve #2 · Tırnova düştü (kare g19/009, 010)	1393-06-17	tabanda düzelmiş, yeni harita düzeltir	taban verisi doğru	ESKI KOSU	metin değişmedi
 H50	bulgar-carligi 1396-01-01#1 · Preslav'da İkinci Bulgar hâkimiyeti sona erdi (kare g19/011)	1396-01-01	uygulandı	m-009004 kaynaksızdı, silindi; Preslav m-008882’ye (1388) eklendi	KESIN HATA	metin değişmedi
 H51	kolombiya-cumhuriyeti 1831-01-01#1 ve 1831-11-21#1 · Yeni Granada'nın kuruluşu (kare g19/014, 015)	1831-11-21	uygulandı	19 yerde kırılma 1831-11-21; m-039014 m-027259 ile birleşti; Ley 1 de 1831	KESIN HATA	3/3 (ölüm günü m-015104)
 H52	kolombiya-cumhuriyeti 1903-11-03#1 · Panama bağımsızlığını ilan etti (kare g19b/001)	1903-11-03	tabanda düzelmiş, yeni harita düzeltir	m-028684 birleşmiş, odak Panamá	KESIN HATA	metin değişmedi
-EK	Tanca 1942 işgalci adı	1940-06-14	uygulandı	ispanya künyesine ad_donem: 1716’dan «İspanya»; parantez yalnız önceki dönemde	görev eki	metin değişmedi
+EK	Tanca 1942 işgalci adı	1940-06-14	uygulandı	ispanya künyesine ad_donem: 1716’dan «İspanya»; parantez yalnız önceki dönemde (E. Giménez López, Studia Historica, Historia Moderna 15, s. 63-81)	görev eki	metin değişmedi
+EK2	m-026733 · Gia Long	1802-06-01	uygulandı	aynı kimlikle devletler.js’ten kronoloji_sinir_asya.js’e; Hall 1981, bl. 24	denetim şartı	3/3
+EK3	Arica	1541-01-01	uygulandı	kaynaksız dilim kalktı, başlangıç 1542-11-20 (beyanlı); B-TOPRAK4-0201-16	denetim şartı	metin değişmedi
+EK4	İkiz 8’den kalan 46 madde, 52 odak adı		kamera düzeltildi	odak adları yerleşim adıyla eşlendi; liste: git diff 2ff12aa249	denetim şartı	metin değişmedi
+EK5	m-959141, m-016846 (silinen m-016847’nin yerine), m-008912, m-009938, m-011815		kamera düzeltildi	atlas-inis-1231b @4fed763e3a’daki düzeltmeler	denetim şartı	metin değişmedi
