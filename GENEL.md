@@ -1,3 +1,29 @@
+# GENEL — 02.01.2027 — MACAIR 27 ARALIK-B (genel koordinatör), 05:40 notunun yerine
+
+Bugünün kullanım tavanı %78; son ölçüm %72.
+
+## Yapılan
+- YAYIN ONAYI EMRE'DE (04:50'den beri): koşu 1231 inişi ~/atlas-inis-1231b @ 4fed763e3a (yedek-mac-0201/inis1231b), kapı --kuru temiz. Komut: push_kapisi.py --kim "MACAIR 27-B" --uretilen-onay "KOSU 1231" --tuz-onay "koşu 04:15 bitti".
+- Sonraki koşunun girdisi zinciri: birlesik16 160cca0813 -> motor-0201 1dc1f93199 -> toprak5-0201 1e9de4dcb2 -> borc4-0201 d5f5c6ce27 (yedekler: yedek-mac-0201/motor, toprak5, borc4). denetle 0. Motor ve veri paketleri bağımsız denetimden geçti, şartları giderildi (şart düzeltmeleri ikinci kez denetlenmedi).
+- Motor: peteksiz/dışarıda nokta 209 -> 17; dünya denemesi çöl tavanına kadar çıkış 0; sonraki adımlar yalnız iki kutuda sınandı.
+- Gezi: yayındaki haritada UMIT, HAVVA, EMRELIC bitti ve durdu.
+
+## Yapılmakta
+- KASA: 1318-1217 (54 madde), sonra kapsam oranı hesabı, sonra dur.
+- MAC: borç defterinden kaynağı bu makinede duran borçlar (internet yok).
+
+## Koşu başlamadan
+- Emre'den iki onay: koşunun başlatılması (~33 saat) ve MOTOR_DOLGU_KBK=1. Onay yoksa KBK=0.
+- DEM .tif'leri 1231b ağacından cp -c; bayrak taslağı denetim/KOSU-BAYRAK-TASLAK-0201.txt; kosu_bas.sh'e iki yeni bayrak.
+- Önce birinci yayın çıkar, koşu sonra başlar.
+
+## Yayından sonra
+- 22 + 2 not cevap/arşiv; GEZI-KOSU-BEKLEYEN, GEZI-YAYIN-SONRASI-HAVVA (298 kare) ve yayında olmayan ~1.059 madde makinelere.
+- Çeviri tavanı (22 dil) ikinci yayının bedeli, ölçülmeden başlamaz.
+
+## Emre'den beklenen (acelesiz)
+- Keşmir'in Pakistan'daki kısmı (B-TOPRAK5-0201-6); Romanya 1877/1878 (B-TOPRAK4-0201-15).
+- Kapalı listeye ek: is.muni.cz. booksite.ru zaten listedeydi, ajan yanlışlıkla 8 istek gönderdi; ret alınmadı, bir daha istek yok (B-BORC4-0201-12).
 # GENEL — 02.01.2027 05:40 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 Bugünün kullanım tavanı %78; 05:35'te %71. %76-77'de makinelere DUR yazılır.
