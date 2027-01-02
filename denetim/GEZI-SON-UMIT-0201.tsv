@@ -1,4 +1,13 @@
 sira	kunye	kimlik	gun	gorunen	veride_olan	hukum	dosya_satir
+1340	memel-bolgesi	m-029170	1920-02-10	Memel'in Müttefik idaresine girişi anlatılıyor; kamera Orta Almanya'ya gidiyor (10.4,51.1 z6.6), Memel karede yok.	odak_yer Klaipėda (Memel).	kamera	data/devletler.js:15433
+1352	oyo-imparatorlugu	m-026130	1730-01-01	Oyo'nun Dahomey'i haraca bağlaması anlatılıyor; Dahomey tâbi etiketi olmadan bağımsız görünüyor.	Abomey dahomey 1625-1893 tek dönem; Oyo tâbiliği (v) yok.	şüpheli	data/yerlesimler_e9353f.js:409
+1365	turkistan-ossc	m-029225	1920-09-24	Türkistan ÖSSC ad değişikliği; Taşkent-Sardara çevresi ayrı sınır ve farklı tonda bir ada olarak görünüyor.	Taşkent turkistan-ossc; komşularıyla aynı.	eski koşu	data/yerlesimler_ek15.js
+1376	anglo-korsika-krallik	m-026568	1794-05-21	Bastia garnizonu teslim oldu; Korsika'nın tamamı Fransa renginde.	Bastia ingiltere dönemi 1794-06-15'te başlıyor; madde günü 05-21.	şüpheli	data/yerlesimler.js:1979
+1404	ifni-ispanyol	m-030346	1957-11-23	Ifni Savaşı anlatılıyor; Îfnî Fas renginde, İspanyol toprağı yok.	Îfnî ispanya 1939-04-01..1969-01-04.	eski koşu	data/yerlesimler_h2_kuzeyafrika.js:174
+1408	ispanyol-santo-domingo	m-027138	1821-12-01	İspanyol Haiti Bağımsız Devleti ilanı anlatılıyor; doğu yarı İspanya renginde.	Santo Domingo ispanya 1809-07-09..1822-02-09; bağımsız devlet dönemi yok.	şüpheli	data/yerlesimler_amerika.js:1014
+1421	lorraine-dukaligi	m-025786	1661-02-28	Vincennes Antlaşması (Paris yanı, Lorraine) anlatılıyor; kamera ABD Indiana'daki Vincennes'e gidiyor (-87.5,38.7), boş arazi.	odak_yer Paris.	kamera	data/devletler.js:14952
+1519	devletsiz:KRONOLOJI_INGILTERE	m-012523	1649-09-21	Drogheda kuşatması; kamera Avrupa genelinde (10.7,47.2 z3.0), İrlanda sol kenarda küçük.	yer_id boş; çekimde 'kamera oynamadı' bayrağı.	kamera	data/kronoloji_ingiltere.js:1664
+1520	devletsiz:KRONOLOJI_INGILTERE	m-013996	1782-01-01	İrlanda Grattan Parlamentosu; kamera Avrupa genelinde (10.7,47.2 z3.0), Dublin'e gitmiyor.	yer_id Dublin.	kamera	data/kronoloji_ingiltere.js:1696
 1544	abd	m-015433	1848-01-24	Kaliforniya kıyısında (Fort Ross) 'Rusya İmparatorluğu' toprağı boyalı.	Fort Ross 1841-12-01'den itibaren meksika.	eski koşu	data/yerlesimler_kamerika.js:1205
 1544	abd	m-015433	1848-01-24	Guadalupe Hidalgo'dan önce, Meksika toprağı içinde Büyük Tuz Gölü güneyi ABD renginde.	Salt Lake City abd 1847-07-24'ten (antlaşma 1848-02-02'den önce yerleşimle başlatılmış).	şüpheli	data/yerlesimler_kamerika.js:1135
 1548	abd	m-015777	1863-01-01	Konfedere eyaletler anlatılıyor; haritada Konfedere yalnız Richmond çevresinde, güneyin geri kalanı ABD renginde.	Güney şehirleri (Charleston, Montgomery, New Orleans, Savannah...) 1861-1865 konfedere-devletler.	eski koşu	data/yerlesimler_amerika.js:895
