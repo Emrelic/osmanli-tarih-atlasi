@@ -1,3 +1,25 @@
+# GENEL — 02.01.2027 03:15 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+Bugünün kullanım tavanı %78 (Emre, 02.01 gece); 03:12'de %70. %78'de bütün makineler durur, dünya bitmese de.
+
+## Yapılan (02.01 gece)
+- birlesik16 @ e822d2c979 (yedek-mac-0101/birlesik16): TDV metinleri (Emre yapıştırdı, denetim/TDV-EMRE-0201.md), TOPRAK2, LAB4 seçmesi, BORC (303 satır kapandı), KURAL2 (Mısır 1831-33, Polonya 1919-21). Hepsi denetimden ŞARTLI geçti, şartlar giderildi; ikinci denetim yapılmadı.
+- İniş dalı ~/atlas-inis-1231b @ e3d0ae175d: main (14ba14c102) alındı, çatışma yok.
+
+## Yapılmakta
+- Dolgu (koşu 1231b): birleştirme 1947'de, bitişe ~20 dk (03:08). Uyanış b55o0ip0e. Sonra inis1231b/dolgu_sonrasi.sh, commit, tam denetle, tarayıcıda bakış, kapı --kuru, Emre'den YAYIN ONAYI.
+- BORC2 (~/atlas-borc2-0201 @ 8236ec1247): denetim ŞARTLI, kusurları gideriliyor; bitince birlesik16'ya ff.
+- BORC3 (~/atlas-borc3-0201, taban 8236ec1247): 71 denenmemiş borç araştırılıyor; sonra denetim + birleştirme.
+- KASA: GEZI-KALAN-SON-0201 1-186, uyuşmayan 149, sonra 667'nin başı. 93 kare bitti (4d69ddd3b2).
+- EMRELIC: m13, m14, sonra sira 374'ten geriye. HAVVA: 204 kare, sonra 187-246; 08:25'te durur. UMIT: 667'nin son 200'ü; 08:25'te durur (cevap gelmedi). LAB: iş yok.
+
+## Yapılacak
+- Yeni harita yayınından sonra: 214 koşu bekleyen + ~1.059 yayında olmayan madde gezilecek; 22 + 2 not kontrolü.
+- Gezi bulgularının düzeltmesi (TOPRAK3); ikinci yayın: tam denetle, çeviri (bedel önce ölçülür), Emre onayı.
+
+## Emre'den beklenen
+- Sabah yeni harita yayın onayı. İsterse TDV metinleri: Küçüm Han, Hîve Hanlığı, Ridâniye, Amasya, Nahcıvan, Balkan Savaşı, Belgrad, Gürcistan.
+- TDV'ye hiçbir makineden ya da ekrandan girilmez (403).
 # GENEL — 01.01.2027 22:30 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 ## Yapılan
