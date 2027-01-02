@@ -4550,6 +4550,7 @@ BOYALAR = {
     # 139 yeni kimlik, `renk_olc.py --oner` (tek partide, birlikte çözüldü) çıktısı BİREBİR;
     # artefakt: denetim/oneri-20261013-124949.txt. Aktarımdan sonra `renk_olc.py --dogrula` şart.
     # 🔴 MOTOR TUZUNU DEĞİŞTİRİR (renkler.py) → tam inşa (HAVVA).
+    "ckp-bolgeleri": ("Çin Komünist Partisi bölgeleri", "#7ae850"),   # MOTOR LISTESI 01.01.2027
     "cin-halk-cumhuriyeti": ("Çin Halk Cumhuriyeti", "#72d824"),
     "hindistan-cumhuriyeti": ("Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26)", "#d824a8"),
     "sudan-cumhuriyeti": ("Sudan Cumhuriyeti", "#d22424"),
