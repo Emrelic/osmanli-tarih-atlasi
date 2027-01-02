@@ -208,7 +208,7 @@ window.OLAYLAR_2S1019 = [
   onem:1,
   dunya:2,
   kapsam:"dis",
-  yer_id:"Breslau (Wrocław)",
+  odak_yer:["Breslau (Wrocław)", "Hlučín (Hultschin)"],yer_id:"Breslau (Wrocław)",
   b:"Silezya zümreleri I. Ferdinand'ı kral tanıdı — Silezya Habsburg Avusturya'sına geçti",
   gun:"5 Aralık 1526 (Barbara yortusundan sonraki çarşamba)",
   yer:"Breslau (Wrocław), Gleiwitz (Gliwice), Kattowitz (Katowice), Liegnitz (Legnica), Oppeln (Opole), Jeseník (Freiwaldau), Opava (Troppau), Karviná (Fryštát)",

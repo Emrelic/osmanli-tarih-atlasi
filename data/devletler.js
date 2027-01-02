@@ -3923,7 +3923,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"ojibwe", ad:"Ojibwe (Anişinabe)", tur:"devlet", bolge:"kuzey-amerika",
-  f:"1281-01-01", t:"1854-09-30", ic_not_t:"BORC3-0201: 1850-09-07 → 1854-09-30. Son büyük toprak devri La Pointe Antlaşması'dır (10 Stat. 1109, govinfo.gov, okundu 02.01.2027); 1850 Robinson antlaşmaları yalnız Kanada kıyısını kapsar.", baskent:"Chequamegon (La Pointe)",
+  f:"1281-01-01", t:"1854-09-30", ic_not_t:"BORC3-0201: 1850-09-07 → 1854-09-30. Bitiş, Duluth kıyısını devreden La Pointe Antlaşması'nın günüdür (10 Stat. 1109, govinfo.gov, okundu 02.01.2027); 1850 Robinson antlaşmaları yalnız Kanada kıyısını kapsar.", baskent:"Chequamegon (La Pointe)",
   ozet:"Yukarı Göller çevresinde yayılmış Algonkin dilli halk. Sault Ste. Marie ve Chequamegon merkezliydi; Fransız ve İngiliz kürk ticaretinde belirleyici oldu, Sioux ile uzun bir batıya doğru mücadele yürüttü.",
   kaynak:"bulunamadı — Handbook of North American Indians c.15 Northeast (Smithsonian Institution) — çevrimiçi doğrulanmadı. 🟢 t: 1850-09-07 — Robinson-Superior Antlaşması; Yukarı Göller kuzey kıyısının Britanya idaresine devri. İki gün sonra Robinson-Huron imzalandı. ⚠️ ABD tarafındaki Ojibwe toprakları daha önce (1837 · 1842 · 1854) devredildi; bu künye kuzey kıyıyı esas alır ve seçim gizlenmiyor. 🟡 f: 1281-01-01 ATLAS UFKU.",
   kronoloji:[
@@ -12556,7 +12556,6 @@ window.DEVLETLER = [
   ozet:"1214'te Wittelsbach'lara geçen, 1356 Altın Boğa'yla elektörlük hakkı pfalzgraf koluna tanınan Ren Pfalzı; 1777'de Bavyera ile birleşti, 1803 Reichsdeputationshauptschluss ile müstakil toprak olarak sona erdi.",
   kaynak:"HLB Kurpfalz: Politische Geschichte (V): '…1214 der wittelsbachische Herzog von Bayern, Ludwig I., als Vormund für seinen Sohn Otto II. belehnt.' · 'In der Goldenen Bulle wies Kaiser Karl IV. das alleinige Wahlrecht der pfalzgräflichen Linie der Wittelsbacher zu.' · '1777 wurde die Kurpfalz … mit Bayern vereinigt.' · 'Der Reichsdeputationshauptschluss von 1803 besiegelte das Ende der Kurpfalz als eigenständiges Territorium.'",
   kronoloji:[
-    { kimlik:"m-023795", odak_yer:["Heidelberg","Amberg"], t:"1329-08-04", tur:"bolunme", b:"Pavia Antlaşması: Wittelsbach topraklarının bölünmesinde Ren Pfalzı ve Yukarı Pfalz, İmparator IV. Ludwig'in yeğenleri Rudolf ve Rupert hattına bırakıldı; Yukarı Bavyera Ludwig'de kaldı.", kaynak:"NDB, 'Ludwig IV. der Bayer', https://www.deutsche-biographie.de/sfz70567.html" },
     { kimlik:"m-024000", odak_yer:["Heidelberg"], t:"1356-01-01", tur:"siyaset", b:"Altın Boğa elektörlük hakkını Wittelsbach'ların pfalzgraf koluna tanıdı", gun:"1356 (HLB yıl verir)", kaynak:"HLB Kurpfalz" },
     { kimlik:"m-025269", odak_yer:["Heidelberg"], t:"1559-01-01", tur:"hukumdar", b:"Ana hattın sönmesiyle Pfalz elektörlüğü Pfalz-Simmern koluna geçti.", kaynak:"https://en.wikipedia.org/wiki/House_of_Palatinate-Simmern" },
     { kimlik:"m-025541", odak_yer:["Prag"], t:"1619-11-04", tur:"siyaset", b:"Elektör V. Friedrich Prag'da Bohemya kralı olarak taç giydi; Otuz Yıl Savaşları'nın fitili ateşlendi.", kaynak:"https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate ; https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/palatinate" },
