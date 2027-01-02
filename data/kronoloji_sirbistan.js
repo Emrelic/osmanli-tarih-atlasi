@@ -280,7 +280,7 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["sirbistan-kralligi", "osmanli"], kimlik:"m-016847","toprak":true,  t:"1912-10-18", b:"Birinci Balkan Savaşı'na giriş — Kosova ve Vardar Makedonyası alındı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri"],
-  yer_id:"",
+  yer_id:"Üsküp",
   d:"Balkan İttifakı'nın (Sırbistan, Bulgaristan, Yunanistan, Karadağ) bir parçası olarak Sırbistan Osmanlı Devleti'ne savaş ilan etti; birkaç hafta içinde Kosova ile Üsküp ve Manastır'ı içine alan Vardar Makedonyası'nı ele geçirdi. 1389'dan beri Sırp millî hafızasının merkezinde duran Kosova, beş asır sonra Sırbistan'a geri döndü.", ic_not_d:"Tarih devletler.js `sirbistan-kralligi` künyesiyle eşleşiyor.",
   kaynak:"TDV `sirbistan`: Sırbistan '...Kosova'yı ve Üsküp ile Manastır'ı da içine alan Vardar Makedonyası'nı topraklarına kattı.'",ic_not_liste3112:"t 1912-10-08 → 1912-10-18: Sırbistan'ın savaşa girişi; künyedeki hakemli karar (BALKAN-DUZELTME-1208). 8 Ekim yalnız Karadağ'ındır." },
 
