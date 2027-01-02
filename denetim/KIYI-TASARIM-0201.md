@@ -45,7 +45,7 @@ KIYI-1227 maskesi denize taşan rengi örtüyor, ama motorun hiç boyamadığı 
 
 **C. Aral (koşu + js).**
 - `data/goller.js`: Aral kaydı çıkarılır. Motor zamansız (`girdi.py:720`, `uret_petek.py:933-934`); taban kara olur, peteklere ve 2000 sınırlarına göre boyanır.
-- `js/kiyi.js:80-106`: ikinci su kaynağı `kiyi-aral`; dönemli 5-6 çokgen, her yakınlıkta açık (bugünkü maske 4,4'ün altında yok).
+- `js/kiyi.js:150-175`: ikinci su kaynağı `kiyi-aral`; dönemli 5-6 çokgen, her yakınlıkta açık (bugünkü maske 4,4'ün altında yok).
 - `js/app.js:13872` yanındaki gün güncellemesine o günün çokgenini seçen çağrı.
 - **Risk:** yaklaşık 67.000 km² kara sayılır. 1960 öncesinde göl üstüne tıklama ülke döndürür, etiket göle düşebilir, alan hesapları büyür. Üçü de denenmeli.
 
