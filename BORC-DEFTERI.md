@@ -6834,3 +6834,8 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-KOSU-1231-BASRA (01.01.2027): Basra 1697-06-01..1701-01-02 arasında ham haritada boyasız; veri `safevi` (1697-03-26..1701-03-09). Çevre ~6 km'den sonra safevi; nokta kendi peteğinin 4,1 km dışında. 1701-03-08 safevi, 1701-03-10 osmanli doğru. 1228 dolgusu kapatıyordu; bu koşunun dolgusundan sonra ölçülecek.
 - [ ] B-KOSU-1231-494 (01.01.2027, not #494): Cimma'da `isg:italya` var, Asâyita'da yok. Kaynak aranmadı.
 - [ ] B-KOSU-1231-2SK-RENK (01.01.2027): 2sk 10848 (tavan 7488); `main`de zaten 10784, inişin farkı +64 (giren 276, çıkan 212; en çok yerlesimler_postit_402.js 46). `main`in 23 Aralık'tan beri neden 7488'i aştığı ölçülmedi. renk_olc yakın renk 90 (tavan 72). Okurun ayıramayacağı gerçek komşu çift 3: ilhanli↔samtshe-atabegligi (ΔE 3,8), naksa-dukaligi↔papalik (6,6), candar↔cobanogullari (11,7); üçü de `main`de vardı, yeni değil. Renk değişikliği motor tuzunu bozar: yalnız motor penceresinde. Tavanlara dokunulmadı.
+
+## BIRLESIK16-0201 (02.01.2027, dal birlesik16-0101)
+
+- [ ] B-BIRLESIK16-0201-8K (02.01.2027, koşu bekliyor): 9 (hat,gün) körlük defterine girdi; veri değişti, Koşu 1231 haritası eski. Cezayir hatları 1962-07-03 (5 hat: afm-dza-lby, -mli, -mrt, -ner, u17-cezayir-tunus-1), Bosna hatları 1909-02-25 (av-dalmacya, av-dubrovnik, av-hirvat-bosna), d1824-nl-hannover 1866-10-02. Gerekçeler `denetim/DEGISMEZ-0086-kor-defter.json` `kosu_bekleyen.gerekce` altında. 1231'den sonraki ilk tam koşudan sonra yeniden ölçülecek; kapanmayan gerçek kusurdur.
+- [ ] B-BIRLESIK16-0201-KOSU (02.01.2027, Emre'nin kararını bekliyor): sonraki tam koşuda `MOTOR_DOLGU_KBK=1` açılsın mı? Koşuya ~2,5 saat ekler (tahmin). Varsayılan: kapalı. Ayrıntı `denetim/KOSU-ONCESI-LISTE-0201.md` satır 3.
