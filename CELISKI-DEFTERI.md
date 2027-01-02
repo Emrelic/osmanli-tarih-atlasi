@@ -2916,3 +2916,6 @@ Atlas: 1621-08-23, dayanak yalnız Britannica · Ojārs Spārītis, "Die kartogr
 
 ## Ç-HAVVA-0201-13 — Dordrecht Sinodu sona erdi (m-038779, 2 Ocak 2027, HAVVA)
 Atlas: 1619-05-09, dayanak yalnız Britannica · A. D. Pont, Die Groot Sinode van Dordrecht 1618, HTS (hakemli), https://hts.org.za/index.php/hts/article/download/4020/8008 · ÇELİŞEN: Sinod 9 Mayıs'ta sona erdi → ulusal işler 29 Mayıs'a dek sürdü | KAYNAKTA YOK: başmagistratın ziyafeti | iki hafta | kanonlar yalnız iki eyaletçe benimsendi. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-14 — Senghor istifa etti; Abdou Diouf cumhurbaşkanı oldu. (m-031213, 2 Ocak 2027, HAVVA)
+Atlas: 1980-12-31, dayanak yalnız Britannica · M. Leyendecker & S. Mişcoiu, PUR 2020 bölümü, https://books.openedition.org/pur/262686 ; A. Saal, Chronologie 1981, AFDI 27, https://www.persee.fr/doc/afdi_0066-3085_1981_num_27_1_2476 · ÇELİŞEN: 31 Aralık'ta Diouf cumhurbaşkanı oldu → devir 1 Ocak 1981 | KAYNAKTA YOK: 31 Aralık istifası. Veriye yazılmadı. AÇIK.
