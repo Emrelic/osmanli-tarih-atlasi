@@ -2877,3 +2877,9 @@ Masson 1903: ilk sözleşme 1542 · İtalya Dışişleri sayfası: 1544 · Bitos
 
 ## Ç-OSMANLI15-3112-1 — Aydın'ın yeniden işgali: 3 mü, 4 Temmuz 1919 mu (30 Aralık 2026, duzelt-osmanli15)
 TDV aydin (depodaki önbellek): 4 Temmuz · M. Turan, N. Uzman, «Millî Mücadele Döneminde Aydın», TÜBA 2022 (doi 10.53478/TUBA.978-625-8352-63-4.ch03), özet, gövde (s. 104) ve sonuç: 3 Temmuz. Aynı çalışma kurtuluş için bir yerde 28, bir yerde 30 Haziran der. Tek kaynak TDV'ye karşı günü değiştirmez: 4 Temmuz kaldı (m-975002). Okunmadı: Türk İstiklal Harbi c. II ks. 1. AÇIK.
+
+## Ç-HAVVA-0201-1 — Lund Barışı'nın günü: 4 Ekim mi, 26 Eylül (6 Ekim) 1679 mu (2 Ocak 2027, HAVVA, m-038857)
+Atlas: 4 Ekim 1679, dayanak yalnız Britannica 1911 · FriVer+ (TU Darmstadt, antlaşma kaydı pa000299-0028): 26.09.1679 · M. Linton, S. Chr. Sørensen, «Lunds historie», lex.dk: 26.9.1679. Sayfalar takvimi belirtmiyor; iki ülke o yıl Jülyen kullanıyordu, +10 günle Gregoryen 6 Ekim (çıkarım). İki kaynağın bağımsızlığı ayrıca sınanmadı. Öneri: 6 Ekim 1679. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-2 — Frank-Bizans antlaşması ve Venedik: 812 mi, 814 mü; bağlılık var mı (2 Ocak 2027, HAVVA, m-002885)
+Atlas: 814, «Bizans'a fiilî bağlılık getirmedi», dayanak yalnız Britannica · G. Ortalli, Storia di Venezia (Treccani, 1992): 812'de Aachen'de onaylandı, Venedik Bizans egemenliğinde kaldı · Dizionario di Storia (Treccani), «Venezia»: 811-814. Yıl çelişkisi zayıf (814 aralığın içinde), bağlılık cümlesi çelişiyor; iki madde de Treccani'de. Dış kaynak aranacak. Veriye yazılmadı. AÇIK.
