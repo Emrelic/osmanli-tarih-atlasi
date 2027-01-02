@@ -4949,3 +4949,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-750 (01.01.2027, HAVVA, harita gezisi): m-018582 (Çin, 1949): Pekin, Nanking ve Şanghay 1 Ekim'den aylar önce alınmıştı, veride işgal dönemi yok; Pekin'in alınış günü kaynakla bulunmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-751 (01.01.2027, HAVVA, harita gezisi): m-018467 (Český Těšín, 1945): dönüş 9 Mayıs yazılı, komşu Karviná veride 3 Mayıs; doğru gün kaynakla bulunmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-752 (01.01.2027, HAVVA, harita gezisi): m-015718 (Orta İtalya plebisitleri, 1860): madde 4 Kasım'da, yerler veride Mart ile Ekim arasında geçiyor; maddenin kendi notu da günü doğrulanmamış sayıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-753 (01.01.2027, HAVVA, harita gezisi): m-025369 (Fas, 1578): "Osmanlı destekli aday tahta çıktı" cümlesi aynı günün öteki iki maddesiyle çelişiyor (Osmanlı destekli Abdülmelik o gün ölüyor, yerine Ahmed el-Mansûr geçiyor). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-754 (01.01.2027, HAVVA, harita gezisi): m-027510 (Riyad, 1848): Faysal'ın Osmanlı hâkimiyetini tanıması veriye bağlılık olarak yazılmalı mı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-755 (01.01.2027, HAVVA, harita gezisi): m-025086 ve m-024780 (Berâr): Gucerât'a bağlılık (1528) yazılmalı mı; bağımsızlık 1484'te mi, 1490'da mı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-756 (01.01.2027, HAVVA, harita gezisi): m-024595 (Zebîd): Tâhirîlere geçiş 1454'te mi, 1455'te mi. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-757 (01.01.2027, HAVVA, harita gezisi): m-025876 (Turfan): Cungar'a geçiş 1679'da mı, 1680'de mi; şehir o sırada Moğul kolunda mıydı, Yarkent'te mi. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-758 (01.01.2027, HAVVA, harita gezisi): m-025590 (Kalmuk Hanlığı): Aşağı Volga'ya yerleşme 1630'da mı, 1632'de mi; dayanak arasında Britannica var. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-759 (01.01.2027, HAVVA, harita gezisi): m-025607 (Omsk, 1634-1716): veride Cungar yazılı, sahiplik şüpheli. Dış kaynak denenmedi.
