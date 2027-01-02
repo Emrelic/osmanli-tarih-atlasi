@@ -1,103 +1,12 @@
 // MÖ KÜNYE GEÇİŞLERİ — s: dönem sınırlarını destekleyen künye-geçişi maddeleri (Değişmez 2). denetim/arkeoloji_yerlesim_1020.py üretir.
 window.OLAYLAR_ARKEOLOJI_GECIS = [
- { kimlik:"m-000211", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-2049-01-01",
-  "k": "diger",
-  "b": "Liangzhu: sahip dönemi sona erer — Liangzhu Kültürü",
-  "gun": "MÖ 2050 (dönem ucu)",
-  "yer": "Liangzhu / Liangzhu Kültürü",
-  "d": "Liangzhu: Liangzhu Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Long, T. & Taylor, D., 'A revised chronology for the archaeology of the lower Yangtze, China, based on Bayesian statistical modelling', Journal of Archaeological Science 63 (2015) 115-121 — «Liangzhu: ca. 5500-4000 cal BP»", "ic_not_d":"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye liangzhu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: al) dayanak olamaz, değiştirildi. Özet sayfası okundu (nottingham/unnc yayın kaydı). 4000 cal BP (1950 tabanı) ≈ MÖ 2050; atlas -2049 (MÖ 2050) birebir. Arkeolojik/aralık maddesi: yöntem değişmedi. Not: başka çalışmalarda Liangzhu'nun şehir evresi c.2300'de biter; 4000 cal BP kültür-geneli ucudur.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Liangzhu"
-  ]
- },
- { kimlik:"m-000180", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye turkana-pastoral-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-2203-01-01",
-  "k": "diger",
-  "b": "Lothagam North: sahip dönemi sona erer — Turkana Pastoral Neolitiği ('pillar sites' geleneği)",
-  "gun": "MÖ 2204 (dönem ucu)",
-  "yer": "Lothagam North / Lothagam North Pillar Site (Turkana Gölü, Kenya)",
-  "d": "Lothagam North: Turkana Pastoral Neolitiği ('pillar sites' geleneği) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («turkana-pastoral-neolitik»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Lothagam North"
-  ]
- },
- { kimlik:"m-000114", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-3249-01-01",
-  "k": "diger",
-  "b": "Hemudu: sahip dönemi sona erer — Hemudu Kültürü",
-  "gun": "MÖ 3250 (dönem ucu)",
-  "yer": "Hemudu / Hemudu Kültürü",
-  "d": "Hemudu: Hemudu Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Long & Taylor 2015, Journal of Archaeological Science 63, 115-121 — «Hemudu: ca. 7100-5200 cal BP»", "ic_not_d":"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye hemudu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alan) dayanak olamaz, değiştirildi. 5200 cal BP (1950 tabanı) ≈ MÖ 3250; atlas -3249 (MÖ 3250) uyumlu. Özet sayfası okundu; makale tam metni açılmadı.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Hemudu"
-  ]
- },
- { kimlik:"m-000102", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye anau-ia-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-3819-01-01",
-  "k": "diger",
-  "b": "Anau: sahip dönemi sona erer — Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ)",
-  "gun": "MÖ 3820 (dönem ucu)",
-  "yer": "Anau / Anau IA ve Meana Ufku (Kopet Dağ, İlk Kalkolitik)",
-  "d": "Anau: Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («anau-ia-kultur»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Anau"
-  ]
- },
- { kimlik:"m-000097", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye shaheinab-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-4199-01-01",
-  "k": "diger",
-  "b": "Esh-Shaheinab: sahip dönemi sona erer — Shaheinab Neolitiği (Orta Sudan)",
-  "gun": "MÖ 4200 (dönem ucu)",
-  "yer": "Esh-Shaheinab / Eş-Şeheynab (Shaheinab) Neolitiği",
-  "d": "Esh-Shaheinab: Shaheinab Neolitiği (Orta Sudan) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («shaheinab-neolitik»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Esh-Shaheinab"
-  ]
- },
- { kimlik:"m-000084", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye mehrgarh-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-4723-01-01",
-  "k": "diger",
-  "b": "Mehrgarh: sahip dönemi sona erer — Mehrgarh Neolitiği (Kaççi Ovası, Belucistan)",
-  "gun": "MÖ 4724 (dönem ucu)",
-  "yer": "Mehrgarh",
-  "d": "Mehrgarh: Mehrgarh Neolitiği (Kaççi Ovası, Belucistan) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («mehrgarh-neolitik»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Mehrgarh"
-  ]
- },
- { kimlik:"m-000073", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye kuahuqiao — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-5249-01-01",
-  "k": "diger",
-  "b": "Kuahuqiao: sahip dönemi sona erer — Kuahuqiao Kültürü",
-  "gun": "MÖ 5250 (dönem ucu)",
-  "yer": "Kuahuqiao / Kuahuqiao Kültürü",
-  "d": "Kuahuqiao: Kuahuqiao Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («kuahuqiao»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Kuahuqiao"
-  ]
- },
+ { kimlik:"m-000211", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"-2049-01-01", k:"diger", b:"Liangzhu: sahip dönemi sona erer — Liangzhu Kültürü", gun:"MÖ 2050 (dönem ucu)", yer:"Liangzhu / Liangzhu Kültürü", d:"Liangzhu: Liangzhu Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Long, T. & Taylor, D., 'A revised chronology for the archaeology of the lower Yangtze, China, based on Bayesian statistical modelling', Journal of Archaeological Science 63 (2015) 115-121 — «Liangzhu: ca. 5500-4000 cal BP» · Long T. & Taylor D. 2015, J. Archaeological Science 63:115-121 (128 tarihli Bayesçi model), doi:10.1016/j.jas.2015.08.019 · https://unnc.globalimpact.cn/en/publications/a-revised-chronology-for-the-archaeology-of-the-lower-yangtze-chi", ic_not_d:"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye liangzhu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: al) dayanak olamaz, değiştirildi. Özet sayfası okundu (nottingham/unnc yayın kaydı). 4000 cal BP (1950 tabanı) ≈ MÖ 2050; atlas -2049 (MÖ 2050) birebir. Arkeolojik/aralık maddesi: yöntem değişmedi. Not: başka çalışmalarda Liangzhu'nun şehir evresi c.2300'de biter; 4000 cal BP kültür-geneli ucudur.", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Liangzhu"], taraflar:["osmanli", "liangzhu"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Liangzhu Kültürü: dönem sona erer (MÖ 2050; kaynağın verdiği dönem sınırı)» (m-019033, devletler.js, -2049-01-01)" },
+ { kimlik:"m-000180", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye turkana-pastoral-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"-2203-01-01", k:"diger", b:"Lothagam North: sahip dönemi sona erer — Turkana Pastoral Neolitiği ('pillar sites' geleneği)", gun:"MÖ 2204 (dönem ucu)", yer:"Lothagam North / Lothagam North Pillar Site (Turkana Gölü, Kenya)", d:"Lothagam North: Turkana Pastoral Neolitiği ('pillar sites' geleneği) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («turkana-pastoral-neolitik»); maddeye özel kaynak yazılmadı · Hildebrand vd. 2018, A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya, PNAS 115(36):8942-8947: platform kullanimi en genis 5,033-4,154 cal BP, en dar 4,871-4,154 cal BP (OxCal 4.3.2, IntCal13)", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Lothagam North"], taraflar:["osmanli", "turkana-pastoral-neolitik"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Turkana Pastoral Neolitiği ('pillar sites' geleneği): son kaynaklı uç» (m-019005, devletler.js, -2203-01-01)" },
+ { kimlik:"m-000114", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"-3249-01-01", k:"diger", b:"Hemudu: sahip dönemi sona erer — Hemudu Kültürü", gun:"MÖ 3250 (dönem ucu)", yer:"Hemudu / Hemudu Kültürü", d:"Hemudu: Hemudu Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Long & Taylor 2015, Journal of Archaeological Science 63, 115-121 — «Hemudu: ca. 7100-5200 cal BP» · Long T. & Taylor D. 2015, J. Archaeological Science 63:115-121 (128 tarihli Bayesçi model), doi:10.1016/j.jas.2015.08.019 · https://unnc.globalimpact.cn/en/publications/a-revised-chronology-for-the-archaeology-of-the-lower-yangtze-chi", ic_not_d:"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye hemudu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alan) dayanak olamaz, değiştirildi. 5200 cal BP (1950 tabanı) ≈ MÖ 3250; atlas -3249 (MÖ 3250) uyumlu. Özet sayfası okundu; makale tam metni açılmadı.", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Hemudu"], taraflar:["osmanli", "hemudu"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Hemudu Kültürü: dönem sona erer (MÖ 3250; kaynağın verdiği dönem sınırı)» (m-018938, devletler.js, -3249-01-01)" },
+ { kimlik:"m-000102", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye anau-ia-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"-3819-01-01", k:"diger", b:"Anau: sahip dönemi sona erer — Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ)", gun:"MÖ 3820 (dönem ucu)", yer:"Anau / Anau IA ve Meana Ufku (Kopet Dağ, İlk Kalkolitik)", d:"Anau: Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («anau-ia-kultur»); maddeye özel kaynak yazılmadı · Heit 2019, Chap. 3, in Pollock, Bernbeck, Ogut (eds), Looking Closely vol. 1: Anau Ia, Anau Kuzey alt tabakalari (OxCal modeli)", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Anau"], taraflar:["osmanli", "anau-ia-kultur"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ): son kaynaklı uç» (m-018930, devletler.js, -3819-01-01)" },
+ { kimlik:"m-000097", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye shaheinab-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"-4199-01-01", k:"diger", b:"Esh-Shaheinab: sahip dönemi sona erer — Shaheinab Neolitiği (Orta Sudan)", gun:"MÖ 4200 (dönem ucu)", yer:"Esh-Shaheinab / Eş-Şeheynab (Shaheinab) Neolitiği", d:"Esh-Shaheinab: Shaheinab Neolitiği (Orta Sudan) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («shaheinab-neolitik»); maddeye özel kaynak yazılmadı · D'Ercole vd. 2024 (PLoS ONE e0309600): Arkell 1949-50 + 1979-80 kazıları kabuk/kömür tarihleri (OxCal 4.4 95.4%); yazarlar Neolitik iskân süresini bu şekilde yorumlar. Tekil kalibre aralıkları: 4611–4171, 4656–4352, 4774–4363 cal", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Esh-Shaheinab"], taraflar:["osmanli", "shaheinab-neolitik"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Shaheinab Neolitiği (Orta Sudan): son kaynaklı uç» (m-018928, devletler.js, -4199-01-01)" },
+ { kimlik:"m-000084", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye mehrgarh-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"-4723-01-01", k:"diger", b:"Mehrgarh: sahip dönemi sona erer — Mehrgarh Neolitiği (Kaççi Ovası, Belucistan)", gun:"MÖ 4724 (dönem ucu)", yer:"Mehrgarh", d:"Mehrgarh: Mehrgarh Neolitiği (Kaççi Ovası, Belucistan) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («mehrgarh-neolitik»); maddeye özel kaynak yazılmadı · Vidale vd. 2025, «New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley» (PubMed 40234596): aseramik mezarlığın başlangıcı MÖ 5200–4900", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Mehrgarh"], taraflar:["osmanli", "mehrgarh-neolitik"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Mehrgarh Neolitiği (Kaççi Ovası, Belucistan): son kaynaklı uç» (m-018923, devletler.js, -4723-01-01)" },
+ { kimlik:"m-000073", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye kuahuqiao — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"-5249-01-01", k:"diger", b:"Kuahuqiao: sahip dönemi sona erer — Kuahuqiao Kültürü", gun:"MÖ 5250 (dönem ucu)", yer:"Kuahuqiao / Kuahuqiao Kültürü", d:"Kuahuqiao: Kuahuqiao Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («kuahuqiao»); maddeye özel kaynak yazılmadı · Long T. & Taylor D. 2015, J. Archaeological Science 63:115-121 (128 tarihli Bayesçi model), doi:10.1016/j.jas.2015.08.019 · https://unnc.globalimpact.cn/en/publications/a-revised-chronology-for-the-archaeology-of-the-lower-yangtze-chi", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Kuahuqiao"], taraflar:["osmanli", "kuahuqiao"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Kuahuqiao Kültürü: dönem sona erer (MÖ 5250; kaynağın verdiği dönem sınırı)» (m-018916, devletler.js, -5249-01-01)" },
  { kimlik:"m-000049", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye ppnb-guney-levant — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-6899-01-01",
   "k": "diger",
@@ -126,35 +35,8 @@ window.OLAYLAR_ARKEOLOJI_GECIS = [
    "Hallan Çemi"
   ]
  },
- { kimlik:"m-000017", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye natufiyen — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-9549-01-01",
-  "k": "diger",
-  "b": "Ain Mallaha (Eynan): sahip dönemi sona erer — Natufiyen Kültürü (Levant)",
-  "gun": "MÖ 9550 (dönem ucu)",
-  "yer": "Ain Mallaha (Eynan)",
-  "d": "Ain Mallaha (Eynan): Natufiyen Kültürü (Levant) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («natufiyen»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Ain Mallaha (Eynan)"
-  ]
- },
- { kimlik:"m-001054", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye ban-chiang-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0001-01-01",
-  "k": "diger",
-  "b": "Ban Chiang: sahip dönemi sona erer — Ban Chiang Kültürü (Kuzeydoğu Tayland)",
-  "gun": "MS 1 (dönem ucu)",
-  "yer": "Ban Chiang",
-  "d": "Ban Chiang: Ban Chiang Kültürü (Kuzeydoğu Tayland) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («ban-chiang-kultur»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yuzyil",
-  "odak_yer": [
-   "Ban Chiang"
-  ]
- },
- { kimlik:"m-001311", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"dis", bolge:1, t:"0349-01-01", k:"diger", b:"Meroe: Kus (Napata–Meroe) Krallığı sona erdi", gun:"MS 349 (dönemin kabul edilen sonu)", yer:"Kush krallığı — Meroe dönemi / Meroe", d:"Meroitik evresini yaşayan Kus (Napata–Meroe) Krallığı'nın Meroe'deki dönemi bu tarihle kapanır.", kaynak:"Treccani, Enciclopedia Italiana, 'Meroe' — «La fine del regno meroitico va posta probabilmente nella seconda metà del sec. III d. C.»", ic_not_d:"DUNYA-1102 hücre 14 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye kush-krallik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak) dayanak olamaz, değiştirildi. Atlas künye aşımı 349 (Aksum fethi ~350 geleneği). Treccani (1935) bitişi MS 3. yy ikinci yarısı verir: çelişki, iki ucu da beyan edilmeli, karar verilmedi. Treccani: Aksumlı bir kral tarafından yıkıldı, adı bilinmiyor. Hakemli güncel kaynak (Ezana yazıtı RIE 189) açılmadı: okunmadı. Madde künye-türevi; yalnız künye kararına bağlı.", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Meroe"], taraflar:["osmanli", "kush-krallik"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Meroe: Kus (Napata–Meroe) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.» ‖ önceki başlık: «Meroe: sahip dönemi sona erer — Kus (Napata–Meroe) Krallığı» ‖ «Meroe Krallığı (Meroitik evre): sona erer» (m-020101, devletler.js, 0349-01-01) kaynak sayılmayan atıf: Encyclopaedia Britannica 'Nubia' — https://www.britannica.com/place/Nubia (okundu, Wayback): 'Napata, about 592. The Kushite capital was then transferred to Meroe'; 'Meroe itself was destroyed between 320 and 350 by an expedition ... Aksum' notu: #580: b'den tasinan kaynak/calisma notu: (Meroe itself was destroyed between 320 and 350 by an expedition that was dispatched by Aeizanes, king of Aksum (Britannica))" },
+ { kimlik:"m-000017", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye natufiyen — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"-9549-01-01", k:"diger", b:"Ain Mallaha (Eynan): sahip dönemi sona erer — Natufiyen Kültürü (Levant)", gun:"MÖ 9550 (dönem ucu)", yer:"Ain Mallaha (Eynan)", d:"Ain Mallaha (Eynan): Natufiyen Kültürü (Levant) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («natufiyen»); maddeye özel kaynak yazılmadı · Richter T, Arranz-Otaegui A, Yeomans L, Boaretto E 2017, Sci Rep 7:17025, doi 10.1038/s41598-017-17096-5 (cal BP->MO: BP-1950) · https://pmc.ncbi.nlm.nih.gov/articles/PMC5717003/", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Ain Mallaha (Eynan)"], taraflar:["osmanli", "natufiyen"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Natufiyen Kültürü (Levant): dönem sona erer (MÖ 9550; kaynağın verdiği dönem sınırı)» (m-018886, devletler.js, -9549-01-01)" },
+ { kimlik:"m-001054", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye ban-chiang-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:false, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"0001-01-01", k:"diger", b:"Ban Chiang: sahip dönemi sona erer — Ban Chiang Kültürü (Kuzeydoğu Tayland)", gun:"MS 1 (dönem ucu)", yer:"Ban Chiang", d:"Ban Chiang: Ban Chiang Kültürü (Kuzeydoğu Tayland) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («ban-chiang-kultur»); maddeye özel kaynak yazılmadı · Higham C., Higham T., Douka K. 2019, 'Dating the Bronze Age of Southeast Asia. Why does it matter?', Journal of Indo-Pacific Archaeology 43: 43-67 (Ban Chiang bölümü, 1974 kazısı; en erken Neolitik gömü, kemik kolajeni)", kaynak_turu:"yazili", kesinlik:"yuzyil", odak_yer:["Ban Chiang"], taraflar:["osmanli", "ban-chiang-kultur"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Ban Chiang Kültürü (Kuzeydoğu Tayland): son kaynaklı uç» (m-019885, devletler.js, 0001-01-01)" },
  { kimlik:"m-001735", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0550-01-01",
   "k": "diger",

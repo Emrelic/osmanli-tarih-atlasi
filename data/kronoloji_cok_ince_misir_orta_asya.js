@@ -34,11 +34,7 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     taraflar:["darfur","mehdi"], etiket:["konu-siyasi"] },
 
   // ── MEHDÎ DEVLETİ (Sudan) ──
-  { kimlik:"m-016231","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1881-08-12", yer_id:"Kosti", k:"askeri",tur:"askeri", b:"Ebâ adası baskını: Mehdî, üzerine gönderilen hükümet askerini bozdu",
-    gun:"12 Ağustos 1881 (16 Ramazan 1298)", yer:"Ebâ adası (Beyaz Nil)", kisiler:"Muhammed Ahmed el-Mehdî · Mehmed Rauf Paşa",
-    d:"Genel Vali Rauf Paşa'nın Mehdî'yi Hartum'a getirmek için gönderdiği askerler adaya yaklaşınca Muhammed Ahmed ani bir baskınla onları yenilgiye uğrattı. Ardından Kordofan'daki Nûbe dağlarına (Kadîr) çekildi.",
-    kaynak:"TDV: muhammed-ahmed-el-mehdi — '…onları yenilgiye uğrattı, yüzerek kaçabilenler canlarını kurtardı (16 Ramazan 1298 / 12 Ağustos 1881).'",
-    taraflar:["mehdi"], etiket:["konu-siyasi"] },
+  { kimlik:"m-016231", toprak:false, onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1881-08-12", yer_id:"Kosti", k:"askeri", tur:"askeri", b:"Ebâ adası baskını: Mehdî, üzerine gönderilen hükümet askerini bozdu", gun:"12 Ağustos 1881 (16 Ramazan 1298)", yer:"Ebâ adası (Beyaz Nil)", kisiler:"Muhammed Ahmed el-Mehdî · Mehmed Rauf Paşa", d:"Genel Vali Rauf Paşa'nın Mehdî'yi Hartum'a getirmek için gönderdiği askerler adaya yaklaşınca Muhammed Ahmed ani bir baskınla onları yenilgiye uğrattı. Ardından Kordofan'daki Nûbe dağlarına (Kadîr) çekildi. Bu olayla Mehdî isyanı başladı.", kaynak:"TDV: muhammed-ahmed-el-mehdi — '…onları yenilgiye uğrattı, yüzerek kaçabilenler canlarını kurtardı (16 Ramazan 1298 / 12 Ağustos 1881).' · TDV İslâm Ansiklopedisi, Muhammed Ahmed el-Mehdî https://islamansiklopedisi.org.tr/muhammed-ahmed-el-mehdi", taraflar:["mehdi", "turk-misir-sudani"], etiket:["konu-siyasi"], odak_yer:["Hartum"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Muhammed Ahmed el-Mehdî Ebâ adasında Hartum'dan gönderilen hükümet askerini yendi; Mehdî isyanı başladı (16 Ramazan 1298).» (m-028167, devletler.js, 1881-08-12)" },
   { kimlik:"m-016236","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1881-12-08", yer_id:"Kordofan", k:"askeri",tur:"askeri", b:"Fâşûdâ valisi Râşid Eymen Kadîr'de Mehdî'ye yenilip öldü",
     gun:"8 Aralık 1881 (16 Muharrem 1299)", yer:"Kadîr dağı", kisiler:"Râşid Eymen",
     d:"Fâşûdâ Valisi Râşid Eymen 1400 kişilik bir kuvvetle Mehdî'nin üzerine yürüdü; durumu önceden öğrenen Mehdî hükümet kuvvetlerini bozguna uğrattı, vali savaş alanında öldü.",
@@ -61,12 +57,6 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     taraflar:["mehdi"], etiket:["konu-siyasi"] },
 
   // ── ÇAĞATAY HANLIĞI ──
-  { kimlik:"m-007435","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1266-01-01", yer_id:"Semerkant", k:"siyasi",tur:"siyasi", b:"Kubilay destekli Barak Han, Mübârek Şah'ı indirip Çağatay tahtına çıktı",
-    gun:"(kaynak yıl verir)", yer:"Mâverâünnehir", kisiler:"Barak Han · Mübârek Şah · Kubilay Han",
-    d:"Algu'nun 1266'da ölümünden sonra Ergene Hatun'un oğlu Mübârek Şah han ilan edildi; aynı yıl Kubilay Han'ın desteklediği Çağatay torunu Barak Han onu tahttan indirerek kendisini han ilan etti (1266-1271).",
-    kaynak:"TDV: cagatay-hanligi (ÇAĞATAY HANLIĞI, Abdülkadir Yuvalı) — 'Fakat aynı yıl içinde Kubilay Han tarafından desteklenen … Barak Han, Mübârek Şah'ı tahttan indirerek kendisini Çağatay hanı ilân etti (1266-1271).'",
-    ic_not_t:"TDV yalnız yıl verir.",
-    taraflar:["cagatay"], etiket:["konu-siyasi"] },
   { kimlik:"m-007475","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1269-01-01", yer_id:"Taraz (Evliya-Ata)", k:"siyasi",tur:"siyasi", b:"Talas kurultayı: yerleşik-göçebe çekişmesine geçici çözüm",
     gun:"(kaynak yıl verir)", yer:"Talas ovası", kisiler:"Barak Han · Kaydu",
     d:"Talas ovasında toplanan kurultayda hanlığın kuruluşundan beri süren yerleşik-göçebe mücadelesine geçici de olsa bir çözüm bulundu. Barak'tan sonraki Nikibey ve Buka Timur hanlar Ögedeyli Kaydu'nun vasalı durumuna düştü.",

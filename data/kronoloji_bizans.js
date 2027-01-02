@@ -378,12 +378,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Despot Theodoros idaresinde Mora, imparatorluğun en canlı parçası hâline geldi ve Mistra bir düşünce merkezine dönüştü. Bizans'ın son kültürel parlaması başkentte değil burada yaşandı.",
   kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), Morea/Mistra bolumu (\"The situation in the Peloponnesus\") — okunan:  [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-009246","toprak":false,  t:"1411-01-01", b:"Musa Çelebi İstanbul'u kuşattı", tur:"savas",
-  onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"İstanbul",
-  d:"Fetret devrinin taraflarından Musa Çelebi, Bizans'ın kardeşine verdiği destek yüzünden başkenti kuşattı. İmparatorluk şehzadeler arasında taraf tutarak ayakta kalmaya çalışıyordu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mûsâ Çelebi» https://islamansiklopedisi.org.tr/musa-celebi — «Daha sonra 1411 sonbaharında ansızın İstanbul önlerine gelip şehri kuşattı» ; el-kitabi",
-  ic_not_t:"eski gün 1411-06-01 TDV'de yok; TDV (ham metin 14 Ekim 2026 okundu) yalnız «1411 sonbaharı» der — mevsim ay değildir ⇒ yıl düzeyi (1411-01-01). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014); olaylar_ek3 ve savaslar.js birlikte düzeltildi." },
 
 { kimlik:"m-009273","toprak":true,  odak_yer:["Karabiga"], t:"1413-07-05", b:"Çelebi Mehmed birliği sağladı — Bizans'ın kazandığı alan daraldı", tur:"siyaset",
   onem:4, dunya:2, kapsam:"dis", etiket:["siyaset","konu-siyasi"],

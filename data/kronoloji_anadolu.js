@@ -422,19 +422,9 @@ window.KRONOLOJI_ANADOLU = [
 
 
 
-{ kimlik:"m-005058","toprak":false,  taraflar:["selcuklu"], t:"1096-10-21", b:"Halk Haçlı Seferi'nin (Pierre l'Ermite) imhası", tur:"savas",
-  onem:3, dunya:3, kapsam:"dis", etiket:["Haçlı Seferi", "Pierre l'Ermite", "konu-askeri"],
-  yer_id:"İznik",
-  d:"I. Kılıcarslan, keşiş Pierre l'Ermite idaresindeki köylü ve maceracılardan oluşan Halk Haçlı Seferi ordusunu 1 Zilkade 489 / 21 Ekim 1096'da hemen hemen tamamen imha etti.",
-  kaynak:"selcuklular" },
 
 
 
-{ kimlik:"m-005147","toprak":false,  taraflar:["selcuklu"], t:"1101-01-01", b:"Niksar'da Haçlı ordusunun yok edilmesi", tur:"savas",
-  onem:3, dunya:3, kapsam:"dis", etiket:["Haçlı Seferi", "Danişmendliler", "ittifak", "konu-askeri", "konu-diplomasi"],
-  yer_id:"Niksar",
-  d:"I. Kılıcarslan, Danişmendli Gümüştegin Gazi ile ittifak yaparak Antakya Prinkepsi Bohemound'u kurtarmak için Niksar'a yürüyen Lombard Haçlı ordusuna karşı 1101'de parlak bir zafer kazandı; diğer Haçlı güçleri de Ereğli (Konya) yakınlarında yok edildi.",
-  kaynak:"selcuklular" },
 
 
 
@@ -444,11 +434,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Güneydoğu Anadolu beylerine güvenerek Büyük Selçuklu Hükümdarı Muhammed Tapar'ın Musul valisi Çavlı Sakavu ile savaşa giren I. Kılıcarslan, müttefiklerinin ayrılması üzerine esir düşmemek için Habur çayına atını sürdü ve boğularak öldü (500/1107).",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005249","toprak":false,  taraflar:["selcuklu"], t:"1110-01-01", b:"Melikşah (Şâhinşah)'ın Konya'da tahta çıkışı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["Melikşah", "taht", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"Büyük Selçuklu Sultanı Muhammed Tapar, Anadolu'daki otorite boşluğu üzerine I. Kılıcarslan'ın büyük oğlu Melikşah'ı (Şâhinşah) Konya'ya gönderdi; Melikşah 503 (1110) yılında tahta oturdu.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005297", toprak:false, taraflar:["selcuklu", "danismendli"], t:"1116-01-01", b:"I. Mesud'un kardeşinden tahtı alması", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", etiket:["Mesud", "taht kavgası", "Danişmendliler", "konu-hanedan", "hanedan", "konu-siyasi"], yer_id:"Konya", d:"Kayınpederi Danişmendli Emîr Gazi'nin desteğiyle Mesud, hükümdarlığı ağabeyi Melikşah'ın elinden aldı (510/1116); Melikşah'ın gözlerine mil çekildi ve ertesi yıl öldürüldü. Mesud, I. Kılıcarslan'ın oğluydu; bu destek Danişmendlileri yeniden önemli bir siyasî güç hâline getirdi.", kaynak:"mesud-i · TDV: selcuklular (SELÇUKLULAR); TDV: danismendliler", gun:"510 / 1116 (yalnız yıl biliniyor)", kisiler:"I. Mesud, Melikşah (Şâhinşah), Emîr Gazi", ic_not_alinti:"Kardeşi Mesud, dirayetli bir hükümdar olan kayınpederi Dânişmendli Emîr Gazi’nin yardımıyla hükümdarlığı Melikşah’ın elinden aldı (510/1116).", ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «I. Mesud, kayınpederi Dânişmendli Emîr Gazi'nin desteğiyle Selçuklu tahtını aldı» (m-005294, kronoloji_cok_once1281_anadolu.js, 1116-01-01 · 510/1116 (TDV yıl verir)) metni: «Kılıcarslan'ın oğlu Mesud, ağabeyi Melikşah'ı Dânişmendli Emîr Gazi'nin yardımıyla tahttan indirdi. Bu sayede Dânişmendliler yeniden önemli bir siyasî güç hâline geldi.» notu: Melikşah'ın tahta çıkışı 503/1110 ayrı madde açılmadı (15 madde tavanı)." },
 
@@ -519,11 +504,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"İç ve dış ticareti geliştirmek amacıyla ticaret yollarının güvenliğini sağlamaya yönelik politika çerçevesinde Karadeniz kıyısındaki önemli liman şehri Amisos (Samsun) yaklaşık 1185'te fethedildi; bu, Sinop ve Antalya ile birlikte Selçuklu deniz ticaret ağının temel taşlarından biri oldu.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-006226","toprak":false,  taraflar:["selcuklu"], t:"1192-08-26", b:"II. Kılıcarslan'ın ölümü", tur:"son",
-  onem:3, dunya:2, kapsam:"ic", etiket:["Kılıcarslan", "ölüm", "Aksaray", "konu-siyasi", "konu-kisiler"],
-  yer_id:"Aksaray",
-  d:"II. Kılıcarslan, Aksaray kuşatması sırasında 26 Ağustos 1192'de öldü ve Konya'ya defnedildi. Yerine oğlu I. Gıyâseddin Keyhusrev geçti.",
-  kaynak:"kilicarslan-ii" },
 
 { kimlik:"m-006266","toprak":false,  taraflar:["selcuklu"], t:"1196-01-01", b:"II. Süleyman Şah'ın kardeşini tahttan indirmesi", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["taht kavgası","Keyhusrev","taht-kavgasi","konu-isyan","konu-hanedan"],
@@ -583,11 +563,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. İzzeddin Keykâvus 1217'de Sivas'ta kendi adını taşıyan darüşşifayı (hastane) yaptırdı; sultan 1220'de bu hastanenin türbesine defnedildi.",
   kaynak:"bimaristan" },
 
-{ kimlik:"m-006662","toprak":false,  taraflar:["selcuklu"], t:"1220-01-01", b:"I. Keykâvus'un ölümü, I. Alâeddin Keykubad'ın tahta çıkışı", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"ic", etiket:["veraset", "Keykubad", "konu-kisiler", "konu-hanedan"],
-  yer_id:"Sivas",
-  d:"I. İzzeddin Keykâvus Şevval 616 (Ocak 1220) içinde Viranşehir yakınında öldü; kardeşi I. Alâeddin Keykubad Sivas'ta sultan ilân edilip ardından Konya'da halifenin de tasdikiyle tahta oturdu.",
-  kaynak:"keykubad-i" },
 
 
 { kimlik:"m-006720","toprak":false,  odak_yer:["Antalya","Alanya"], taraflar:["selcuklu"], t:"1223-01-01", b:"Venedik ve Kıbrıs Frankları ile ticarî antlaşmalar", tur:"idari",
@@ -679,11 +654,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"1244 yılında Konya'da Şems-i Tebrîzî ile karşılaşan Mevlânâ Celâleddîn-i Rûmî'nin coşkulu tasavvuf anlayışı bu buluşmayla şekillendi; bu dönem Mevlevîliğin fikrî temellerinin atıldığı süreç olarak kabul edilir.",
   kaynak:"celaleddin-i-rumi; TDV Şems-i Tebrîzî (Eflâkî: Konya'ya 26 Cemâziyelâhir 642 / 29 Kasım 1244); B. A. Çetinkaya, Mevlana'nın Hakikat Temaşa Ettiği Ayna: Tebrizli Şems, EKEV Akademi Dergisi 10/29 (2006), dn.52 (Füruzanfer, Mevlana Celaleddin s.75: 26 Cemazelahir 642 / 29 Kasım 1244)", ic_not_t:"UMIT 15.12.2026 (koordinatör görevi A2): t 1244-01-01 → 1244-11-29. Kaynaklar: TDV 'Şems-i Tebrîzî' (Eflâkî) ve Çetinkaya 2006 dn.52 (Füruzanfer'e atıfla) aynı günü verir; tabular hicrî çeviri 26 Cemâziyelâhir 642 = 29 Kasım 1244 Jülyen (1582 öncesi, kaynak günü yazıldı, çevrilmedi). BAĞIMSIZLIK SINIRI: iki kaynak da Eflâkî'ye (Menâkıbü'l-ârifîn) dayanır; ikinci BAĞIMSIZ birincil kaynak (Sipehsâlâr, Sultan Veled) okunmadı. ÇELİŞKİLER: (1) Çetinkaya gövdesi '23 Ekim 1244' yazar, kendi dn.52 ise 29 Kasım der (iç tutarsızlık); (2) Füruzanfer günü 'Cumartesi' verir, Jülyen 29 Kasım 1244 Salı'ya düşer (hafta günü güvenilmez); (3) Füruzanfer başka yerde yılı 1245 verir; (4) bazı kaynaklar ilk karşılaşmayı Konya değil Dımaşk/Halep gösterir (Eflâkî II s.193, Füruzanfer s.185; TDV aktarımı) — 1244 Konya karşılaşması Eflâkî'nin geleneğidir. İki bağımsız kaynakla çürütme yok → TDV günü esas. Geri alma kolay: bağımsız kaynak 23 Ekim ya da başka gün verirse t değişir; çift teyit yoksa 'kesin' sayılmaz (CELISKI Ç-TARTISMA-3)." },
 
-{ kimlik:"m-007078","toprak":false,  taraflar:["selcuklu"], t:"1246-01-01", b:"II. Gıyâseddin Keyhusrev'in ölümü, II. İzzeddin Keykâvus'un tahta çıkışı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["veraset", "Keykâvus", "konu-kisiler", "konu-hanedan"],
-  yer_id:"Alanya",
-  d:"II. Gıyâseddin Keyhusrev 1246'da yaklaşık yirmi beş yaşında Alâiye'de öldü. Devlet adamları oğlu II. İzzeddin Keykâvus'u Akşehir'in Altuntaş köyünde sultan ilân etti (643/1246).",
-  kaynak:"keyhusrev-ii" },
 
 
 { kimlik:"m-007170","toprak":false,  taraflar:["selcuklu"], t:"1251-01-01", b:"Karatay Medresesi'nin inşası", tur:"mimari",
@@ -698,18 +668,8 @@ window.KRONOLOJI_ANADOLU = [
   d:"Celâleddin Karatay ve II. Keykubad'ın ölümünden sonra anlaşmazlığa düşen II. İzzeddin Keykâvus ile IV. Kılıcarslan, Kayseri yakınındaki Ahmedhisarı'nda savaştı; Kılıcarslan yenilerek Kayseri'de müstakil sultanlığını kaybetti (652/1254).",
   kaynak:"keykavus-ii" },
 
-{ kimlik:"m-007268","toprak":false,  taraflar:["selcuklu"], t:"1257-05-01", b:"II. Keykâvus'un yeniden tahta çıkışı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["taht", "Baycu Noyan", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"Moğol kumandanı Baycu'nun Anadolu'dan ayrılmasından sonra II. İzzeddin Keykâvus, 14 Rebîülâhir 655 / 1 Mayıs 1257'de Konya'da tekrar tahta oturtuldu.",
-  kaynak:"selcuklular" },
 
 
-{ kimlik:"m-007385","toprak":false,  taraflar:["selcuklu"], t:"1262-01-01", b:"II. Keykâvus'un Bizans'a sığınması ve Dobruca'ya Türkmen yerleşimi", tur:"vassal",
-  onem:3, dunya:3, kapsam:"dis", etiket:["Bizans", "Dobruca", "Sarı Saltuk", "göç", "konu-siyasi", "konu-demografi"],
-  yer_id:"İstanbul",
-  d:"Moğol hâkimiyetini kabul etmek istemeyen II. İzzeddin Keykâvus, askerleri ve kendisine bağlı Türkmenlerle birlikte İstanbul'a gidip Bizans İmparatoru VIII. Mikhail Palaiologos'a sığındı (660/1262). Beraberindeki Türkmenler -aralarında Sarı Saltuk da vardı- Dobruca'ya yerleştirildi; bugün Moldova'da yaşayan Gagauzlar bu Türkmenlerin torunlarıdır.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-007416","toprak":false,  taraflar:["selcuklu"], t:"1264-01-01", b:"İnce Minareli Medrese (Sahip Ata Dârülhadisi)'nin inşası", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["İnce Minareli Medrese","Konya","Sahip Ata","imar","konu-imar","konu-egitim"],
@@ -717,11 +677,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Selçuklu veziri Sâhib Ata Fahreddin Ali tarafından mimar Kölük b. Abdullah'a Konya'da yaptırılan dârülhadis (hadis medresesi), bitişiğindeki cami ve ince minaresiyle tanınır; yapının kesin inşa tarihi belirsiz olmakla birlikte 1265 tarihli vakfiye kaydından önceye aittir.",
   kaynak:"ince-minareli-medrese" },
 
-{ kimlik:"m-007436","toprak":false,  taraflar:["selcuklu"], t:"1266-01-01", b:"IV. Kılıcarslan'ın Moğollar tarafından öldürtülmesi", tur:"son",
-  onem:3, dunya:1, kapsam:"ic", etiket:["Muînüddin Pervâne", "suikast", "konu-siyasi", "konu-kisiler"],
-  yer_id:"Konya",
-  d:"Vezir Muînüddin Pervâne, Sinop'u mülk olarak almaya zorladığı IV. Kılıcarslan'ı Moğollara öldürttü (664/1266) ve yerine onun çocuk yaştaki oğlu III. Gıyâseddin Keyhusrev'i geçirdi; devlete rakipsiz olarak Pervâne hâkim oldu.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-007523","toprak":false,  taraflar:["selcuklu"], t:"1272-01-01", b:"Kastamonu Ali b. Pervâne Hastahanesi'nin inşası", tur:"bilim",
   onem:2, dunya:1, kapsam:"ic", etiket:["hastane","Kastamonu","imar","konu-bilim","konu-imar"],
@@ -890,11 +845,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Hasankeyf hükümdarı Dâvud'un kardeşi İmâdüddin Ebû Bekir, Harput'ta Hasankeyf kolundan ayrı, bağımsız bir Artuklu hâkimiyeti kurdu. Böylece Harput kolu ikinci kez ayrı bir yönetim olarak ortaya çıktı ve 1234'teki Selçuklu fethine kadar sürdü.",
   kaynak:"harput" },
 
-{ kimlik:"m-006301","toprak":false,  taraflar:["artuklu"], t:"1199-01-01", b:"Eyyûbîler Mardin kuşatmasından çekildi", tur:"savas",
-  onem:3, dunya:1, kapsam:"dis", etiket:["savas", "Mardin", "Eyyubi", "konu-askeri"],
-  yer_id:"Mardin",
-  d:"Eyyûbî kuvvetleri Mardin'i kuşatmalarına rağmen şehri ele geçiremeyip kuşatmadan çekildi. Mardin Artukluları böylece bağımsızlıklarını bir süre daha koruyabildi.",
-  kaynak:"artuklular" },
 
 { kimlik:"m-006319","toprak":false,  taraflar:["artuklu"], t:"1200-01-01", b:"Nâsırüddin Mahmud Hasankeyf-Âmid tahtına çıktı", tur:"hukumdar",
   onem:4, dunya:3, kapsam:"ic", etiket:["hukumdar", "Amid", "Nasireddin Mahmud", "konu-hanedan"],
@@ -1386,11 +1336,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu'ya ilerleyen Moğol ordusu kumandanı Baycu Noyan ile Hetum I arasında ön bir anlaşma yapıldı; bu, krallığın Memlükler yerine Moğollarla ittifak stratejisinin ilk adımıydı.",
   kaynak:"Stewart, The Armenian Kingdom and the Mamluks (2001); ikincil özetten derlendi" },
 
-{ taraflar: ["kilikya-ermeni", "mogol-imparatorlugu"], kimlik:"m-007098","toprak":false,  t:"1247-01-01", b:"Kral Hetum I, Karakurum'a elçi gönderip Moğollarla ilk temas kurdu", tur:"ittifak",
-  onem:3, dunya:2, kapsam:"dis", etiket:["Moğol", "ittifak", "Sempat", "konu-diplomasi"],
-  
-  d:"Kral Hetum I, kardeşi Sparapet Sempat'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı bir ittifak zemini aradı — krallığın sonraki on yıllarına damgasını vuracak Moğol ittifakı siyasetinin ilk adımıydı. Hetum'un 1254'teki bizzat ziyareti bu temasın devamıdır (Bournoutian 2006, s.45).",
-  kaynak:"Bournoutian, A Concise History of the Armenian People (2006)", yer_id:"Karakurum" },
 
 { kimlik:"m-007171","toprak":false,  odak_yer:["Silifke"], taraflar:["kilikya-ermeni"], t:"1251-01-01", b:"Korikos deniz kalesi Hetum I döneminde genişletildi", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["Korikos","kale","tahkimat","imar","konu-askeri","konu-imar"],

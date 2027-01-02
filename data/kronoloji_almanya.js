@@ -355,10 +355,6 @@ window.KRONOLOJI_ALMANYA = [
 // V. FRANSIZ İHTİLALİ, NAPOLYON VE PRUSYA REFORMLARI (1790-1815)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-014128","toprak":false,  t:"1790-01-31", devlet:"prusya", b:"Prusya-Osmanlı ittifak antlaşması", tur:"ittifak", onem:3, dunya:3, kapsam:"dis", 
-  etiket:["diplomasi","ittifak","brandenburg-prusya","konu-diplomasi"],
-  d:"Avusturya ve Rusya'nın Osmanlı'ya karşı savaşı sürerken imzalanan antlaşma, Prusya'yı Osmanlı'nın savunma müttefiki ilan etti. Antlaşma çok geçmeden Prusya'nın diplomatik önceliklerini Lehistan meselesine çevirmesiyle fiilen işlevsiz kaldı, ama Reichenbach Konvansiyonu'nun zeminini hazırladı.",
-  kaynak:"TDV `prusya`: 31 Ocak 1790 Prusya-Osmanlı ittifak antlaşması imzalanır — okundu", yer_id:"İstanbul" },
 
 { kimlik:"m-014136","toprak":false,  t:"1790-07-27", devlet:"prusya", b:"Reichenbach Konvansiyonu — Prusya baskısıyla Avusturya'nın barışa zorlanması", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","brandenburg-prusya","konu-diplomasi"],

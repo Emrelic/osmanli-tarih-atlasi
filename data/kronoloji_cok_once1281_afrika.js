@@ -66,19 +66,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   gun:"477 (1084) — TDV yıl verir" },
 
 
-{ kimlik:"m-005559","toprak":false,  t:"1139-01-01", b:"Murâbıtlar Muvahhidler'e karşı büyük bir zafer kazandı", tur:"savas", onem:2, dunya:1, kapsam:"ic",
-  etiket:["savas","konu-askeri"], yer:"Mağrib-i Aksâ", taraflar:["murabitlar","muvahhidler"],
-  odak_yer:["Merakeş","Fas"],
-  d:"İbn Tûmert'in Sûs'ta başlattığı ve Merakeş'e baskınlarla süren Muvahhid hareketine karşı Ali b. Yûsuf'un orduları büyük bir zafer kazandı. Ancak bu başarı kalıcı olmadı; Ali'nin son yıllarında Mağrib'deki merkezlerin çoğu Muvahhidler'e geçti.",
-  kaynak:"TDV: murabitlar — 'Murâbıtlar 534’te (1139-40) Muvahhidler’e karşı büyük bir zafer kazandılar'",
-  gun:"534 (1139-40) — TDV yıl verir; ilk milâdî yıl yazıldı" },
 
-{ kimlik:"m-005595","toprak":false,  t:"1143-01-01", b:"Ali b. Yûsuf öldü; yerine oğlu Tâşfîn b. Ali geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["murabitlar"],
-  yer_id:"Merakeş",
-  d:"Otuz yedi yıl hüküm süren ve Merakeş'i büyük bir başşehre dönüştüren Ali b. Yûsuf öldü. Yerine geçen oğlu Tâşfîn iki yıl kadar süren saltanatını Muvahhidler'le savaşarak geçirdi.",
-  kaynak:"TDV: murabitlar — '537’de (1143) ölen Ali b. Yûsuf’un yerine tahta çıkan oğlu Tâşfîn iki yıl kadar süren hükümdarlık dönemini Muvahhidler’le savaşarak geçirdi'",
-  gun:"537 (1142-43) — TDV '1143' verir" },
 
 
 { kimlik:"m-005617","toprak":false,  t:"1145-01-01", b:"Tâşfîn b. Ali Vehrân'da kaçarken uçurumdan düşerek öldü; Merakeş'te taht kavgası başladı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
@@ -98,12 +86,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   gun:"14 Ramazan 524 / 21 Ağustos 1130 — GÜN kaynaktan" },
 
 
-{ kimlik:"m-005835","toprak":false,  t:"1163-01-01", b:"Abdülmü'min el-Kûmî'nin yerine oğlu Ebû Ya'kūb Yûsuf geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["muvahhidler"],
-  yer_id:"Merakeş",
-  d:"Muvahhidler'i dinî-siyasî bir hareketten Mağrib ve Endülüs'ü kapsayan bir imparatorluğa dönüştüren Abdülmü'min el-Kûmî'nin ardından Ebû Ya'kūb Yûsuf tahta geçti. Onun döneminde sınırlar genişlemese de iç isyanlar bastırıldı ve siyasî istikrar korundu.",
-  kaynak:"TDV: muvahhidler — 'Ebû Ya‘kūb Yûsuf b. Abdülmü’min (1163-1184)'; TDV: hafsiler — Abdülmü'min dönemi '(1130-1163)'",
-  gun:"1163 — TDV yalnız saltanat aralığı verir; gün yok" },
 
 
 { kimlik:"m-006079","toprak":false,  t:"1184-01-01", b:"Ebû Yûsuf el-Mansûr Muvahhid tahtına çıktı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
@@ -145,12 +127,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: meriniler — '660’ta (1262) onları mağlûp eden Ebû Yûsuf, Tâmesnâ ve Rif’i topraklarına katıp hâkimiyetini Vâdîümmürrebî’ye kadar genişletti'",
   gun:"660 (1261-62) — TDV '1262' verir" },
 
-{ kimlik:"m-007401","toprak":false,  t:"1263-01-01", b:"Merînîler Muvahhid başşehri Merakeş'i kuşattı ama alamadı", tur:"savas", onem:2, dunya:1, kapsam:"ic",
-  etiket:["savas","konu-askeri"], yer:"Merakeş", taraflar:["merini","muvahhidler"],
-  yer_id:"Merakeş",
-  d:"Ebû Yûsuf Ya'kūb büyük bir ordunun başında Merakeş'i kuşattı. Şehirlilerin şiddetli direnci ve zaman zaman Kastilya ile Abdülvâdîler'in desteği sayesinde Muvahhidler şehri birkaç yıl daha ellerinde tutabildi.",
-  kaynak:"TDV: meriniler — 'büyük bir ordunun başında Muvahhidler’in başşehri Merakeş’i kuşattı (661/1263), ancak ele geçiremedi'",
-  gun:"661 (1262-63) — TDV '1263' verir" },
 
 { kimlik:"m-007462","toprak":false,  t:"1268-01-01", b:"Merînîler, Muvahhidler'e yardım eden Abdülvâdîler'i Vâdîtelâğ'da bozguna uğrattı", tur:"savas", onem:2, dunya:1, kapsam:"ic",
   etiket:["savas","konu-askeri"], yer:"Vâdîtelâğ", taraflar:["merini","zeyyani","muvahhidler"],
@@ -212,19 +188,9 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
 
 // ─── MAĞRİB: Zîrîler ve Hammâdîler ──────────────────────────────────
 
-{ kimlik:"m-004243","toprak":false,  t:"1016-01-01", b:"Bâdîs b. Mansûr, Kal'atü Benî Hammâd kuşatmasında öldü; yerine oğlu Muiz b. Bâdîs geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","savas","konu-siyasi"], yer:"Kal'atü Benî Hammâd", taraflar:["ziriler","hammadiler"],
-  yer_kon:[35.81,4.79],
-  d:"Amcası Hammâd'ın bağımsızlık ilânı üzerine onun merkezi Kal'a'yı kuşatan Zîrî hükümdarı Bâdîs kuşatma sırasında öldü. Yerine geçen oğlu Muiz döneminde (1016-1062) Zîrîler Kuzey Afrika'daki en güçlü devirlerini yaşadı.",
-  kaynak:"TDV: ziriler (ZÎRÎLER) — 'Bâdîs b. Mansûr 406 (1016) yılında Hammâdîler’in merkezi Kal‘atü Benî Hammâd’ın kuşatılması esnasında öldü'",
-  gun:"406 (1015-16) — TDV '1016' verir" },
+{ kimlik:"m-004243", toprak:false, t:"1016-01-01", b:"Bâdîs b. Mansûr, Kal'atü Benî Hammâd kuşatmasında öldü; yerine oğlu Muiz b. Bâdîs geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "savas", "konu-siyasi"], yer:"Kal'atü Benî Hammâd", taraflar:["ziriler", "hammadiler"], yer_kon:[35.81, 4.79], d:"Amcası Hammâd'ın bağımsızlık ilânı üzerine onun merkezi Kal'a'yı kuşatan Zîrî hükümdarı Bâdîs kuşatma sırasında öldü. Yerine geçen oğlu Muiz döneminde (1016-1062) Zîrîler Kuzey Afrika'daki en güçlü devirlerini yaşadı.", kaynak:"TDV: ziriler (ZÎRÎLER) — 'Bâdîs b. Mansûr 406 (1016) yılında Hammâdîler’in merkezi Kal‘atü Benî Hammâd’ın kuşatılması esnasında öldü' · https://islamansiklopedisi.org.tr/ziriler", gun:"406 (1015-16) — TDV '1016' verir", odak_yer:["Kayrevan"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Bâdîs Kal'atü Benî Hammâd kuşatması sırasında öldü; oğlu Muiz b. Bâdîs hükümdar oldu (406, 1016).» (m-021764, devletler.js, 1016-01-01)" },
 
-{ kimlik:"m-004346","toprak":false,  t:"1028-01-01", b:"Hammâd b. Bulukkîn öldü; yerine oğlu Kāid geçti", tur:"hukumdar", onem:1, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","konu-siyasi"], yer:"Kal'atü Benî Hammâd", taraflar:["hammadiler"],
-  yer_kon:[35.81,4.79],
-  d:"Zîrî Sultanı Muiz ile antlaşma yapıp bütün Merkezî Mağrib'in hükümdarı olarak tanınan Hammâd'ın ardından oğlu Kāid tahta geçti. Kāid babasının antlaşmasını bozdu; iki yıllık mücadeleden sonra taraflar yeniden uzlaştı.",
-  kaynak:"TDV: hammadiler (HAMMÂDÎLER) — emîr listesi 'Kāid 419 (1028)'; 'Hammâd el-Berberî (1015-1028)'",
-  gun:"419 (1028) — TDV yıl verir" },
+{ kimlik:"m-004346", toprak:false, t:"1028-01-01", b:"Hammâd b. Bulukkîn öldü; yerine oğlu Kāid geçti", tur:"hukumdar", onem:1, dunya:1, kapsam:"ic", etiket:["hukumdar", "konu-siyasi"], yer:"Kal'atü Benî Hammâd", taraflar:["hammadiler"], yer_kon:[35.81, 4.79], d:"Zîrî Sultanı Muiz ile antlaşma yapıp bütün Merkezî Mağrib'in hükümdarı olarak tanınan Hammâd'ın ardından oğlu Kāid tahta geçti. Kāid babasının antlaşmasını bozdu; iki yıllık mücadeleden sonra taraflar yeniden uzlaştı.", kaynak:"TDV: hammadiler (HAMMÂDÎLER) — emîr listesi 'Kāid 419 (1028)'; 'Hammâd el-Berberî (1015-1028)' · https://islamansiklopedisi.org.tr/hammadiler", gun:"419 (1028) — TDV yıl verir", odak_yer:["Bicâye"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Hammâd b. Bulukkîn öldü; yerine oğlu Kāid geçti.» (m-021826, devletler.js, 1028-01-01)" },
 
 { kimlik:"m-004538","toprak":true,  t:"1049-01-01", b:"Muiz b. Bâdîs hutbeyi Abbâsî halifesi adına okutup Fâtımîler'den koptu", tur:"bolunme", onem:3, dunya:2, kapsam:"ic",
   etiket:["bolunme","konu-dini","konu-siyasi"], yer:"Kayrevan", taraflar:["ziriler"],
@@ -252,12 +218,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: hammadiler — emîr listesi 'Mansûr 481 (1089)'; 'Nâsır’ın halefi Mansûr (1089-1105), Hammâdîler’den ilk sikke darbettiren … hükümdardır'",
   gun:"481 (1088-89) — TDV '1089' verir" },
 
-{ kimlik:"m-005509","toprak":false,  t:"1135-01-01", b:"Hammâdîler'in Mehdiye'ye karşı kara ve deniz harekâtı başarısız oldu", tur:"savas", onem:2, dunya:1, kapsam:"ic",
-  etiket:["savas","konu-askeri"], yer:"Mehdiye", taraflar:["hammadiler","ziriler"],
-  yer_id:"Mehdiye",
-  d:"Hammâdî hükümdarı Yahyâ, Tevzer Kalesi'ni aldıktan sonra kuzenlerinin elindeki Zîrî başşehri Mehdiye'ye karadan ve denizden saldırdı, ancak başarı sağlayamadı. İki Sanhâce hânedanının çekişmesi, ikisini de Norman ve Muvahhid tehdidi karşısında zayıf bıraktı.",
-  kaynak:"TDV: hammadiler — 'Mehdiye’ye karşı kara ve deniz harekâtı başlatıldıysa da başarı sağlanamadı (529/1135)'",
-  gun:"529 (1134-35) — TDV '1135' verir" },
+{ kimlik:"m-005509", toprak:false, t:"1135-01-01", b:"Hammâdîler'in Mehdiye'ye karşı kara ve deniz harekâtı başarısız oldu", tur:"savas", onem:2, dunya:1, kapsam:"ic", etiket:["savas", "konu-askeri"], yer:"Mehdiye", taraflar:["hammadiler", "ziriler"], yer_id:"Mehdiye", d:"Hammâdî hükümdarı Yahyâ, Tevzer Kalesi'ni aldıktan sonra kuzenlerinin elindeki Zîrî başşehri Mehdiye'ye karadan ve denizden saldırdı, ancak başarı sağlayamadı. İki Sanhâce hânedanının çekişmesi, ikisini de Norman ve Muvahhid tehdidi karşısında zayıf bıraktı.", kaynak:"TDV: hammadiler — 'Mehdiye’ye karşı kara ve deniz harekâtı başlatıldıysa da başarı sağlanamadı (529/1135)' · https://islamansiklopedisi.org.tr/hammadiler", gun:"529 (1134-35) — TDV '1135' verir", odak_yer:["Bicâye"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Yahyâ'nın Mehdiye'ye karşı kara ve deniz seferi başarısız oldu (529, 1135).» (m-022506, devletler.js, 1135-01-01)" },
 
 { kimlik:"m-005525", toprak:true, t:"1136-01-01", b:"Sicilya Kralı II. Ruggero Zîrîler'in elindeki Cerbe adasını ele geçirdi", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic", etiket:["toprak-kayip", "konu-askeri"], yer:"Cerbe", taraflar:["ziriler"], yer_id:"Cerbe (Djerba)", d:"Zîrî donanmasının akınlarına karşı Kuzey Afrika kıyılarına yönelen Sicilya Kralı II. Ruggero, Cerbe adasını aldı; Zîrî Emîri Hasan b. Ali bunu engelleyemedi. Adanın kaybı, 1148'de Mehdiye'nin düşüşüyle sonuçlanacak Norman ilerleyişinin ilk halkasıydı.", kaynak:"TDV: ziriler — 'Zîrîler, II. Ruggero’nun 530 (1136) veya 531 (1137) yılında Cerbe’yi ele geçirmesini de engelleyemediler' · https://islamansiklopedisi.org.tr/ziriler", gun:"530 (1136) veya 531 (1137) — TDV İKİ yıl verir; erken olan yazıldı", ic_not_t:"Sicilya/Norman künyesi devletler.js'te YOK (ölçüldü).", odak_yer:["Cerbe"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «II. Ruggero Cerbe adasını ele geçirdi.» (m-022515, devletler.js, 1136-01-01) notu: (kaynakta 530/1136 veya 531/1137)" },
 

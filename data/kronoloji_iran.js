@@ -69,10 +69,6 @@ window.KRONOLOJI_IRAN = [
   kaynak:"timur (TDV, doğrulanmış — data/olaylar*.js kullanıyor)", kapsam_genis:true, odak_yer:["Herat","Isfahan"],
   ic_not:"odak_yer YALNIZ kamera içindir: seferin iki uç şehri (Herat: Kert hânedanının sonu, atlasta Timurlu 1381-04-01 — TDV herat; İsfahan: 1387 katliamı, aşağıdaki madde). Künye 'iran' (1925-) olduğu için 1381'de gövdesi yoktur; kutu bu sefer çerçevesini gösterir.",
 },
-{ kimlik:"m-009173","toprak":false,  t:"1405-02-18", b:"Timur öldü", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer:"Muş",
-  etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"[Timurlu] Timur'un Çin seferi yolunda ölümü, İmparatorluğunun oğulları ve torunları arasında paylaşılmasına yol açtı; İran'ın büyük bölümü sonunda oğlu Şahruh'un elinde birleşti, başşehir Herat'a taşındı. Aynı tarihte elden çıkan yerleşim: Muş.",
-  kaynak:"timur (TDV, doğrulanmış)", ic_not_d:"LAB19-2S-P2: TDV timur (bu oturumda okundu): «17 Şâban 807'de (18 Şubat 1405) öldü» (Otrar). TDV mus Muş'un Timur'dan Karakoyunlu'ya dönüş gününü vermez; atlas kaydı dönüşü hükümdarın ölümüne bağlamıştır → BEYANLI YAKLAŞIKLIK.", yer_kon:[42.85,68.3167] },
 { kimlik:"m-009212","toprak":false,  t:"1409-01-01", b:"Şahruh Herat'ı başşehir yaptı — Timurlu \"altın çağı\"", gun:"1409", ic_not_gun:"1409 — yıl hassasiyeti · TDV `timur`, `ilhanlilar`, `safeviler`, `kacarlar` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["kultur","siyaset","konu-siyasi","konu-kultur"],
   d:"[Timurlu] Timur'un oğlu Şahruh'un 40 yıllık saltanatı, Herat'ı minyatür sanatı, mimari ve İran-Türk edebî geleneğinin merkezi hâline getirdi; bu dönem İran-Orta Asya kültür tarihinde bir \"rönesans\" olarak anılır.",
@@ -105,10 +101,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["askeri","toprak","konu-askeri"],
   d:"[Safevî] Şah İsmail'in orduları batıya ilerleyerek Diyarbakır bölgesini ve 1508'de Bağdat'ı ele geçirdi; Safevî sınırları böylece Mezopotamya'ya kadar genişledi — bu genişleme bir sonraki on yılda Osmanlı ile doğrudan çatışmayı kaçınılmaz kıldı.",
   kaynak:"safeviler (TDV, doğrulanmış)", yer_id:"Diyarbakır" },
-{ kimlik:"m-010787","toprak":false,  t:"1524-05-23", b:"Şah İsmail öldü, I. Tahmasb tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["siyaset","taht","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"[Safevî] Çaldıran'ın ardından içine kapanan Şah İsmail'in ölümüyle on yaşındaki oğlu Tahmasb tahta çıktı; ilk on yılı Kızılbaş boy liderleri arasındaki naiplik kavgalarıyla geçti, ama 54 yıllık saltanatı Safevî devletinin en uzun sürenlerinden biri oldu.",
-  kaynak:"safeviler (TDV, doğrulanmış)", yer_id:"Tebriz" },
 
 // === D) I. TAHMASB VE OSMANLI SAVAŞLARI (1524-1576) ==========================
 { kimlik:"m-010925","toprak":false,  t:"1534-01-01", b:"Osmanlı-Safevî Savaşı başladı (1555'e dek)", gun:"1534", ic_not_gun:"1534 — yıl hassasiyeti · TDV `amasya-antlasmasi`, `safeviler`, `ilhanlilar`, `kacarlar` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas", onem:4, dunya:3, kapsam:"dis",
@@ -123,10 +115,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["antlasma","toprak","konu-askeri","konu-diplomasi"],
   d:"[Safevî] Osmanlı ile Safevî arasında imzalanan ilk resmî barış antlaşması, Bağdat ve Irak-ı Arab'ın Osmanlı'da, Tebriz'in Safevî'de kalmasını öngördü; sınır kabaca bugünkü Türkiye-İran-Irak sınırının atası sayılır ve 23 yıllık bir barış dönemi açtı.",
   kaynak:"amasya-antlasmasi (TDV, doğrulanmış)", yer_id:"Amasya" },
-{ kimlik:"m-011610","toprak":false,  t:"1576-05-14", b:"I. Tahmasb öldü — veraset krizi başladı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"[Safevî] I. Tahmasb'ın ölümüyle oğulları arasında kanlı bir taht kavgası patlak verdi; on yıl süren bu istikrarsızlık (İsmail II ve Muhammed Hüdâbende dönemleri) Kızılbaş iç çekişmelerini derinleştirdi ve Osmanlı'ya yeni bir savaş fırsatı doğurdu.",
-  kaynak:"Encyclopaedia Iranica, madde: ṬAHMĀSP I", yer_id:"Kazvin" },
 
 // === E) FETRET VE ŞAH ABBAS DÖNEMİ (1578-1629) ================================
 { kimlik:"m-011632","toprak":false,  odak_yer:["Tiflis","Şamahı","Erzurum"], t:"1578-01-01", b:"Osmanlı-Safevî Savaşı başladı (1590'a dek)", gun:"1578", ic_not_gun:"1578 — yıl hassasiyeti · TDV `safeviler`, `ilhanlilar`, `kacarlar`, `zendler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas", onem:4, dunya:3, kapsam:"dis",

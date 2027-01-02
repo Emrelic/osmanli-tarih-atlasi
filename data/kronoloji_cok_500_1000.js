@@ -33,11 +33,7 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: rustemiler — 'Abdurrahman’ın 171 (787) yılında ölümüne kadar on bir yıl süren yönetim dönemi'",
     taraflar:["rustemi"], etiket:["konu-siyasi"] },
 
-  { kimlik:"m-002914","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"0820-01-01", k:"kurulus",tur:"kurulus", b:"Ziyâdî emîri İbn Ziyâd Zebîd şehrini kurdu",
-    gun:"204 H. / 820 (TDV yıl verir)", yer:"Zebîd", yer_id:"Zebîd", kisiler:"Muhammed b. Abdullah b. Ziyâd",
-    d:"Halifenin talimatıyla Husayb bölgesinde, planı Bağdat'a benzeyen dairevî Zebîd şehri Tihâme'nin merkezi olarak kuruldu; İbn Ziyâd bölgeyi yarı bağımsız yönetmeye başladı.",
-    kaynak:"TDV: ziyadiler — 'dairevî Zebîd şehrini kurdu (204/820)'",
-    taraflar:["ziyadi","abbasi"], etiket:["konu-siyasi"] },
+  { kimlik:"m-002914", toprak:false, onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"0820-01-01", k:"kurulus", tur:"kurulus", b:"Ziyâdî emîri İbn Ziyâd Zebîd şehrini kurdu", gun:"204 H. / 820 (TDV yıl verir)", yer:"Zebîd (Tihâme)", yer_id:"Zebîd", kisiler:"Muhammed b. Abdullah b. Ziyâd", d:"Halifenin talimatıyla Husayb bölgesinde, planı Bağdat'a benzeyen dairevî Zebîd şehri Tihâme'nin merkezi olarak kuruldu; İbn Ziyâd bölgeyi yarı bağımsız yönetmeye başladı.", kaynak:"TDV: ziyadiler — 'dairevî Zebîd şehrini kurdu (204/820)' · TDV: ziyadiler — \"planı Bağdat’a benzeyen dairevî Zebîd şehrini kurdu (204/820).\" · https://islamansiklopedisi.org.tr/ziyadiler", taraflar:["ziyadi", "abbasi"], etiket:["konu-siyasi", "kurulus"], odak_yer:["Zebîd"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «İbn Ziyâd dairevî planlı Zebîd şehrini kurdu» (m-002910, kronoloji_cok_ms1_1000_ortadogu.js, 0820-01-01 · 204 H. / 820 (yalnız yıl biliniyor)) metni: «Halifenin talimatıyla İbn Ziyâd, planı Bağdat'a benzeyen dairevî Zebîd şehrini kurup Tihâme'nin merkezi yaptı.» notu: 204 H. / 820 (TDV ziyadiler yıl verir; yalnız yıl teyitli; gün bilinmiyor) ‖ «İbn Ziyâd, Bağdat'ı örnek alan dairevî Zebîd şehrini kurup Tihâme'nin başkenti yaptı (204).» (m-020915, devletler.js, 0820-01-01)" },
 
 
 

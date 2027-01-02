@@ -761,11 +761,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"General Wolfe komutasındaki Britanya kuvvetleri, İbrahim Ovaları'nda Fransız savunmasını yenerek Québec şehrini ele geçirdi; hem Wolfe hem Fransız komutan Montcalm savaşta öldü. Zafer, Fransa'nın Kuzey Amerika'daki hâkimiyetinin fiilen sona ermesini getirdi.",
   kaynak:"A Dictionary of World History (OUP), «Plains of Abraham, Battle of the (13 September 1759)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-2907 — «Plains of Abraham, Battle of the (13 September 1759)» ; el-kitabi" },
 
-{ kimlik:"m-013747","toprak":true,  t:"1763-02-10", b:"Paris Antlaşması — Britanya Kanada ve Hindistan'da üstünlüğü aldı", tur:"antlasma",
-  onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","buyuk-britanya","konu-askeri","konu-diplomasi"],
-  yer_id:"Paris",
-  d:"Yedi Yıl Savaşları'nı sona erdiren antlaşmayla Fransa, Kanada'yı ve Mississippi'nin doğusundaki toprakları Britanya'ya bıraktı; Britanya böylece Kuzey Amerika ve Hindistan'da tartışmasız üstünlük kazandı. Antlaşma, Britanya İmparatorluğu'nun 18. yüzyıldaki en büyük genişlemesini tescilledi.",
-  kaynak:"Avalon Project (Yale Law School), «Treaty of Paris 1763» https://avalon.law.yale.edu/18th_century/paris763.asp — «Concluded at Paris the 10th day of February, 1763» ; el-kitabi" },
 
 // ═════════════ L) SANAYİ DEVRİMİ'NİN BAŞLANGICI VE AMERİKA'NIN KAYBI (1764-1789) ═════════════
 

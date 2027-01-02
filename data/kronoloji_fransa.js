@@ -721,10 +721,6 @@ window.KRONOLOJI_FRANSA = [
   d:"III. Napolyon rejiminin sanayi ve kültür gücünü sergilemek için düzenlediği ilk büyük Paris Dünya Sergisi, milyonlarca ziyaretçi çekti. Sergi, imparatorluğun ekonomik modernleşme iddiasının uluslararası vitrini oldu.",
   kaynak:"Fondation Napoléon (napoleon.org), «Les expositions universelles sous le Second Empire» https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/les-expositions-universelles-sous-le-second-empire — «sur les Champs-Élysées du 15 mai (inauguration officielle) au 31 octobre 1855»" },
 
-{ kimlik:"m-015605","toprak":false,  t:"1856-02-18", b:"Islahat Fermanı'nın ilanı — Paris Kongresi'nin gölgesinde", tur:"reform", onem:3, dunya:3, kapsam:"dis", yer_id:"İstanbul",
-  etiket:["reform","diplomasi","din","konu-diplomasi","konu-din","konu-islahat"],
-  d:"Kırım Savaşı'nı bitiren Paris Kongresi öncesinde ilan edilen ferman, gayrimüslim Osmanlı tebaasına eşitlik güvencesi getirdi; Fransa, fermanın hazırlanmasında etkili büyük güçlerden biriydi. TDV maddesi bu tarihi Fransa-Osmanlı ilişkilerinin Tanzimat dönemindeki en somut sonucu olarak kaydeder.",
-  kaynak:"TDV `fransa` maddesi (canlı) — \"18 Şubat 1856: Islahat Fermanı ilânı\"" },
 
 { kimlik:"m-015629", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Ministère de la Justice (justice.gouv.fr), «Les Fleurs du mal ou l'outrage à la morale publique» https://www.justice.gouv.fr/actualites/actualite/fleurs-du-mal-ou-loutrage-morale-publique — «Le 20 août 1857 s'ouvre devant la sixième chambre correctionnelle de la Seine le procès» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1857-08-20", b:"Baudelaire'in 'Kötülük Çiçekleri' davası", tur:"kultur", onem:3, dunya:1, kapsam:"ic", yer_id:"Paris",
   etiket:["kultur","kultur","kanun","konu-kultur","konu-hukuk"],

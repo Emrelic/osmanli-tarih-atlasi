@@ -1500,7 +1500,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Seyfüddevle kimdir?",
   "olay": [
    "0944-10-29|Seyfüddevle Halep'e girdi; Hamdânîler'in Halep kolu kuruldu",
-   "0967-02-08|Seyfüddevle Halep'te öldü; oğlu Sa'düddevle yerine geçti"
+   "0967-02-08|Seyfüddevle Halep'te öldü; yerine oğlu Ebü'l-Meâlî Sa'düddevle geçti."
   ],
   "kisa": "Halep Hamdânî emirliğinin kurucusu ve Bizans sınırının savunucusu.",
   "metin": "Asıl adı Ali olan Seyfüddevle, Musul'da hüküm süren Nâsırüddevle Hasan'ın kardeşidir; iki kardeşe lakapları Abbâsî halifesi verdi. 333 (944) yılında Halep'e hâkim oldu ve Halep Hamdânîlerinin kuruluş yolunu açtı. Ardından yönünü kuzeydeki Bizans sınırına çevirdi. Gücünü toparlayan Bizans Kilikya ve Suriye'yi ele geçirmeye çalışırken Seyfüddevle bu ilerleyişe karşı sağlam bir set oluşturdu. 356'da (967), Halep'e kadar uzanan Bizans saldırılarının gölgesinde öldü. Tokuş'a göre oğullarının tecrübesizliği sonrasında Hamdânîleri zayıflattı.",
@@ -1515,7 +1515,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Seyfüddevle nasıl hatırlandı?",
   "olay": [
    "0944-10-29|Seyfüddevle Halep'e girdi; Hamdânîler'in Halep kolu kuruldu",
-   "0967-02-08|Seyfüddevle Halep'te öldü; oğlu Sa'düddevle yerine geçti"
+   "0967-02-08|Seyfüddevle Halep'te öldü; yerine oğlu Ebü'l-Meâlî Sa'düddevle geçti."
   ],
   "kisa": "Şair el-Mütenebbî'nin methiyelerindeki kahraman emir olarak.",
   "metin": "Seyfüddevle'nin adı büyük ölçüde şair el-Mütenebbî'nin şiirleriyle yaşadı. Şair 337/948'de onun sarayına yerleşti ve yaklaşık dokuz yıl kaldı; Seyfiyyât diye anılan methiyeler Arap şiirinin en meşhurlarındandır. Bu şiirlerde emir cesur, cömert, İslam'ın savunucusu ve ideal bir Arap lideri olarak çizilir. Ayyıldız bu portrenin aynı zamanda bir propaganda olduğuna dikkat çeker: ilişki karşılıklı çıkara dayanıyordu, şair bol ihsan alıyordu ve ikili 346/957'de yollarını ayırdı.",

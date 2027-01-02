@@ -79,7 +79,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Zindandan tahta: Keykubad'ın rüyası",
   kisa:"İbn Bibi'ye göre Keykubad, kurtulduğu gece tahtı müjdeleyen bir rüya gördü.",
   metin:"Kardeşi I. Keykâvus'un zindanında tutulan Alâeddin Keykubad, 1220'de tahta çıktı. Selçuklu vakanüvisi İbn Bibi'ye göre kurtulduğu günün gecesi rüyasında büyük sufi Ömer Sühreverdî'yi görür: şeyh ayaklarındaki bağı çözer, elinden tutup katıra bindirir ve \"Amacına ulaştın, muradına erdin\" der. Sultan bunu şeyhin himmetinin hep yanında olacağı diye yorumlar. Mevlevî menâkıbnâmesi yazarı Eflâkî de sultana ait başka bir saltanat rüyası aktarır.\n\nBu tür rüyalar ortaçağda hükümdarın hakkını ilahî onayla desteklemenin dilidir. Araştırmacı Halil Çetin, rüyaların içeriği tarihî olgu sayılmaz, ama dönemin siyaset dilinde ne anlattığı tarihî veri olarak okunabilir der.",
-  kesinlik:"rivayet", olay:["1220-01-01|I. Keykâvus'un ölümü, I. Alâeddin Keykubad'ın tahta çıkışı"],
+  kesinlik:"rivayet", olay:["1220-01-01|Alâeddin Keykubad hapisten çıkarılıp Sivas'ta hükümdar ilân edildi"],
   kaynak:"Halil Çetin, \"Osmanlı Saltanat Rüyaları ve Tarihî Bağlam\", Tarih İncelemeleri Dergisi 27/1 (2012), s. 37-68",
   yayin_adayi:true, ic_not:"23.12 okundu. İbn Bibi ve Eflâkî Çetin'in aktarımı." },
 
@@ -111,7 +111,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Sarı Saltuk'un yedi tabutu",
   kisa:"Efsaneye göre velinin naaşı için yedi tabut hazırlanır; her kral gerçek naaşın kendisinde olduğuna inanır.",
   metin:"Dobruca'nın velisi Sarı Saltuk'un türbeleri birçok yerde gösterilir. Anlatı bunu şöyle açıklar: Saltuk, cenazesi için yedi kralın kavga edeceğini bildirir ve yedi tabut hazırlanmasını vasiyet eder. Ölünce naaşı tabutlardan birine konur. Yedi kral gelir, her biri bir tabut alır, açınca Saltuk'u içinde bulur ve gerçek naaşın kendisinde olduğuna inanarak döner. Rus, Leh, Bohemya ve İsveç kralları da bunlar arasındadır; Edirne, Boğdan ve Dobruca hükümdarları da pay alır.\n\nJean Deny, bu anlatıyı kerametin bir göstergesi sayılan bir halk rivayeti olarak ele alır: birden fazla türbenin varlığına anlam verir. Tarihî bir defin kaydı değildir.",
-  kesinlik:"rivayet", olay:["1262-01-01|II. Keykâvus'un Bizans'a sığınması ve Dobruca'ya Türkmen yerleşimi"],
+  kesinlik:"rivayet", olay:["1262-01-01|II. Keykâvus askerleri ve Türkmenlerle birlikte Bizans'a, VIII. Mikhail'e sığındı; Dobruca'ya yerleştirilen Türkmenler arasında Sarı Saltuk da vardı"],
   kaynak:"Jean Deny, \"Sarı Saltuk ve Babadağı Kasabasının İsmi\" (1913; çev. İzzet Çıvgın), Hafıza Uluslararası Sosyal Bilimler Dergisi 2/2 (2020), s. 84 vd.",
   yayin_adayi:true, ic_not:"23.12 okundu. Saltuk'un Dobruca'ya gelişi bu maddeye bağlandı; son sayfa numarası doğrulanmadı." },
 
@@ -119,7 +119,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Sarı Saltuk ve yedi başlı ejderha",
   kisa:"Dobruca efsanesinde derviş, kralın iki kızını kurtarmak için canavarı tahta kılıçla öldürür.",
   metin:"Anlatıya göre Karadeniz kıyılarında dehşet saçan bir ejderha ertesi gün Dobruca kralının iki kızını yutacaktır; kızlar ovadaki bir direğe bağlanmıştır. Kral, derviş Sarı Saltuk kızlarını kurtarırsa Müslüman olacağına yemin eder. Saltuk yetmiş yoldaşıyla gelir, yedi başlı canavarla tahta kılıçla dövüşür; mücadelenin el ve ayak izleri kayalıkta gösterilir. Kral halkıyla birlikte Müslüman olur.\n\nAynı kahraman başka bir sahnede kılık değiştirip Danzig'e gider, bir keşişin yerine geçip insanları İslam'a çeker. Bunlar tarih değil, veli menkıbesidir.",
-  kesinlik:"rivayet", olay:["1262-01-01|II. Keykâvus'un Bizans'a sığınması ve Dobruca'ya Türkmen yerleşimi"],
+  kesinlik:"rivayet", olay:["1262-01-01|II. Keykâvus askerleri ve Türkmenlerle birlikte Bizans'a, VIII. Mikhail'e sığındı; Dobruca'ya yerleştirilen Türkmenler arasında Sarı Saltuk da vardı"],
   kaynak:"Jean Deny (çev. İzzet Çıvgın), Hafıza Uluslararası Sosyal Bilimler Dergisi 2/2 (2020), s. 84 vd.",
   yayin_adayi:true, ic_not:"23.12 okundu." },
 

@@ -122,12 +122,6 @@ window.OLAYLAR_AVMAC_C_1029 = [
   ic_not_ham_d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; avusturya-ikinci-cumhuriyet zinciri sürer.", d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi.",
   kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/austria_en (AB üyelik tarihi)", ic_not_ikiz:"IKIZ-3112: devletler.js 1995-01-01 «Avusturya, Finlandiya ve İsveç'le birlikte Avrupa Birliği üyesi oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://audiovisual.ec.europa.eu/en/album/M-009732" },
 
-{ taraflar: ["macaristan-cumhuriyeti"], "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Devlet ve sınır değişmedi; Macaristan Cumhuriyeti zinciri sürer.»", kimlik:"m-018881","toprak":false,  bolge:1, t:"2004-05-01",
-  b:"Macaristan Avrupa Birliği'ne katıldı",
-  tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
-  etiket:["siyaset","konu-diplomasi"],
-  yer:"Budapeşte", yer_id:"Peşte", kisiler:"—",
-  ic_not_ham_d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi; macaristan-cumhuriyeti zinciri sürer.", d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi.",
-  kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/hungary_en (AB üyelik tarihi)" }
+{ taraflar:["macaristan-cumhuriyeti"], ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Devlet ve sınır değişmedi; Macaristan Cumhuriyeti zinciri sürer.»", kimlik:"m-018881", toprak:false, bolge:1, t:"2004-05-01", b:"Macaristan Avrupa Birliği'ne katıldı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis", etiket:["siyaset", "konu-diplomasi"], yer:"Budapeşte", yer_id:"Peşte", kisiler:"—", ic_not_ham_d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi; macaristan-cumhuriyeti zinciri sürer.", d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi.", kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/hungary_en (AB üyelik tarihi) · AB resmî kayıtları (european-union.europa.eu)", odak_yer:["Aquincum-Óbuda-Pest"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Macaristan Avrupa Birliği'ne katıldı.» (m-032122, devletler.js, 2004-05-01)" }
 
 ];

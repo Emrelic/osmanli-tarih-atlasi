@@ -48,7 +48,7 @@ window.EKOKUMA_MUVAHHIDLER_EK1 = [
   teyit: "okundu",
   yayin_adayi: true,
   baslik: "Sevilla'nın Ulu Camii ve Giralda'yı Muvahhidler neden yaptı?",
-  olay: ["1163-01-01|Ebû Ya'kūb Yûsuf"],
+  olay: ["1163-01-01|Abdülmü'min'in ölümünün ardından oğlu Yûsuf b. Abdülmü'min halife olur (1163-1184)."],
   kisa: "Sevilla Muvahhid denetimine girdikten sonra halife Ebû Yakub Yusuf kalabalığa yetmeyen eski camiye karşılık yeni bir Ulu Cami yaptırdı; minaresi bugün Giralda diye bilinir.",
   metin: "Fatma Yıldız'a göre Muvahhidler dönemine kadar Sevilla'da tek ulu cami İbn Adabbas Camii'ydi. Cuma namazlarında gelen kalabalığı taşıyamayınca halife Ebû Yakub Yusuf, bugünkü katedralin bulunduğu yerde yeni bir Ulu Cami yaptırdı. Yapım Mayıs 1172'de başladı, ibadet bölümü 1176'da, tamamı 1182'de bitti.\n\nMinarenin yapımı İbn Sâhibüssalât'a göre 1184'te başladı, bir süre durdu, 1189'da yeniden ele alındı ve 1198'de tamamlandı. Yıldız'a göre 1198'de Sicilyalı bir kuyumcunun yaptığı hilal, halife Mansûr'un katıldığı bir törenle tepesine takıldı. Kule, sonradan eklenen Rönesans dönemi üst bölümüyle bugün yaklaşık 95 metredir. Yıldız minarenin aynı zamanda gözetleme ve savunma işlevi taşıdığını yazar ve Kutubiyye minaresiyle büyük benzerliğine dikkat çeker. Muvahhid döneminde Merakeş ve Sevilla, Kuzey Afrika ile Endülüs'ün iki ayrı başkenti gibi kullanıldı.\n\nSevilla 1248'de Hıristiyanlar'ın eline geçince minare, Müslümanlara karşı zaferin simgesi olarak korundu.",
   kesinlik: "tartismali",

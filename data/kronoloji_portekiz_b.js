@@ -131,12 +131,7 @@ window.KRONOLOJI_PORTEKIZ_B = [
   ic_not:"Tek kaynaklı gün. Carmona'nın ilk adı (Óscar) LoC cümlesinde yazılı değildir; kişi bilgisi kamuya açık biyografik bilgidir, kaynak cümlede yalnız 'General Carmona' geçer." },
 
 // === E) 1975: GEÇİŞ ===========================================================================
-{ taraflar: ["portekiz"], kimlik:"m-039307","toprak":false,  t:"1951-01-01", b:"Anayasa değişikliğiyle Angola, Mozambik ve Gine 'eyalet' ilan edildi", tur:"idari", onem:3, dunya:3, kapsam:"dis",
-  etiket:["sömürge","hukuk","salazar"],
-  yer_id:"Lizbon",
-  d:"1951 anayasa değişikliğiyle Angola, Mozambik ve Gine, anakara Portekiz'deki eyaletlerle aynı statüye getirildi; bu, sömürge yönetiminin hukuken 'denizaşırı eyalet' biçimine çevrilmesidir. Portekiz 1960 BM sömürgecilik bildirisini yok saydı; Angola'da 1961'de, Mozambik ve Gine'de 1964'e kadar silahlı direniş yayıldı.",
-  kaynak:"Solsten (ed.), Portugal: A Country Study (LoC 1994): \"Angola, Mozambique, and Guinea were made provinces with the same status as those in metropolitan Portugal by constitutional amendment in 1951.\"",
-  ic_not:"Gün kaynakta yok (yalnız yıl teyitli; gün teyitsiz). Aynı bölümde 'UN declaration on colonialism in 1960' yıl olarak geçer (gerçekte 14 Aralık 1960 olduğu bu turda okunmadı)." },
+{ taraflar:["portekiz", "portekiz-angola"], kimlik:"m-039307", toprak:false, t:"1951-01-01", b:"Anayasa değişikliğiyle Angola, Mozambik ve Gine 'eyalet' ilan edildi", tur:"idari", onem:3, dunya:3, kapsam:"dis", etiket:["sömürge", "hukuk", "salazar"], yer_id:"Lizbon", d:"1951 anayasa değişikliğiyle Angola, Mozambik ve Gine, anakara Portekiz'deki eyaletlerle aynı statüye getirildi; bu, sömürge yönetiminin hukuken 'denizaşırı eyalet' biçimine çevrilmesidir. Portekiz 1960 BM sömürgecilik bildirisini yok saydı; Angola'da 1961'de, Mozambik ve Gine'de 1964'e kadar silahlı direniş yayıldı.", kaynak:"Solsten (ed.), Portugal: A Country Study (LoC 1994): \"Angola, Mozambique, and Guinea were made provinces with the same status as those in metropolitan Portugal by constitutional amendment in 1951.\" · Worldmark (encyclopedia.com)", ic_not:"Gün kaynakta yok (yalnız yıl teyitli; gün teyitsiz). Aynı bölümde 'UN declaration on colonialism in 1960' yıl olarak geçer (gerçekte 14 Aralık 1960 olduğu bu turda okunmadı).", odak_yer:["Luanda"], ic_not_ikiz:"İKİZ8-0201: aynı olayı anlatan maddeler birleştirildi. «Angola Portekiz'in denizaşırı eyaleti oldu (yıl)» (m-030134, devletler.js, 1951-01-01)" },
 { taraflar: ["portekiz"], kimlik:"m-039363","toprak":false,  t:"1975-04-25", b:"Kurucu Meclis seçimleri — devrimin ilk yıldönümünde ilk serbest seçim", tur:"reform", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","demokrasi","karanfil"],
   yer_id:"Lizbon",

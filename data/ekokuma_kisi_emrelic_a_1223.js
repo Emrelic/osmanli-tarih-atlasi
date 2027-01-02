@@ -117,7 +117,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-marcus-aurelius",
   "baslik": "Marcus Aurelius kimdir?",
   "olay": [
-   "0175-01-01|Avidius Cassius Marcus Aurelius'a karşı doğuda isyan etti; Temmuzda subayları tarafından öldürüldü"
+   "0175-01-01|Avidius Cassius Suriye'de ve Mısır'da kendini imparator ilan etti; üç ay sonra öldürüldü"
   ],
   "kisa": "Marcus Aurelius, 161-180 arasında Part ve Marcomanni savaşlarıyla salgın döneminde hüküm süren Stoacı imparatordur.",
   "metin": "Marcus Aurelius 121'de Roma'da doğdu. Hadrianus onun ahlakını beğeniyordu; Antoninus Pius'u evlat edinirken onun da Marcus'u evlat edinmesini şart koştu. Antoninus 161 Mart'ında hastalanınca Marcus'u halef gösterdi; Marcus 7 Mart 161'de tahta geçti ve Lucius Verus'u ortak yaptı. Antoninus'un ölümüyle Partlar saldırdı; Roma orduları Seleukeia ve Ktesiphon'u yaktı, ama dönen asker vebayı taşıdı. Kuzeyde Marcomanni ve Quadlarla yıllarca savaştı. 17 Mart 180'de Vindobona'daki ordugâhında öldü; kusurlarını bilerek oğlu Commodus'u halef bıraktı. Düşüncelerini Ricordi (Kendime Düşünceler) adlı eserde yazdı.",
@@ -131,7 +131,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-marcus-aurelius",
   "baslik": "Marcus Aurelius nasıl hatırlandı?",
   "olay": [
-   "0175-01-01|Avidius Cassius Marcus Aurelius'a karşı doğuda isyan etti; Temmuzda subayları tarafından öldürüldü"
+   "0175-01-01|Avidius Cassius Suriye'de ve Mısır'da kendini imparator ilan etti; üç ay sonra öldürüldü"
   ],
   "kisa": "İyiliksever filozof imparator olarak anılır; yine de gerileme onunla başladı denir ve Commodus seçimi eleştirilir.",
   "metin": "Treccani maddesi Marcus'un insanlara karşı iyilikseverliğini, başkalarının eksik ve yoksulluklarına anlayışını ve halkının iyiliği için özenini över. Aynı zamanda saltanatının her türden felaketle dolu olduğunu, bütün bilgeliğine rağmen imparatorluğun gerilemesinin onunla başladığının söylenebileceğini yazar. Commodus'u halef seçmesi, oğlunun kötü eğilimlerini bildiği için görev anlayışıyla çelişir görünür; yazar bunun iç savaş korkusundan kaynaklanmış olabileceğini tahmin eder. Hristiyanlar konusunda Traianus'un tutumunu sürdürdü: aranmayacaklar, ama ihbar edilip tanrılara kurban kesmeyi reddederlerse cezalandırılacaklardı.",

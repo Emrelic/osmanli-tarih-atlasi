@@ -146,7 +146,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-alaeddin-keykubad-1",
   "baslik": "I. Alâeddin Keykubad kimdir?",
   "olay": [
-   "1220-01-01|I. Keykâvus'un ölümü, I. Alâeddin Keykubad'ın tahta çıkışı"
+   "1220-01-01|Alâeddin Keykubad hapisten çıkarılıp Sivas'ta hükümdar ilân edildi"
   ],
   "kisa": "Yılları sürgünde ve taht kavgasında geçen, 1220'den 1237'ye Türkiye Selçuklu tahtında oturan sultan.",
   "metin": "Alâeddin Keykubad, I. Gıyâseddin Keyhüsrev'in oğluydu. Babası 1196'da tahtını kardeşi Rükneddin Süleymanşah'a kaptırınca ailesiyle sürgüne çıktı; 1196 sonundan 1205 başına kadar süren bu yılların büyük bölümü İstanbul ve çevresinde geçti. Keyhüsrev'in ikinci saltanatında 1205-1211 arasında Tokat'ı babasının adına yönetti. Sonraki taht mücadelesinde deneyimini ve ittifaklarını kullandı ve 1220'de sultan oldu; 1237'ye kadar hüküm sürdü. Mimaride, ticarette ve orduda yaptığı yeniliklerle anılan saltanatı, devletin en parlak dönemi sayılır.",
@@ -160,7 +160,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-alaeddin-keykubad-1",
   "baslik": "I. Alâeddin Keykubad nasıl hatırlandı?",
   "olay": [
-   "1220-01-01|I. Keykâvus'un ölümü, I. Alâeddin Keykubad'ın tahta çıkışı"
+   "1220-01-01|Alâeddin Keykubad hapisten çıkarılıp Sivas'ta hükümdar ilân edildi"
   ],
   "kisa": "Vakanüvis İbn Bîbî'nin anlatısında çok yönlü, bilgili ve hünerli bir hükümdardır.",
   "metin": "Keykubad'ın hatırasını biçimlendiren başlıca anlatılardan biri İbn Bîbî'ninkidir. Buna göre sultan büyük hükümdarların, özellikle Gazneli Mahmud'un işleri üzerinde düşünür, yönetim ve ahlak üzerine eserler okur, şiir ve musikiden hoşlanırdı. Tavla ve satrançta ustaydı, cirit ve okçulukta akranlarını geçerdi; mimarlık, kuyumculuk, bıçakçılık, bakırcılık, resim ve dericilikten de anlardı. Modern araştırmada da büyük bir devlet adamı ve güçlü bir sultan olarak anılır; gençlikteki sürgün ve taht kavgası yılları bu siyasî olgunluğun okulu sayılır. Bu tablo saray çevresinden gelen övgü dilini de taşır.",

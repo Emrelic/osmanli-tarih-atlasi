@@ -100,12 +100,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Doğrulama 28 Ekim 2026: gün seyir defteriyle doğrulandı. Not: defterin Wharton metninde ad «New Wales»; Amirallik nüshası «New South Wales» der (Wharton dipnotu). Adanın adı Cook'un haritasında Possession Island." },
 
 
-{ kimlik:"m-013961","toprak":false,  t:"1779-02-14", b:"Cook Kealakekua Körfezi'nde Hawaiilerle çatışmada öldürüldü", tur:"olum", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","olum","hawaii-seflikleri"], yer_id:"", odak_yer:["Hawaii Adası (iç kesim)"], taraflar:["hawaii-seflikleri"],
-  d:"Cook, Hawaii Adası'nda Kealakekua Körfezi'nde bir kayığın çalınmasından doğan olayda başşef Kalaniʻōpuʻu'yu rehin almaya kalkınca 14 Şubat 1779'da çıkan çatışmada öldü. Olay, Avrupa–Hawaii ilişkilerinin ilk büyük krizidir; ada, birleşmeden önce Kalaniʻōpuʻu ve Kahekili gibi şefler arasında bölünmüştü.",
-  kaynak:"US National Park Service, «Cook Landing Site, HI» (nps.gov/places/cook-landing-site.htm) — sayfa AÇILDI: «On February 14, Cook went ashore with nine Marines ... Cook and four Marines were killed» (Kealakekua Körfezi).",
-  gun:"14 Şubat 1779 (NPS sayfası)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün NPS sayfasıyla doğrulandı (sayfa yılı ayrıca vurgulamaz; yıl 1778-79 seferinin akışından). Kalaniʻōpuʻu'yu rehin alma ayrıntısı bu sayfada okunmadı (yardımcı cümle)." },
 
 
 { kimlik:"m-015057","toprak":true,  t:"1829-06-18", b:"Swan River Kolonisi (Batı Avustralya) Kaptan Stirling tarafından ilan edildi", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",

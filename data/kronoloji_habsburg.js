@@ -102,10 +102,6 @@ window.KRONOLOJI_HABSBURG = [
 
 
 
-{ kimlik:"m-010905","toprak":false,  t:"1532-08-05", b:"Güns (Kőszeg) kuşatması ve Alaman seferinin dönüşü", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Kanûnî'nin ikinci Viyana harekâtı Güns kalesinin direnişiyle yavaşladı ve ordu Viyana'ya varmadan geri döndü. Habsburg tarafı bunu, başkenti kurtaran bir savunma başarısı olarak anar.",
-  kaynak:"TDV İslâm Ansiklopedisi, «macaristan» (islamansiklopedisi.org.tr/macaristan): 1532'deki harekâtta Kanûnî Köszeg'e kadar gitti [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[47.39,16.54] },
 
 { kimlik:"m-011014", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün komşudan: kronoloji_macaristan.js ¦ akademik: Engel (2001), s. 364-365 (Nagyvárad Antlaşması, 24 Şubat 1538) — TDV bu anlaşmayı müstakil maddede işlemiyor; önceki yıl damgası (1538-01-01) KRONO-ORTA-AVRUPA-0929 ile komşu günüyle değiştirildi","toprak":true,  t:"1538-02-24", gun:"24 Şubat 1538 — gün komşudan (Macaristan kronolojisi · Engel)", b:"Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
@@ -278,19 +274,11 @@ window.KRONOLOJI_HABSBURG = [
   d:"VI. Karl, yaptırımı tek tek eyalet meclislerine ve yabancı devletlere kabul ettirmek için uzun bir diplomatik kampanya yürüttü. Bu kampanya imparatorluğun dış siyasetini yirmi yıl boyunca belirledi ve pahalı ödünlerle yürüdü.",
   kaynak:"Wien Geschichte Wiki, 'Niederösterreichische Landstände', https://www.geschichtewiki.wien.gv.at/Nieder%C3%B6sterreichische_Landst%C3%A4nde — 1720'de Österreich unter der Enns Stände'si 1713 Pragmatische Sanktion'ı onayladı; yalnız yıl; öteki eyalet meclisleri teyitsiz" },
 
-{ kimlik:"m-013508","toprak":false,  t:"1737-08-04", b:"Banaluka bozgunu", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Banaluka",
-  etiket:["askeri","konu-askeri"],
-  d:"Rusya'nın yanında girilen savaşta Avusturya kuvvetleri Banaluka'da yenildi. Yenilgiler dizisi, Prens Eugen sonrası ordunun zayıflığını gösterdi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «banaluka» (islamansiklopedisi.org.tr/banaluka)" },
 
 { kimlik:"m-013520", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1739-01-01", b:"Karlskirche'nin tamamlanması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", etiket:["kultur","din","konu-din","konu-kultur"], yer_id:"Viyana",
   d:"Fischer von Erlach'ın ölümünden sonra yapıyı oğlu Joseph Emanuel tamamladı. Yirmi beş yıl süren inşaat, Viyana barokunun en görünür anıtını bıraktı.",
   kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"after his death, his son Joseph Emanuel completed the building in 1739\" · gün doğrulanmadı" },
 
-{ kimlik:"m-013533", t:"1739-07-22", b:"Hisarcık (Grocka) bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Belgrad'ın hemen güneydoğusundaki bozgun, kalenin savunulamayacağını gösterdi ve barış görüşmelerini kaçınılmaz kıldı.",
-  kaynak:"atlasın savaş kaydı (1739-07-22)", yer_kon:[44.67,20.72], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-79) KISMEN, tek kaynak, çift teyit YOK: 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; \"22\" açıkça görülmedi); Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] | [01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1739-07-22)" },
 
 
 // ══════════════════════════════════════════════════════════════════
