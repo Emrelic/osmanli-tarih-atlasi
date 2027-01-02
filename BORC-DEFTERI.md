@@ -6917,3 +6917,8 @@ Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı
 - [ ] B-TREN-0201-19 (denenmedi): Przasnysz'in Temmuz 1915'te düştüğü gün için akademik kaynak okunmadı, Varşova günü (5 Ağustos) yazıldı.
 - [ ] B-TREN-0201-20 (bulunamadı): Magosa ve Güzelyurt'a Ağustos 1974'te girilen gün için akademik kaynak bulunmadı; FRUS XXX belge 138 iki şehri adıyla anmıyor, cia.gov bağlantısı belgeyi açmadı. En geç sınır 16 Ağustos (ateşkes) yazıldı. Girne'ye giriş günü de ayrıca okunmadı.
 - [ ] B-TREN-0201-21 (denenmedi): Samogitya'nın 1281-1398 ve 1411 sonrası günleri Šiauliai'den alındı; bölgenin kendi kaynağı okunmadı.
+
+## NOT-AMERIKA-ASYA-0201 (2 Ocak 2027)
+- [ ] B-NOT-AMAS-0201-1 (#489, denenmedi): Kolombiya-Brezilya hattının Taraira kesimi ile güneyi (0,65°K'nin altı) 1923 sonrasında hâlâ parçalı; antlaşma metni (1907) ve IBS 174 okunmadı (site kapalı).
+- [ ] B-NOT-AMAS-0201-2 (#685, denenmedi): Querétaro'nun 1821 öncesi zinciri yazılmadı; 27 Eylül 1821 komşudan, şehrin kendi teslim günü okunmadı.
+- [ ] B-NOT-AMAS-0201-3: tam denetle, paketle ve damga KOŞULMADI (brif kuralı); beş veri dosyası yalnız yüklenerek sınandı, kapı yenilemeli. Yeni iki madde ve değişen m-385255 için çeviri yok.
