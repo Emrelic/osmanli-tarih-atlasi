@@ -22,3 +22,17 @@
 - `arac/dolgu.py:137` `ESIK_KM2=200`; dayama ve KBK da aynı eşiği kullanıyor.
 - 2000'de göl dışı 50-200 km² 574 boşluk, 53.603 km² (bir kısmı ada).
 - Öneri: yalnız `_hatta_dayama` ve `_kapali_bosluk` için ayrı, küçük eşik (ör. 5 km²). Parça sayısı ve dosya boyu önce tek kesitte ölçülmeli.
+
+## K4 · Hat tarafının boya kimliği sahnede yok (#786)
+
+- Yer: `arac/uret_petek.py:8415` (`_sk_bk`) ve aynı işi yapan `:10940` (`_dg_bk`); atlama `:8798` (`_sk_karsi(L, did) in var`).
+- Kusur: künye kimliği BOYALAR'da varsa `harita:` eşlemesine hiç bakılmıyor. `habsburg` BOYALAR'da var, ama yerleşimlerin 361 dönemi `avusturya`, yalnız 2 dönemi `habsburg`. Karşı taraf sahnede görünmediği için hat iki yanı da kesmiyor.
+- Ölçüm (veri, 2.098 C-F hattı): `habsburg` taraflı 31 hat. Penceresinde o kimlikle hiç dönem bulunmayan öteki kimlikler: fransiz-bati-afrika 22, bulgaristan-prensligi 11, ingiliz-nijerya 8, ingiliz-kenya-kolonisi 7, bogdan 5, ingiliz-altin-kiyisi 4, ingiliz-siyera-leon 4, ingiliz-becuanaland 4, lombardiya-venedik 4, cezayir-fransiz 4; 12 kimlik daha 1-3 hatla. Osmanlı tâbileri (bogdan, eflak) bilinçli olabilir.
+- Haritadaki etki (1231b, 1900): Avusturya Bavyera'da 6.073 km², Almanya Bohemya'da ≈648 km². Öteki hatların etkisi ölçülmedi.
+- Öneri (sınanmadı): `_sk_bk(p)` ve `_dg_bk(p)` içinde, `p` BOYALAR'da olsa bile hiçbir yerleşim döneminde `d:` olarak geçmiyorsa ya da hattın penceresinde geçmiyorsa ve `harita:` eşi geçiyorsa eşi döndür. Veriyi değiştirmek (`habsburg` → `avusturya`) önerilmez: `avusturya` künye kimliği değil, kart ve denetim künyeyi arar.
+- Motor tuzu değişir ⇒ tam inşa. Kabul ölçüsü: Avusturya ∩ bugünkü Almanya 1900'de 100 km² altı; `karsi_yok` sayacı düşmeli.
+
+## K1 ve K2 · yeni vakalar
+
+- K1: #785 Porrentruy, Almanya İsviçre'de 204 km².
+- K2: #790 Ussuri ve Amur; `g3-sscb-cn-dogu-ussuri-rusya-qing` ve `g3-sscb-cn-dogu-argun-amur-rusya-qing` hatları `data/d_sinirlar_asya.js`te, dolgunun okumadığı dosyada.

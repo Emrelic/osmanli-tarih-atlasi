@@ -6923,3 +6923,9 @@ Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı
 - [ ] B-EMRE-AVRASYA-0201-4 (karar, Emre, post-it #784): 1867-1918 Avusturya-Macaristan gösterimi: A tek renk ve ad + ince iç sınır (öneri), B iki renk + düzeltilmiş adlar, C tek parça. Varsayılan: veri değişmedi.
 - [ ] B-EMRE-AVRASYA-0201-5 (yapılamadı, post-it #759): Hindistan-Çin (Aksay Çin, Arunaçal, Sikkim) ve Keşmir kontrol hattı yok; B-TOPRAK5-0201-6 kararına bağlı.
 - [ ] B-EMRE-AVRASYA-0201-6 (ölçülmedi, post-it #758): Garabogaz doğusunda dolgunun Kazakistan-Türkmenistan hattını neden aştığı bulunamadı; koşu 0102 çıktısında yeniden ölçülmeli.
+
+- [ ] B-EMRE-AVRASYA-0201-7 (motor, koordinatör kararı): #786; `habsburg` taraflı 31 sınır hattı renkleri kesmiyor, yerleşimler `avusturya` kimliğinde (K4, denetim/EMRE-NOT-AVRASYA-KOD-0201.md). Yama sınanmadı; süren koşu 0102'ye yetişmez.
+- [ ] B-EMRE-AVRASYA-0201-8 (bulunamadı): #789; Gerze, Shuanghu, Amdo, Burang ve Tholing'in 1900 sahibini adıyla veren kaynak. Dam Moğollarının Lhasa ambanına bağlandığı gün ve 39 Hor boyunun sınırı da yok (Kobayashi, RET 53, 2020, s. 325: yalnız «18. yüzyıl ortası»). Okunmadı: Karmay 2005 (39 Hor boyu), Ayinna 2012 (Dam).
+- [ ] B-EMRE-AVRASYA-0201-9 (ölçülmedi): koşu 0102 bitince 1900'de Tibet (#789), Orta Sibirya, Taymır, Ussuri ve Amur (#790) boşlukları yeniden ölçülmeli; beklenti denetim/EMRE-NOT-AVRASYA-0201.tsv'de.
+- [ ] B-EMRE-AVRASYA-0201-10 (denenmedi): Olga karakolunun kuruluş günü (1858 yalnız Vikipedi'de görüldü) ve 1917 sonrası yere özgü günler; zincir Vladivostok'tan, beyanlı. data/yerlesimler_ek13.js değişti, paketler yenilenmedi, denetle koşturulmadı (brif gereği kapının işi).
+- [ ] B-EMRE-AVRASYA-0201-11 (incelenmedi): #785; Hüningen yanında İsviçre'ye boyanan 20 km²'nin sebebi.
