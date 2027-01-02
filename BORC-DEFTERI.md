@@ -6917,3 +6917,9 @@ Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı
 - [ ] B-TREN-0201-19 (denenmedi): Przasnysz'in Temmuz 1915'te düştüğü gün için akademik kaynak okunmadı, Varşova günü (5 Ağustos) yazıldı.
 - [ ] B-TREN-0201-20 (bulunamadı): Magosa ve Güzelyurt'a Ağustos 1974'te girilen gün için akademik kaynak bulunmadı; FRUS XXX belge 138 iki şehri adıyla anmıyor, cia.gov bağlantısı belgeyi açmadı. En geç sınır 16 Ağustos (ateşkes) yazıldı. Girne'ye giriş günü de ayrıca okunmadı.
 - [ ] B-TREN-0201-21 (denenmedi): Samogitya'nın 1281-1398 ve 1411 sonrası günleri Šiauliai'den alındı; bölgenin kendi kaynağı okunmadı.
+- [ ] B-EMRE-AVRASYA-0201-1 (yapılamadı, post-it #761): Kırgızistan-Özbekistan hattı (1991-08-31 - 2000) yok; `harita2000_pilot.py` ölçütünü geçmedi (CShapes'e p95 24,2 km, sınır 5 km). Fergana'da ikinci bir geometriyle doğrulanıp yazılmalı; enklavlar (Soh, Şahimerdan) aynı işte.
+- [ ] B-EMRE-AVRASYA-0201-2 (denenmedi, post-it #763 #764): Türkmenistan'ın Amuderya boyunda (Kerki, Türkmenabat) yerleşim noktası yok; kaynaklı zincir aranmadı.
+- [ ] B-EMRE-AVRASYA-0201-3 (kod, #755 #756 #757 #762 #763 #764 #754 #760): üçlü köşe kesimi, dolgunun okumadığı 13 sınır dosyası ve 200 km² eşiği; öneriler `denetim/EMRE-NOT-AVRASYA-KOD-0201.md`, sınanmadı.
+- [ ] B-EMRE-AVRASYA-0201-4 (karar, Emre, post-it #784): 1867-1918 Avusturya-Macaristan gösterimi: A tek renk ve ad + ince iç sınır (öneri), B iki renk + düzeltilmiş adlar, C tek parça. Varsayılan: veri değişmedi.
+- [ ] B-EMRE-AVRASYA-0201-5 (yapılamadı, post-it #759): Hindistan-Çin (Aksay Çin, Arunaçal, Sikkim) ve Keşmir kontrol hattı yok; B-TOPRAK5-0201-6 kararına bağlı.
+- [ ] B-EMRE-AVRASYA-0201-6 (ölçülmedi, post-it #758): Garabogaz doğusunda dolgunun Kazakistan-Türkmenistan hattını neden aştığı bulunamadı; koşu 0102 çıktısında yeniden ölçülmeli.
