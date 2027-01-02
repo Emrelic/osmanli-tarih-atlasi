@@ -3392,7 +3392,7 @@ Hertslet (1896, s. 303): 17 Şubat 1885 · GHI belge neşri (germanhistorydocs.o
 TDV «Nijer»: 1515’te bağlandı · UNESCO General History of Africa V (PDF s. 522): seferlerin sonucu belirsiz, 1532 dolayında Bornu boyun eğdirdi. KARAR: bağlılık 1515-1532. DURUM: AÇIK.
 
 ## Ç-AFRIKA3-0101-3 — Ravasco Zengibar’ı ne zaman haraca bağladı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
-TDV «Zengibar»: 1530 · UNESCO General History of Africa V (PDF s. 784): 1503. KARAR: 1530 kaldı (TDV’ye karşı ikinci bağımsız kaynak okunmadı). DURUM: AÇIK.
+TDV «Zengibar»: 1530 · UNESCO General History of Africa V (PDF s. 784): 1503. KARAR: 1530 kaldı (TDV’ye karşı ikinci bağımsız kaynak okunmadı). GÜNCEL (2 Ocak 2027, BORC5-0201): ikinci bağımsız kaynak okundu (F. C. Danvers, The Portuguese in India I, 1894): 1503. KARAR: 1503. DURUM: KAPANDI.
 
 ## Ç-AFRIKA3-0101-4 — II. Mwanga nerede öldü (1 Ocak 2027, DUZELT-AFRIKA3-0101)
 TDV: Seyşeller · UNESCO General History of Africa VII (PDF s. 184): Kismayu. Yıl ikisinde de 1903. DURUM: AÇIK.
