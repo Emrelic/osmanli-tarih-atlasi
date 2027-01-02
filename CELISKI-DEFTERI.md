@@ -3030,3 +3030,9 @@ Atlas: 0960-01-01, dayanak yalnız Britannica · I. Skovgaard-Petersen ve S. Paj
 
 ## Ç-HAVVA-0201-51 — Pompeius'un Filistin'e girişi (MÖ 63) sonrası Aretas III Roma'nın tâbii kralı oldu, Şam'ı elinde tuttu. (m-019837, 2 Ocak 2027, HAVVA)
 Atlas: -0062-01-01, dayanak yalnız Britannica · Jeffrey Eli Pearson, Contextualizing the Nabataeans (doktora tezi, UC Berkeley, 2011); https://escholarship.org/content/qt4dx9g1rj/qt4dx9g1rj.pdf ; Treccani, "Areta"; https://www.treccani.it/enciclopedia/areta/ · ÇELİŞEN: Şam'ı elinde tuttu → Şam MÖ 72'de Tigranes'çe alındı, MÖ 63 Pompeius düzenlemesiyle Roma denetimine girdi. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-52 — Umma kralı Lugalzagesi Lagaş'ı yenip Urukagina'yı Nippur'daki Enlil kapısına dek boyunduruk altında götürür ve (m-018980, 2 Ocak 2027, HAVVA)
+Atlas: -2349-01-01, dayanak yalnız Britannica · Sargon yazıtı RIME 2.1.1.1 neşri, ETCSRI; https://oracc.museum.upenn.edu/etcsri/Q000834/html · ÇELİŞEN: Lugalzagesi Urukagina'yı Enlil kapısına götürür → Sargon Lugalzagesi'yi boyunduruk altında Enlil kapısına götürür | KAYNAKTA YOK: Nippur'a götürülenin Urukagina olduğu. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-53 — Frizya Krallığı (Radbod) kuruldu / ilk kaynaklı tanık (m-020441, 2 Ocak 2027, HAVVA)
+Atlas: 0600-01-01, dayanak yalnız Britannica · Oelsner, 'Ratbod', ADB 27 (1888); https://www.deutsche-biographie.de/gnd137526792.html + F. X. von Wegele, 'Aldgisl', ADB 1 (1875); https://www.deutsche-biographie.de/sfz86945.html · ÇELİŞEN: Radbod ile 600'de kuruluş → Radbod yaklaşık 680-719; ilk tanık kral Aldgisl (677/678). Veriye yazılmadı. AÇIK.
