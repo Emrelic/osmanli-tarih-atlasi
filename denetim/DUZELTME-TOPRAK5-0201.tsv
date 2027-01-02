@@ -1,0 +1,82 @@
+satir	kimlik/madde	gun	karar	dayanak	gezi hukmu	metin denetimi
+U2	m-029170	1920	tabanda düzelmiş	kamera odağı tabanda doğru	KAMERA	-
+U3	dahomey tabi:, m-026130	1730-01-01	uygulandı (harita etiketi, boya değil)	GHA V s. 437: «After 1730 Dahomey accepted the political authority of Oyo»; bitiş GHA VI: 1820’lerin başı (yıl beyanlı)	Dahomey tâbi görünmüyor	1/1
+U4	Türkistan		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+U5	Bastia	1794-05	borç B-TOPRAK5-0201-1	Fortescue IV s. 190 teslimi anlatır, gün vermez	Korsika Fransa renginde	-
+U6	Îfnî		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+U7	İspanyol Haiti	1821-12-01	motor ve künye listesi 1	künye ve boya gerekir	sahip yok	-
+U8	m-025786		tabanda düzelmiş	kamera odağı tabanda doğru	KAMERA	-
+U9	m-012523		veri doğru, yeni yayın düzeltir	kayıtta yer_kon var	KAMERA	-
+U10	m-013996		veri doğru, yeni yayın düzeltir	kayıtta yer_id Dublin	KAMERA	-
+U11	Fort Ross		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+U12	Salt Lake City	1847-07-24	tabanda düzelmiş, yeni harita düzeltir	meksika dilimi tabanda	ESKI KOSU	-
+U13	Konfedere eyaletler		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+U14	Monemvasia		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+U15	m-009039		tabanda düzelmiş	kamera odağı tabanda doğru	KAMERA	-
+E2	Nâdirâbâd, Kalât		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E3	Lübnan, Gubla cepleri		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E4	m-026235	1750	tabanda düzelmiş	metin Herat’ı alınmış, Meşhed’i bırakılmış anlatıyor	KESIN HATA	-
+E5	m-026264	1756-10	uygulandı (madde); dilim B-TOPRAK5-0201-3	CHI IV s. 438: «In October, 1756, the Abdali once more invaded the Punjab»; s. 416 ve 438 Lahor’un alınışı	ADAY	2/2
+E6	m-026401	1775	uygulandı	Adamec s. 3: «transferred the capital from Kandahar to Kabul»; yıl TDV	KESIN HATA	1/1
+E7	m-028150	1881-01-17	uygulandı	Memoria Chilena w3-article-693: «17 de enero: El Ejército chileno ocupa Lima»	ADAY	metin değişmedi
+E8	Paraguay vurgu çizgisi		motor listesi 2	veride karşılığı yok, çizim	ADAY	-
+E9	Cebel-i Lübnan	1864	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E10	Filistin 1988	1988	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E11	Merciuyun, Bint Cübeyl; m-939060	1982-06-06..2000-05-24	uygulandı (2 yeni nokta)	BM S/17557 par. 14-15, 31; HRW 1999 (Persona Non Grata)	KESIN HATA	4/4
+E12	m-029960	1947-10-22	uygulandı (kamera, yazım); kaynak B-TOPRAK5-0201-9	konum GeoNames #1169607	KAMERA	kaynak alanı denetlenemedi
+E13	Çu-Talas	1465	borç B-TOPRAK5-0201-5	nokta zinciri kaynak ister	EKSIK NOKTA	-
+E14	Pasni, Ormara	1778 / 1742	uygulandı (2 yeni nokta)	IGI XVII s. 47-50; XVI «Las Bela»; zincir Turbat ve Bela	EKSIK NOKTA	-
+E15	Fethiye	1919-05-11..1921-07-05	uygulandı (isg); bitiş beyanlı B-TOPRAK5-0201-10	Çelebi, Belleten 233: «11 Mayıs 1919 günü işgal edildi»	KESIN HATA	-
+E16	Ayasuluk, Söke	1919-05-14 / 1919-05-17..1922-04-29	uygulandı (isg)	Belleten 233; ATAM: «tahliye işleri 29 Nisan’da tamamlandı»	KESIN HATA	-
+E16b	Milas	1919-06-02..1921-04-17	uygulandı (isg)	ATAM: «Milas da 2 Haziran’da bir tabur tarafından işgal edildi»	ek bulgu	-
+E17	Afyon, Akşehir	1919-05-16..1920-03	uygulandı (isg; bitiş ay, gün Konya’dan)	Belleten 233; London Gazette 32184 s. 162	KESIN HATA	-
+E18	Konya; m-939062	1919-04-24..1920-03-14	uygulandı (isg, yeni madde)	TÜBA (Güven) s. 277-279: «14 Mart itibariyle işgal tamamen sona ermiştir»	ADAY	2/2
+E19	Birüssebi	1973	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E20	Büyük Haniş; m-939061, m-031854	1923-07-24, 1995-12, 1998-10-09	uygulandı (yeni nokta)	PCA 09.10.1998 par. 147, 157, 165, 167, hüküm iv	EKSIK NOKTA	3/3
+E21	m-030827	1971-03-25	uygulandı (kamera, yazım); kaynak B-TOPRAK5-0201-9	odak Dakka	KAMERA	kaynak alanı denetlenemedi
+E22	m-030464, m-029364		uygulandı (kamera)	odak dört Kıbrıs şehri	KAMERA	metin değişmedi
+E23	m-028257	1886-05-12	uygulandı	IBS 141, 142: «convention of May 12, 1886»	KESIN HATA	1/1
+EZ1	Mpanda, Ushirombo	1979	tabanda düzelmiş, yeni harita düzeltir	veri tanzanya	ESKI KOSU	-
+EZ2	Afganistan 1819	1819	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+EZ3	Afganistan işgali	1979-12	borç B-TOPRAK5-0201-12	Kâbil’de isg tabanda var; öteki şehirler yok	ADAY	-
+EZ4	Kubadlı, Zengilan	1993	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+EZ5	Laçın, Kelbecer, Ağdam, Füzuli, Cebrayıl	1992-05-17, 1993-04, 1993-07-23, 1993-08-20, 1993-08	uygulandı (5 yeni nokta)	HRW/Helsinki 1994: «seized Lachin on May 17, 1992»; «capturing the city on July 23, 1993»; «the city fell on August 20»	EKSIK NOKTA	-
+EZ6	Benin kıyısı	1885	borç B-TOPRAK5-0201-13	nokta zinciri kaynak ister	EKSIK NOKTA	-
+EZ7	Filistin noktası	1917-11-15..1923-07-24	uygulandı (isg)	günler Remle kaydından (London Gazette 30492 s. 1192)	KESIN HATA	-
+EZ8	Dambadeniya	1803	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+EZ9	Irak	1922	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+EZ10	Corpus Christi	1845	borç B-TOPRAK5-0201-14	kayıt ihtilaflı şeridi beyan ediyor; 1845 ordugâhı için sayfa 404	ADAY	-
+EZ11	Zihuatanejo	1910	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+EZ12	Alevî Devleti	1924	motor ve künye listesi 3	künyede harita boyası yok	ADAY	-
+S2	m-024719	1475-06-06	uygulandı	Kefe’nin alınış günü (m-010005, m-024721)	KESIN HATA	metin değişmedi
+S3	m-025590	1630	uygulandı (silindi, m-012308 ile ikiz)	1630 kaynaksız; künye ve m-012308 1632	KESIN HATA	-
+S4	m-024780	1484 / 1490	uygulandı (metin); gün çelişkisi Ç-TOPRAK5-0201-1	CHI III s. 425: «In 1490 … independent sovereigns»; IGI VII s. 368	KESIN HATA	2/2
+S5	m-024595	1454 / 1455	borç B-TOPRAK5-0201-2	TDV kapalı	KESIN HATA	-
+S6	m-025876; künye mogulistan	1679	uygulandı	HCCA V s. 149: «Galdan … conquered Hami and Turfan in 1679»	KESIN HATA	1/1
+S7	m-028510, m-028690		tabanda düzelmiş	metinler temiz	KESIN HATA	-
+S8	Donkorkrom		tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+S9	m-027510	1848	borç B-TOPRAK5-0201-4	Lorimer’de geçen cümle bulunamadı	ADAY	-
+S10	m-025086	1528	gerekçeli ret	CHI III: Alâeddin Bahadur’u bırakıp Berâr’a döndü; kalıcı tâbilik yok	ADAY	-
+S11	m-025369	1578-08-04	uygulandı	GHA V s. 300: «Ahmad al-Mansūr, who was installed in power after the battle»	ADAY	1/1
+S12	Lübnan noktası	1843-01-01	uygulandı	Gubla ve Deyrülkamer kayıtlarıyla eşitlendi	ADAY	-
+S13	Gulca	1758	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+H316	halef maddeleri		tabanda düzelmiş	iç not metinde yok	KESIN HATA	-
+H317	m-018515, m-018533		tabanda düzelmiş	Türkçe harfler yerinde	KESIN HATA	-
+H318	Sarp 1936		tabanda düzelmiş		KESIN HATA	-
+H319	m-015718	1860	tabanda düzelmiş		KESIN HATA	-
+H320	Güney İtalya	1860	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+H321	m-018068	1939-09-17	uygulandı	Lvov 22 Eylül (kaydın isg kaynağı: Encyclopedia of Ukraine)	ADAY	1/1
+H322	m-018467	1945-05-09	uygulandı (Český Těšín çıkarıldı)	Protektora toprağı değil; Karviná 1945-05-03 ayrı maddede	ADAY	kaynak alanı eski, denetlenmedi
+H323	Odra-Neisse	1945	tabanda düzelmiş		ADAY	-
+H324	Kaesong	1945	tabanda düzelmiş		KESIN HATA	-
+H325	m-018500	1945-09-09	gerekçeli ret	metin 26 Ağustos’u anıyor, kırılma 30 gün içinde	ADAY	-
+H326	Perlis	1946	borç B-TOPRAK5-0201-7	harita değişmez (Kedah ile aynı zincir)	EKSIK NOKTA	-
+H327	Rupat, Bengkalis	1946	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+H328	Malaya etiketi	1957	motor listesi 4	etiket yerleşimi	ADAY	-
+H329	Muzafferâbâd, Gilgit	1947	borç B-TOPRAK5-0201-6 (Emre kararı)	hukukî sahip sorusu	EKSIK NOKTA	-
+H330	Berlin 1949		tabanda düzelmiş		KESIN HATA	-
+H331	Tiencin; m-939063	1949-01-15	uygulandı	Mao, Seçme Eserler IV: «liberated after twenty-nine hours’ fierce fighting»	ADAY	3/3
+H332	Çamdo	1951	tabanda düzelmiş		ADAY	-
+K1	Çita	1920-10-22	borç B-TOPRAK5-0201-11	m-029236 şehrin alınışını 22 Ekim’de anlatıyor; Semyonov dönemi ve Norton’un «tarafsız bölge» haftaları için gün okunmadı	KESIN HATA	-
+K2	Keelung	1662	tabanda düzelmiş	data/yer_ad_donem.js:102 1662’den beri «Keelung»	KESIN HATA	-
+K3	m-028998	1918-07-12	tabanda düzelmiş	odak Kızılarvat	KESIN HATA	-

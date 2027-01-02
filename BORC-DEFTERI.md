@@ -6840,3 +6840,22 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-BIRLESIK16-0201-8K (02.01.2027, koşu bekliyor): 9 (hat,gün) körlük defterine girdi; veri değişti, Koşu 1231 haritası eski. Cezayir hatları 1962-07-03 (5 hat: afm-dza-lby, -mli, -mrt, -ner, u17-cezayir-tunus-1), Bosna hatları 1909-02-25 (av-dalmacya, av-dubrovnik, av-hirvat-bosna), d1824-nl-hannover 1866-10-02. Gerekçeler `denetim/DEGISMEZ-0086-kor-defter.json` `kosu_bekleyen.gerekce` altında. 1231'den sonraki ilk tam koşudan sonra yeniden ölçülecek; kapanmayan gerçek kusurdur.
 - [ ] B-BIRLESIK16-0201-KOSU (02.01.2027, Emre'nin kararını bekliyor): sonraki tam koşuda `MOTOR_DOLGU_KBK=1` açılsın mı? Koşuya ~2,5 saat ekler (tahmin). Varsayılan: kapalı. Ayrıntı `denetim/KOSU-ONCESI-LISTE-0201.md` satır 3.
 - [ ] B-BIRLESIK16-0201-PLEBISIT (02.01.2027, denenmedi): m-015718 4 Kasım 1860'tan 17 Aralık 1860 ilhak kararnamesine alındı. Umbria ve Marche halkoylamasının kendi günleri ile sonuç ilanı depoda yok; akademik kaynakta aranmadı (bu turda internet yoktu). Haritada bu yerler eylüldeki askerî ele geçirmeyle Sardinya-Piyemonte olur (m-951011); aradaki aylar için ayrı `isg:` dilimi gerekip gerekmediğine bakılmadı.
+
+### TOPRAK5-0201: son gezi bulguları (2 Ocak 2027)
+- [ ] B-TOPRAK5-0201-1 (bulunamadı): Bastia 1794: teslim günü için akademik cümle okunmadı (Fortescue, British Army IV, s. 190 gün vermez); İngiliz işgal dilimi yazılmadı.
+- [ ] B-TOPRAK5-0201-2 (açılamadı): Zebîd: m-024595 1455 der (TDV Tâhirîler), harita 1454-01-01 (TDV Zebîd). TDV kapalı; ikinci kaynak aranmadı.
+- [ ] B-TOPRAK5-0201-3 (bulunamadı): Lahor 1756'daki kısa Babür dilimi (başlangıç günü yok) ve 1758-1759 Maratha dilimi (CHI IV bir yerde Nisan, bir yerde Mayıs 1758 verir) haritada yok.
+- [ ] B-TOPRAK5-0201-4 (bulunamadı): m-027510 Faysal'ın 1848'de Osmanlı hâkimiyetini tanıması: Lorimer'de karşılığı bulunamadı.
+- [ ] B-TOPRAK5-0201-5 (denenmedi): Çu-Talas arası için 1465 dolayında Kazak Hanlığı noktası.
+- [ ] B-TOPRAK5-0201-6 (karar, Emre): Muzafferâbâd ve Gilgit noktaları: hukukî sahip Hindistan ve Pakistan işgali mi, doğrudan Pakistan mı? Nokta eklenmedi.
+- [ ] B-TOPRAK5-0201-7 (denenmedi): Perlis (Kangar) noktası; Kedah ile aynı zincir, harita değişmez.
+- [ ] B-TOPRAK5-0201-8 (bulunamadı): Büyük Haniş: Eritre'nin adadan ayrıldığı gün; karar günü 9 Ekim 1998 yazıldı (beyanlı). Osmanlı'nın adalardaki başlangıcı 1872 (karar par. 32, 147) Yemen için verilir, adaya özgü gün yok. Zukar'ın noktası yok.
+- [ ] B-TOPRAK5-0201-9 (denenmedi): m-029960 (Keşmir 1947) ve m-030827 (Bangladeş 1971) kaynak alanları zayıf; akademik kaynak okunmadı.
+- [ ] B-TOPRAK5-0201-10 (bulunamadı): Fethiye'nin boşaltıldığı gün (5 Temmuz 1921 Antalya'dan alındı); Akşehir için TÜBA 14 Mayıs, Belleten 16 Mayıs der, 16 Mayıs seçildi.
+- [ ] B-TOPRAK5-0201-11 (denenmedi): Çita 1918-1920: Semyonov ve Japon denetiminin başlangıç ve bitiş günleri; şehrin 22 Ekim 1920'de alınışı (m-029236) ile haritadaki 10 Kasım arası. B-TOPRAK3-0201-6 ile birlikte ele alınmalı.
+- [ ] B-TOPRAK5-0201-12 (denenmedi): Afganistan 1979-1989: Kâbil dışındaki garnizon şehirlerinde Sovyet işgal dilimi yok.
+- [ ] B-TOPRAK5-0201-13 (denenmedi): Benin Krallığı kıyısı (1885 İngiliz himayesi) için nokta yok.
+- [ ] B-TOPRAK5-0201-14 (açılamadı): Corpus Christi Temmuz 1845 ABD ordugâhı: corpuschristitx.gov sayfası 404 verdi; işgal dilimi yazılmadı.
+- [ ] B-TOPRAK5-0201-15 (bulunamadı): Kelbecer (27 Mart - 5 Nisan 1993) ve Cebrayıl (Ağustos 1993 sonu) kasabalarının düştüğü gün; HRW yalnız aralık verir.
+- [ ] B-TOPRAK5-0201-16 (denenmedi): Güney Lübnan 1978-1982 sınır şeridi haritada yok; Merciuyun ve Bint Cübeyl'e 1982'de girildiği gün okunmadı (Sûr'un günü kullanıldı).
+- Kaynak notu: is.muni.cz robot doğrulaması istedi, okunmadı ve yeniden denenmedi.

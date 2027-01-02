@@ -3962,3 +3962,6 @@ m-013346: TDV «Kazakistan» 1750 başları · HCCA V (UNESCO 2003), s. 99: Cung
 
 ## Ç-TOPRAK4-0201-2 (Küçük cüz ve Rusya, Ekim 1731, 2 Ocak 2027)
 m-013430: TDV «Kazakistan» şûranın himayeyi değil barışı seçtiğini, bazı beylerin baskıyla sadakat sözü verdiğini yazar · HCCA V, s. 100: 10 Ekim'de (Jülyen) Ebülhayr ve 30 kadar bey katılma belgesini imzaladı. KARAR: ikisi bir arada anlatıldı; gün 1731-10-21 (Gregoryen). Harita değişmez, sahip Kazak Hanlığı'dır.
+
+## Ç-TOPRAK5-0201-1 (Berâr'ın bağımsızlığı, 2 Ocak 2027)
+m-024780: TDV «İmâdşâhîler» 1484 · The Cambridge History of India III (1928), s. 425 çevresi: 1490 · Imperial Gazetteer of India VII (1908), s. 368: 1490. KARAR: harita 1490'da kalır; 1484 maddesi Fethullah'ın Berâr'a çekilmesini anlatır. İki kaynağın birbirinden bağımsızlığı sınanmadı (ikisi de Britanya Hindistanı yayınıdır); ayrı bir üçüncü kaynak aranmadı.
