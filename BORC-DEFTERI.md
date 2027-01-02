@@ -6886,3 +6886,8 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 Hüküm listesi: `denetim/DUZELTME-BORC5-0201.tsv`
 - [ ] B-BORC5-0201-1 (bulunamadı): Uzunada (Dugi Otok) 1 Şubat 1944'te Almanlarca alındı (Hronologija, PDF s. 640); kurtuluş günü yok, işgal dilimi bu yüzden yazılmadı.
 - [ ] B-BORC5-0201-2 (karar varsayılanı): Brač ve Hvar'da 8 Eylül 1943 - Ocak 1944 arası ada partizanlardaydı; haritada Bağımsız Hırvatistan'ın işgalsiz toprağı görünüyor. Korçula ve Mliyet'in Nisan 1944 partizan baskınları da gösterilmedi.
+
+## SON6-0201 (koşu öncesi son düzeltmeler, 2 Ocak 2027, dal son6-0201)
+Hüküm listesi: `denetim/DUZELTME-SON6-0201.tsv`. B-KASA-KAPSAM-0201-1 kapanır: Hokand m-013167, Ariosto m-010602 olarak duruyor.
+- [ ] B-SON6-0201-1 (denenmedi): Orocué çevresi (doğu Casanare) 1895 öncesinde yine boyasız kalabilir; kaydın kuruluşu 1895 gümrüğüdür, köy 1850'dir. Pore'nin etkisi koşudan sonra haritada ölçülmeli. Pore'nin 1810-1819 arasında kimin elinde olduğu okunmadı.
+- [ ] B-SON6-0201-2 (bulunamadı): Karadağ vladikalığının 1516 başlangıcı için akademik kaynak yok (B-KAYNAK-TEMIZLIK-3012-1 ile aynı); m-024973 kaldırıldı, künye 1697'den başlıyor. Kaynak bulunursa madde geçmişten geri alınır. 1696/1697 ayrımı (m-025947 ile m-013027) açık.

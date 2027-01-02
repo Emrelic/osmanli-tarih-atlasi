@@ -1,0 +1,10 @@
+is	hukum	aciklama	kaynak	metin_denetimi
+Hokand kuruluşu (m-026020, m-013168)	gerekçeli ret	Kuruluş maddesi duruyor: m-013167 (1709-01-01, taraflar buhara+hokand, yer Hokand). İki 1710 maddesi onunla aynı olaydı; künye başlangıcı da 1709. Geri konsaydı ikiz olurdu.	data/kronoloji_ozbek.js; DUZELTME-UYGULAMA-LAB2-3112.tsv 762-763	-
+Ariosto 1516 (m-010592)	gerekçeli ret	Karşılığı duruyor: m-010602 (1516-04-22, Ferrara).	data/kronoloji_italya_sehir.js	-
+Silinen 679 madde	tarandı	Hepsinin karşılığı var; gerçek kayıp 0. Liste: SILINEN-TARAMA-SON6-0201.tsv. Betik eşleşmelerinin puanı 0,95 altında olanların başlıklarına gözle bakıldı.	git geçmişi	-
+Casanare-Meta 1824 deliği	uygulandı	Pore eklendi (kuruluş 1644). Orocué çevresindeki doğu ova için borç.	Rueda Enciso 2013, s. 107, 128	-
+Karadağ künyesi	uygulandı	Künye ve tâbilik başı 1516 → 1697; m-024973 (1516) kaldırıldı, tek dayanağı Britannica idi.	m-013024 (TDV İşkodra; yeniden okunmadı)	-
+Delvine etiketi	uygulandı	«Arvanid sancağı»; açıklama ic_not alanına taşındı.	-	-
+Amiens / Mısır seferi (m-026711)	uygulandı	1 Ekim 1801 Londra ön barışı olarak yazıldı; antlaşma 25 Mart 1802 maddesinde (m-038958) kalır. Künye sonu 1801-10-01.	Fondation Napoléon kronolojisi	yazılan 1 / doğrulanan 1
+m-939107, m-939087, m-939098	uygulandı	İmi ve Bozkır (Deşt-i Kıpçak) adları eklendi.	yerleşim kayıtları	-
+Derviş devleti ve Taleh notları	uygulandı	1920-02-04 → 1920-02-09.	-	-
