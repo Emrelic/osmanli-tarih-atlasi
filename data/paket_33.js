@@ -58,6 +58,13 @@ window.KRONOLOJI_COK_ANTIK_SUMER = [{"kimlik":"m-000139","toprak":false,"t":"-25
 // künye penceresi [f,t] dışındaki çift inmez. Alt ajan sınıflandırması (Sonnet) + betikle id/pencere doğrulaması.
 // Eşlemesi olmayan maddeler: künyesi yok (aşağıdaki sayım) · arkeoloji künyesi · genel/konu maddesi.
 window.OLAY_TARAF = {
+ "-0559-01-01|Miltiades (Yaşlı) Trakya Khersonesos'unda hakimiyet kurdu": ["khersonesos-tiranligi"],
+ "-0589-01-01|Birinci Kutsal Savaş: Kirrha yıkıldı, Delphi Amfiktyonia denetimine girdi": ["delphi-amfiktyonia"],
+ "-0646-01-01|Olbia/Berezan, Miletos tarafından kuruldu": ["olbia-polis"],
+ "-0672-01-01|Lokroi Epizephyrioi (Güney İtalya) kuruldu": ["lokroi-epizephyrioi"],
+ "-0687-01-01|Gela kuruldu": ["gela-polis"],
+ "-0699-01-01|Lelantine Savaşı: Khalkis ve Eretria arasında uzun savaş": ["khalkis-polis", "eretria-polis"],
+ "-0731-01-01|Rhegion kuruldu": ["rhegion-polis"],
  "-1749-01-01|Kuşşara kralı Anitta Kaneş'i başkent yaptı ve Hattuşa'yı yıktı": ["hitit"],
  "1098-01-01|Bohemund Antakya kuşatmasında yardım eden Cenovalılara geniş ticaret ayrıcalıkları verdi": ["antakya-prinkipsligi"],
  "-0545-01-01|Pallene Savaşı: Peisistratos Atina'da kalıcı tiranlığı kurdu": ["atina-demokrasisi"],
@@ -1161,7 +1168,7 @@ window.OLAY_TARAF = {
  "1061-01-01|Kont Roger Messina'yı ele geçirdi (1061)": ["sicilya-emirligi"],
  "1061-01-01|Musul yeniden Ukaylîler'de": ["ukayli"],
  "1062-07-01|Kavurd Bey Fazlûye'yi yenip Şîraz'a girdi; Büveyhî toprakları tümüyle Selçuklular'a geçti": ["kirman-selcuklu","buyuk-selcuklu"],
- "1063-09-04|Tuğrul Bey Rey'de öldü; yerine Alp Arslan geçti": ["buyuk-selcuklu"],
+ "1063-09-04|Tuğrul Bey Rey'de öldü; vezir Süleyman'ı tahta çıkardı, Alp Arslan karşı çıktı": ["buyuk-selcuklu"],
  "1064-01-01|Alparslan Bizans'a tâbi Arpaçayı kıyısındaki Ani'yi aldı ve Gürcü Kralı Bagrat'ı vergiye bağladı": ["buyuk-selcuklu","bizans","gurcistan"],
  "1064-01-01|Alparslan Nahcıvan şahlığına son verdi": ["buyuk-selcuklu"],
  "1064-01-01|Sultan Alparslan Ani'yi fethetti ve şehrin idaresini Şeddâdî Ebû Şücâ‘ Menûçihr'e verdi": ["buyuk-selcuklu","seddadiler-ani"],
