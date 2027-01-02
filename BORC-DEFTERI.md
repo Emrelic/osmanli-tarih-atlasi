@@ -4218,3 +4218,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 <!-- UMIT-AFRIKA-3112 son -->
 
 - (UMIT, 1 Ocak 2027) Boşluk gezisi 253-352: 94 kareye bakıldı; **281, 318-320, 351, 352 bakılmadı** (haftalık kota, genel koordinatör durdurdu). Bulgular: `denetim/GEZI-BOSLUK-UMIT-0101.tsv` (25 satır: 1 kesin, 3 şüpheli, 21 eski koşu; kesin satır koordinatörce ayrıca doğrulanmadı).
+
+- (UMIT, 2 Ocak 2027) GEZI-SINAMA-0201 sondan 200 (sira 1681-1319): 166 kare bakıldı, 23'ü koşu bekliyor (bakılmadı). **Bakılmayan:** sira 1333, 1357, 1369, 1400, 1419, 1459, 1497, 1516, 1546, 1599 (çekim 6 dk asıldı) ve 1477 (yayında madde bulunamadı/kare yok); ayrıca m-032578 (sira 1644'ün karesi aynı günün öteki maddesini gösterdi). Bulgular: `denetim/GEZI-SON-UMIT-0201.tsv` (14 satır; koordinatörce ayrıca doğrulanmadı).
