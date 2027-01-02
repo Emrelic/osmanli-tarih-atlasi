@@ -6802,3 +6802,25 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-IKIZ8-0201-4 (denenmedi): m-002701: silinen m-002704 Taryat yazıtını da 826'ya tarihliyordu; TDV alıntısında 826 yalnız Karabalasagun'un yanında. Öteki iki yazıt okur metnine alınmadı.
 - [ ] B-IKIZ8-0201-5 (denenmedi): okur metninde kalan, dayanağı zayıf ya da sayfası verilmemiş birleşik maddeler: m-004187 (Thăng Long) · m-013573 (Moskova Üniversitesi cümlesi) · m-005721 (Parakramabahu) · m-002888 (Krum).
 - [ ] B-IKIZ8-0201-6 (denenmedi): birleşmede yalnız iç notta kalan bilgiler; akademik kaynak aranmadı: m-003156 (Indrapura hanedanını kuran hükümdar II. mi III. Indravarman mı; başkentin taşınması ve Mahayana'nın devlet dini olması) · m-004322 (1025 seferinde Kedah'ın alınması ve Malakka Boğazı'ndaki noktaların Çola denetimine girmesi) · m-015723 (Kral Rumanika'nın Speke ve Grant'i ağırlaması, hasta Grant'in 1862'de Karagve'de kalması; Speke 1863 metninde bakılacak) · m-012587 (Bîcâpûr seferine çıkış 18 Ocak 1657, Sarkar, History of Aurangzib I; sayfa görülmedi, madde yıl düzeyinde duruyor).
+
+### TOPRAK4-0201: kalan gezi bulguları (2 Ocak 2027)
+- [ ] B-TOPRAK4-0201-1 (açılamadı): m-007967 Kefe 1308: Cenevizlilerin şehri boşaltması haritada yok (Kefe cenova 1281-1475 kesintisiz). TDV ve öteki kaynak siteleri kapalı; boşalmanın bitiş günü okunmadı.
+- [ ] B-TOPRAK4-0201-2 (bulunamadı): Emîr Velî beyliği (Esterâbâd, Dâmgan, Simnân, yaklaşık 1358-1385): P. Wing, The Jalayirids, s. 113-114 bağımsız beyliği anlatır; künyesi ve boyası yok (motor listesi 1). Harita bu yerleri Serbedârî gösteriyor; Mar’aşîlerin 1379’daki kısa alışı da (m-008747) gösterilemiyor.
+- [ ] B-TOPRAK4-0201-3 (denenmedi): Serbedârîler 1337-09-09’da 21 yeri birden alıyor (Merv, Nesâ, Serahs, Meşhed, Bîrcend, Kâin, Bistâm, Dihistan…). m-008353’teki TDV alıntısı 1344 sınırını Câm-Dâmgan ve Habûşan-Türşîz olarak verir; Serahs 1370’te Kert oğlunda (m-008669). Yer yer gün ve Câun-i Kurbân künyesi gerekir.
+- [ ] B-TOPRAK4-0201-4 (açılamadı): m-016726 Melîle 1908: La Restinga ve Cabo de Agua’nın işgali haritada yok. Dialnet kapalı; Aldaba (UNED) PDF’i taranmış görüntü, metni okunamadı. Aday nokta: Cabo de Agua.
+- [ ] B-TOPRAK4-0201-5 (denenmedi): Eksik noktalar Valga/Valka (1920 bölünmesi), Palanga (55,917; 21,069) ve İlūkste (1921): yerleşim zinciri için kaynak okunmadı.
+- [ ] B-TOPRAK4-0201-6 (denenmedi): Sovyet Letonyası 1918-1920: Cēsis, Rēzekne, Jelgava ve Ventspils’te isg yok; yer yer gün aranmadı.
+- [ ] B-TOPRAK4-0201-7 (denenmedi): Cîzân 1915-04-30’da Osmanlı antlaşması olmadan İdrîsî’ye geçiyor; İdrîsî’nin fiilî tutuşu mu isg mi sorusu 1768 sonrası kuralına göre karar ister.
+- [ ] B-TOPRAK4-0201-8 (bulunamadı): Kazak maddeleri: m-011514 (Hak Nazar’ın Taşkent’i tutması, 1570; HCCA V s. 95-96’da yok) · m-015255 (Irgız ve Turgay’ın 1838 öncesi Rus tutuşu) · m-009042 (Mirza İskender 1399: sefer mi, garnizon mu). Üçünde toprak bayrağı kapatıldı.
+- [ ] B-TOPRAK4-0201-9 (denenmedi): Küçük cüzde hanlığın 1824’te kaldırılması: HCCA V yönetimin 1824’te, toprağın 1847’de Rusya’ya bağlandığını anlatıyor; harita 1847’de kalıyor. Künye üç cüzü tek devlet sayıyor.
+- [ ] B-TOPRAK4-0201-10 (denenmedi): Lur-i Büzürg (İzeh) 1281-1335 İlhanlı boyasında; atabegliğin sürdüğü biliniyor (m-007883). Ayrı künye ya da v: için kaynak okunmadı.
+- [ ] B-TOPRAK4-0201-11 (denenmedi): Arakan 1281-1287: m-007739 Pagan bağlılığından kopuşu anlatıyor, harita 1281’den bağımsız gösteriyor.
+- [ ] B-TOPRAK4-0201-12 (denenmedi): Bulgar knezlikleri 1371: Burgaz, Malak Dervent ve Umur Fakih doğrudan Osmanlı; Tırnova’nın tâbiliği v: olarak yok. Yer yer kaynak aranmadı.
+- [ ] B-TOPRAK4-0201-13 (açılamadı): Nusaybin’in alınış günü (1515-09-19 Diyarbekir’in günüdür); TDV kapalı.
+- [ ] B-TOPRAK4-0201-14 (denenmedi): Eflak işgal taramaları: 1789-91 Avusturya (Tırgovişte, Buzău) ve 1829-34 Rus (İbrail, Yergöğü, Kule): yerin adını veren kaynak cümlesi bulunmadı.
+- [ ] B-TOPRAK4-0201-15 (denenmedi): Romanya kararı: 34 yerde bağlılık 1877-05-21 ilanı yerine 1878-07-13 Berlin Antlaşması’nda biter (kural: tek ilan sahiplik değiştirmez). PAKET-0076 kaydı Berlin’i «yalnız tanıma günü» saymıştı. Emre başka karar verirse geri alınır.
+- [ ] B-TOPRAK4-0201-16 (bulunamadı): Arica 1541-01-01 (İspanyol alt sınırı): ±30 günde maddesi yok; eskiden silinen Agadir maddesi (m-011066) sayacı örtüyordu. Şehrin ilk İspanyol günü kaynakla okunmadı.
+- [ ] B-TOPRAK4-0201-17 (denenmedi): Mỹ Tho zinciri Ben Tre’den devralındı (1735, 1777, 1788, 1802 günleri beyanlı); 1802-06-01 kırılmasının kayıtlı maddesi künyededir (m-026733), toprak maddeleri dosyasında yok.
+- [ ] B-TOPRAK4-0201-18 (denenmedi): Xaignabouri 1893-10-03 öncesi sahibi okunmadı, nokta o günden başlar. Kindia ve Forécariah 1889-08-10’dan başlar; Fransız yerleşiminin gerçek günü okunmadı.
+- [ ] B-TOPRAK4-0201-19 (denenmedi): Bata 1936-1939: İspanya iç savaşında şehrin kendi günü okunmadı, zincir Malabo’dan.
+- [ ] B-TOPRAK4-0201-20 (denenmedi): Yeni `tabi:` dilimleri (Vientiane, Luang Prabang, Yarkent, Nguyen) tam koşudan ve denetimden sonra etikette görülmeli; 1778, 1680 yalnız yıl.

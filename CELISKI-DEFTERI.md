@@ -3956,3 +3956,9 @@ m-002888: 13 Nisan 814 (yalnız Britannica, kaynak sayılmaz) · m-002889: 14 Ni
 
 ## Ç-IKIZ8-0201-7 (Ali es-Suleyhî'nin öldürüldüğü yıl, 2 Ocak 2027)
 m-004707: TDV «suleyhiler» 459/1067 · TDV «necahiler» «459/1067 veya 473/1081» (tartışma için Umâre el-Yemenî'ye gönderir; ikisi de maddenin önceki iç notundan, sayfalar bu turda yeniden açılmadı). KARAR: AÇIK; 1067 kalıyor. Bağımsız ikinci akademik kaynak aranmadı.
+
+## Ç-TOPRAK4-0201-1 (Büyük cüzde Cungar hâkimiyetinin sonu, 2 Ocak 2027)
+m-013346: TDV «Kazakistan» 1750 başları · HCCA V (UNESCO 2003), s. 99: Cungarlar 1758'de Kazak topraklarından çıkarıldı. KARAR: harita 1758'de kalır; TDV cümlesi okur metninden çıkarıldı, iç notta. İkinci bağımsız kaynak aranmadı.
+
+## Ç-TOPRAK4-0201-2 (Küçük cüz ve Rusya, Ekim 1731, 2 Ocak 2027)
+m-013430: TDV «Kazakistan» şûranın himayeyi değil barışı seçtiğini, bazı beylerin baskıyla sadakat sözü verdiğini yazar · HCCA V, s. 100: 10 Ekim'de (Jülyen) Ebülhayr ve 30 kadar bey katılma belgesini imzaladı. KARAR: ikisi bir arada anlatıldı; gün 1731-10-21 (Gregoryen). Harita değişmez, sahip Kazak Hanlığı'dır.
