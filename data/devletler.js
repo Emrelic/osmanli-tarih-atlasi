@@ -637,6 +637,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"macaristan-habsburg", ad:"Macaristan Krallığı (Habsburg Tacı)", tur:"krallik", bolge:"orta-avrupa",
+  birlik:[{f:"1867-05-29", t:"1918-11-12", ortak:"habsburg", yari:"Macaristan yarısı", ortak_yari:"Avusturya yarısı", kaynak:"f: habsburg künyesinin «Avusturya-Macaristan» ad diliminin günü; Závodszky Géza, «Habsburg–magyar kiegyezések», Történelemtanítás 2017/1-2 (real.mtak.hu/208894): Macar Temsilciler Meclisi uzlaşma yasasını 29 Mayıs 1867'de kabul etti (m-015876) · t: aynı ad diliminin bitişi (habsburg künyesinin t ucu); birliğin hukuken bittiği gün ayrıca okunmadı (BEYANLI)"}],
+  birlik_not:"Post-it #784, Emre kararı 2 Ocak 2027: iki yarı haritada tek renk ve tek ad, arada ince iç çizgi. 1867 öncesi (#100, #116) değişmez.",
   f:"1526-12-17", t:"1918-11-16", baskent:"Pozsony (Bratislava) → Buda",
   ozet:"Mohaç sonrası Habsburg hanedanının seçilmiş/kalıtsal kralı olarak sürdürdüğü, üç parçaya bölünmüş dönemin (bkz. [[erdel]]) Kraliyet Macaristanı; Osmanlı'nın 1699'da kesin çekilişinden sonra tüm ülkeyi kapsayacak şekilde genişledi, 1867'de Avusturya-Macaristan ikili monarşisinin eşit ortağı oldu. Devam: bkz. [[macaristan-naiplik]].",
   harita:"macaristan",

@@ -1503,7 +1503,94 @@ function tabiUstEki(ad) {
 }
 // Postit #36 (Emre, 17 Ekim): yabancı süzerene tâbi devletin gövdesi, süzerenin
 // renginin bir ton açığı olur. Süzerenin rengi `_DEVLET_RENK`ten (çalışma anında).
+// ── BİRLİK (post-it #784, Emre 2 Ocak 2027: «tek ülke, ince çizgi») ──────
+// Künyesinde birlik:[{f,t,ortak,yari,ortak_yari}] olan devlet o aralıkta `ortak` künyenin
+// rengini ve adını taşır; iki gövde ayrı kalır, aralarına yalnız ince iç çizgi çizilir
+// (`birlikHatGuncelle`). Gövdeye tıklayınca hangi yarı olduğu yazar. Motor bundan habersizdir.
+var _BIRLIK_IX = null;
+function birlikGunde(hid, t) {
+  if (!_BIRLIK_IX) {
+    _BIRLIK_IX = {};
+    (window.DEVLETLER || []).forEach(function (d) {
+      (d && d.birlik || []).forEach(function (b) {
+        var o = _cDevletIx()[b.ortak];
+        if (!o) return;
+        var ana = _DEVLET_RENK[o.id] && !o.harita ? o.id : (o.harita || o.id);
+        var x = { fi: gunIdx(b.f), ti: gunIdx(b.t), ana: ana, es: d.id };
+        (_BIRLIK_IX[d.id] = _BIRLIK_IX[d.id] || []).push(Object.assign({ yari: b.yari }, x));
+        // Ortağın gövdesi hem boya anahtarıyla hem künye kimliğiyle çizilmiş olabilir.
+        [ana].concat(o.id === ana ? [] : [o.id]).forEach(function (k) {
+          (_BIRLIK_IX[k] = _BIRLIK_IX[k] || []).push(Object.assign({ yari: b.ortak_yari }, x));
+        });
+      });
+    });
+  }
+  var l = _BIRLIK_IX[hid] || [];
+  for (var i = 0; i < l.length; i++) if (l[i].fi <= t && t < l[i].ti) return l[i];
+  return null;
+}
+function birlikAdi(b, t) {
+  return _etiketYalin(etiketAdiTarihte(b.ana, devletAdi(b.ana), t));
+}
+// İki yarının ORTAK kenarı: küçük yarının kenar parçalarından, öteki yarının kenarına değenler.
+var BIRLIK_KM = 1.2, _birlikImza = "";
+function _birlikOrtakKenar(a, b) {
+  var KUTU = 0.05, iz = {}, hat = [];
+  function adim(p, q, is) {                       // parçayı ≈1 km aralıkla örnekler
+    var n = Math.max(1, Math.ceil(Math.max(Math.abs(p[0] - q[0]) * 0.7, Math.abs(p[1] - q[1])) * 111));
+    for (var i = 0; i <= n; i++) is([p[0] + (q[0] - p[0]) * i / n, p[1] + (q[1] - p[1]) * i / n]);
+  }
+  a.forEach(function (pl) { pl.forEach(function (r) {
+    for (var i = 1; i < r.length; i++) adim(r[i - 1], r[i], function (c) {
+      var k = Math.floor(c[0] / KUTU) + "," + Math.floor(c[1] / KUTU);
+      (iz[k] = iz[k] || []).push(c);
+    });
+  }); });
+  function yakin(c) {
+    var x = Math.floor(c[0] / KUTU), y = Math.floor(c[1] / KUTU), kx = Math.cos(c[1] * Math.PI / 180);
+    for (var i = -1; i <= 1; i++) for (var j = -1; j <= 1; j++) {
+      var l = iz[(x + i) + "," + (y + j)] || [];
+      for (var n = 0; n < l.length; n++)
+        if (Math.hypot((l[n][0] - c[0]) * kx, l[n][1] - c[1]) * 111.32 < BIRLIK_KM) return true;
+    }
+    return false;
+  }
+  b.forEach(function (pl) { pl.forEach(function (r) {
+    var son = null;
+    for (var i = 1; i < r.length; i++) {
+      var o = [(r[i - 1][0] + r[i][0]) / 2, (r[i - 1][1] + r[i][1]) / 2];
+      if (yakin(o) && yakin(r[i - 1]) && yakin(r[i])) {
+        if (!son) hat.push(son = [r[i - 1]]);
+        son.push(r[i]);
+      } else son = null;
+    }
+  }); });
+  return hat;
+}
+function birlikHatGuncelle(veri) {
+  var kaynak = harita.getSource("birlik-hat");
+  if (!kaynak || _himayeGun === null) return;
+  var govde = {}, ana = {};
+  veri.features.forEach(function (f) {
+    var id = f.properties && f.properties.id, b = id && birlikGunde(id, _himayeGun);
+    if (!b) return;
+    var k = id === b.es ? id : b.ana;
+    govde[k] = (govde[k] || []).concat(_kenarMP(f.geometry));
+    ana[b.es] = b.ana;
+  });
+  var imza = Object.keys(govde).map(function (id) { return id + "/" + _kenarImza(govde[id]); }).join(",");
+  if (imza === _birlikImza) return;
+  _birlikImza = imza;
+  kaynak.setData({ type: "FeatureCollection", features: Object.keys(ana).filter(function (e) {
+    return govde[e] && govde[ana[e]];
+  }).map(function (e) {
+    return { type: "Feature", properties: { id: e, renk: koyuTon(_DEVLET_RENK[ana[e]] || "#333333", 0.45) },
+             geometry: { type: "MultiLineString", coordinates: _birlikOrtakKenar(govde[ana[e]], govde[e]) } };
+  }) });
+}
 function tabiGovdeRengi(id, t, asil) {
+  var br = birlikGunde(id, t);
+  if (br && _DEVLET_RENK[br.ana]) return _DEVLET_RENK[br.ana];
   if (!tabiYazisi(id, t)) return asil;
   var l = _TABI_IX[id];
   for (var i = 0; i < l.length; i++) {
@@ -1773,6 +1860,8 @@ function devletGuncelle(t) {
       if (aktifAralik(p.fi, p.ti, t)) {
         // Post-it #521: `ad`ı ham kimlik olan gövdeye (ör. "chalandritsa-baronluk") künye adı yazılır.
         var etAd = _etiketYalin(etiketAdiTarihte(s.id, s.ad === s.id ? devletAdi(s.id) : s.ad, t));
+        var brl = birlikGunde(s.id, t);
+        if (brl) etAd = birlikAdi(brl, t);      // #784: iki yarıya tek ad
         imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t) + ";" + taninmaYazisi(s.id, t) + ";" + etAd;
         // 🔴 21 Ağustos — KUSUR ③ (odak vurgusu) için: `p.ft` zaten "renk"
         // taşıyordu ama devletin KİMLİĞİNİ taşımıyordu (dolgu boyamak için
@@ -1794,7 +1883,7 @@ function devletGuncelle(t) {
           if (!dis || dis.length < 4) continue;
           // Post-it #216: San Marino'nun petegi Monte Titano'yu icermiyor; govde
           // hatta yaslaninca (d_katman.js) yazi eski yerde, Italya'nin ustunde kaliyordu.
-          et.push({ ad: etAd, id: s.id, alan: halkaAlan(dis),
+          et.push({ ad: etAd, id: s.id, grup: brl ? brl.ana : null, alan: halkaAlan(dis),
                     c: s.id === "san-marino" ? [12.446, 43.86] : etiketNoktasi(dis),
                     // Post-it #675: gövde süzerenin ADIYLA yazılıyorsa "X · X'ya tâbi" yazılmaz.
                     tb: [tabiYazisi(s.id, t), taninmaYazisi(s.id, t)].filter(function (y) {
@@ -2096,7 +2185,7 @@ function kenarHesapla() {
              _kenarImza(_kenarMP(f.geometry));
     }).join(";");
     if (kaynak._kenarImza !== imza) { kaynak._kenarImza = imza; kaynak.setData(v); }
-    if (ad === "devlet") himayeHatGuncelle(v);
+    if (ad === "devlet") { himayeHatGuncelle(v); birlikHatGuncelle(v); }
   }
 }
 // ═══════════════════════════════════════════════════════════════════════
@@ -2119,7 +2208,7 @@ var ATLAMA_YAVAS_MS = 200;      // renk adımı bundan uzun sürdüyse cihaz yav
 var ATLAMA_RENK = ["devlet", "osmanli", "vassal", "himaye", "imparatorluk", "serbest", "bolge",
   "dolgu", "isgal", "isyan", "devir", "rotus"];
 var ATLAMA_CIZGI = ["devlet-kenar", "osmanli-kenar", "imparatorluk-kenar", "himaye-hat",
-  "paylasim-hat", "vassal-ic", "d-sinir-hat", "hukuki-sinir-dolgu", "hukuki-sinir-hat",
+  "birlik-hat", "paylasim-hat", "vassal-ic", "d-sinir-hat", "hukuki-sinir-dolgu", "hukuki-sinir-hat",
   "hukuki-sinir-nokta", "rotus-cizim", "seferler", "koridor-yol", "koridor-kenar", "koridor-dugum",
   "antlasma-fark", "bolge-parlama", "sefer-anim"];
 var _atlama = null;             // { bas, yil, adim, gizli: { kaynak: 1 }, renkHazir, borc }
@@ -2176,6 +2265,8 @@ function _atlamaBak() {
     });
     var hh = harita.getSource("himaye-hat");
     if (hh) { _himayeImza = null; hh.setData(bosVeri()); }
+    var bh = harita.getSource("birlik-hat");
+    if (bh) { _birlikImza = null; bh.setData(bosVeri()); }
     kenarIste();
     _atlamaKos(window.guncelle);
     a.yavas = performance.now() - t > ATLAMA_YAVAS_MS;
@@ -2982,9 +3073,10 @@ function etiketleriYerlestirIc() {
   // ancak ekranda uzaksa yeniden adlanır: büyükçe parça AYNI_AD_PX, küçük kalıntı iki katı.
   var AYNI_AD_PX = 240, AYNI_AD_ORAN = 0.25, ayniAd = {};
   function _adYakinda(e, pt) {
-    return (ayniAd[e.id] || []).some(function (o) {
+    return (ayniAd[e.grup || e.id] || []).some(function (o) {
+      // #784: birliğin iki yarısı tek ülkedir; adı ekranda bir kez yazılır
       return Math.hypot(pt.x - o.x, pt.y - o.y) <
-             AYNI_AD_PX * (e.alan >= o.alan * AYNI_AD_ORAN ? 1 : 2);
+             AYNI_AD_PX * (e.grup ? 3 : 1) * (e.alan >= o.alan * AYNI_AD_ORAN ? 1 : 2);
     });
   }
   for (var i = 0; i < etiketAdaylari.length; i++) {
@@ -3023,7 +3115,7 @@ function etiketleriYerlestirIc() {
     if (!secilen) { secilen = yedek; dyS = dyY; }
     if (!secilen) continue;
     yerlesen.push(secilen);
-    (ayniAd[e.id] = ayniAd[e.id] || []).push({ x: pt.x, y: pt.y, alan: e.alan });
+    (ayniAd[e.grup || e.id] = ayniAd[e.grup || e.id] || []).push({ x: pt.x, y: pt.y, alan: e.alan });
     var el = document.createElement("div");
     el.className = "devlet-etiket";
     el.style.fontSize = punto.toFixed(1) + "px";
@@ -3879,6 +3971,20 @@ harita.on("load", function () {
   // örtünce dışarıda kalan kısım bir dış çerçeve gibi görünür; iç sınırlar
   // dolgunun altında kaldığı için silinir. Union'ın görsel karşılığı budur ve
   // 442 dönem için ek geometri üretmeye gerek kalmaz.
+  // #784: birliğin iki yarısı arasındaki ince iç çizgi; gövdeye tıklayınca hangi yarı olduğu yazar.
+  harita.addSource("birlik-hat", agirKaynak());
+  harita.addLayer({ id: "birlik-hat", type: "line", source: "birlik-hat",
+    layout: { "line-join": "round" },
+    paint: { "line-color": ["get", "renk"], "line-opacity": 0.8,
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.6, 6, 1, 9, 1.4] } });
+  harita.on("click", "devlet-dolgu", function (e) {
+    var id = e.features && e.features[0] && e.features[0].properties.id, b = id && birlikGunde(id, suanki);
+    if (!b || e.originalEvent.target !== harita.getCanvas()) return;   // şehir/savaş işareti kendi kartını açar
+    var c = function (s) { return window.Ceviri ? window.Ceviri.t(s) : s; };
+    new maplibregl.Popup({ closeButton: true, maxWidth: "260px" }).setLngLat(e.lngLat)
+      .setHTML("<b>" + ekEsc(birlikAdi(b, suanki)) + "</b><br>" + ekEsc(c(b.yari))).addTo(harita);
+  });
+
   harita.addSource("himaye-hat", agirKaynak());
   harita.addLayer({ id: "himaye-hat", type: "line", source: "himaye-hat",
     layout: { "line-cap": "round", "line-join": "round" },
