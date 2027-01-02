@@ -2004,6 +2004,10 @@ DAYAMA = os.environ.get("MOTOR_DOLGU_DAYAMA") == "1"
 DAYAMA_KM = float(os.environ.get("MOTOR_DOLGU_DAYAMA_KM", "250") or "250")
 DAYAMA_SINIF = ("C", "D", "E", "F")
 DAYAMA_CINS = "hat-dayama"
+# DAYAMA YAPILMAYAN HAT-YAKA (DOLGU-KUSUR-0201): devletin ÖTEKİ komşusuyla o güne hattı yoksa 250 km'lik şerit
+# komşunun toprağına taşar. Ölçülen iki vaka: Nepal-Hindistan hattı Nepal'i Tibet'te 53.000 km² (1885), Sikkim-Tibet
+# hattı Tibet'i Nepal'de 5.200 km² (1930) boyuyordu. Nepal-Tibet hattı veriye girince satırlar kaldırılır.
+DAYAMA_ATLA = {("d1923-ih-np-BILINMIYOR", "nepal"), ("d1923-ih-tb-sikkim", "tibet-ganden-phodrang")}
 if DAYAMA and DAYAMA_CINS not in CINSLER:
     CINSLER = CINSLER + (DAYAMA_CINS,)      # yalnız açıkken: kapalı koşunun özet satırı aynen kalır
 _DY_HATLAR = None
@@ -2024,15 +2028,16 @@ def _dayama_hatlar():
     global _DY_HATLAR
     if _DY_HATLAR is not None:
         return _DY_HATLAR
-    import re
     import subprocess
     from shapely.affinity import affine_transform
     from shapely.geometry import LineString, MultiLineString
     import girdi
+    from paket_coz import index_esleyen
     from renkler import BOYALAR
     _DY_HATLAR = []
-    idx = io.open(os.path.join(KOK, "index.html"), encoding="utf-8").read()
-    dos = sorted({os.path.join(KOK, *m.split("/")) for m in re.findall(r'src="(data/d_sinirlar[^"?]*)', idx)})
+    # DOLGU-KUSUR-0201 (K2): etiketi düz aramak paketlere gömülü 13 dosyayı görmüyordu; liste motorla aynı
+    # çözücüden gelir. Künyede olmayan paket varsa çözücü istisna fırlatır: kısmi liste olmaz.
+    dos = sorted({os.path.join(KOK, *m.split("/")) for m in index_esleyen(KOK, r"/d_sinirlar")})
     if not dos:
         raise SystemExit("MOTOR_DOLGU_DAYAMA=1 ama index.html'de d_sinirlar dosyası YOK")
     js = ("global.window={};for(const f of %s)eval(require('fs').readFileSync(f,'utf8'));"
@@ -2168,6 +2173,8 @@ def _hatta_dayama(tarih, govdeler, parcalar, kara_hazir, engel=None):
         for kim in (L["ks"], L["kg"]):
             if kim not in k_agac:
                 _DY_SAYAC["govdesiz_yaka"] += 1
+                continue
+            if (L["id"], kim) in DAYAMA_ATLA:
                 continue
             try:
                 y = L["yaka"][kim]
@@ -2742,10 +2749,13 @@ KBK_GUN = os.environ.get("MOTOR_DOLGU_KBK_GUN", "1884-01-01")
 KBK_CINS = "kapali-bosluk"
 # İSTİSNA — GRÖNLAND: ana adanın boş kısmı KBK ile BOYANMAZ. Çöl kuralı ① belgeli egemenlik ister;
 # Danimarka'nın 1914'te adanın BÜTÜNÜ üzerindeki egemenliğini gösteren belge OKUNMADI (borç B-MP-4).
-# Belge okununca bu satır kaldırılır (ya da belge günüyle sınırlanır). Nokta, adayı kara maskesinde
-# tanımaya yarar; gövde ve olağan (403 km) dolgu etkilenmez.
-KBK_ISTISNA_ADA = {"Grönland": (-42.0, 72.0)}
+# İstisna 5 Nisan 1933'te biter: Uluslararası Daimî Adalet Divanı, Doğu Grönland kararı (Series A/B No. 53,
+# m-017898). Nokta, adayı kara maskesinde tanımaya yarar; gövde ve olağan (403 km) dolgu etkilenmez.
+KBK_ISTISNA_ADA = {"Grönland": (-42.0, 72.0, "1933-04-05")}      # boylam, enlem, istisnanın bittiği gün
 KBK_BOYUN = 0.01             # derece: bundan (×2) dar yarık iki boşluğu tek boşluk yapmaz
+# ÇOK KOMŞULU BOŞLUK (K4, DOLGU-KUSUR-0201): `MOTOR_DOLGU_COK_KOMSU=1` ise birden çok devlete değen boşluk o gün
+# geçerli antlaşma hatlarıyla bölünür (`_kbk_bol`). Varsayılan kapalı: böyle boşluk boş kalır.
+COK_KOMSU = os.environ.get("MOTOR_DOLGU_COK_KOMSU") == "1"
 if KBK:
     CINSLER = CINSLER + (KBK_CINS,)
 _KBK_BOS = None
@@ -2764,6 +2774,35 @@ def _kbk_bos_noktalar(ag):
                     for y in girdi.yukle(sessiz=True) for r in (y.get("s") or [])
                     if r.get("d") == "__BOSLUK__"]
     return [k for f, s, k in _KBK_BOS if f <= ag < s]
+
+
+def _kbk_bol(c, kim, izg, kara, ag):
+    """Çok komşulu boşluk `c`yi, değdiği devletlerin (`kim`) ARALARINDAKİ hatlarla böler: [(devlet, parça)].
+    Hattın yönü (`sol_taraf`) ve tek yanlı tampon KULLANILMAZ: ters yazılmış ve kapalı halka hatta yanılırlar.
+    Yüzün devleti hücrelerinin yürüyüş etiketidir (`_yurut`: en yakın yerleşim + hattı kesme sayısı); etiketin
+    YUR_ACIK'ı tek devletinse ve o devlet yüzü çevreleyen hattın tarafıysa yüz onundur, değilse BOŞ kalır."""
+    from shapely.ops import polygonize
+    hat = _yur_hatlar(ag)
+    cz = []                                            # [(doğru parçası, {iki devlet})]
+    for k in sorted(kim):
+        if k in hat:
+            agac, ps, oteki = hat[k]
+            cz += [(ps[int(q)], {k, oteki[int(q)]}) for q in agac.query(c, predicate="dwithin", distance=TEMAS)
+                   if oteki[int(q)] in kim and k < oteki[int(q)]]
+    if not cz:
+        return []
+    h_agac = STRtree([q for q, _t in cz])
+    per = {}
+    for y in polygonize(unary_union([c.boundary] + [q for q, _t in cz])):
+        if not c.contains(y.representative_point()):
+            continue
+        taraf = set().union(*(cz[int(q)][1] for q in h_agac.query(y, predicate="dwithin",
+                                                                      distance=TEMAS)))
+        pay = _yur_pay(y, izg, kara, ag)
+        k = max(pay, key=lambda q: (pay[q], str(q)))
+        if k in taraf and pay[k] >= YUR_ACIK:
+            per.setdefault(k, []).append(y)
+    return [(k, _poli(unary_union(per[k]))) for k in sorted(per)]
 
 
 def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None, izg=None):
@@ -2787,7 +2826,7 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None, izg=None):
     # tek parçalara ayır: yoksa her küçük ada, değdiği devletin bütün gövdesini birleştirir (kesit 46 sn)
     dolu = [(k, q) for k, g in dolu for q in _parcalar(g)]
     agac, e_agac = STRtree([g for _k, g in dolu]), (STRtree(eng) if eng else None)
-    istisna = list(shapely.points(list(KBK_ISTISNA_ADA.values())))
+    istisna = [shapely.Point(x, y) for x, y, bit in KBK_ISTISNA_ADA.values() if ag < _gk(bit)]
     gercek = {q.wkb for _t, ps in _yur_gercek(govdeler, izg, kara).values() for q in ps}
     sahte = {}
 
@@ -2831,6 +2870,13 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None, izg=None):
             kim = komsular(c)
             if len(kim) > 1:
                 _KBK_SAYAC["cok_komsulu_n"] += 1
+                if COK_KOMSU and not (e_agac is not None and len(e_agac.query(c, predicate="intersects"))):
+                    for k, g in _kbk_bol(c, kim, izg, kara, ag):
+                        for q in _parcalar(g):
+                            if _km2(q) >= ESIK_KM2:
+                                out.append({"kim": k, "cins": KBK_CINS, "g": q})
+                                _KBK_SAYAC["bolunen_n"] = _KBK_SAYAC.get("bolunen_n", 0) + 1
+                                _KBK_SAYAC["bolunen_km2"] = _KBK_SAYAC.get("bolunen_km2", 0.0) + _km2(q)
                 continue
             if e_agac is not None and len(e_agac.query(c, predicate="intersects")):
                 _KBK_SAYAC["engelli_n"] += 1
@@ -2935,7 +2981,7 @@ def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **
 
 def _kesit_dolgu_dayamali(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
     """`kesit_dolgu` + MÖ kısıtı (bkz. `MO_YARICAP_KM`) + (bayrakla) hatta dayama."""
-    if not DAYAMA:
+    if not DAYAMA or ISITMA:             # ısıtma işçisi sonucu atar; dayama önbelleğe yazılmaz, hesabı boşa gider
         return _kesit_dolgu_cagli(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
     parcalar, rapor = _kesit_dolgu_cagli(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
     ek = _hatta_dayama(tarih, govdeler, parcalar, kara_hazir, kw.get("engel"))
