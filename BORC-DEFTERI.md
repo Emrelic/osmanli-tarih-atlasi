@@ -4927,3 +4927,17 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-728 (01.01.2027, HAVVA, harita gezisi): m-015662, m-028192, m-028193, m-028194, m-028195 (Peru, 1879-1883): dayanak ağırlıkla Britannica; akademik kaynakla teyit gerekli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-729 (01.01.2027, HAVVA, harita gezisi): m-943369 (Gondokoro ve Nâsir, 1885): veride 26 Ocak 1885'te sahipsiz kalıyor, madde Emin Paşa'nın çekilişini 18 Nisan'a koyuyor ve yalnız kuzey karakollarını anıyor; doğru gün kaynakla bulunmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-730 (01.01.2027, HAVVA, harita gezisi): Mehdî devletinin sonu (1898-1899): madde 2 Eylül 1898, veri 24 Kasım 1899 diyor; hangisi esas alınacak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-731 (01.01.2027, HAVVA, harita gezisi): m-011514 (Taşkent, 1570): Hak Nazar'ın işgali maddenin kendi notunda teyitsiz; olay doğruysa veriye girmeli, değilse madde düzelmeli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-732 (01.01.2027, HAVVA, harita gezisi): Tondibi 1591: Tinbüktü veride savaş gününde (13 Mart) el değiştiriyor; Sa'dî ordusunun şehre giriş günü daha geç olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-733 (01.01.2027, HAVVA, harita gezisi): Bâdis (1564): veride yalnız yıl var, İspanyol alışı 6 Eylül olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-734 (01.01.2027, HAVVA, harita gezisi): Tuvât ve Gûrâre (1581): fetih 1583'e uzanıyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-735 (01.01.2027, HAVVA, harita gezisi): Riga (1919): Sovyet işgali veride 1 Ocak'ta başlıyor, 3 Ocak olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-736 (01.01.2027, HAVVA, harita gezisi): Harezm (1920 ve 1924): Hive veride 26 Nisan 1920'ye dek hanlıkta, 2 Şubat'ta düşmüş olabilir; 30 Kasım 1924 bitişinin 27 Ekim'deki ulusal sınırlandırmayla uyumu belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-737 (01.01.2027, HAVVA, harita gezisi): Mukalla (1967): yönetimin el değiştirmesi veride 30 Kasım, 17 Eylül olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-738 (01.01.2027, HAVVA, harita gezisi): m-017640 (Palanga, 1921): fiilî devir 31 Mart olabilir; ayrıca Palanga noktası veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-739 (01.01.2027, HAVVA, harita gezisi): m-026137 ve m-013430 (Küçük Cüz, 1731): biri himayenin kabul edildiğini, öteki barışın seçildiğini söylüyor; hangisi doğru. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-740 (01.01.2027, HAVVA, harita gezisi): m-030759 ve m-030760 (Hadramut, 1967): sultanlıklar 30 Kasım'dan önce, sonbaharda düşmüş olabilir; gün kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-741 (01.01.2027, HAVVA, harita gezisi): m-029158 (Krasnovodsk, 1920): veride 1 Ocak, 6 Şubat olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-742 (01.01.2027, HAVVA, harita gezisi): Cetinje (1916): Avusturya işgali veride 13 Ocak, 14 Ocak olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-743 (01.01.2027, HAVVA, harita gezisi): m-016716 (Dansai ve Trat, 1907) ve Chanthaburi (1893-1905): Dansai noktası görülmedi, Chanthaburi'deki Fransız işgali veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-744 (01.01.2027, HAVVA, harita gezisi): m-012779 (Yarkent, 1678): hanlığın Cungar'a bağlanışı 1705 yerine 1680 dolayında olabilir. Dış kaynak denenmedi.
