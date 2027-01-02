@@ -1,0 +1,6 @@
+sira	kunye	kimlik	gun	gorunen	veride_olan	hukum	dosya_satir
+1544	abd	m-015433	1848-01-24	Kaliforniya kıyısında (Fort Ross) 'Rusya İmparatorluğu' toprağı boyalı.	Fort Ross 1841-12-01'den itibaren meksika.	eski koşu	data/yerlesimler_kamerika.js:1205
+1544	abd	m-015433	1848-01-24	Guadalupe Hidalgo'dan önce, Meksika toprağı içinde Büyük Tuz Gölü güneyi ABD renginde.	Salt Lake City abd 1847-07-24'ten (antlaşma 1848-02-02'den önce yerleşimle başlatılmış).	şüpheli	data/yerlesimler_kamerika.js:1135
+1548	abd	m-015777	1863-01-01	Konfedere eyaletler anlatılıyor; haritada Konfedere yalnız Richmond çevresinde, güneyin geri kalanı ABD renginde.	Güney şehirleri (Charleston, Montgomery, New Orleans, Savannah...) 1861-1865 konfedere-devletler.	eski koşu	data/yerlesimler_amerika.js:895
+1644	mora-despotlugu	m-956040	1460-09-01	Monemvasia papalığın himayesine girdi; nokta çevresi Osmanlı renginde, papalık boyası yok.	Monemvasia papalik 1460-09-01..1464-01-01.	eski koşu	data/yerlesimler_once1281_yt_avrupa.js:891
+1654	devletsiz:KRONOLOJI_ALTINORDA	m-009039	1399-01-01	Vorskla yenilgisi (Ukrayna) anlatılıyor; kamera Litvanya içine (Kaunas-Vilnius, z6.8) gidiyor, savaş yeri karede yok.	odak_yer ["Litvanya"]; yer_id boş.	kamera	data/kronoloji_altinorda.js:225
