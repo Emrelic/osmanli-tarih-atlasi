@@ -10028,7 +10028,18 @@ var saltanatKutu = document.getElementById("padisah-saltanat");
 var sonPadisahId = null;
 
 var _aktifPadisah = null;
+// Kartta Osmanlı padişahı yerine bir devlet yazıyorsa o devletin künyesi (`kartCiz` yazar).
+// 🔴 2 Ocak 2027 (Emre): 1281'de odak Bizans iken karta tıklayınca FATİH'in albümü açılıyordu —
+// odaklı kart yalnız yazıyı değiştiriyor, `_aktifPadisah` son Osmanlı gününden BAYAT kalıyordu.
+// Kural: kartı kim çiziyorsa tıklamanın sahibini de O yazar.
+var _kartDevleti = null;
+function kartSahibiYaz(d) {
+  _kartDevleti = d;
+  _aktifPadisah = null;
+  sonPadisahId = "";          // Osmanlı'ya dönüşte portre yeniden çizilsin (harf kalmasın)
+}
 function padisahGuncelle(t) {
+  _kartDevleti = null;
   var aktif = null;
   for (var i = 0; i < window.PADISAHLAR.length; i++) {
     var p = window.PADISAHLAR[i];
@@ -10140,12 +10151,73 @@ function portreAlbumuAc(p) {
   });
   pencere.classList.remove("gizli");
 }
-portreKutu.addEventListener("click", function () { portreAlbumuAc(_aktifPadisah); });
+// Devletin o günkü hükümdarı — yalnız kişi kaydında "saltanat YYYY–YYYY" AÇIK yazıyorsa. Yıl sınırında
+// (cülûs yılı; ölüm günü bilinmeyen son yıl) ya da iki aday varsa null: yanlış kişi yerine kişi yok.
+function devletHukumdariBul(d, t) {
+  var yil = idxTarih(t).y, bulunan = [];
+  Object.keys(window).forEach(function (k) {
+    if (!/^KISILER(_[A-Z0-9_]+)?$/.test(k) || !Array.isArray(window[k])) return;
+    window[k].forEach(function (p) {
+      if (p.devlet !== d.id || p.tur !== "yabanci-hukumdar") return;
+      var m = /saltanat (\d{3,4})[–-](\d{3,4})(?!\d)/.exec(p.donem || "");
+      if (!m || yil <= +m[1] || yil > +m[2]) return;
+      if (yil === +m[2] && !(/^\d{4}-\d\d-\d\d$/.test(p.t || "") && +p.t.slice(0, 4) === yil && t < gunIdx(p.t))) return;
+      if (!bulunan.some(function (b) { return b.id === p.id; })) bulunan.push(p);
+    });
+  });
+  return bulunan.length === 1 ? bulunan[0] : null;
+}
+// Odak devlet kartının penceresi: o günün hükümdarının KENDİ görseli (`kisi_id` bağı); yoksa
+// devletin kendi simgesi. Başka devletin hükümdarı buraya hiçbir yoldan giremez.
+function devletAlbumuAc(d) {
+  var pencere = document.getElementById("portre-albumu-pencere");
+  var icerik = document.getElementById("portre-albumu-icerik");
+  if (!pencere || !icerik) return;
+  var t = suanki, p = devletHukumdariBul(d, t);
+  document.getElementById("portre-albumu-baslik").textContent = adKutu.textContent;
+  function kart(ic, yazi) {
+    var fig = document.createElement("figure"), cap = document.createElement("figcaption");
+    fig.className = "portre-albumu-kart";
+    cap.textContent = yazi;
+    fig.appendChild(ic); fig.appendChild(cap); icerik.appendChild(fig);
+    return fig;
+  }
+  function ciz() {
+    icerik.innerHTML = "";
+    var gorulen = {};
+    if (p) _gorselHavuz().forEach(function (g) {
+      if (g.kisi_id !== p.id || !g.url || gorulen[g.url]) return;
+      if (!_gorselLisansGosterilebilirMi(g.lisans, g.atif)) return;
+      if (/^https?:/i.test(g.url) && /^CC-BY/i.test(g.lisans)) return;
+      gorulen[g.url] = true;
+      var img = new Image();
+      img.src = g.url; img.alt = g.gorsel_alt || p.ad;
+      var fig = kart(img, [g.baslik || p.ad, g.atif].filter(Boolean).join(" — "));
+      img.onerror = function () { fig.remove(); if (!icerik.children.length) simge(); };
+    });
+    if (!icerik.children.length) simge();
+  }
+  function simge() {
+    var h = document.createElement("div");
+    h.className = "portre-albumu-simge";
+    h.textContent = (adKutu.textContent || "?").charAt(0);
+    kart(h, p ? p.ad + " · " + p.donem : saltanatKutu.textContent);
+  }
+  ciz();
+  pencere.classList.remove("gizli");
+  if (p && !EKOKUMA_DURUM.yuklendi) ekOkumaMerakYukle(function () {
+    if (_kartDevleti === d && suanki === t && !pencere.classList.contains("gizli")) ciz();
+  });
+}
+function kartAlbumuAc() {
+  if (_kartDevleti) devletAlbumuAc(_kartDevleti); else portreAlbumuAc(_aktifPadisah);
+}
+portreKutu.addEventListener("click", kartAlbumuAc);
 // 🆕 UI-ETKILESIM (DALGA-0063 madde ④) — yalnız PORTRE tıklanınca albüm
 // açılıyordu, yanındaki AD METNİ (`adKutu`) tıklamaya tepki vermiyordu.
-// Aynı işlev, aynı kapı (`portreAlbumuAc`) — ikinci bir mekanizma YOK.
+// Aynı işlev, aynı kapı (`kartAlbumuAc`) — ikinci bir mekanizma YOK.
 adKutu.style.cursor = "pointer";
-adKutu.addEventListener("click", function () { portreAlbumuAc(_aktifPadisah); });
+adKutu.addEventListener("click", kartAlbumuAc);
 document.getElementById("portre-albumu-kapat").addEventListener("click", function () {
   document.getElementById("portre-albumu-pencere").classList.add("gizli");
 });
@@ -21062,6 +21134,7 @@ function kronoTemsilEdiliyor(k, derin) {
     return o.d.ad.replace(/\s*\(.*\)$/, "");
   }
   function bolgeKarti() {
+    kartSahibiYaz(null);
     portreKutu.innerHTML = "";
     portreKutu.textContent = "🌐";
     adKutu.textContent = BOLGE.ad;
@@ -22266,6 +22339,7 @@ function kronoTemsilEdiliyor(k, derin) {
 
   // ---- odaklı kart: padişah portresinin yerine devlet künyesi -----------
   function kartCiz(d) {
+    kartSahibiYaz(d);
     portreKutu.innerHTML = "";
     portreKutu.textContent = (d.ad || "?").charAt(0);
     adKutu.textContent = d.ad;
