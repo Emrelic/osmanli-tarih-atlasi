@@ -2913,3 +2913,6 @@ Atlas: 1844-03-04, dayanak yalnız Britannica · Terje Bratberg ve Magnus A. Mar
 
 ## Ç-HAVVA-0201-12 — Gustav II Adolf Riga'yı kuşatmaya başladı (Livonya seferi) (m-038784, 2 Ocak 2027, HAVVA)
 Atlas: 1621-08-23, dayanak yalnız Britannica · Ojārs Spārītis, "Die kartographische Darstellung der Belagerung Rigas von Georg Schwengeln (1621)", https://publishup.uni-potsdam.de/files/5998/artikel_Sparitis_69_92.pdf · ÇELİŞEN: kuşatma 23 Ağustos'ta (13 Ağustos JÜ) başladı → kuşatma dönemi 5 Ağustos-16 Eylül, kral 9 Ağustos'ta geldi, halka 10 Ağustos'ta kapandı. Veriye yazılmadı. AÇIK.
+
+## Ç-HAVVA-0201-13 — Dordrecht Sinodu sona erdi (m-038779, 2 Ocak 2027, HAVVA)
+Atlas: 1619-05-09, dayanak yalnız Britannica · A. D. Pont, Die Groot Sinode van Dordrecht 1618, HTS (hakemli), https://hts.org.za/index.php/hts/article/download/4020/8008 · ÇELİŞEN: Sinod 9 Mayıs'ta sona erdi → ulusal işler 29 Mayıs'a dek sürdü | KAYNAKTA YOK: başmagistratın ziyafeti | iki hafta | kanonlar yalnız iki eyaletçe benimsendi. Veriye yazılmadı. AÇIK.
