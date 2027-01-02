@@ -3929,3 +3929,6 @@ Encyclopedia of Ukraine: 6 Mayıs · IPN: 7 Mayıs. KARAR: AÇIK, veri 6 Mayıs'
 
 ## Ç-KURAL2-0201-1 (Mısır'a bırakılan yerlerin günü 1833, 2 Ocak 2027) — KAPALI
 TDV «İbrâhim Paşa, Kavalalı» 6 Mayıs 1833 (fermanla bildirildi); TDV «Kavalalı Mehmed Ali Paşa» 5-6 Mayıs; Gencer (2016) 5 Mayıs; bazı makaleler 14 Mayıs. Ç-K6-T2M-13 ve Ç-PAY5-1216-9 hükmü sürer: 6 Mayıs 1833. Yerleşimlerdeki v: başlangıcı bu güne bağlandı.
+
+## Ç-TOPRAK3-0201-1 (Uzak Doğu Cumhuriyeti’nin birleşmesi, 2 Ocak 2027)
+Norton (1923) s. 147-148: 10 Kasım 1920 · Sergeyev s. 81: hükûmet birleşmeyi 12 Kasım’da duyurdu · Bakşeev s. 211-214: Çita konferansı 28 Ekim-11 Kasım. KARAR: 10 Kasım (birleşmenin tamamlandığı gün, Çita kaydıyla aynı); 12 Kasım duyuru günü olarak m-017601 kaynağında.

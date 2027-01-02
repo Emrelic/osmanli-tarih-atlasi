@@ -1,0 +1,63 @@
+satir	kimlik/madde	gun	karar	dayanak	gezi hukmu	metin denetimi
+Karar A	m-011056 · Mikonos, Kea, Amorgos	1540-10-02	uygulandı	Veloudaki 2020 (Edinburgh tezi) s. 60: antlaşma üç adayı sultana bıraktı. Mikonos ve Amorgos d: 1540-10-02; Kea v: 1540-1566 (Latin beyleri haraçgüzar, Andros gösterimi), sonrası eskisi gibi. B-BORC3-0201-9 kapandı	EMRE KARARI	1/1: «Serifos, Kea, Mikonos ve Amorgos… yalnız Tinos» aynı sayfada
+Karar B	m-939038, m-939040 · Amberg	1621-10-09	uygulandı	Schöberl 2006 s. 72; s: bavyera 1621-10-09, isg kalktı, 1628 resmî devir maddesi kaldı. B-BORC3-0201-7 kapandı	EMRE KARARI	1/1: «1621'den beri Bavyera'nın elindeydi» s. 72
+E-1	m-008621 · Gelibolu	1366-08-01	uygulandı	madde yıl başından kırılmanın ayına alındı; TDV alıntısı Ağustos 1366	ADAY	metin değişmedi
+E-2	m-016161 · Berlin	1878-07-13	kamera düzeltildi	odak: Sofya, Filibe, Tırnova, Niş	KAMERA	metin değişmedi
+E-3	m-013749 · Paris 1763	1763-02-10	kamera düzeltildi	odak: St. Augustine, New Orleans	KAMERA	metin değişmedi
+E-4	Tebriz-Karabağ ince çizgi	1946-05-06	borç	B-TOPRAK3-0201-14; motor listesi 2	ADAY	-
+E-5	m-017802 · Cağbûb	1926-02-01	tabanda düzelmiş, yeni harita düzeltir	senusi → italya 1926-02-01 tabanda	KESIN HATA	-
+E-6	Mazara del Vallo	1946-06-18	tabanda düzelmiş, yeni harita düzeltir	metin tabanda düzelmiş	KESIN HATA	-
+E-7	Haliç	1991-08-24	tabanda düzelmiş, yeni harita düzeltir	metin tabanda düzelmiş	KESIN HATA	-
+E-8	Gent, Ypres	1944-09-06	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E-9	m-018146 · Bačka	1941-04-01	uygulandı	yer ve odak Subotica, Zenta; kesinlik ay. Kırılma günü (11 Nisan) m-018168'de	ADAY	metin değişmedi
+E-10	m-018265 · Kahire 1943	1943-11-01	kamera düzeltildi	odak: Mukden, Taipei, Penghu, Kahire	KAMERA	metin değişmedi
+E-11	Wetar, Kisar	1999-10-25	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E-12	Borama	1977-06-27	tabanda düzelmiş, yeni harita düzeltir	Borama noktası tabanda var	EKSIK NOKTA	-
+E-13	Valvis güneyi	1990-03-21	borç	B-TOPRAK3-0201-9	EKSIK NOKTA	-
+E-14	Angola güneybatısı	1975-11-11	borç	B-TOPRAK3-0201-9 (Tômbua adayı)	ADAY	-
+E-15	Gambiya güneyi	1974-09-10	tabanda düzelmiş, yeni harita düzeltir	Gambiya ve Kazamans noktaları tabanda; B-TOPRAK3-0201-14 ile koşudan sonra bakılır	ADAY	-
+E-16	Tongaland, Svaziland parçası	1968-09-06	borç	B-TOPRAK3-0201-9 ve -14	ADAY	-
+E-17	Lesoto	1966-10-04	borç	Mokhotlong tabanda var; Quthing ve Qacha's Nek B-TOPRAK3-0201-9	EKSIK NOKTA	-
+E-18	Batam, Karimun	1965-08-09	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E-19	Ushirombo	1962-07-01	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E-20	Diouloulou, Médina-Yorofoula	1960-08-20	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+E-21	m-939042 yeni · Cabinda	1885-02-01	uygulandı	yeni nokta: portekiz-angola 1885-02-01, angola 1975-11-11. Almeida 2013 s. 65, 72-73	EKSIK NOKTA	2/2: Simulambuco günü ve N'Goyo ileri gelenleri s. 72-73
+E-22	Mbanza-Ngungu güneyi adacık	1960-08-15	borç	B-TOPRAK3-0201-14	ADAY	-
+E-23	Orta Afrika, Çad üçgeni	1960-08-13	borç	B-TOPRAK3-0201-14; Berbérati B-TOPRAK3-0201-10	ADAY	-
+E-24	Buhodle güneydoğusu	1960-07-01	borç	B-TOPRAK3-0201-14	ADAY	-
+m13/003	Bangladeş kuzeyi · m-018531, m-018734	1971-12-16	uygulandı	yeni noktalar Rangpur, Mymensingh (Banglapedia, GeoNames); iki maddenin odağı genişledi; m-018734 Türkçe harfsiz ve gazete kaynaklıydı, yeniden yazıldı	EKSIK NOKTA	2/2: teslim töreni Banglapedia «War of Liberation»; 93.000 esir sayısı okunmadığından çıktı
+m13/023	Alaş Orda 1917	1917-12-26	borç	şehir zinciri B-TOPRAK2-0201-24 ve B-TOPRAK3-0201-11	ADAY	-
+m13/024	m-017431 · Alaş Orda	1919-01-01	uygulandı	başlıktan «Alaş Orda dağıtıldı» çıktı; künye sonu 1920-01-01 → 1920-03 (ay). Encyclopedia of Russian History	KESIN HATA	2/2: 10 Aralık 1919 ve Mart 1920 aynı maddede
+m13/025	Trablus Cumhuriyeti	1919-01-01	borç	künyesi yok: MOTOR-LISTE-TOPRAK3-0201.md 1; B-TOPRAK3-0201-5	ADAY	-
+m14/001	italyan-libya 1919-09-12	1919-09-12	ret	Fizan gösterimi kayıtta beyanlı; hat çöl sınırı, nokta değişmiyor	ADAY	-
+m14/002	m-030315 · Gazze	1956-10-29	uygulandı	başlık saldırı ile işgali ayırdı; düşüş günü okunmadı, kırılma kaldı	ADAY	1/1: UNEF1 alıntısı kayıtta
+m14/002-003	Gazze taşması	1956-10-29	tabanda düzelmiş, yeni harita düzeltir	Birüssebi noktası tabanda var	EKSIK NOKTA	-
+m14/009	Masyaf ve iç Alevî kazaları	1920-09-01	borç	Erdoğan 2018 (Boğaziçi YL tezi): kaza başta Şam'a bağlı, sonra Alevî Devleti'ne; gün yok: B-TOPRAK3-0201-3	ADAY	-
+g14/002	m-016726 · Melîle çevresi	1908-01-01	borç	B-TOPRAK3-0201-1	KESIN HATA	-
+g14/007	funj	1821-06-14	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+g14/010	m-015662 · Kunduz	1859-01-01	uygulandı	madde yıl düzeyine, kırılmanın gününe alındı; Britannica ve web özeti çıktı, Yule 1872 s. xli girdi; taraf katagan-mirligi	KESIN HATA	2/2: Kunduz cümlesi Yule; Bedahşan TDV okuması kayıtta. Kandahar, Belh ve 1883 cümleleri çıktı
+g14/009	Afganistan 1839-1880 İngiliz ve Kaçar	1839-08-07	tabanda düzelmiş, yeni harita düzeltir	isg tabanda	ADAY	-
+g14/012	m-028139 · İngiliz himayesi	1880-07-22	uygulandı	afganistan künyesine tabi: ingiltere 1879-05-26..1919-08-08 (himaye); başlık «himayesinde kaldı». Toriya (Hokkaido). Gün B-TOPRAK3-0201-8	ADAY	1/1: himaye cümlesi Toriya; emirlik günü okunmadı
+g14b/007	m-016200 · Pisagua	1879-11-02	uygulandı	yeni nokta: isg sili 1879-11-02, s: sili 1883-10-20. Memoria Chilena	EKSIK NOKTA	metin değişmedi
+g14b/007b	Pisagua dışı eski koşu	1879-11-02	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+g14b/010	m-039125 · Lima	1881-01-13	ret	kırılma 17 Ocak, metin teslim gününü zaten verir	ADAY	-
+g14b/011	Peru künyesi maddeleri	1883-10-20	kamera düzeltildi	13 maddede odak Tonua yerine Lima ya da Ayacucho; Ancón maddesi Tacna, Arica, Putre, Iquique, Pisagua	KESIN HATA	metin değişmedi
+g14b/012	m-016272 · Ancón	1883-10-20	uygulandı	Tacna, Arica, Putre s: sili 1884-10-31 → 1883-10-20 (FRUS 1925 I d204, md. 3); m-016309 ve m-016310 idarî madde oldu	KESIN HATA	1/1
+g14b/009	Putre	1880-06-07	uygulandı	isg sili 1880-06-07 (Arica'dan, beyanlı)	ADAY	metin değişmedi
+g15/001	m-200194 · Bolivya-Peru	1909-11-09	borç	B-TOPRAK3-0201-4; motor listesi 3	ADAY	-
+g15/011	m-016263 · Dârfûr	1883-12-23	uygulandı	gün ve yer kırılmayla birleşti; Slatin 1896	ADAY	2/2: teslim Slatin; Fâşir m-016290
+g15/008-023	Mehdî s: mi isg: mi	1882-09-07	borç	B-TOPRAK3-0201-7 (karar)	ADAY	-
+g15/008b	erken Mehdî boyası	1885-01-26	tabanda düzelmiş, yeni harita düzeltir	veri doğru	ESKI KOSU	-
+g15/024	m · Ömdürman	1898-09-02	tabanda düzelmiş, yeni harita düzeltir	künye 1898-09-02'de biter; koşudan sonra bakılır	ADAY	-
+g15/012	Kızıldeniz tepeleri	1884-02-09	borç	B-TOPRAK2-0201-21 açık	ADAY	-
+U-1544a	Fort Ross	1841-12-01	tabanda düzelmiş, yeni harita düzeltir	veri doğru	eski koşu	-
+U-1544b	Salt Lake City, Fort Bridger · m-015420, m-027515	1848-02-02	uygulandı	iki nokta 1848-02-02'ye dek meksika (Avalon, antlaşma md. V)	şüpheli	metin değişmedi
+U-1548	Konfedere eyaletler	1863-01-01	tabanda düzelmiş, yeni harita düzeltir	veri doğru	eski koşu	-
+U-1644	Monemvasia	1460-09-01	tabanda düzelmiş, yeni harita düzeltir	veri doğru	eski koşu	-
+U-1654	m-009039 · Vorskla	1399-01-01	kamera düzeltildi	odak Poltava	kamera	metin değişmedi
+K-43	m-017467 · Don, Kuban, Kuzey Kafkasya	1919-06-25	borç	B-TOPRAK3-0201-2	şüpheli	-
+K-44	m-940617 · Polonya-Sovyet	1919-01-01	tabanda düzelmiş, yeni harita düzeltir	KURAL2-0201 işledi	kesin	-
+K-45	m-939041 yeni, m-017540, m-017601, m-017720 · Uzak Doğu Cumhuriyeti	1920-11-10	uygulandı	22 nokta: Batı Transbaykal 1920-04-06, Amur oblastı 1920-08 (ay), Doğu Transbaykal, Primorye ve Aşağı Amur 1920-11-10; bitiş 1922-11-14. Norton 1923; Bakşeev 2020; Sergeyev	şüpheli	5/5: oblast listesi Bakşeev s. 211; Batı Transbaykal ve Ağustos 1920 Sergeyev; Japon birlikleri Vladivostok kaydı
+K-46	m-029277 · Riga	1921-03-18	tabanda düzelmiş, yeni harita düzeltir	madde tabanda yok	şüpheli	-
+K-47	lejant altında kalan şehirler	-	borç	B-TOPRAK2-0201-25 açık	şüpheli	-
+K-48..52	Üstyurt boşluğu, eski veri görünümü, Orenburg adı, Mısır işgal taraması	-	tabanda düzelmiş, yeni harita düzeltir	veri doğru ya da B-TOPRAK2-0201-25, -28 kapsamında	eski koşu	-
