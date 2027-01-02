@@ -2171,6 +2171,7 @@ OSMANLI-0101, 1.01.2027: Gullett 1923 (Avustralya resmî tarihi, böl. XLV) 26 E
 - Ebhâ: TDV Ebhâ İdrîsî 1919, Suûdî 1922 · Philby 1930 s. 276 yaz 1920, Âiz ailesinden · B.R. 527 s. 301: 1920 · Survey 1925 I s. 288: iç kesimde Âiz ailesi. Seçilen: yaz 1920 (1920-06-21 temsilî). KAPALI.
 - Medine: Survey 1925 I s. 306 ve TDV 5 Aralık 1925 · Chronology eki 6 Aralık. Seçilen: 5 Aralık. KAPALI.
 - Cevf: TDV 1921 · Philby 1930 s. 287: 1922 yazından sonra. TDV yılı kaldı. AÇIK.
+- Cevf'te Osmanlı garnizonu (2.01.2027, not #793): Lorimer I/1 s. 1166-1167: 1872-1874 · Philby 1930 s. 146: 1870 başı. Sahiplik iki kaynakta da Reşîdî'de kaldığı için ayrı dönem yazılmadı; dağılma yılı 1874 (Lorimer). Üçüncü kaynak aranmadı. AÇIK.
 - Tâif Antlaşması: atlas künyesi 14 Haziran 1934 · B.R. 527 s. 302: Mayıs 1934. UNTC kaydı 20 Mayıs 1934. Necran ve m-017923 20 Mayıs'a çekildi; künye 14 Haziran'da kaldı. AÇIK.
 - Tâif'in alınışı: TDV 8 Eylül 1924 · Survey 1925 5 Eylül. TDV günü kaldı. AÇIK. · OSMANLI-0101, 1.01.2027: ek kaynak (Armaoğlu 1998) gün vermez, BULUNAMADI. AÇIK.
 - Kasîm'de Mısır işgalinin sonu: Lorimer s. 1174: 1842 baharından sonra; Necid'in kalanı Mayıs 1840. Seçilen: 1842, 1 Haziran yaklaşık. KAPALI.
