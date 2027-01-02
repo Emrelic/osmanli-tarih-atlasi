@@ -366,7 +366,7 @@
       dugmeTik(ev.target);
       var t = ev.target && ev.target.closest ? ev.target.closest("#btn-oynat") : null;
       if (t) ekle("oynat");
-      else if (ev.target && ev.target.closest && ev.target.closest("#ucus-panel, #btn-ucus-ayar, #btn-ucus-genel, .ucus-secenek")) {
+      else if (ev.target && ev.target.closest && ev.target.closest("#ucus-panel, #btn-ucus-ayar, .ucus-secenek")) {
         setTimeout(ucusKontrol, 800);
       }
     }, true);

@@ -628,18 +628,6 @@ body {
 }
 #tepe-degisim:not(:empty)::before { content: "· "; opacity: 0.6; }
 
-/* Bölge combobox'ı p2/H-0010 ile haritanın üstünden üst çubuğa taşındı. */
-#bolge-secici { flex: 0 0 auto; }
-#bolge {
-  background: rgba(247, 241, 227, 0.94);
-  border: 1px solid var(--altin);
-  border-radius: 6px;
-  padding: 4px 8px;
-  font-size: 12.5px;
-  cursor: pointer;
-  max-width: 210px;
-}
-
 /* YIL — kullanıcının kendi tarifi: "en sağda KOCAMAN, kalın, vurgulu." */
 #ustbar-yil {
   flex: 0 0 auto;
@@ -2559,30 +2547,6 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 .ob-madde-fark-yok { opacity: 0.8; font-style: italic; }
 .olay.dis-istisna .o-tarih::after { content: " ⚑"; color: var(--altin); font-style: normal; }
 
-/* ARAYÜZ 4 ② — üç ayar penceresi, `#ekokuma-pencere` ile AYNI modal deseni. */
-#ayarlar-pencere {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.55);
-  display: flex; align-items: center; justify-content: center; z-index: 60;
-}
-#ayarlar-pencere.gizli { display: none; }
-/* 🔴 21 Ağustos — Emre: "ayarlar penceresi DİKEY OLARAK SIĞMIYOR." Desen
-   `#ekokuma-kutu`den (satır ~1372) BİREBİR alındı: dış kutu `max-height` +
-   `flex-direction:column`, başlık/kapat SABİT kalır, yalnız `#ayarlar-govde`
-   kayar. Aynı deseni ikinci kez yazmak yerine kopyalamak bilinçli — iki ayrı
-   modalın AYNI davranması gerekiyordu ve zaten kanıtlanmış bir çözümdü. */
-#ayarlar-kutu {
-  background: var(--panel); border: 2px solid var(--altin); border-radius: 10px;
-  width: min(420px, 92vw); max-height: 80vh;
-  display: flex; flex-direction: column;
-  padding: 16px 20px; position: relative;
-  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
-}
-#ayarlar-kutu h3 { margin-bottom: 12px; flex: 0 0 auto; }
-#ayarlar-govde { overflow-y: auto; min-height: 0; padding-right: 4px; }
-#ayarlar-kapat {
-  position: absolute; top: 8px; right: 10px; border: none; background: none;
-  font-size: 18px; cursor: pointer; color: #6b5a33;
-}
 /* `<details>` grupları — Emre'nin kendi ①②③④ tarifi doğal gruplamaydı. */
 .ayar-grup {
   border: 1px solid #d8c9a3; border-radius: 6px;
@@ -2925,28 +2889,9 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
    (`#ustbar-alan`, index.html). Koyu üst çubuğun zemini artık krem-rozet
    stiliyle ÇARPIŞIYOR — `#tepe-degisim`in ailesinden soluk-altın bir dipnot
    stiline geçildi (bu çubuktaki DİĞER ikincil bilgilerle AYNI dil). */
-#ustbar-alan {
-  flex: 0 0 auto;
-  font-size: 12px;
-  color: #ffd700;
-  opacity: 0.85;
-  white-space: nowrap;
-  margin-left: 4px;
-}
-#ustbar-alan:empty { display: none; }
-/* 19 Kasım 2026 — Emre: "zirvenin yüzde şu kadarı yazısını buton penceresinin
-   içine koyalım." `#ustbar-alan` artık `#menu-butonlar`ın içinde: kendi
-   satırında (sürüm damgasının üstü), sağa yaslı, koyu üst çubuk değil krem
-   pencere zemini üzerinde — altın rengi yerine okunur kahve. Dar ekranda da
-   menü açılınca görünür (üst çubukta gizleyen eski kural kaldırıldı). */
-#menu-butonlar #ustbar-alan {
-  flex: 1 0 100%;
-  text-align: right;
-  margin: 4px 0 0;
-  color: #5a4630;
-  opacity: 1;
-  white-space: normal;
-}
+/* Hükümdar kartının altında tek satır (Emre, 3 Ocak 2027). */
+#ustbar-alan { font-size: 12px; color: #5a4630; margin-top: 2px; }
+#ustbar-alan:empty, #ustbar-alan.gizli { display: none; }
 
 /* Konu süzgeci (PLAN-ETIKET §8) — kronoloji listesinin üstünde, KAPALI açılır.
    Varsayılan kapalı: süzgeç bir araç, atlasın kendisi değil; açık dursaydı
@@ -4499,3 +4444,5 @@ html.mas #mg-dil .dil-liste { position: static; max-height: 260px; }
 #forum-sekme .fs-alt { margin-top: 3px; font-size: 12px; color: #6b5a33; }
 #forum-sekme .fs-ara { margin: 16px 0 0; font-size: 13px; color: #6b5a33; }
 #forum-sekme .fs-tum { display: inline-block; margin-top: 6px; color: #5c1020; }
+#dsp-dis-olay { margin: 6px 0 0; gap: 6px 14px; }
+#dsp-dis-olay label { font-size: 12.5px; }

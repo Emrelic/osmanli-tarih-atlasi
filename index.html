@@ -100,23 +100,14 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <!-- Telefon/tablet (parmakla kullanım) kuralları: masaüstü (fare) bu dosyayı hiç uygulamaz. -->
 <link rel="stylesheet" href="css/telefon.css?v=r64554656" media="(pointer: coarse)" id="telefon-css">
 <script>
-/* GÖRÜNÜM (Emre, 22 Kasım 2026): masaüstü ve telefon görünümü AYRI yapılardır; ⚙ Ayarlar'dan seçilir.
-   localStorage "gorunum": "otomatik" (varsayılan: parmakla kullanılan küçük ekran = telefon) |
-   "telefon" | "masaustu". window.ATLAS_TELEFON bütün betiklerin tek kaynağı; <html> sınıfı: tel / mas. */
+/* GÖRÜNÜM: masaüstü ve telefon görünümü AYRI yapılardır; cihaza göre kendiliğinden seçilir (elle seçim
+   3 Ocak 2027'de kalktı, Emre). window.ATLAS_TELEFON bütün betiklerin tek kaynağı; <html> sınıfı: tel / mas. */
 (function () {
   if (typeof document === "undefined" || !document.documentElement) return;   // betik-denetçileri (node) için
-  var g = "otomatik";
-  try { g = localStorage.getItem("gorunum") || "otomatik"; } catch (e) {}
-  var tel;
-  if (g === "telefon") tel = true;
-  else if (g === "masaustu") tel = false;
-  else {
-    var dok = false, kisa = false;
-    try { dok = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) {}
-    try { kisa = Math.min(screen.width, screen.height) <= 700; } catch (e) { kisa = true; }
-    tel = dok && kisa;
-  }
-  window.ATLAS_GORUNUM = g;
+  var tel, dok = false, kisa = false;
+  try { dok = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) {}
+  try { kisa = Math.min(screen.width, screen.height) <= 700; } catch (e) { kisa = true; }
+  tel = dok && kisa;
   window.ATLAS_TELEFON = tel;
   /* YÖN (31 Aralık 2026): telefonda dikey/yatay kararı PENCEREDEN değil CİHAZDAN gelir. Klavye açılınca
      pencere kısalır; 360×640 ekranda (orientation: landscape) yanlışlıkla tutuyordu. <html> sınıfı:
@@ -834,7 +825,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     <button id="btn-lejant" title="Harita işaretleri (lejant) — göster / gizle">🗺 Harita işaretleri</button>
     </div>
     <div class="menu-grup" id="mg-gezinti"><div class="menu-grup-baslik">Ayarlar ve gezinti</div>
-    <button id="btn-genel-ayar" title="Görünüm, emojiler, dünya ve bölgesel olaylar">⚙ Ayarlar</button>
     <!-- 🔴 DALGA-0074/H-0001 (21 Eylül 2026) — zaman barından BURAYA taşındı.
          Emre'nin tarifi: "otomatik odaklama olay play olay hızı ayarı
          yanındaki ayar butonu oto butonu".
@@ -859,23 +849,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          Yuva BURADA, düğmeleri js/d_katman.js dolduruyor (aynı `_dGorunum`
          değişkeni, aynı `_dSinirGuncelle` çağrısı — yeni mekanizma YOK). -->
     <button id="btn-tamekran" title="Tam ekran (F11)">⛶ Tam ekran</button>
-    <!-- 🔴 EMRE, 18 Ağustos 2026: "tüm imparatorluk combobox'ını butonlar
-         içine koyabiliriz." p2/H-0010'da üst çubuğa alınmıştı; üst çubuk
-         doldu, şimdi butonların içine giriyor. id="bolge" AYNI kaldı —
-         js/app.js id üzerinden çalışıyor, tek satır kod değişmedi. -->
-    <select id="bolge" title="Bölgeye yakınlaş">
-      <option value="">🌍 Otomatik kadraj (devletin tamamı)</option>
-      <option value="anadolu">Anadolu</option>
-      <option value="rumeli">Rumeli / Balkanlar</option>
-      <option value="avrupa">Orta Avrupa (Macaristan)</option>
-      <option value="ege">Ege ve adalar</option>
-      <option value="karadeniz">Karadeniz kuzeyi / Rus sınırı</option>
-      <option value="kafkas">Kafkasya ve İran sınırı</option>
-      <option value="suriye">Suriye ve Irak</option>
-      <option value="hicaz">Hicaz ve Yemen</option>
-      <option value="misir">Mısır ve Sudan</option>
-      <option value="afrika">Kuzey Afrika</option>
-    </select>
     </div>
     <div class="menu-grup" id="mg-topluluk"><div class="menu-grup-baslik">Topluluk ve bilgi</div>
     <button id="btn-forum" title="Kahvehane — tarih forumu" onclick="location.href='forum/'">💬 Forum</button>
@@ -885,7 +858,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          DUPLICATE id AÇMAMAK için tekrar edilmedi (bkz. #olay-akisi h2). -->
     <!-- ARAYUZ-0082 / H-0087 — sürüm damgası üst çubuktan BURAYA indi
          (kendi satırında, sağa yaslı dipnot). Değeri yine js/app.js yazar. -->
-    <span id="ustbar-alan" title="O anki toprak alanı ve tarihteki zirveye oranı"></span>
     <span id="surum-etiketi" title="Yayın sürümü (git commit sayacı)"></span>
     <!-- 🏷️ KOŞU DAMGASI (Emre, 5 Ekim 2026) — sürümün YANINDA, ayrı span.
          Niçin ayrı: yayın numarası (rNNNN) her commit'te artar, koşu numarası
@@ -902,10 +874,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     <span id="donem-etiketi"></span>
     <span id="tepe-degisim"></span>
   </div>
-  <!-- #bolge-secici KALDIRILDI — seçici `#menu-butonlar` içine taşındı
-       (Emre, 18 Ağustos 2026). Üst çubukta yalnız tarih·dönem·yıl·başlık
-       kaldı; id="bolge" değişmediği için js/app.js'e dokunulmadı. -->
-
   <!-- 🔴 21 Ağustos — Emre: "OSMANLI TARİH ATLASI ETİKETİNİ ŞİMDİLİK
        KALDIRALIM." `<h1>` SİLİNDİ (yalnız gizlenmedi — kullanılmayan bir
        öğeyi ekranda tutmak `CLAUDE.md §11`in "yazılmış görünüyor" sınıfına
@@ -969,8 +937,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
            düğmesi" gerekçesi hâlâ geçerli; boş sarmal yer kaplamıyor. -->
       <div id="harita-dugmeler"></div>
     </div>
-    <!-- Bölge önayarları p2/H-0010 ile üst çubuğa taşındı (id="bolge" aynı,
-         yalnız DOM konumu değişti — js/app.js id üzerinden çalışıyor). -->
     <!-- p2/H-0006 — kullanıcı: "sağdaki kronoloji sütunu kapatılabilir ve tam
          ekran harita bakılabilir olmalı. Sütun kapatılırsa kronoloji başlığı
          haritanın en altında ... sene, tarih ve olay başlığı ile görünsün."
@@ -1155,6 +1121,24 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
                 </select>
               </div>
               <div id="bolge-kr-bilgi" class="dsp-bolum-not"></div>
+              <!-- Emre, 3 Ocak 2027: iki eşik ⚙ Ayarlar penceresinden buraya taşındı (o pencere boşaldı, kalktı). -->
+              <div class="dsp-bolge-satir" id="dsp-dis-olay">
+                <label title="Seçili devletin bölgesindeki öteki devletlerin olayları; listenin arasına dağılır. Puansız olanlar yalnız “hepsi”de görünür.">🧭 Bölgesel olaylar
+                  <select id="dis-esik">
+                    <option value="0" selected>gösterme</option>
+                    <option value="5">yalnız 5</option>
+                    <option value="4">4 ve üstü</option>
+                    <option value="3">3 ve üstü</option>
+                    <option value="hepsi">hepsi</option>
+                  </select></label>
+                <label title="Dünya tarihinin büyük olayları (Amerika'nın keşfi, Fransız İhtilali…), dünya önemi puanına göre. Değişince sayfa yenilenir.">🌍 Dünya olayları
+                  <select id="dunya-esik">
+                    <option value="0" selected>gösterme</option>
+                    <option value="5">yalnız 5 (çağ açan)</option>
+                    <option value="4">4 ve üstü</option>
+                    <option value="3">3 ve üstü</option>
+                  </select></label>
+              </div>
             </section>
             <section id="dsp-secilenler" aria-labelledby="dsp-secilenler-baslik">
               <div class="dsp-bolge-bas">
@@ -1307,6 +1291,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
           <div id="padisah-ad">—</div>
         </div>
         <div id="padisah-saltanat"></div>
+        <div id="ustbar-alan" title="Osmanlı toprak alanı ve tarihteki zirveye oranı"></div>
       </div>
     </section>
     <!-- SEKMELİ KRONOLOJİ (Emre, 22 Kasım 2026): sütun TEK yapı — iki sekme, aynı alanı paylaşır:
@@ -1784,78 +1769,14 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
         <span id="ayar-irtifa-deger" class="ayar-deger"></span>
       </div>
     </details>
-    <p class="ucus-genel-satir"><button id="btn-ucus-genel" type="button">⚙ Ayarlar</button></p>
     </div>
   </div>
 </div>
 
-<div id="ayarlar-pencere" class="gizli">
-  <div id="ayarlar-kutu">
-    <button id="ayarlar-kapat" title="Kapat">✕</button>
-    <h3>⚙ Ayarlar</h3>
-    <div id="ayarlar-govde">
-    <!-- GÖRÜNÜM (Emre, 22 Kasım 2026): masaüstü ve telefon görünümü ayrı yapılardır; seçim
-         değişince sayfa yenilenir (js/app.js gorunumAyariKur). Otomatik = cihaza göre. -->
-    <div class="ayar-satir">
-      <label for="gorunum-sec">📱 Görünüm <span class="ayar-ipucu">(masaüstü ya da telefon düzeni; otomatik = cihaza göre)</span></label>
-      <select id="gorunum-sec">
-        <option value="otomatik">Otomatik</option>
-        <option value="masaustu">Masaüstü görünümü</option>
-        <option value="telefon">Telefon görünümü</option>
-      </select>
-    </div>
-    <!-- DUYGU-VE-SEKME-SARTNAME.md §A② — bu katman TDV'ye BASMAZ, yorumdur.
-         Ayardan açılır/kapanır (pazarlık dışı kural); varsayılan KAPALI
-         (Emre 14 Eki 2026: "varsayılan olarak bu ayar pasif olmalı") —
-         checked ATRIBUTU YOK, kasıtlı. Kronolojideki emojilerin tamamı bu
-         ayara bağlı (başlıklarda emoji yok, ölçüldü). -->
-    <!-- Emre, 2 Ocak 2027: emojiler kalktı; kutu app.js için gizli durur (hep kapalı). -->
-    <input type="checkbox" id="duygu-ac" hidden aria-hidden="true" tabindex="-1">
-    <!-- 🔴 8. BOYUT — Emre'nin 29 Ağustos kararı (EMRE-KARARLARI-29AGU.md §②):
-         CLAUDE.md §1.6 sekizinci boyutu (siyaset dışı/dünya konuları) KASTEN
-         kapalı tutuyordu; kapı şimdi AÇILIYOR ama ANAHTARLA — varsayılan
-         KAPALI, açık cümlesiyle: "kapalıyken kimse varlığını bilmez" olan
-         duygu-ac'ın TERSİ bir varsayılan (checked ATRIBUTU YOK, kasıtlı).
-         Madde alanı: kapsam:"konu" (data/olaylar_serhat.js'teki kapsam:"ic"/
-         "dis" alanının üçüncü değeri, yeni alan icat edilmedi). Değişince
-         sayfa yenilenir — `olaylar` dizisi tek seferde kurulduğu için
-         (js/app.js, olaylarAnahtarSiraNo civarı) yarı yolda yeniden
-         süzülemez; TOPLAM sayaç bu sayede DÜRÜST kalır (kapalıyken 8.
-         boyut maddeleri `olaylar.length`e hiç girmez, "N gizli" gibi bir
-         ek not gerekmez). -->
-    <!-- AYAR-DUZELTME-1225: "🌍 Dünya olayları" kutusu (`dunya-ac`) kalktı; aşağıdaki "Dünya olayları" satırı
-         (`dunya-esik`) ikisini birden sürer (js/app.js: eşik > 0 ⇒ `dunyaAc` = 1). -->
-    <input type="checkbox" id="dunya-ac" hidden aria-hidden="true" tabindex="-1">
-    <!-- 🆕 PAKET-UI3 · İŞ 2 (14 Eylül 2026) — Emre: "dış olayların 4 ya da 5 puan
-         olanlarını göster seçeneği işaretliyse … 4 üstü seçilirse 4 ve 5 puan olanlar
-         kronolojide zikredilecek." Yalnız kapsam:"dis" maddeleri etkiler; iç maddeler
-         hiç gizlenmez. Değişince sayfa YENİLENMEZ (js/app.js disEsikEl). Adres: ?dis=. -->
-    <div class="ayar-satir ayar-satir-anahtar">
-      <label for="dis-esik">🧭 Bölgesel olaylar <span class="ayar-ipucu">(seçili devletin bölgesindeki öteki devletlerin olayları — bölge puanı 1-5; açılınca o devletin kendi olaylarının arasına dağılır. Varsayılan: gösterme; puansız dış maddeler yalnız "hepsi"de görünür<span id="dis-esik-bilgi"></span>)</span></label>
-      <select id="dis-esik">
-        <option value="0" selected>gösterme</option>
-        <option value="5">yalnız 5</option>
-        <option value="4">4 ve üstü</option>
-        <option value="3">3 ve üstü</option>
-        <option value="hepsi">hepsi</option>
-      </select>
-    </div>
-    <!-- 🆕 🌍 DÜNYA OLAYLARI EŞİĞİ (Emre, 8 Kasım 2026) — devlet kronolojilerindeki
-         `dunya` puanı eşiği geçen maddeler Osmanlı listesine bağlanır (kopya yok).
-         Değişince sayfa yenilenir (js/app.js dunyaEsik). Adres: ?dunya=. -->
-    <div class="ayar-satir ayar-satir-anahtar">
-      <label for="dunya-esik">🌍 Dünya olayları <span class="ayar-ipucu">(Osmanlı'yla doğrudan ilgisi olmayan dünya tarihi olayları ve devlet kronolojilerinin "🌍 Dünya" maddeleri; deneysel. Her madde kendi devletinin kronolojisindedir; "🌍 Dünya" etiketli olanlar — Amerika'nın keşfi, Fransız İhtilali gibi — devlet ve bölge etiketiyle seçili devletin listesine de gelir; dünya önemi puanına göre. Varsayılan: gösterme<span id="dunya-esik-bilgi"></span>)</span></label>
-      <select id="dunya-esik">
-        <option value="0" selected>gösterme</option>
-        <option value="5">yalnız 5 (çağ açan)</option>
-        <option value="4">4 ve üstü</option>
-        <option value="3">3 ve üstü</option>
-      </select>
-    </div>
-    <!-- 🛩 Uçuş ayarları 24 Kasım 2026'da kendi penceresine (#ucus-pencere) taşındı; bu pencere GENEL ayarlardır. -->
-    </div>
-  </div>
-</div>
+<!-- ⚙ Ayarlar penceresi 3 Ocak 2027'de kalktı (Emre): görünüm seçimi silindi, bölgesel/dünya olayları kronoloji
+     seçimine taşındı. Aşağıdaki iki kutu js/app.js için gizli durur: duygu-ac hep kapalı, dunya-ac'ı dunya-esik sürer. -->
+<input type="checkbox" id="duygu-ac" hidden aria-hidden="true" tabindex="-1">
+<input type="checkbox" id="dunya-ac" hidden aria-hidden="true" tabindex="-1">
 
 <div id="olay-detay" class="gizli">
   <div id="olay-detay-kutu">
@@ -3393,7 +3314,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="js/app.js?v=r169992150"></script>
 <script src="js/telefon_duzen.js?v=r216593071"></script>  <!-- TELEFON DÜZENİ (31 Aralık 2026): tek alt satır + sürüklenen çizgi; masaüstünde hiçbir şey yapmaz; app.js SONRASI -->
 <script src="js/forum_sekme.js?v=r1"></script>  <!-- FORUM SEKMESİ (3 Ocak 2027): açık maddenin konuları; sekme açılmadan istek atmaz; app.js SONRASI -->
-<script src="js/masaustu_duzen.js?v=r1"></script>  <!-- MASAÜSTÜ DÜZENİ (2 Ocak 2027): üst çubuk yok, tek alt satır, sürgü; telefonda hiçbir şey yapmaz; app.js SONRASI -->
+<script src="js/masaustu_duzen.js?v=r2"></script>  <!-- MASAÜSTÜ DÜZENİ (2 Ocak 2027): üst çubuk yok, tek alt satır, sürgü; telefonda hiçbir şey yapmaz; app.js SONRASI -->
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).

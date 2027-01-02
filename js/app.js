@@ -10028,7 +10028,12 @@ var saltanatKutu = document.getElementById("padisah-saltanat");
 var sonPadisahId = null;
 
 var _aktifPadisah = null;
+function _alanSatiri(goster) {   // toprak alanı Osmanlı'nındır: kartta başka devlet/bölge varken gizlenir
+  var e = document.getElementById("ustbar-alan");
+  if (e) e.classList.toggle("gizli", !goster);
+}
 function padisahGuncelle(t) {
+  _alanSatiri(true);
   var aktif = null;
   for (var i = 0; i < window.PADISAHLAR.length; i++) {
     var p = window.PADISAHLAR[i];
@@ -10421,7 +10426,7 @@ function dunyaCipleriEkle(kap, o) {
   }
   kap.appendChild(etiketCip("🌍 Dünya", "o-cip-dunya",
     "Dünya önemi " + Math.max(o.dunya || 0, o._dunyaDevir || 0) +
-    " — ⚙ Ayarlar › Devletlerin dünya kronolojilerini göster"));
+    " — Kronoloji seçimi › Dünya olayları"));
   var bolge = sahipler.length && sahipler[0].bolge;
   if (bolge && !BOLGE_CEVRE[bolge] && BOLGE_ADI[bolge])
     kap.appendChild(etiketCip(BOLGE_ADI[bolge], "o-cip-bolge", "Bölge: " + BOLGE_ADI[bolge]));
@@ -10662,7 +10667,7 @@ olaylar.forEach(function (o, i) {
     var bRozet = document.createElement("span");
     bRozet.className = "o-dunya-rozet";
     bRozet.textContent = "🧭 " + o._bolgeKaynak[0] + (o._bolgeKaynak.length > 1 ? " +" + (o._bolgeKaynak.length - 1) : "");
-    bRozet.title = "Bölgesel olay — ⚙ Ayarlar › Bölgesel olaylar · kronoloji: " + o._bolgeKaynak.join(", ");
+    bRozet.title = "Bölgesel olay — Kronoloji seçimi › Bölgesel olaylar · kronoloji: " + o._bolgeKaynak.join(", ");
     bRozet.style.cssText = "font-size:.72em;opacity:.8;margin-left:.5em;padding:0 .4em;border:1px solid currentColor;border-radius:.6em;white-space:nowrap";
     div.lastChild.appendChild(bRozet);
   }
@@ -11078,7 +11083,7 @@ function suzgecUygula() {
   var sayacEl = document.getElementById("olay-sayac");
   if (sayacEl) {
     sayacEl.dataset.gizli = gizli;   // olaylarGuncelle metni yazarken okur
-    sayacEl.title = ds ? "Dış olaylar (⚙ Ayarlar): " + disEsikAdi(disEsik) + " · " + disGizliSay +
+    sayacEl.title = ds ? "Dış olaylar (Kronoloji seçimi): " + disEsikAdi(disEsik) + " · " + disGizliSay +
       " dış madde gizli" + (ds.istisna.length ? " · " + ds.istisna.length + " istisna görünür" : "") : "";
   }
   disEsikBilgiYaz(ds, disGizliSay);
@@ -17025,34 +17030,6 @@ olayHizSec.addEventListener("change", function () {
   if (zamanlayici) { oynatDurdur(); oynatDurdur(); }
 });
 
-// ---------- Bölge önayarları ----------
-// Seçilen bölgeye yakınlaşır; yakınlaşma otomatik zoom'u kapatır ki gezinti
-// serbest kalsın. Yakınlaşınca küçük yerleşimlerin adları da açılır.
-var BOLGELER = {
-  anadolu:   [[25.5, 35.5], [45.5, 42.5]],
-  rumeli:    [[18.5, 38.5], [29.5, 45.0]],
-  avrupa:    [[15.5, 44.0], [24.0, 49.5]],
-  ege:       [[23.0, 34.5], [29.5, 41.0]],
-  karadeniz: [[27.0, 43.5], [41.0, 49.0]],
-  kafkas:    [[38.5, 36.5], [51.0, 43.5]],
-  suriye:    [[34.0, 29.0], [49.0, 38.0]],
-  hicaz:     [[34.0, 12.0], [50.0, 30.0]],
-  misir:     [[24.0, 13.0], [40.0, 32.5]],
-  afrika:    [[-3.0, 27.0], [25.5, 38.0]]
-};
-document.getElementById("bolge").addEventListener("change", function () {
-  var b = BOLGELER[this.value];
-  if (!b) {
-    otoZoom = true;
-    document.getElementById("btn-zoom").classList.remove("pasif");
-    if (aktifDonem >= 0) zoomUygula(donemler[aktifDonem]);
-    return;
-  }
-  otoZoom = false;                       // bölgeye kilitlen, dönem değişince kaçma
-  document.getElementById("btn-zoom").classList.add("pasif");
-  harita.fitBounds(b, { padding: 40, duration: 850 });
-});
-
 // 🔴 29 Eylül 2026 — DÖRT DÜĞME KANCASI SİLİNDİ (ARAYUZ-SADELESTIR-0929):
 // `btn-cografya` · `btn-motorhat` · `btn-verisiniri` · `btn-koridor`.
 // Dördü de katman kutularıyla AYNI katmanları yönetiyordu ve üçü ölçülebilir
@@ -19864,7 +19841,6 @@ function odakOfseti(hedef, kap) {
 // ⚙ Ayarlar penceresi — dört sürgü, `#ayarlar-pencere` (`#dizin`in aynı
 // modal deseni). Değerler kalıcı, sürgünün yanında sayı olarak da yazılır.
 (function () {
-  var pencere = document.getElementById("ayarlar-pencere");
   // 🔴 ETİKET SAYIYI DEĞİL BİRİMİ GÖSTERİR — `p0019/H-0059`un asıl dersi.
   // Emre *"uçuş ayarları hiç etki etmiyor görünüyor"* dedi ve ölçüldü:
   // ayarlar UYGULANIYORDU. Sorun, `1.42` ve `1.2` gibi soyut sayıların
@@ -19995,10 +19971,10 @@ function odakOfseti(hedef, kap) {
   // Pencere açılınca odak içeri (✕ düğmesi), kapanınca açan düğmeye döner; Esc kapatır.
   var _pAcan = null;
   function _pAc(p) {
-    ucusPencere.classList.add("gizli"); pencere.classList.add("gizli"); p.classList.remove("gizli");
+    ucusPencere.classList.add("gizli"); p.classList.remove("gizli");
     _pAcan = document.activeElement;
     if (p === ucusPencere) ucusGriGuncelle();
-    var kd = p.querySelector("#ucus-kapat") || p.querySelector("#ayarlar-kapat");
+    var kd = p.querySelector("#ucus-kapat");
     if (kd) { try { kd.focus(); } catch (e) { /* odak yok */ } }
   }
   function _pKapat(p) {
@@ -20008,16 +19984,10 @@ function odakOfseti(hedef, kap) {
   }
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
-    [ucusPencere, pencere].forEach(function (p) { if (!p.classList.contains("gizli")) _pKapat(p); });
+    [ucusPencere].forEach(function (p) { if (!p.classList.contains("gizli")) _pKapat(p); });
   });
   document.getElementById("btn-ucus-ayar").addEventListener("click", function () { _pAc(ucusPencere); });
-  document.getElementById("btn-genel-ayar").addEventListener("click", function () { _pAc(pencere); });
-  document.getElementById("btn-ucus-genel").addEventListener("click", function () { _pAc(pencere); });
-  document.getElementById("ayarlar-kapat").addEventListener("click", function () { _pKapat(pencere); });
   document.getElementById("ucus-kapat").addEventListener("click", function () { _pKapat(ucusPencere); });
-  pencere.addEventListener("click", function (e) {
-    if (e.target === pencere) _pKapat(pencere);
-  });
   ucusPencere.addEventListener("click", function (e) {
     if (e.target === ucusPencere) _pKapat(ucusPencere);
   });
@@ -20554,17 +20524,6 @@ function enYakinOlayBul(gi) {
   uygula();
 })();
 
-// GÖRÜNÜM AYARI (⚙ Ayarlar): Otomatik / Masaüstü / Telefon; değişince sayfa yenilenir (index.html başı okur).
-(function gorunumAyariKur() {
-  var s = document.getElementById("gorunum-sec");
-  if (!s) return;
-  s.value = window.ATLAS_GORUNUM || "otomatik";
-  s.addEventListener("change", function () {
-    try { localStorage.setItem("gorunum", s.value); } catch (e) { /* özel pencere */ }
-    location.reload();
-  });
-})();
-
 // 22 Kasım 2026 — Emre (telefon): "Kronoloji 342/4838 · 1134 gizli yazısı kalksın, kronoloji devleti seçicisi
 // onun yerine, bir satır daha boşalsın." Dokunmatikte devlet seçici arama satırının başına taşınır (id aynı);
 // artık boş kalan #yanpanel-ust (başlık + sayaç) CSS ile gizlenir (css/telefon.css).
@@ -21069,6 +21028,7 @@ function kronoTemsilEdiliyor(k, derin) {
     return o.d.ad.replace(/\s*\(.*\)$/, "");
   }
   function bolgeKarti() {
+    _alanSatiri(false);
     portreKutu.innerHTML = "";
     portreKutu.textContent = "🌐";
     adKutu.textContent = BOLGE.ad;
@@ -22273,6 +22233,7 @@ function kronoTemsilEdiliyor(k, derin) {
 
   // ---- odaklı kart: padişah portresinin yerine devlet künyesi -----------
   function kartCiz(d) {
+    _alanSatiri(d.id === "osmanli");
     portreKutu.innerHTML = "";
     portreKutu.textContent = (d.ad || "?").charAt(0);
     adKutu.textContent = d.ad;
@@ -22320,7 +22281,7 @@ function kronoTemsilEdiliyor(k, derin) {
       el.innerHTML = '<span class="olay-tarih">' + kisaTarihYazi(m).replace(/</g, "&lt;")
         + '</span> <span class="olay-baslik">' + (m.b || "").replace(/</g, "&lt;")
         + "</span>"
-        + (!m._dunyaKaynak && m._bolgeKaynak ? ' <span class="o-dunya-rozet" title="Bölgesel olay — ⚙ Ayarlar › Bölgesel olaylar" style="font-size:.72em;opacity:.8;padding:0 .4em;border:1px solid currentColor;border-radius:.6em;white-space:nowrap">🧭 ' + m._bolgeKaynak[0].replace(/</g, "&lt;") + (m._bolgeKaynak.length > 1 ? " +" + (m._bolgeKaynak.length - 1) : "") + "</span>" : "");
+        + (!m._dunyaKaynak && m._bolgeKaynak ? ' <span class="o-dunya-rozet" title="Bölgesel olay — Kronoloji seçimi › Bölgesel olaylar" style="font-size:.72em;opacity:.8;padding:0 .4em;border:1px solid currentColor;border-radius:.6em;white-space:nowrap">🧭 ' + m._bolgeKaynak[0].replace(/</g, "&lt;") + (m._bolgeKaynak.length > 1 ? " +" + (m._bolgeKaynak.length - 1) : "") + "</span>" : "");
       // 🏷 (Emre, 10 Kasım 2026) Başka devletten gelen dünya maddesi: [devlet] · [🌍 Dünya] · [bölge];
       // odak devletin KENDİ dünya etiketli maddesi: yalnız [🌍 Dünya].
       if (m._dunyaKaynak) dunyaCipleriEkle(el.querySelector(".olay-baslik"), m);
@@ -22850,9 +22811,6 @@ var IPUCU_EK = [
   ["#duygu-ac", "Duygu emojileri: maddelerin yanında okuyanın tepkisini gösterir (kaynağın hükmü değildir)."],
   ["#dunya-esik", "Dünya olayları: Osmanlı'yla doğrudan ilgisi olmayan dünya tarihi olaylarını (dünya önemi puanına göre) kronolojiye katar (deneysel). Değişince sayfa yenilenir."],
   ["#dis-esik", "Dış olaylar: Osmanlı dışı devletlerin olaylarından hangi önem puanındakilerin görüneceği. Puansız dış maddeler yalnız \"hepsi\"de görünür."],
-  ["#ayarlar-pencere summary", function (el) {
-    return "\"" + (el.textContent || "").trim() + "\" ayarlarını açar/kapatır.";
-  }],
   ["#ayar-genislik-km", "Görüş genişliği: bir olaya gidildiğinde ekranın sağdan sola kaç km göstereceği (orta enlemde)."],
   ["#ayar-kamera-kip", "Zoom: Otomatik, her maddeyi türüne ve devletin büyüklüğüne göre uygun yükseklikten gösterir; Elle seçilirse hepsi aşağıdaki görüş genişliğinde gösterilir."],
   ["#ayar-kamera-kaydir", "Yakın ↔ Uzak: otomatik yüksekliği her madde için biraz yaklaştırır ya da uzaklaştırır."],

@@ -22,12 +22,12 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", dilTasi); else dilTasi();
 
   // Uçuş ayarları menüde de bulunur (alt satırdaki ⚙ ile aynı pencere).
-  var mg = el("mg-gezinti"), ayar = el("btn-genel-ayar");
-  if (mg && ayar) {
+  var mg = el("mg-gezinti");
+  if (mg) {
     var u = document.createElement("button");
     u.type = "button"; u.id = "btn-ucus-menu"; u.textContent = "✈ Oynatma ve uçuş ayarları";
     u.addEventListener("click", function () { el("btn-ucus-ayar").click(); });
-    mg.insertBefore(u, ayar.nextSibling);
+    mg.appendChild(u);
   }
 
   var ayirac = document.createElement("div");
