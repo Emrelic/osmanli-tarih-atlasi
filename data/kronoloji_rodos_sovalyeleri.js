@@ -321,7 +321,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 { kimlik:"m-012062","toprak":false,  t:"1608-07-14", b:"Caravaggio'nun tarikata şövalye olarak kabulü", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Malta",
   etiket:["kultur","kultur","konu-din","konu-kultur"],
   d:"Roma'da işlediği cinayetten kaçan ressam Caravaggio Malta'ya sığındı ve Büyük Üstat Alof de Wignacourt tarafından itaat şövalyesi yapıldı. Adada kaldığı bir yılda tarikat için birkaç eser üretti. Bir suçlunun sanatı sayesinde şövalye yapılması, tarikatın 17. yüzyıldaki değişen önceliklerini de gösterir.",
-  kaynak:"Keith Sciberras, Caravaggio to Mattia Preti: Baroque Painting in Malta (Midsea, 2015) · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798" },
+  kaynak:"Debono, «Caravaggio on the Frontier» (2014; um.edu.mt/library/oar, 123456789/108385, okundu 02.01.2027): «knighted on the 14th of July» (1608) · Keith Sciberras, Caravaggio to Mattia Preti: Baroque Painting in Malta (Midsea, 2015) · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798" },
 
 { kimlik:"m-012070","toprak":false,  t:"1608-01-01", b:"Caravaggio'nun 'Vaftizci Yahya'nın Başının Kesilmesi' tablosunu tamamlaması", tur:"kultur", onem:4, dunya:4, kapsam:"ic", yer_id:"Malta",
   etiket:["kultur","kultur","din","konu-din","konu-kultur"],

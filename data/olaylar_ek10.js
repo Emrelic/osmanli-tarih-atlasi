@@ -691,7 +691,7 @@ window.OLAYLAR_EK10 = [
   tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["koloni","siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Magosa",
-  d:"Kıbrıs Kralı II. Jacques’ın kuşattığı Magosa, 6 Ocak 1464’te yardım gelmezse 20 Ocak’ta teslim olmayı kabul etti. Erzak getiren Ceneviz gemisini kral ele geçirince şehir sürenin sonunda teslim oldu. Aynı yıl Cenova kendini Milano dükü Francesco Sforza’ya bıraktı; Doğu Akdeniz’deki son büyük ticaret üssü ile bağımsızlık aynı yıl kaybedildi.",
+  d:"Kıbrıs Kralı II. Jacques’ın kuşattığı Magosa, 6 Ocak 1464’te yardım gelmezse 20 Ocak’ta teslim olmayı kabul etti. Erzak getiren Ceneviz gemisini kral ele geçirince şehir sürenin sonunda teslim oldu.",
   kaynak:"F. Bustron, Chronique de l’île de Chypre (ed. R. de Mas Latrie, Paris 1886; archive.org chroniquedelle00bustuoft, okundu 30.12.2026), s. 411-416 · Epstein, Genoa and the Genoese; Balard, La Romanie génoise (Milano kısmı; okunmadı)" },
 
 { taraflar:["hessen-landgrafligi"], kimlik:"m-301211","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1479-01-01", kesinlik:"yil", gun:"1479", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
