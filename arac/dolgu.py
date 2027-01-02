@@ -2330,10 +2330,408 @@ def dayama_ozeti():
 
 
 # ═══════════════════════════════════════════════════════════════════════════
+# YÜRÜYÜŞ — dolgunun alıcısı KARADAN en yakın devlettir (DOLGU-YURUYUS-0201; Emre, 2 Ocak 2027)
+# ═══════════════════════════════════════════════════════════════════════════
+# Ölçüt: boyanan yer, boyayan devlete sürtünmeli yürüyüşle öteki devletlerden daha yakın olmalı.
+# Bir hücrenin devleti (`_yurut`), sırayla:
+#   ① motorun sahip ızgarası: hücrenin en yakın yerleşimi o gün sahipliyse onun devleti (boğaz yasağı,
+#      nehir ve eğim motorun hesabındadır);
+#   ② değilse o gün SAHİPLİ yerleşimlerden çok kaynaklı yürüyüş (aynı 0,05° ızgara, 8 komşu, aynı eğim
+#      çarpanı, kara maskesinden çıkmaz). Motor ızgarası 180° boylamında KESİKTİR; burası sarar.
+#      `__BOSLUK__` ve kabile noktaları kaynak değildir; karadan ulaşılamayan hücre etiketsiz kalır.
+#   ③ antlaşma hattı: kazanan yerleşimden hücreye çekilen doğru, o devletin o gün geçerli hatlarını tek sayıda
+#      kesiyorsa hücre öteki tarafındır. (`_dg_duvar`ın tek yanlı tamponları kıvrımlı hatta iki yakayı birden
+#      örter; Şili-Arjantin'de ölçüldü, burada kullanılmaz.)
+KARA_YAKIN = os.environ.get("MOTOR_DOLGU_KARA_YAKIN") == "1"   # olağan dolgunun deniz aşan parçası
+YUR_ACIK = 0.9               # "açıkça yakın": hücrelerin bu payı
+YUR_COGUN = 0.6              # tek komşunun kendisine verilmesi için yeten pay
+YUR_KAT = 5.0                # denizin ötesindeki boyayan, karadan alıcının en az bu katı uzakta olmalı (ölçüm:
+#                              Çukotka ∞ · Paria-Trinidad 12-16 kat; Papua 3,6 ve Norveç adaları 1,4 kat kalır)
+YUR_KOPRU = 1.0              # derece: aynı hattın kırıkları arasındaki en büyük köprülenen boşluk
+YUR_UCUNCU = 1.5             # üçüncü devlet alıcının en az bu katı uzakta olmalı
+YUR_EGIM = 0.005             # uret_petek.EGIM_CARPANI ile aynı
+ISITMA = False               # ısıtma işçisi yalnız önbelleği doldurur: yürüyüş kuralları orada koşmaz
+_YUR = {}                    # ızgara sabitleri + graf (süreçte bir kez)
+_KY_SAYAC = {"devredilen": 0, "km2": 0.0, "hata": 0}
+
+
+def _yur_girdi(sahip, x0, y0, ad):
+    """Yerleşimler [(satır, sütun, boylam, enlem)] + eğim DEM'inin yolu. Yerleşim sırası ızgaranınkiyle aynı
+    değilse (görüntüden sonra veri değişmişse) ya da DEM yoksa istisna: yanlış alıcı, duran koşudan kötüdür."""
+    import girdi
+    ny, nx = sahip.shape
+    if abs(nx * ad - 360.0) > 1e-6:
+        raise RuntimeError("yürüyüş: ızgara dünyayı sarmıyor (%d sütun)" % nx)
+    yer, uyan, bakilan = [], 0, 0
+    for i, y in enumerate(girdi.yukle(sessiz=True)):
+        a, b = int((y["lat"] - y0) / ad), int((y["lon"] - x0) / ad)
+        yer.append((a, b, y["lon"], y["lat"]))
+        if 0 <= a < ny and 0 <= b < nx and sahip[a, b] >= 0:
+            bakilan += 1
+            uyan += int(sahip[a, b]) == i
+    if not bakilan or uyan < 0.95 * bakilan:
+        raise RuntimeError("yürüyüş: yerleşim sırası ızgarayla uyuşmuyor (%d/%d), veri değişmiş" % (uyan, bakilan))
+    for a in ("etopo2022_30s_dunya.tif", "etopo2022_30s_atlas.tif"):
+        yol = os.path.join(KOK, "veri-kaynak", "yukseklik", a)
+        if os.path.exists(yol):
+            return yer, yol
+    raise RuntimeError("yürüyüş: eğim DEM'i yok (veri-kaynak/yukseklik)")
+
+
+def _yur_onkontrol(dizin):
+    """Ayrı süreç saatler süren hesaba girmeden ÖNCE: yürüyüş kuralları açıksa girdileri tam mı?"""
+    if not (KBK or KARA_YAKIN):
+        return
+    import pickle
+    import numpy as np
+    with open(os.path.join(dizin, "meta.pkl"), "rb") as f:
+        sabit = pickle.load(f)["sabit"]
+    if sabit is None:
+        raise SystemExit("yürüyüş kuralları açık ama anlık görüntüde ızgara yok")
+    try:
+        _yur_girdi(np.load(os.path.join(dizin, "izgara.npy"), mmap_mode="r"), *sabit[:3])
+    except RuntimeError as e:
+        raise SystemExit("DOLGU BAŞLAMADI: %s" % e)
+
+
+def _yur_graf(izg, kara):
+    """Kara hücreleri + 180°'de sarılı komşuluk + yerleşim hücreleri. Süreçte BİR KEZ (~13 sn, ~1 GB)."""
+    if "graf" in _YUR:
+        return _YUR
+    import numpy as np
+    import rasterio
+    import scipy.sparse as sp
+    from rasterio.windows import from_bounds
+    sahip, x0, y0, ad = izg["sahip"], izg["x0"], izg["y0"], izg["adim"]
+    ny, nx = sahip.shape
+    yer, yol = _yur_girdi(sahip, x0, y0, ad)
+    shapely.prepare(kara)
+    xs = x0 + (np.arange(nx) + 0.5) * ad
+    m = np.stack([shapely.contains_xy(kara, xs, np.full(nx, y0 + (j + 0.5) * ad)) for j in range(ny)])
+    with rasterio.open(yol) as d:
+        ust = min(y0 + ny * ad, float(d.bounds.top))
+        sat = int(round((ust - y0) / ad))
+        z = np.zeros((ny, nx), "f4")
+        z[:sat] = d.read(1, window=from_bounds(x0, y0, x0 + nx * ad, ust, transform=d.transform),
+                         out_shape=(sat, nx), resampling=rasterio.enums.Resampling.average)[::-1]
+    gy, gx = np.gradient(z)
+    surt = (1.0 + YUR_EGIM * np.hypot(gx, gy)).astype("f4")
+    no = np.full((ny, nx), -1, "i4")
+    n = int(m.sum())
+    no[m] = np.arange(n, dtype="i4")
+    dy = ad * 111.32
+    dx = dy * np.cos(np.radians(y0 + (np.arange(ny) + 0.5) * ad))
+    yon = ((1, 0), (0, 1), (1, 1), (-1, 1))
+    def kenar(di, dj):
+        a, h = no[:ny - dj], np.roll(no, -di, 1)[dj:]                 # roll: 180° boylamı bitişik
+        return a, h, (a >= 0) & (h >= 0)
+    top = 2 * sum(int(np.count_nonzero(kenar(*q)[2])) for q in yon)
+    R, C, W, b = np.empty(top, "i4"), np.empty(top, "i4"), np.empty(top, "f8"), 0    # tek seferlik yer: tepe bellek
+    for di, dj in yon:
+        a, h, ok = kenar(di, dj)
+        uz = np.broadcast_to(np.hypot(di * dx[:ny - dj], dj * dy)[:, None], a.shape)[ok]
+        for p, q, f in ((a[ok], h[ok], np.roll(surt, -di, 1)[dj:][ok]), (h[ok], a[ok], surt[:ny - dj][ok])):
+            e = b + len(p)
+            R[b:e], C[b:e], W[b:e], b = p, q, uz * f, e
+    graf = sp.csr_matrix((W, (R, C)), shape=(n, n))    # f8: dijkstra her çağrıda kopyalamasın
+    del R, C, W
+    tohum = {}
+    for i, (a, b, _x, _y) in enumerate(yer):           # kıyı yerleşimi en yakın kara hücresine (≤3 hücre)
+        en = None
+        for q in range(-3, 4):
+            for w in range(-3, 4):
+                if 0 <= a + q < ny and no[a + q, (b + w) % nx] >= 0 and (en is None or q * q + w * w < en[0]):
+                    en = (q * q + w * w, int(no[a + q, (b + w) % nx]))
+        if en is not None:
+            tohum[i] = en[1]
+    _YUR.update(no=no, graf=graf, tohum=tohum, yer=yer, kume=None,
+                nokta=shapely.points([(q[2], q[3]) for q in yer]))
+    return _YUR
+
+
+def _yur_zincir(ix):
+    """Aynı iki devletin hat kırıkları (`ix`: _DY_HATLAR sıraları) → doğru parçaları. Veride hat parça parçadır ve
+    aralarında onlarca km boşluk kalır; en yakın açık uçlar YUR_KOPRU dereceye kadar doğruyla birleştirilir."""
+    ezb = _YUR.setdefault("zincir", {})
+    if ix not in ezb:
+        kir = [[q[:2] for q in cz.coords] for i in ix
+               for cz in getattr(_DY_HATLAR[i]["hat"], "geoms", [_DY_HATLAR[i]["hat"]])]
+        par = [(p, q) for k in kir for p, q in zip(k, k[1:]) if p != q]
+        uc = [(u, n) for n, k in enumerate(kir) for u in (k[0], k[-1])]
+        aday = sorted((math.hypot((a[0] - b[0]) * math.cos(math.radians(a[1])), a[1] - b[1]), i, j)
+                      for i, (a, m) in enumerate(uc) for j, (b, n) in enumerate(uc) if i < j and m != n)
+        kok, dolu = list(range(len(kir))), set()
+        for d, i, j in aday:
+            if d > YUR_KOPRU:
+                break
+            a, b = kok[uc[i][1]], kok[uc[j][1]]
+            if i in dolu or j in dolu or a == b:
+                continue
+            dolu |= {i, j}
+            kok = [a if q == b else q for q in kok]
+            if d > 0:
+                par.append((uc[i][0], uc[j][0]))
+        ezb[ix] = par
+    return ezb[ix]
+
+
+def _yur_hatlar(ag):
+    """O gün geçerli antlaşma hatları: {devlet: (ağaç, doğru parçaları, [öteki devlet])}."""
+    v = _YUR.setdefault("hat", {})
+    ak = tuple(i for i, L in enumerate(_dayama_hatlar()) if _gk(L["f"]) <= ag < _gk(L["t"])
+               and not any(_gk(f) <= ag < _gk(t) for f, t in L["tabi"]))
+    if ak not in v:
+        v.clear()
+        per, cift = {}, {}
+        for i in ak:
+            cift.setdefault(tuple(sorted((_DY_HATLAR[i]["ks"], _DY_HATLAR[i]["kg"]))), []).append(i)
+        for (k1, k2), ix in cift.items():
+            for p in _yur_zincir(tuple(ix)):
+                per.setdefault(k1, []).append((p, k2))
+                per.setdefault(k2, []).append((p, k1))
+        v[ak] = {}
+        for k, ps in per.items():
+            cz = shapely.linestrings([p[0] for p in ps])
+            v[ak][k] = (STRtree(cz), cz, [p[1] for p in ps])
+    return v[ak]
+
+
+def _yur_karsi(k, x, y, sx, sy, hat):
+    """Her (x, y) noktası için: `k`nin (sx, sy) yerleşiminden noktaya çekilen doğru, k'nin hatlarını TEK sayıda
+    kesiyorsa nokta hattın öte yakasındadır; son kesilen hattın öteki devleti döner. Çift ya da sıfır ⇒ None.
+    (Yaka, hattın yönünden okunmaz: parçalı ve kıvrımlı hatta en yakın parçanın işareti yanıltıyordu.)"""
+    import numpy as np
+    out = [None] * len(x)
+    if k not in hat or not len(x):
+        return out
+    agac, cz, oteki = hat[k]
+    x = sx + (x - sx + 180.0) % 360.0 - 180.0          # 180° boylamını kısa yoldan aş
+    yol = shapely.linestrings(np.stack([np.stack([sx, sy], 1), np.stack([x, y], 1)], 1))
+    a, b = agac.query(yol, predicate="intersects")
+    say = np.bincount(a, minlength=len(x))
+    for c in np.flatnonzero(say % 2):
+        bs = b[a == c]
+        son = bs[int(np.argmin(shapely.distance(shapely.intersection(yol[c], cz[bs]), shapely.Point(x[c], y[c]))))]
+        out[c] = oteki[int(son)]
+    return out
+
+
+def _yur_hucre(g, izg):
+    """`g`nin ızgara hücreleri (j, i). Merkez düşmeyen kırıntıda temsil noktasının hücresi."""
+    import numpy as np
+    x0, y0, ad = izg["x0"], izg["y0"], izg["adim"]
+    ny, nx = izg["sahip"].shape
+    a, b, c, d = g.bounds
+    I, J = np.meshgrid(np.arange(max(0, int((a - x0) / ad)), min(nx - 1, int((c - x0) / ad)) + 1),
+                       np.arange(max(0, int((b - y0) / ad)), min(ny - 1, int((d - y0) / ad)) + 1))
+    shapely.prepare(g)
+    o = shapely.contains_xy(g, x0 + (I + 0.5) * ad, y0 + (J + 0.5) * ad)
+    I, J = I[o], J[o]
+    if not len(I):
+        p = g.representative_point()
+        I, J = np.array([min(nx - 1, int((p.x - x0) / ad))]), np.array([min(ny - 1, int((p.y - y0) / ad))])
+    if len(I) > 4000:                                  # büyük boşlukta düzenli örneklem yeter
+        s = len(I) // 2000
+        I, J = I[::s], J[::s]
+    return J, I
+
+
+def _yurut(j, i, izg, kara, ag):
+    """(j, i) ızgara hücrelerinin devletleri (liste; None = hiçbir devletten karadan ulaşılamıyor)."""
+    import numpy as np
+    from scipy.sparse.csgraph import dijkstra
+    Y, kim = _yur_graf(izg, kara), izg["kim"]
+    ev = np.array(izg["sahip"][j, i])
+    sahipli = np.zeros(len(Y["yer"]) + 1, bool)        # son göz: −1
+    sahipli[[q for q, d in kim.items() if d != "__BOSLUK__"]] = True
+    bos = ~sahipli[ev]
+    if bos.any():
+        kume = sahipli.tobytes()
+        if Y["kume"] != kume:                          # en yakın YERLEŞİM yalnız sahipli küme değişince değişir
+            kok = {}
+            for q in np.flatnonzero(sahipli):
+                if int(q) in Y["tohum"]:
+                    kok.setdefault(Y["tohum"][int(q)], int(q))
+            _d, _o, s = dijkstra(Y["graf"], indices=np.fromiter(kok, "i4"), min_only=True,
+                                 return_predecessors=True)
+            lut = np.full(Y["graf"].shape[0] + 1, -1, "i4")
+            lut[np.fromiter(kok, "i4")] = np.fromiter(kok.values(), "i4")
+            Y["en_yakin"], Y["kume"] = lut[np.where(s >= 0, s, -1)], kume
+        nn = Y["no"][j[bos], i[bos]]
+        ev[bos] = np.where(nn >= 0, Y["en_yakin"][nn], -1)
+    out = [kim.get(int(q)) if q >= 0 else None for q in ev]
+    hat = _yur_hatlar(ag)
+    x, y = izg["x0"] + (i + 0.5) * izg["adim"], izg["y0"] + (j + 0.5) * izg["adim"]
+    ham = list(out)                                    # devredilen hücre ikinci kez sınanmaz
+    for k in {q for q in ham if q in hat}:
+        ix = [c for c, q in enumerate(ham) if q == k]
+        s = np.array([Y["yer"][int(ev[c])][2:] for c in ix])
+        for c, o in zip(ix, _yur_karsi(k, x[ix], y[ix], s[:, 0], s[:, 1], hat)):
+            if o is not None:
+                out[c] = o
+    return out
+
+
+def _yur_pay(g, izg, kara, ag):
+    """{devlet: hücre payı} — `g`nin yürüyüş etiketleri."""
+    et, pay = _yurut(*_yur_hucre(g, izg), izg, kara, ag), {}
+    for k in et:
+        pay[k] = pay.get(k, 0) + 1.0 / len(et)
+    return pay
+
+
+def _yur_bedel(j, i, izg, kara):
+    """(j, i) hücrelerinin ORTASINDAKİ kara hücresinden BÜTÜN yerleşimlere yürüyüş bedeli (km eşdeğeri;
+    ulaşılamayan inf). Kenar hücresi alınmaz: büyük parçada bir ucun yakınlığı bütünü temsil etmez (Papua).
+    Sonuç günden ve sahiplikten bağımsızdır ⇒ hücre başına bir kez hesaplanır, her kesitte kullanılır."""
+    import numpy as np
+    from scipy.sparse.csgraph import connected_components, dijkstra
+    Y = _yur_graf(izg, kara)
+    if "ada" not in Y:
+        Y["ada"] = connected_components(Y["graf"], directed=False)[1]
+        Y["t_ix"] = np.array([Y["tohum"].get(q, -1) for q in range(len(Y["yer"]))])
+        Y["dolu_ada"] = set(Y["ada"][Y["t_ix"][Y["t_ix"] >= 0]].tolist())
+    ezb = Y.setdefault("bedel", {})
+    var = np.flatnonzero(Y["no"][j, i] >= 0)
+    if not len(var):
+        return np.full(len(Y["yer"]), np.inf, "f4")
+    j, i = j[var], i[var]
+    o = int(np.argmin((j - j.mean()) ** 2 + ((i - i.mean()) * math.cos(math.radians(izg["y0"] + j.mean()
+                                                                                   * izg["adim"]))) ** 2))
+    an = int(Y["no"][j[o], i[o]])
+    if an not in ezb:
+        if len(ezb) > 4000:
+            ezb.clear()
+        v = np.full(len(Y["yer"]), np.inf, "f4")
+        if int(Y["ada"][an]) in Y["dolu_ada"]:
+            _KY_SAYAC["yuruyus"] = _KY_SAYAC.get("yuruyus", 0) + 1
+            d = dijkstra(Y["graf"], indices=[an], min_only=True)
+            v = np.where(Y["t_ix"] >= 0, d[Y["t_ix"]], np.inf).astype("f4")
+        ezb[an] = v
+    return ezb[an]
+
+
+def _yur_gercek(govdeler, izg, kara):
+    """{devlet: (ağaç, parçalar)} — yalnız içinde o devletin yerleşimi olan (GERÇEK) gövde parçaları."""
+    Y, nok, gv, out = _yur_graf(izg, kara), {}, {}, {}
+    for q, k in izg["kim"].items():
+        nok.setdefault(k, []).append(q)
+    for x in govdeler:
+        if x[1] is not None:
+            gv.setdefault(x[0], []).append(x[1])
+    eski, yeni = Y.get("gercek", {}), {}
+    for k, gs in gv.items():
+        an = (k, tuple(sorted(nok.get(k, ()))), tuple(id(g) for g in gs))
+        r = eski.get(an)
+        if r is None:                                  # r[0] gövdeleri canlı tutar ⇒ id() kararlı
+            p = [q for g in gs for q in _parcalar(g)]
+            ic = sorted({int(z) for z in STRtree(p).query(Y["nokta"][nok.get(k, [])], predicate="dwithin",
+                                                          distance=0.03)[1]}) if p else []
+            r = (gs, (STRtree([p[z] for z in ic]), [p[z] for z in ic]) if ic else None)
+        yeni[an] = r
+        if r[1] is not None:
+            out[k] = r[1]
+    Y["gercek"] = yeni
+    return out
+
+
+def _yur_devir(k, hucre, deniz, izg, kara, ag):
+    """`k`nin boyadığı parça başka devletin mi? Alıcı devlet ya da None. Yalnız iki hâlde alıcı döner:
+      deniz — (parça k'nin gerçek gövdesinden denizle ayrıysa çağrılır) karadan en yakın yerleşim başka
+              devletinse; k karadan en az YUR_KAT katı uzaksa ya da hiç ulaşamıyorsa; üçüncü bir devlet en az
+              YUR_UCUNCU katı uzaksa. Karadan kimsenin ulaşmadığı ada değişmez.
+      hat   — hücrelerin YUR_ACIK'ı k'nin antlaşma hattının öte yakasındaysa. Alıcı hattın öteki devletidir,
+              ancak alıcının yerleşiminden bakınca parça onun yakasındaysa ve en yakın yerleşim onunsa ya da
+              k'ninse (araya üçüncü devlet girmiyorsa)."""
+    import numpy as np
+    hat, Y, kim = _yur_hatlar(ag), _yur_graf(izg, kara), izg["kim"]
+    if Y.get("gun_kim") is not kim or Y.get("gun") != ag:
+        sahipli = np.array(sorted(q for q, d in kim.items() if d != "__BOSLUK__"))
+        Y.update(gun_kim=kim, gun=ag, sahipli=sahipli, dev=np.array([kim[q] for q in sahipli], dtype=object), nok={})
+    sahipli, dev, nok = Y["sahipli"], Y["dev"], Y["nok"]
+    j, i = hucre
+    x, y = izg["x0"] + (i + 0.5) * izg["adim"], izg["y0"] + (j + 0.5) * izg["adim"]
+
+    def yaka(d):                                       # d'nin kuş uçuşu en yakın yerleşiminden hücrelere
+        if d not in nok:
+            v = Y["nokta"][sahipli[dev == d]]
+            nok[d] = (STRtree(v), shapely.get_coordinates(v))
+        s = nok[d][1][nok[d][0].nearest(shapely.points(x, y))]
+        return _yur_karsi(d, x, y, s[:, 0], s[:, 1], hat)
+
+    yeni = None
+    if k in hat and (dev == k).any():
+        oteki = yaka(k)
+        yeni = max(set(oteki), key=lambda q: (oteki.count(q), str(q)))
+        # iki taraftan da sorulur: alıcının yerleşiminden bakınca parça alıcının yakasında kalmalı
+        if yeni is not None and (oteki.count(yeni) < YUR_ACIK * len(oteki) or not (dev == yeni).any()
+                                 or yaka(yeni).count(None) < YUR_ACIK * len(oteki)):
+            yeni = None
+    if yeni is None and not deniz:
+        return None
+    b = _yur_bedel(j, i, izg, kara)[sahipli]
+    q = int(np.argmin(b))
+    w, c = dev[q], float(b[q])
+    if not math.isfinite(c):
+        return None
+    if yeni is not None and w in (k, yeni):
+        return yeni
+    if not deniz or w == k or b[dev == k].min(initial=np.inf) < YUR_KAT * max(c, 1.0) or (
+            b[(dev != k) & (dev != w)].min(initial=np.inf) < YUR_UCUNCU * max(c, 1.0)):
+        return None
+    s = Y["yer"][int(sahipli[q])]
+    ote = _yur_karsi(w, x, y, np.full(len(x), s[2]), np.full(len(x), s[3]), hat)
+    return w if len(ote) - ote.count(None) <= (1 - YUR_ACIK) * len(ote) else None
+
+
+def _kara_yakin(tarih, govdeler, parcalar, kara, izg):
+    """Olağan dolgunun alıcısını düzeltir: denizi aşan ya da antlaşma hattını geçen parça, `_yur_devir`in verdiği
+    devlete geçer; öteki parçalara dokunulmaz. Girdiler YALNIZ okunur."""
+    import numpy as np
+    ag, gercek, out = _gk(tarih), _yur_gercek(govdeler, izg, kara), None
+    hat, Y = _yur_hatlar(ag), _yur_graf(izg, kara)
+    ezb, yeni_ezb = Y.setdefault("deniz", {}), {}
+    for n, p in enumerate(parcalar):
+        k, g = p["kim"], p["g"]
+        if k not in gercek or p["cins"] in (DAYAMA_CINS, KIRINTI_CINS):
+            continue
+        t, ps = gercek[k]
+        an = (id(g), id(t))
+        r = ezb.get(an)
+        if r is None:                                  # (canlı nesneler, deniz ötesi mi, hücreler)
+            deniz = False
+            if not len(t.query(g, predicate="dwithin", distance=TEMAS)):
+                cz = shapely.shortest_line(g, ps[int(t.nearest(g))])
+                # hazırlanmış karada örnek noktalar: kesişim uzunluğundan ~100 kat hızlı, aynı karar
+                nk = shapely.line_interpolate_point(cz, np.linspace(0.02, 0.98, 49), normalized=True)
+                deniz = np.count_nonzero(shapely.contains_properly(kara, nk)) < 25
+            r = (g, t, deniz, _yur_hucre(g, izg) if deniz or k in hat else None)
+        elif r[3] is None and k in hat:
+            r = r[:3] + (_yur_hucre(g, izg),)
+        yeni_ezb[an] = r
+        if r[3] is None:
+            continue
+        w = _yur_devir(k, r[3], r[2], izg, kara, ag)
+        if w is None:
+            continue
+        if out is None:
+            out = list(parcalar)
+        out[n] = dict(p, kim=w)
+        _KY_SAYAC["devredilen"] += 1
+        _KY_SAYAC["km2"] += _km2(g)
+    Y["deniz"] = yeni_ezb
+    return parcalar if out is None else out
+
+
+# ═══════════════════════════════════════════════════════════════════════════
 # KAPALI BOŞLUK (KBK) — post-it #350/#351 · CLAUDE.md çöl kuralı ③ (Emre, 21 Aralık 2026)
 # ═══════════════════════════════════════════════════════════════════════════
 # Çevresi TEK devletle (ve denizle) kapalı, içinde başka devlet toprağı ya da sahipsiz yerleşim
 # bulunmayan boşluk o devlete boyanır; 403 km kapanış tavanı burada aranmaz.
+#   • TEK KOMŞU YETMEZ (DOLGU-YURUYUS-0201): alıcı, karadan sürtünmeli yürüyüşle en yakın devlettir
+#     (`_yurut`). Hücrelerin en az YUR_COGUN'u komşununsa komşu; en az YUR_ACIK'ı başka TEK devletinse o;
+#     ikisi de değilse boşluk BOŞ kalır. Yerleşimsiz olup `_yur_devir`in başkasına verdiği gövde/dolgu parçası
+#     (Bering'i aşan ABD şeridi) komşu sayılmaz. 180° boylamının iki yakası bitişiktir.
 #   • Yalnız belgeli çağda (`MOTOR_DOLGU_KBK_GUN`, varsayılan 1884-01-01; tasarım
 #     denetim/DOLGU-KAPALI-BOSLUK-TASARIM-1221.md §2-3). Öncesinde 5 günlük menzil kuralı aynen kalır.
 #   • Engel: çağıranın verdiği kabile/devletsiz noktalar + o gün dilimi `__BOSLUK__` olan yerleşimler.
@@ -2352,8 +2750,9 @@ if KBK:
     CINSLER = CINSLER + (KBK_CINS,)
 _KBK_BOS = None
 _KBK_EZBER = {}
+_KBK_ADA = {}                # kara adası sırası → (değen parçaların özeti, boşluk geometrileri): son kesit
 _KBK_SAYAC = {"kesit": 0, "parca": 0, "km2": 0.0, "engelli_n": 0, "cok_komsulu_n": 0,
-              "istisna_n": 0, "hata": 0}
+              "istisna_n": 0, "baskasina_n": 0, "belirsiz_n": 0, "hata": 0}
 
 
 def _kbk_bos_noktalar(ag):
@@ -2367,10 +2766,11 @@ def _kbk_bos_noktalar(ag):
     return [k for f, s, k in _KBK_BOS if f <= ag < s]
 
 
-def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
+def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None, izg=None):
     """[{"kim", "cins": "kapali-bosluk", "g"}]. Girdiler YALNIZ okunur."""
-    if kara is None or _gk(tarih) < _gk(KBK_GUN):
-        return []
+    if kara is None or izg is None or _gk(tarih) < _gk(KBK_GUN):
+        return []                                      # ızgara yoksa alıcı ölçülemez ⇒ boyanmaz
+    ag = _gk(tarih)
     dolu = [(x[0], x[1]) for x in govdeler if x[1] is not None and not x[1].is_empty]
     dolu += [(p["kim"], p["g"]) for p in parcalar if not p["g"].is_empty]
     if not dolu:
@@ -2379,7 +2779,8 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
     eng = list(shapely.points(bos)) if bos else []
     if engel is not None and not engel.is_empty:
         eng += list(getattr(engel, "geoms", [engel]))
-    anahtar = (tuple(sorted((k, _oz(g)) for k, g in dolu)), tuple(sorted(q.wkb for q in eng)))
+    anahtar = (tuple(sorted((k, _oz(g)) for k, g in dolu)), tuple(sorted(q.wkb for q in eng)),
+               tuple(sorted(izg["kim"].items())), id(_yur_hatlar(ag)))
     if anahtar in _KBK_EZBER:
         return _KBK_EZBER[anahtar]
     _KBK_SAYAC["kesit"] += 1
@@ -2387,33 +2788,65 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
     dolu = [(k, q) for k, g in dolu for q in _parcalar(g)]
     agac, e_agac = STRtree([g for _k, g in dolu]), (STRtree(eng) if eng else None)
     istisna = list(shapely.points(list(KBK_ISTISNA_ADA.values())))
+    gercek = {q.wkb for _t, ps in _yur_gercek(govdeler, izg, kara).values() for q in ps}
+    sahte = {}
+
+    def komsular(c):
+        t = c.buffer(0.05)
+        ix = {int(q) for q in agac.query(t, predicate="intersects")}
+        for dx, uc in ((360.0, t.bounds[0] < -180.0), (-360.0, t.bounds[2] > 180.0)):    # 180° sarması
+            if uc:
+                ix |= {int(q) for q in agac.query(shapely.transform(t, lambda a: a + [dx, 0.0]),
+                                                  predicate="intersects")}
+        kim = set()
+        for q in ix:
+            if q not in sahte:
+                k, g = dolu[q]
+                # ucuzdan pahalıya: yerleşimi var mı · etiketleri kendisinin mi · `_yur_devir` başkasına veriyor mu
+                sahte[q] = (g.wkb not in gercek and _yur_pay(g, izg, kara, ag).get(k, 0) < 1 - YUR_ACIK
+                            and _yur_devir(k, _yur_hucre(g, izg), True, izg, kara, ag) is not None)
+            if not sahte[q]:
+                kim.add(dolu[q][0])
+        return kim
+
     out = []
-    for ada in _parcalar(kara):
-        if _km2(ada) < ESIK_KM2:
-            continue
+    wkb = shapely.to_wkb([g for _k, g in dolu])
+    for n, ada in enumerate(_YUR.setdefault("kbk_ada", [q for q in _parcalar(kara) if _km2(q) >= ESIK_KM2])):
         ix = [int(q) for q in agac.query(ada, predicate="intersects")]
         if not ix:
             continue                                   # hiçbir devletin değmediği ada: komşu yok
         if any(ada.covers(q) for q in istisna):
             _KBK_SAYAC["istisna_n"] += 1
             continue
-        b = _poli(ada.difference(unary_union([dolu[q][1] for q in ix])))
-        for c in _parcalar(_poli(b.buffer(-KBK_BOYUN))):
-            if _km2(c) < ESIK_KM2:
-                continue
-            c = c.buffer(KBK_BOYUN * 1.5)
-            c = _poli(c.intersection(_poli(shapely.clip_by_rect(b, *c.bounds))))
-            t = c.buffer(0.05)
-            kim = {dolu[int(q)][0] for q in agac.query(t, predicate="intersects")}
-            if len(kim) != 1:
+        # boşluğun GEOMETRİSİ yalnız adaya değen parçalara bağlı: dokunulmayan ada yeniden hesaplanmaz
+        an = hash(tuple(sorted(wkb[ix])))
+        if _KBK_ADA.get(n, (None,))[0] != an:
+            cs, b = [], _poli(ada.difference(unary_union([dolu[q][1] for q in ix])))
+            for c in _parcalar(_poli(b.buffer(-KBK_BOYUN))):
+                if _km2(c) >= ESIK_KM2:
+                    c = c.buffer(KBK_BOYUN * 1.5)
+                    cs.append(_poli(c.intersection(_poli(shapely.clip_by_rect(b, *c.bounds)))))
+            _KBK_ADA[n] = (an, cs)
+        for c in _KBK_ADA[n][1]:
+            kim = komsular(c)
+            if len(kim) > 1:
                 _KBK_SAYAC["cok_komsulu_n"] += 1
                 continue
             if e_agac is not None and len(e_agac.query(c, predicate="intersects")):
                 _KBK_SAYAC["engelli_n"] += 1
                 continue
+            pay = _yur_pay(c, izg, kara, ag)
+            alici = max(pay, key=lambda q: (pay[q], str(q)))
+            if kim and pay.get(next(iter(kim)), 0) >= YUR_COGUN:
+                alici = next(iter(kim))
+            elif alici is None or pay[alici] < YUR_ACIK:
+                _KBK_SAYAC["belirsiz_n"] += 1
+                continue
+            else:
+                _KBK_SAYAC["baskasina_n"] += 1
             for q in _parcalar(c):
                 if _km2(q) >= ESIK_KM2:
-                    out.append({"kim": next(iter(kim)), "cins": KBK_CINS, "g": q})
+                    out.append({"kim": alici, "cins": KBK_CINS, "g": q})
                     _KBK_SAYAC["parca"] += 1
                     _KBK_SAYAC["km2"] += _km2(q)
     _KBK_EZBER.clear()                                 # yalnız son kesit: ardışık kesitler çoğu zaman aynı
@@ -2481,10 +2914,18 @@ def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **
         except Exception as e:
             _KIRINTI_SAYAC["hata"] += 1
             _hata("kirinti", "-", e)
+    if ISITMA:
+        return parcalar, rapor
+    if KARA_YAKIN and kara is not None and kw.get("izgara") is not None:
+        try:
+            parcalar = _kara_yakin(tarih, govdeler, parcalar, kara, kw["izgara"])
+        except Exception as e:
+            _KY_SAYAC["hata"] += 1
+            _hata("kara-yakin", "-", e)
     if not KBK:
         return parcalar, rapor
     try:
-        ek = _kapali_bosluk(tarih, govdeler, parcalar, kara, kw.get("engel"))
+        ek = _kapali_bosluk(tarih, govdeler, parcalar, kara, kw.get("engel"), kw.get("izgara"))
     except Exception as e:
         _KBK_SAYAC["hata"] += 1
         _hata("kapali-bosluk", "-", e)
@@ -3033,6 +3474,8 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
         print("  🧹 KIRINTI devri: %s" % _KIRINTI_SAYAC, flush=True)
     if KBK:
         print("  🧭 KAPALI BOŞLUK: %s" % _KBK_SAYAC, flush=True)
+    if KARA_YAKIN:
+        print("  🧭 KARA YAKIN (olağan dolgu devri): %s" % _KY_SAYAC, flush=True)
     return len(kayitlar), boy, cins_sayac, time.time() - t0
 
 
@@ -3312,6 +3755,8 @@ def _blok_al(is_dizin, b):
 
 def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
     """ISITMA işçisi: boşta bulduğu kesit dilimlerini hesaplar, sonucu önbelleğe bırakır. Çıktı YAZMAZ."""
+    global ISITMA
+    ISITMA = True
     t0 = time.time()
     bas, araliklar, meta, sahip, tarihler = _anlik_ac(dizin, kesit_sinir)
     # `_kesit_dongusu` ile AYNI yarıçap: farklı olsaydı kesit anahtarı tutmaz, son geçiş her şeyi yeniden
@@ -3776,6 +4221,8 @@ if __name__ == "__main__":
                          help="işçilerin paylaştığı ardışık kesit dilimi")
         _ap.add_argument("--isit", default="", help="(iç kullanım) ısıtma işçisi kipi: iş dizini")
         _a = _ap.parse_args()
+        if not _a.isit:
+            _yur_onkontrol(_a.anlik)
         if _a.isit:
             anlik_isit(_a.anlik, _a.isit, max(1, _a.blok), _a.kesit)
         elif _a.isci > 1:
