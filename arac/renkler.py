@@ -3167,7 +3167,7 @@ BOYALAR = {
     "ahiler": ("Ahi Birliği (Ankara)", "#f0a260"),
     # --- kullanıcının sorduğu, haritada temsili olmayan beylikler ---
     # cobanogullari  #4a8f8f → #a8331e  (toplu tur)
-    "cobanogullari": ("Çobanoğulları", "#a8331e"),
+    "cobanogullari": ("Çobanoğulları", "#820078"),  # MOTOR-HAZIRLIK-0201: eski #a8331e, candar ile ΔE 11,7 idi
     # Eski #3a6b9e, komşusu Candaroğulları'na (#5b6b9e) ΔE 8.6 idi; Kastamonu ile
     # Sinop 135 km arayla iki ayırt edilemez mavi gövdeydi.
     "pervane":        ("Pervâneoğulları",      "#70c28b"),
@@ -4292,7 +4292,7 @@ BOYALAR = {
     "itilaf-emaneti":          ("Müttefik emaneti (SG md. 91 · Versay md. 99-100)", "#3c3c00"),  # UMIT-W54b 1006 — renk_olc ile SINANMADI
     "saar-havzasi-mandasi":    ("Saar Havzası (MC idaresi)",           "#0070c8"),  # UMIT-W54b 1006 — renk_olc ile SINANMADI
     "rabih":                   ("Râbih b. Zübeyr Devleti",            "#d224d8"),
-    "naksa-dukaligi":          ("Naxos (Nakşa) Dukalığı",             "#4800fc"),
+    "naksa-dukaligi":          ("Naxos (Nakşa) Dukalığı",             "#5400aa"),  # MOTOR-HAZIRLIK-0201: eski #4800fc, papalik ile ΔE 6,6 idi
     # BOYALAR-1117 (KUNYE-B madde 9-10) - renkler renk_olc --oner önerisi; komşu ölçümü koşu sonrası.
     "chuzan-krallik":          ("Chūzan Krallığı (Okinawa)",          "#242ad8"),
     "los-altos":               ("Los Altos Devleti (Guatemala)",      "#24c6d8"),
@@ -4479,7 +4479,7 @@ BOYALAR = {
     "selanik-kralligi":     ("Latin Selânik Krallığı", "#2454d8"),
     "selanik-imparatorlugu":("Selânik İmparatorluğu (Komnenos Dukas kolu)", "#245ad8"),
     "epir-despotlugu":      ("Epir (Yanya) Despotluğu — Tocco dönemi dâhil", "#06cc12"),
-    "samtshe-atabegligi":   ("Samçhe (Meskheti, Ahıska/Çıldır) Atabekliği", "#2430d8"),
+    "samtshe-atabegligi":   ("Samçhe (Meskheti, Ahıska/Çıldır) Atabekliği", "#3c0a6e"),  # MOTOR-HAZIRLIK-0201: eski #2430d8, ilhanli ile ΔE 3,8 idi
     "liao-hanedani":        ("Liao Hanedanı (Kitan / Hıtay)", "#2436d8"),
     "bati-xia":             ("Batı Xia (Tangut) Devleti", "#243cd8"),
     "dali-kralligi":        ("Dali Krallığı (Yunnan)", "#481e8a"),
@@ -4601,7 +4601,7 @@ BOYALAR = {
     "turkmenistan": ("Türkmenistan", "#d88424"),
     "uganda": ("Uganda (1967'ye dek krallıkların federal yapısı)", "#244ecc"),
     "newfoundland-dominyonu": ("Newfoundland (Sorumlu Hükûmet → Dominyon)", "#a8d824"),
-    "moritanya": ("Moritanya İslam Cumhuriyeti", "#d824c6"),
+    "moritanya": ("Moritanya İslam Cumhuriyeti", "#286e3c"),  # MOTOR-HAZIRLIK-0201: eski #d824c6, senegal ile ΔE 12,7 · ispanya ile 14,4 idi
     "rodezya-udi": ("Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)", "#d8a824"),
     "zimbabve": ("Zimbabve Cumhuriyeti", "#d8ae24"),
     "yemen-arap-cumhuriyeti": ("Yemen Arap Cumhuriyeti (Kuzey Yemen)", "#d8249c"),
@@ -4853,7 +4853,7 @@ BOYALAR = {
     # (denetim/oneri-20261014-030355.txt). Emre: "18 rengi sen ekle".
     "avusturya-dukaligi": ("Avusturya Dükalığı (Babenberg ve II. Ottokar dönemi)", "#c6901e"),
     "carnaro-naiplik": ("Carnaro İtalyan Naipliği (D'Annunzio)", "#24c62a"),
-    "chamorro": ("Chamorro (Mariana) Toplulukları", "#ba24cc"),
+    "chamorro": ("Chamorro (Mariana) Toplulukları", "#14dc64"),  # MOTOR-HAZIRLIK-0201: eski #ba24cc, ispanya ile ΔE 15,6 idi
     "finlandiya-demokratik-cumhuriyeti": ("Finlandiya Demokratik Cumhuriyeti (Terijoki)", "#c024cc"),
     "fiume-serbest-devleti": ("Fiume Serbest Devleti", "#c65a24"),
     "fransiz-komorlari": ("Fransız Komorları (himaye → sömürge → TOM)", "#24c690"),
@@ -4969,7 +4969,7 @@ BOYALAR = {
     "samoa-kralligi":           ("Samoa Krallığı (Berlin Senedi, üçlü gözetim)", "#d85a2a"),
     "sao-tome-ve-principe":     ("São Tomé ve Príncipe Cumhuriyeti", "#245ade"),
     "vanuatu":                  ("Vanuatu Cumhuriyeti", "#d82ac0"),
-    "yeni-hebridler-kondominyumu": ("Yeni Hebridler Anglo-Fransız Kondominyumu", "#d82ac6"),
+    "yeni-hebridler-kondominyumu": ("Yeni Hebridler Anglo-Fransız Kondominyumu", "#24d890"),  # MOTOR-HAZIRLIK-0201: eski #d82ac6, vanuatu ile ΔE 1,4 idi
     "yeni-zelanda-birlesik-kabileler": ("Yeni Zelanda Birleşik Kabileler Konfederasyonu (Te Whakaminenga)", "#d82ad8"),
     # 🎨 RENK-1103 partisi (4 Kasim 2026, HAVVA SALI; oneri denetim/RENK-1103/renk_oneri.json,
     #   koordinator onayi): boyasiz kunyeler + ayni-anahtar bolunmesi + kunye-id esleme.
