@@ -1,0 +1,16 @@
+not	yer	yayındaki durum (koşu 1231b)	hüküm	kök sebep	süren koşuda (kosu-0102) düzelir mi	yapılan/önerilen	benzer yerler
+791	Hamâde-i Hamrâ, 30K 12D (1900-01-01)	Çizgi, Osmanlı gövdesinin boş alana bakan kenarı: SERBEST[93], 14,04D 30,10K → 11,8D 31,0K → 11,0D 29,0K. Kuzey, doğu ve güney Osmanlı; batı ağzı Cezayir çölüne açık	GERÇEK ÇİZGİ + DÖNEM EKSİĞİ	Çizim hatası değil: js/app.js «SERBEST KENAR» katmanı boş alan sınırını genişleyen hâleyle çizer. Altındaki boşluk data/yerlesimler_afrika.js «Hamâde-i Hamrâ» kaydının 14.10.2026 tarihli beyanlı çöl boşluğudur	HAYIR (beklenen; veri sonra yazıldı)	Hamâde 1835-05-26 → 1912-10-18 Osmanlı yazıldı (abi merkez Mızde, Murzuk; BEYANLI)	Boş alana komşu her devlet kenarında aynı hâle görünür
+794-1	Kufra, Tâzirbû, Rebyâne	Boş	DÖNEM EKSİĞİ	Kayıtlar 1931de başlıyordu; Senûsî tarikatı devlet sayılmamıştı	HAYIR (beklenen)	Senûsî 1895-06-11 → 1931-01-24; kronoloji maddesi m-998209; senusi künyesinin sonu 1931-01-24	Cağbûb (1912-1926 zaten Senûsî)
+794-1	Serîr, Serîr Kalanşû, Maʼtan es-Sarra, Uveynât, Çad ve Sudan çölü	Boş	GERÇEK	1900de idare eden devlet kaynağı okunmadı; 21 Mart 1899 bildirisi yalnız etki alanı	Değişmez	Boş bırakıldı	—
+794-2	Bilma doğusu, Nijer ve Çad çölü	Boş	ÖLÇÜLEMEDİ	Sahip kaynağı aranmadı	Değişmez	Borç B-AFRIKA1900-0201-1	—
+794-3	Hoggar, Tamanrasset, Tanezzûft	Boş (Abalessa ve İdeles Kel Ahaggar)	ÖLÇÜLEMEDİ	Tamanrasset kaydı devlet düzeyinde yapı olmadığını beyan ediyor; Abalessa ve İdeles aynı yıl Kel Ahaggar. İki kayıt tutarsız	Değişmez	Borç B-AFRIKA1900-0201-1	—
+794-4	Gadâmis-Gat arası, Cezayir çölü	Boş	ÖLÇÜLEMEDİ	Sahip kaynağı aranmadı	Değişmez	Borç B-AFRIKA1900-0201-1	—
+794-5	Adrar (Atâr, Şinkît), Batı Sahra içi, Tavdenni	Boş	DÖNEM EKSİĞİ (Adrar); öteki ÖLÇÜLEMEDİ	Adrar emirliği 18. yüzyılda kuruldu (IREMAM kronolojisi, okundu); başlangıç yılı yok	HAYIR	Yazılmadı; borç B-AFRIKA1900-0201-2	Vâdân, Akjoujt
+795-1	Busoga (Cinca)	Boş	DÖNEM EKSİĞİ	Kayıt 1901de başlıyordu; ilan 30.6.1896	HAYIR (beklenen)	Uganda Himayesi 1896-06-30dan (London Gazette 26755, s. 3853)	—
+795-1	Turkana, Lodvar, Moroto, Lira, Kitale	Boş	GERÇEK	1901 başındaki seferin raporu Turkana ve Suk ülkesini düşman ve az bilinen diye anlatır (London Gazette 27426, s. 2599). Lango, Karamoca için 1900 idaresi okunmadı	Değişmez	Boş bırakıldı	—
+795-1	Kisumu	Boş	DÖNEM EKSİĞİ (olası)	1902 öncesi Uganda Himayesinin doğu ucu; devir günü okunmadı	HAYIR	Borç B-AFRIKA1900-0201-3	Nakuru
+795-2	Bahrülgazâl batısı	Boş	ÖLÇÜLEMEDİ	Yerleşim noktası yok; kaynak aranmadı	Değişmez	Borç B-AFRIKA1900-0201-4	—
+795-3, 795-4	Bertua, Berberati, Yokadouma, Mundu	Boş	ÖLÇÜLEMEDİ	1900de fiilî Alman ya da Fransız idaresi okunmadı; kayıtlar 1905, 1923 ve 1976da başlıyor	Değişmez	Borç B-AFRIKA1900-0201-4	—
+795-5	Brazzaville	Boş	DÖNEM EKSİĞİ	Kayıt 1910da başlıyordu	HAYIR (beklenen)	Fransa 1880-10-03 → 1910-01-15 (m-028145)	—
+795-5	Kinşasa (Léopoldville), Mbanza-Ngungu	Boş	DÖNEM EKSİĞİ	Kayıtlar 1908de başlıyordu	HAYIR (beklenen)	Kongo Serbest Devleti 1885-01-01 → 1908-11-15 (yıl hassasiyeti; BEYANLI)	Malebo Havuzu noktası hâlâ sahipsiz
+749	Bingazi, Merc, Beyzâ, Tobruk, Derne, Ecdâbiye, Tulmeyse, Ayn el-Ğazâle (1453)	Boş	DÖNEM EKSİĞİ	1517 öncesi zincir yoktu	EVET (beklenen; süren koşunun verisinde var)	Sekiz yer de 1453te Memlûk; bu turda yeni veri yazılmadı	Câlû ve Awjilah 1453te boş

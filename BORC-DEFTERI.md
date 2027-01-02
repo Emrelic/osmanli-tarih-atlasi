@@ -6920,3 +6920,9 @@ Hüküm listesi: `denetim/TREN-0201.tsv`. Yeni kaynak araştırması yapılmadı
 - [ ] B-AFRIKA-0201-1 (yapılmadı, koordinatörde): Emre notları 771-782 için K1-K5 kod önerileri, `denetim/EMRE-NOT-AFRIKA-0201.md`; süren koşuda yok.
 - [ ] B-AFRIKA-0201-2 (yapılmadı): ters yazılmış üç hat (`d1950-kosta-rika-c-panama-cumhu-1`, `d1965-abd-kanada-2`, `d1965-abd-kanada-9`) ve bakılacak üç hat (`d1965-abd-kanada-11`, `d2000-uz-tj-2`, `d2000-md-ro-2`); 2000 öncesinde biten hatların yönü ölçülmedi.
 - [ ] B-AFRIKA-0201-3 (karar): Fas-Batı Sahra arasında 27°40' hattı yok; gösterim kararına girdiği için eklenmedi.
+- [ ] B-AFRIKA1900-0201-1 (#794, denenmedi): Cezayir, Nijer ve Çad çölleri, Hoggar ve Gadâmis-Gat arası 1900'de boş; sahip kaynağı aranmadı. Tamanrasset 1902 öncesi sahipsiz, Abalessa ve İdeles aynı yıl Kel Ahaggar: kayıtlar tutarsız, biri düzeltilmeli.
+- [ ] B-AFRIKA1900-0201-2 (#794): Adrar emirliği (Atâr, Şinkît, Vâdân) 1909 öncesi boş. IREMAM kronolojisi (books.openedition.org/iremam/1253, OKUNDU) yalnız «au cours du xviiie siècle» der; başlangıç yılı BULUNAMADI. Batı Sahra içi ve Tavdenni DENENMEDİ.
+- [ ] B-AFRIKA1900-0201-3 (#795, denenmedi): Kisumu ve Nakuru 1902 öncesinde Uganda Himayesi'nin doğu ucu olmalı; Doğu Afrika Himayesi'ne devir günü okunmadı, yazılmadı.
+- [ ] B-AFRIKA1900-0201-4 (#795, denenmedi): Bahrülgazâl batısı, Bertua, Berberati, Yokadouma ve Mundu için 1900'de fiilî idare kaynağı aranmadı. Malebo Havuzu noktası bütün dönemlerde sahipsiz.
+- [ ] B-AFRIKA1900-0201-5 (#791, varsayılan seçildi): Hamâde 1835-1912 Osmanlı yazıldı; 14.10.2026 boşluk kararının (KARARLAR-1014 m.13) yerine 21.12.2026 çöl kuralı uygulandı. Emre boş kalsın derse geri alınır.
+- [ ] B-AFRIKA1900-0201-6 (koşulmadı): bu dalın verisi denetle'den geçmedi (koşu sırasında yasak), paketler yenilenmedi; m-998209 ve senusi künye özeti çeviri bekler.
